@@ -200,7 +200,7 @@ window.JomonData = (() => {
     // --- 中国 (9) ---
     { id: 'megumi', name: '目久美ムラ', region: '中国（鳥取県米子市）', nx: 0.40507, ny: 0.5385, appearSec: 200, endSec: 460, landmark: 'shell_mound', desc: '中海・弓ヶ浜の砂州とラグーンに面した山陰の低湿地ムラ。' },
     { id: 'satakobu', name: '佐太講武貝塚ムラ', region: '中国（島根県松江市）', nx: 0.39258, ny: 0.53451, appearSec: 200, endSec: 460, landmark: 'shell_mound', desc: '古宍道湾のほとりで日本海の漁労と丸木舟交易が栄えたムラ。' },
-    { id: 'kadota', name: '門田貝塚ムラ', region: '中国（岡山県瀬戸内市）', nx: 0.43611, ny: 0.56436, appearSec: 180, endSec: 9999, landmark: 'shell_mound', desc: '瀬戸内海の穏やかな多島海を丸木舟で行き交う海辺のムラ。' },
+    { id: 'kadota', name: '彦崎貝塚ムラ', region: '中国（岡山県岡山市）', nx: 0.4255, ny: 0.5712, appearSec: 180, endSec: 9999, landmark: 'shell_mound', desc: '古児島湾に面し、彦崎式土器を生んだ西日本屈指の縄文前期〜後期の大貝塚ムラ。' },
     { id: 'taishakukyo', name: '帝釈峡馬渡ムラ', region: '中国（広島県庄原市）', nx: 0.40086, ny: 0.56028, appearSec: 0, endSec: 9999, landmark: 'cave_shelter', desc: '中国山地の深い石灰岩渓谷の岩陰を住まいとした狩人のムラ。' },
     { id: 'kanmuri', name: '冠ムラ', region: '中国（広島県廿日市市）', nx: 0.37911, ny: 0.56736, appearSec: 0, endSec: 9999, landmark: 'pit_village', desc: '冠高原の安山岩原産地で旧石器〜草創期の石器作りが栄えた西中国山地のムラ。' },
     { id: 'asanebana', name: '朝寝鼻貝塚ムラ', region: '中国（岡山県岡山市）', nx: 0.42904, ny: 0.56836, appearSec: 130, endSec: 9999, landmark: 'shell_mound', desc: '古児島湾に面した早期〜前期の貝塚。海進期の瀬戸内沿岸における貝採集の拠点。' },
