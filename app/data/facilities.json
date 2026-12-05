@@ -37,7 +37,7 @@
     "address": "長野県茅野市豊平4734-132",
     "description": "国宝に指定された2体の土偶『縄文のビーナス』と『仮面の女神』を所蔵する、八ヶ岳山麓の縄文文化を伝える重要な考古館です。特別史跡・尖石遺跡からは、縄文中期の洗練された造形技術を示す遺物が多数出土しており、当時の豊かな精神世界と女性の社会的役割を強く示唆しています。",
     "url": "https://www.city.chino.lg.jp/site/togariishi/",
-    "thumbnail": "/images/survivor-icons/landmark_togariishi.png",
+    "thumbnail": "/images/survivor-icons/unique_jomon_venus.png",
     "tags": [
       "国宝",
       "土偶"
@@ -97,7 +97,7 @@
     "address": "青森県八戸市大字是川字横山1",
     "description": "国宝『合掌土偶』（風張1遺跡出土）や、是川遺跡から出土した精巧な漆器、漆塗り土器を展示。是川遺跡は縄文晩期の優れた工芸技術と精神文化を示す拠点であり、特に植物資源を高度に活用した漆製品の出土は、当時の社会の成熟度を物語っています。",
     "url": "https://visithachinohe.com/spot/korekawa_jomonkan/",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/unique_gassho_dogu.png",
     "tags": [
       "博物館",
       "国宝"
@@ -127,7 +127,7 @@
     "address": "長野県諏訪郡富士見町境7053",
     "description": "独特の造形美を持つ『井戸尻式土器』や『水煙渦巻文深鉢』など、縄文中期を代表する芸術的な土器群を展示。八ヶ岳南麓の豊かな自然と、そこに育まれた縄文人の精緻で複雑な精神世界を、出土した意匠豊かな土器群を通して物語っています。",
     "url": "https://userweb.alles.or.jp/fujimi/idojiri.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_idojiri_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -157,7 +157,7 @@
     "address": "福井県三方上中郡若狭町鳥浜122-28-1",
     "description": "「縄文のタイムカプセル」鳥浜貝塚の出土品を中心に展示。湿地環境により奇跡的に残存した、世界最古級の丸木舟や漆器、編物などの有機質遺物を間近に見ることができます。縄文人の高度な木工技術と海洋資源利用の先駆性を示す極めて重要な資料を収蔵しています。",
     "url": "https://www.town.fukui-wakasa.lg.jp/soshiki/wakasamikatajomonhakubutsukan/gyomuannai/955.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_marukibune.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -246,7 +246,7 @@
     "address": "山梨県甲府市下曽根町923",
     "description": "山梨県内の遺跡から出土した『水煙文土器』や重要文化財の土偶群など、中部高地の縄文文化の深さを紹介。多様な意匠を持つ土器群は、地域ごとに異なる洗練された審美意識と、縄文人の自由で力強い芸術観を現代に伝えています。甲府南ICすぐの歴史の拠点です。",
     "url": "https://www.pref.yamanashi.jp/kouko-hak/",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/unique_suien_doki.png",
     "tags": [
       "博物館",
       "土偶"
@@ -659,7 +659,7 @@
     "address": "福井県三方上中郡若狭町鳥浜",
     "description": "「縄文のタイムカプセル」と称される低湿地遺跡。漆器や丸木舟、編みかごなど、通常は残らない有機質の遺物が豊富に出土しました。遺跡そのものは低湿地にありますが、その驚異的な出土品の数々は、隣接する若狭三方縄文博物館で体系的に展示・解説されています。",
     "url": "https://wakahaku.pref.fukui.lg.jp/publication_cat/kaizuka",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_marukibune.png",
     "tags": [
       "貝塚"
     ],
@@ -892,7 +892,7 @@
     "address": "北海道函館市臼尻町551-1",
     "description": "北海道唯一の国宝**『中空土偶』（愛称：茅空）を常設展示。近隣の垣ノ島遺跡や大船遺跡**など、世界遺産構成資産から出土した貴重な遺物を多数収蔵しています。最新の展示設備で、北の大地に花開いた縄文文化の精神性と造形美を体系的に学べる最重要拠点です。",
     "url": "http://www.hjcc.jp/",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/unique_chuku_dogu.png",
     "tags": [
       "博物館",
       "国宝"
@@ -951,7 +951,7 @@
     "address": "石川県鳳珠郡能登町字真脇48-100",
     "description": "国指定史跡。約4,000年にわたる長期定住の跡が見つかった真脇遺跡のガイダンス施設です。巨大な木柱が並ぶ「環状木柱列」や、大量に出土したイルカの骨、精巧な彫刻を施した骨角器などを展示。能登の海と共に生きた縄文人の驚くべき海洋生業の姿を伝えています。",
     "url": "http://www.mawakiiseki.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_wood_circle.png",
+    "thumbnail": "/images/survivor-icons/unique_mawaki_dolphin.png",
     "tags": [
       "博物館"
     ],
@@ -1068,7 +1068,7 @@
     "address": "山梨県笛吹市一宮町千米寺764",
     "description": "中央自動車道の建設に伴い発見された釈迦堂遺跡群の出土品を展示。一遺跡からの出土数としては日本最多級となる1,116点の土偶（重要文化財）は圧巻です。中央道・釈迦堂パーキングエリアから徒歩で入館できる全国的にも珍しい立地で、土偶の聖地として知られます。",
     "url": "http://www.eps4.comlink.ne.jp/~shakado/",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/unique_shakado_dogu.png",
     "tags": [
       "博物館",
       "土偶"
@@ -1428,7 +1428,7 @@
     "address": "山形県最上郡舟形町舟形2679-22",
     "description": "西ノ前遺跡から出土した国宝「縄文の女神」（日本最大の高さ45cmの土偶）の関連施設。均整の取れた八頭身の造形美は縄文芸術の傑作として世界的に評価されています。資料館では本物の迫力を伝える精密レプリカや、最上川流域の歴史資料を展示しています。\n入館料は大人110円。冬季は休館となるため、訪問前に開館状況の確認が必要です。",
     "url": "https://www.town.funagata.yamagata.jp/s029/map/map02/010/020/20210907150405.html",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/unique_jomon_megami.png",
     "tags": [
       "博物館",
       "国宝"
@@ -1966,7 +1966,7 @@
     "address": "長崎県佐世保市瀬戸越町",
     "description": "長崎県佐世保市の洞窟遺跡。約1万6,000年前の世界最古級の土器の一つ**「豆粒文（とうりゅうもん）土器」が発見されたことで世界的に知られます。旧石器から縄文への移行期を解明する上で不可欠な遺跡。出土品は近隣の福井洞窟ミュージアム**に展示・保管されています。",
     "url": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/217",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/unique_toryumon_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -2026,7 +2026,7 @@
     "address": "長崎県佐世保市吉井町立石473",
     "description": "国指定史跡・福井洞窟のガイダンス施設。日本で初めて旧石器時代の石器と縄文土器が同じ地層から発見され、時代の連続性を証明した学術的価値が極めて高い遺跡です。最新の映像技術や、近隣の泉福寺洞窟の出土品を含む展示を通じ、日本人のルーツを辿ることができます。",
     "url": "https://fukuicave.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/unique_toryumon_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -2290,7 +2290,7 @@
       "rank": "A"
     },
     "copy": "縄文の美が息づく、朱塗りの装身具の宝庫。",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_karinba_comb.png",
     "userApproved": true
   },
   {

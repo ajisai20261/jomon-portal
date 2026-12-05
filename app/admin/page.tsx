@@ -28,6 +28,17 @@ interface Facility {
 }
 
 const SURVIVOR_ICONS: { label: string; path: string }[] = [
+  { label: "合掌土偶", path: "/images/survivor-icons/unique_gassho_dogu.png" },
+  { label: "中空土偶", path: "/images/survivor-icons/unique_chuku_dogu.png" },
+  { label: "縄文の女神", path: "/images/survivor-icons/unique_jomon_megami.png" },
+  { label: "縄文ビーナス", path: "/images/survivor-icons/unique_jomon_venus.png" },
+  { label: "釈迦堂土偶", path: "/images/survivor-icons/unique_shakado_dogu.png" },
+  { label: "井戸尻土器", path: "/images/survivor-icons/unique_idojiri_doki.png" },
+  { label: "水煙文土器", path: "/images/survivor-icons/unique_suien_doki.png" },
+  { label: "縄文丸木舟", path: "/images/survivor-icons/unique_marukibune.png" },
+  { label: "真脇イルカ", path: "/images/survivor-icons/unique_mawaki_dolphin.png" },
+  { label: "カリンバ漆櫛", path: "/images/survivor-icons/unique_karinba_comb.png" },
+  { label: "豆粒文土器", path: "/images/survivor-icons/unique_toryumon_doki.png" },
   { label: "三内丸山", path: "/images/survivor-icons/landmark_sannai.png" },
   { label: "尖石", path: "/images/survivor-icons/landmark_togariishi.png" },
   { label: "加曽利貝塚", path: "/images/survivor-icons/landmark_kasori.png" },
