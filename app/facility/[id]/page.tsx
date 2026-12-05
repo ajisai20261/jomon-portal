@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { headers } from "next/headers";
 import { unstable_noStore as noStore } from "next/cache";
 import fs from "fs";
+import path from "path";
 import styles from "./page.module.css";
 import newsData from "../../data/news.json";
 
@@ -17,8 +18,13 @@ interface FacilityJSON {
     [key: string]: unknown;
 }
 
-// 🔴 OS 絶対パス
-const DATA_FACILITIES_PATH = '/root/jomon-portal/app/data/facilities.json';
+function resolveDataPath(filename: string): string {
+    const prodPath = `/root/jomon-portal/app/data/${filename}`;
+    if (fs.existsSync(prodPath)) return prodPath;
+    return path.join(process.cwd(), 'app', 'data', filename);
+}
+
+const DATA_FACILITIES_PATH = resolveDataPath('facilities.json');
 
 function loadFacilities(): Facility[] {
     console.log('[loadFacilities] Reading from:', DATA_FACILITIES_PATH);
@@ -256,13 +262,12 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 {/* Thumbnail Section */}
                 <div className={styles.imageWrapper}>
                     <Image
-                        src={facility.thumbnail || `https://image.pollinations.ai/prompt/${encodeURIComponent(`Jomon period archaeological site, ${facility.id.replace(/-/g, ' ')}, photorealistic, cinematic lighting, ancient Japan landscape, highly detailed nature`)}?width=1200&height=600&nologo=true`}
-                        alt={`${facility.name} のAI生成イメージイラスト`}
+                        src={facility.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                        alt={`${facility.name} の遺跡アイコン`}
                         fill
                         className={styles.image}
                         priority
                     />
-                    <span className={styles.aiBadge}>AI Image</span>
                 </div>
 
                 {/* Action Buttons */}

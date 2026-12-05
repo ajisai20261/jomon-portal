@@ -1,14 +1,20 @@
 import { unstable_noStore as noStore } from "next/cache";
 import { headers } from "next/headers";
 import fs from "fs";
+import path from "path";
 import PageContent from './_components/PageContent';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-// 🔴 OS 絶対パス（Next.js プロジェクト根の物理位置に合わせて修正してください）
-const DATA_FACILITIES_PATH = '/root/jomon-portal/app/data/facilities.json';
-const DATA_EVENTS_PATH = '/root/jomon-portal/app/data/events.json';
+function resolveDataPath(filename: string): string {
+  const prodPath = `/root/jomon-portal/app/data/${filename}`;
+  if (fs.existsSync(prodPath)) return prodPath;
+  return path.join(process.cwd(), 'app', 'data', filename);
+}
+
+const DATA_FACILITIES_PATH = resolveDataPath('facilities.json');
+const DATA_EVENTS_PATH = resolveDataPath('events.json');
 
 interface Facility {
   id: string;

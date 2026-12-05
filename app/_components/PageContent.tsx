@@ -238,12 +238,15 @@ export default function PageContent({
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const getImageUrl = (facility: { thumbnail?: string; id: string }) => {
-    if (facility.thumbnail) return facility.thumbnail;
-    const prompt = encodeURIComponent(
-      `Jomon period archaeological site, ${facility.id.replace(/-/g, " ")}, photorealistic, cinematic lighting, ancient Japan landscape, highly detailed nature`
-    );
-    return `https://image.pollinations.ai/prompt/${prompt}?width=600&height=400&nologo=true`;
+  const HERO_BACKGROUNDS = [
+    "/images/survivor-icons/story_prologue.png",
+    "/images/survivor-icons/story_end_true_jomon.jpg",
+    "/images/survivor-icons/story_end_kaizuka.jpg",
+  ];
+
+  const getImageUrl = (facility?: { thumbnail?: string; id: string }) => {
+    if (facility?.thumbnail) return facility.thumbnail;
+    return "/images/survivor-icons/landmark_village.png";
   };
 
   const mapRegionToDisplay = (rawRegion: string): string => rawRegion;
@@ -259,14 +262,12 @@ export default function PageContent({
   }, [upcomingEvents.length]);
 
   useEffect(() => {
-    if (facilitiesData.length === 0) return;
-
     const interval = setInterval(() => {
-      setHeroImageIndex((prev) => (prev + 1) % Math.min(facilitiesData.length, 10));
-    }, 5000);
+      setHeroImageIndex((prev) => (prev + 1) % HERO_BACKGROUNDS.length);
+    }, 6000);
 
     return () => clearInterval(interval);
-  }, [facilitiesData.length]);
+  }, [HERO_BACKGROUNDS.length]);
 
   const displayedFacilities = filteredAndSortedFacilities.slice(0, visibleCount);
   const currentEvent = upcomingEvents[currentEventIndex];
@@ -278,7 +279,7 @@ export default function PageContent({
         <header
           className={styles.hero}
           style={{
-            backgroundImage: `linear-gradient(135deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.45) 100%), url('${getImageUrl(facilitiesData[heroImageIndex % facilitiesData.length])}')`,
+            backgroundImage: `linear-gradient(135deg, rgba(16, 12, 8, 0.45) 0%, rgba(16, 12, 8, 0.62) 100%), url('${HERO_BACKGROUNDS[heroImageIndex % HERO_BACKGROUNDS.length]}')`,
             backgroundSize: "cover",
             backgroundPosition: "center",
             backgroundAttachment: "fixed",
@@ -291,6 +292,46 @@ export default function PageContent({
             </p>
             <h1 className={styles.heroTitle}>Jomon Portal</h1>
             <p className={styles.heroSubtitle}>10,000 Years of Survival</p>
+            <div style={{ marginTop: "24px", display: "flex", gap: "12px", justifyContent: "center", flexWrap: "wrap" }}>
+              <Link
+                href="/survivor"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "8px",
+                  background: "linear-gradient(135deg, #d96b27 0%, #b8401a 100%)",
+                  color: "#fff",
+                  padding: "12px 24px",
+                  borderRadius: "999px",
+                  fontWeight: 700,
+                  fontSize: "0.95rem",
+                  textDecoration: "none",
+                  boxShadow: "0 6px 20px rgba(184, 64, 26, 0.45)",
+                  border: "1px solid rgba(255, 255, 255, 0.25)",
+                }}
+              >
+                🎮 縄文サバイバーを遊ぶ
+              </Link>
+              <Link
+                href="/events"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "8px",
+                  background: "rgba(255, 255, 255, 0.14)",
+                  backdropFilter: "blur(8px)",
+                  color: "#fff",
+                  padding: "12px 22px",
+                  borderRadius: "999px",
+                  fontWeight: 600,
+                  fontSize: "0.95rem",
+                  textDecoration: "none",
+                  border: "1px solid rgba(255, 255, 255, 0.3)",
+                }}
+              >
+                📅 イベント情報を見る
+              </Link>
+            </div>
           </div>
         </header>
 
@@ -547,13 +588,12 @@ export default function PageContent({
                     <div className={styles.cardImageWrapper}>
                       <Image
                         src={getImageUrl(facility)}
-                        alt={`${facility.name} のAI生成イメージイラスト`}
+                        alt={`${facility.name} の遺跡アイコン`}
                         fill
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         className={styles.cardImage}
                       />
                       {facility.id === newestFacilityId && <span className={styles.newBadge}>NEW</span>}
-                      <span className={styles.aiBadge}>AI Image</span>
                     </div>
                     <div className={styles.cardContent}>
                       <div className={styles.cardMeta}>

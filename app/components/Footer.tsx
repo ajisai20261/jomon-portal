@@ -14,6 +14,10 @@ export default function Footer() {
             イベント情報
           </Link>
           <span className={styles.sep}>|</span>
+          <Link href="/survivor" className={styles.linkBtn}>
+            縄文サバイバー
+          </Link>
+          <span className={styles.sep}>|</span>
           <Link href="/privacy-policy" className={styles.linkBtn}>
             プライバシーポリシー
           </Link>

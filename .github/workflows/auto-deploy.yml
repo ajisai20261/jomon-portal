@@ -1,11 +1,10 @@
 name: ConoHa Auto Deploy & Remaster
 
 on:
-  schedule:
-    # クローラー実行後デプロイ（毎日 1:00 AM JST = UTC 16:00前日）
-    - cron: '0 16 * * *'
-    # 週末イラスト処理後デプロイ（毎週土曜 5:00 AM JST = UTC 20:00前日金曜）
-    - cron: '0 20 * * 5'
+  # 定期クローラー停止に伴い、スケジュール自動デプロイを無効化（必要な時に手動実行）
+  # schedule:
+  #   - cron: '0 16 * * *'
+  #   - cron: '0 20 * * 5'
   workflow_dispatch:
 
 jobs:

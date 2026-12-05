@@ -7,7 +7,7 @@
     "address": "青森市大字三内字丸山",
     "description": "日本最大級の縄文集落跡。大型竪穴建物跡や大型掘立柱建物跡が精緻に復元されており、縄文時代のムラの様子と社会組織を体感できます。複数の大型建物の共存から、高度な定住社会と拠点性を有していたことが判明しており、世界文化遺産の中心的な構成資産として考古学的価値も測り知れません。",
     "url": "https://sannaimaruyama.pref.aomori.jp/",
-    "thumbnail": "/images/facilities/sannaimaruyama_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_sannai.png",
     "tags": [
       "世界遺産",
       "博物館"
@@ -37,7 +37,7 @@
     "address": "長野県茅野市豊平4734-132",
     "description": "国宝に指定された2体の土偶『縄文のビーナス』と『仮面の女神』を所蔵する、八ヶ岳山麓の縄文文化を伝える重要な考古館です。特別史跡・尖石遺跡からは、縄文中期の洗練された造形技術を示す遺物が多数出土しており、当時の豊かな精神世界と女性の社会的役割を強く示唆しています。",
     "url": "https://www.city.chino.lg.jp/site/togariishi/",
-    "thumbnail": "/images/facilities/togariishi_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_togariishi.png",
     "tags": [
       "国宝",
       "土偶"
@@ -67,7 +67,7 @@
     "address": "千葉県千葉市若葉区桜木8-33-1",
     "description": "世界最大規模の馬蹄形貝塚であり、縄文人の食生活や生業活動、環境適応を学ぶための最重要拠点です。貝類の堆積パターンから、季節ごとの漁獲活動や食料保存、長期間の定住の連続性が明確に示されており、日本列島における縄文研究の基準となっています。",
     "url": "https://www.city.chiba.jp/kasori/",
-    "thumbnail": "/images/facilities/kasori_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kasori.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -97,7 +97,7 @@
     "address": "青森県八戸市大字是川字横山1",
     "description": "国宝『合掌土偶』（風張1遺跡出土）や、是川遺跡から出土した精巧な漆器、漆塗り土器を展示。是川遺跡は縄文晩期の優れた工芸技術と精神文化を示す拠点であり、特に植物資源を高度に活用した漆製品の出土は、当時の社会の成熟度を物語っています。",
     "url": "https://visithachinohe.com/spot/korekawa_jomonkan/",
-    "thumbnail": "/images/facilities/korekawa_ai.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "tags": [
       "博物館",
       "国宝"
@@ -127,7 +127,7 @@
     "address": "長野県諏訪郡富士見町境7053",
     "description": "独特の造形美を持つ『井戸尻式土器』や『水煙渦巻文深鉢』など、縄文中期を代表する芸術的な土器群を展示。八ヶ岳南麓の豊かな自然と、そこに育まれた縄文人の精緻で複雑な精神世界を、出土した意匠豊かな土器群を通して物語っています。",
     "url": "https://userweb.alles.or.jp/fujimi/idojiri.html",
-    "thumbnail": "/images/facilities/idojiri_ai.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -157,7 +157,7 @@
     "address": "福井県三方上中郡若狭町鳥浜122-28-1",
     "description": "「縄文のタイムカプセル」鳥浜貝塚の出土品を中心に展示。湿地環境により奇跡的に残存した、世界最古級の丸木舟や漆器、編物などの有機質遺物を間近に見ることができます。縄文人の高度な木工技術と海洋資源利用の先駆性を示す極めて重要な資料を収蔵しています。",
     "url": "https://www.town.fukui-wakasa.lg.jp/soshiki/wakasamikatajomonhakubutsukan/gyomuannai/955.html",
-    "thumbnail": "/images/facilities/jomon-museum_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -187,7 +187,7 @@
     "address": "新潟県長岡市関原町1丁目字権現堂2247番2",
     "description": "信濃川流域の『火焔型土器』を中心に、縄文文化をダイナミックに展示。世界的な芸術評価を受ける火焔型土器の製作技法や、雪国特有の縄文生活様式を深く学べます。高度な製作技術を要する土器の意匠から、当時の独自の精神性や祭祀のあり方を考察できる大規模博物館です。",
     "url": "https://www.nbz.or.jp/",
-    "thumbnail": "/images/facilities/umaikata_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -217,7 +217,7 @@
     "address": "鹿児島県霧島市国分上野原縄文の森1-1",
     "description": "約9500年前（縄文早期）の大集落跡である上野原遺跡。広大な敷地に復元された集落と展示館があり、南九州の定住文化の始まりを体感できます。早期段階での大規模かつ計画的な集落構造の発見は、日本列島の縄文文化の起源と発展過程の認識を大きく塗り替えました。",
     "url": "https://www.jomon-no-mori.jp/",
-    "thumbnail": "/images/facilities/uenohara_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館"
     ],
@@ -246,7 +246,7 @@
     "address": "山梨県甲府市下曽根町923",
     "description": "山梨県内の遺跡から出土した『水煙文土器』や重要文化財の土偶群など、中部高地の縄文文化の深さを紹介。多様な意匠を持つ土器群は、地域ごとに異なる洗練された審美意識と、縄文人の自由で力強い芸術観を現代に伝えています。甲府南ICすぐの歴史の拠点です。",
     "url": "https://www.pref.yamanashi.jp/kouko-hak/",
-    "thumbnail": "/images/facilities/maibun_ai.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "tags": [
       "博物館",
       "土偶"
@@ -276,7 +276,7 @@
     "address": "北海道函館市大船町575-1",
     "description": "世界遺産。最大で深さ2メートルを超える巨大な竪穴建物跡が特徴で、長期にわたる安定した居住と祭祀の痕跡が保存されています。この深い住居構造は、地中熱を利用して厳冬期の熱損失を抑えるという、北の大地ならではの高度な熱力学的合理性に基づいています。厳しい自然への創意工夫に満ちた適応と、複雑な社会組織化を物語る貴重な遺跡です。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/ofune",
-    "thumbnail": "/images/facilities/ofune_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "世界遺産"
     ],
@@ -305,7 +305,7 @@
     "address": "秋田県鹿角市十和田大湯字万座45",
     "description": "特別史跡。万座環状列石と野中堂環状列石の2つからなる大規模な配石遺跡で、世界遺産の重要な構成資産です。秋田県鹿角市の遺跡は、寒冷地における縄文人の巧妙な適応戦略と精神文化を示す最重要な考古学的証拠です。冬至の日出方向を指す配石構造も指摘されており、天体観測や暦法の知識を持っていた可能性が学術的に議論されています。配石構造の精密性から、縄文人が高度な計測や設計の知識を持っていたことが推測されており、天文学的知識も指摘されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/oyu",
-    "thumbnail": "/images/facilities/oyu_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_oyu.png",
     "tags": [
       "環状列石",
       "世界遺産"
@@ -335,7 +335,7 @@
     "address": "秋田県北秋田市脇神字伊勢堂岱",
     "description": "世界遺産。4つの環状列石が集中して発見された稀有な祭祀遺跡。隣接する伊勢堂岱縄文館では、本遺跡を象徴する板状土偶など約300点の出土品が展示されており、当時の集団儀式の様子を詳しく知ることができます。",
     "url": "https://www.city.kitaakita.akita.jp/isedotai/",
-    "thumbnail": "/images/facilities/isedotai_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "tags": [
       "環状列石",
       "世界遺産"
@@ -365,7 +365,7 @@
     "address": "青森県青森市野沢字小牧野41",
     "description": "世界遺産。斜面を造成して築かれた「小牧野式」配石構造が特徴。出土品は、遺跡から約1.5km離れた**「縄文の学び舎・小牧野館」**（旧野沢小学校）に展示・保管されており、当時の高度な土木技術と祭祀の姿を伝えています。",
     "url": "https://komakinosite.jp/",
-    "thumbnail": "/images/facilities/komakino_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "tags": [
       "環状列石",
       "世界遺産"
@@ -395,7 +395,7 @@
     "address": "青森県つがる市木造舘岡",
     "description": "世界遺産。晩期を代表する「亀ヶ岡文化」の発信地。有名な**『遮光器土偶』（重要文化財）はここから出土しましたが、現在は東京国立博物館に所蔵されています。現地近くの「カルコ（つがる市縄文住居展示資料館）」**等でその文化の精髄に触れられます。",
     "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/kinen_siseki_05.html",
-    "thumbnail": "/images/facilities/kamegaoka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kamegaoka.png",
     "tags": [
       "世界遺産",
       "土偶"
@@ -425,7 +425,7 @@
     "address": "北海道伊達市北黄金町75",
     "description": "世界遺産。噴火湾を望む高台にあり、水場遺構から発見された祭祀の痕跡が特徴。隣接する北黄金貝塚情報センターでは、クジラの骨で作られた刀状の道具（骨刀）など、海洋資源を高度に活用した生活の証拠が展示されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/kitakogane",
-    "thumbnail": "/images/facilities/kitakogane_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "世界遺産",
       "貝塚"
@@ -455,7 +455,7 @@
     "address": "北海道函館市臼尻町252-1",
     "description": "世界遺産。国内最大級の盛り土遺構が特徴。なお、世界最古級（約9000年前）の漆製品が出土したのは隣接する**「垣ノ島B遺跡」です。本遺跡の出土品は、近隣の函館市縄文文化交流センター**（国宝・中空土偶を所蔵）で展示されています。。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/kakinoshima",
-    "thumbnail": "/images/facilities/kakinoshima_ai.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "tags": [
       "世界遺産"
     ],
@@ -484,7 +484,7 @@
     "address": "北海道虻田郡洞爺湖町高砂町44",
     "description": "世界遺産。海洋資源を活用した拠点。入江貝塚からはイノシシの骨で作られた「骨角器」などが、高砂貝塚からは多くの人骨が出土しました。両遺跡の間にある入江・高砂貝塚館が、これらの出土品を展示する総合情報センターとなっています。",
     "url": "https://sitereports.nabunken.go.jp/37181",
-    "thumbnail": "/images/facilities/irie_takasago_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "世界遺産",
       "貝塚"
@@ -514,7 +514,7 @@
     "address": "岩手県二戸郡一戸町岩舘字御所野2",
     "description": "世界遺産。土を被せた「土屋根」の竪穴建物が復元された御所野縄文公園が広がっています。隣接する御所野縄文博物館では、焼失住居跡から発見された炭化材など、当時の建築技術を裏付ける貴重な資料が展示されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/goshono",
-    "thumbnail": "/images/facilities/goshono_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "世界遺産"
     ],
@@ -543,7 +543,7 @@
     "address": "長野県塩尻市宗賀388-2",
     "description": "国の史跡。縄文から平安まで続く日本有数の複合遺跡。徒歩圏内の塩尻市立平出博物館には、縄文中期の華やかな土器や、県宝の柴宮銅鐸などが展示されており、公園内の復元住居群とともに人類の定住史を体感できます",
     "url": "https://tokimeguri.jp/guide/hiraideiseki/",
-    "thumbnail": "/images/facilities/hiraide_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館"
     ],
@@ -572,7 +572,7 @@
     "address": "東京都品川区大井6-21-6",
     "description": "日本考古学発祥の地。エドワード・モースが汽車の窓から発見したことで有名。現在は大森貝塚遺跡庭園として整備されており、当時の発掘資料や耳飾りなどの出土品の多くは、近隣の品川区立品川歴史館に保管・展示されています。",
     "url": "https://shinagawa-kanko.or.jp/spot/oomorikaiduka/",
-    "thumbnail": "/images/facilities/oomori_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -601,7 +601,7 @@
     "address": "長野県諏訪郡下諏訪町東俣",
     "description": "国指定史跡。縄文時代の黒曜石採掘穴跡が良好に残る稀有な遺跡です。ここで採掘された良質な黒曜石は広域に流通しました。遺跡保護のため、現地見学には事前予約やガイド同行が推奨されるエリアが含まれます。出土品や採掘の歴史は、下諏訪町立歴史民俗資料館で公開されています。",
     "url": "https://www.town.shimosuwa.lg.jp/www/contents/1475145290897/index.html",
-    "thumbnail": "/images/facilities/hoshigato_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
     "tags": [
       "土器"
     ],
@@ -630,7 +630,7 @@
     "address": "愛知県田原市吉胡町矢崎42-4",
     "description": "国指定史跡。縄文後期〜晩期の日本を代表する貝塚です。300体を超える人骨が出土し、形質人類学の研究における聖地とされています。隣接する吉胡貝塚資料館では、人骨の埋葬状況を再現した展示や、当時の食生活を物語る豊富な貝層断面を観察することができます。",
     "url": "https://apec.aichi-c.ed.jp/kyouka/shakai/kyouzai/2018/syakai/tousan/tou078.htm#:~:text=%E5%90%89%E8%83%A1%E8%B2%9D%E5%A1%9A%EF%BC%88%E3%82%88%E3%81%97%E3%81%94%E3%81%8B%E3%81%84%E3%81%A5%E3%81%8B%EF%BC%89&text=%E5%90%89%E8%83%A1%E8%B2%9D%E5%A1%9A%EF%BC%88%E3%82%88%E3%81%97%E3%81%94%E3%81%8B%E3%81%84%E3%81%A5%E3%81%8B%EF%BC%89%E3%81%AF%EF%BC%8C%E7%B8%84%E6%96%87%E6%99%82%E4%BB%A3,%E3%81%A7%E3%81%AF%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82",
-    "thumbnail": "/images/facilities/yoshigo_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -659,7 +659,7 @@
     "address": "福井県三方上中郡若狭町鳥浜",
     "description": "「縄文のタイムカプセル」と称される低湿地遺跡。漆器や丸木舟、編みかごなど、通常は残らない有機質の遺物が豊富に出土しました。遺跡そのものは低湿地にありますが、その驚異的な出土品の数々は、隣接する若狭三方縄文博物館で体系的に展示・解説されています。",
     "url": "https://wakahaku.pref.fukui.lg.jp/publication_cat/kaizuka",
-    "thumbnail": "/images/facilities/torihama_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -688,7 +688,7 @@
     "address": "岡山県笠岡市西大島",
     "description": "国指定史跡。170体以上の人骨が出土し、縄文時代の「抜歯」風習を学術的に証明した極めて重要な遺跡です。通常、酸性土壌の日本では骨は分解されますが、ここでは貝殻の炭酸カルシウムが土壌を中和する「保存カプセル」の役割を果たしたため、奇跡的に良好な状態で残されました。当時の葬送儀礼や身体的特徴を解明する上で不可欠な証拠を提供しています。",
     "url": "https://www.city.kasaoka.okayama.jp/soshiki/39/2424.html",
-    "thumbnail": "/images/facilities/tsugumo_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -717,7 +717,7 @@
     "address": "愛媛県上浮穴郡久万高原町上黒岩",
     "description": "国指定史跡。草創期の線刻礫（女神像とされる）や、国内最古級の犬の埋葬跡が出土したことで知られる岩陰遺跡。縄文社会の黎明期の暮らしを今に伝えています。隣接する上黒岩岩陰遺跡展示館では、本遺跡の地層断面や貴重な出土品が公開されています。",
     "url": "https://www.museum.or.jp/museum/6769",
-    "thumbnail": "/images/facilities/kamikuroiwa_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
     "tags": [
       "土器"
     ],
@@ -746,7 +746,7 @@
     "address": "宮城県東松島市宮戸字里",
     "description": "国内最大級の規模を誇る貝塚。奥松島の豊かな海洋資源を活用した定住生活が数千年にわたり継続しました。遺跡は**「奥松島縄文村歴史資料館」**と一体的に整備されており、断面観察施設や、精巧な骨角器などの出土品を通じて、縄文の海辺の暮らしをリアルに体感できます",
     "url": "https://sitereports.nabunken.go.jp/ja/61777",
-    "thumbnail": "/images/facilities/satohama_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -775,7 +775,7 @@
     "address": "長野県諏訪郡原村阿久",
     "description": "国指定史跡。縄文前期の大規模な環状集石群・列石群を持つ祭祀遺跡です。八ヶ岳を望む広大な敷地に当時の石の配列が保存されています。現在は阿久遺跡史跡公園として整備されており、中央高速道路の建設により発見された当時のエピソードや出土品は、近隣の施設で学ぶことができます。",
     "url": "https://sitereports.nabunken.go.jp/ja/503",
-    "thumbnail": "/images/facilities/aku_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "tags": [
       "環状列石"
     ],
@@ -804,7 +804,7 @@
     "address": "千葉県市川市柏井町1丁目1245",
     "description": "国指定史跡。馬蹄形貝塚から5体の人骨が重なって発見された（一家族の可能性が指摘される）ことで有名な遺跡です。関東の縄文生活を知る上で極めて重要。出土資料や当時の生活再現は、近隣の市川考古博物館で詳しく展示されています。",
     "url": "https://www.city.ichikawa.lg.jp/edu09/1531000004.html",
-    "thumbnail": "/images/facilities/ubayama_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -833,7 +833,7 @@
     "address": "千葉県市川市曽谷2丁目",
     "description": "国指定史跡。日本最大級の規模を持つ馬蹄形貝塚で、「曽谷式土器」の標式遺跡です。大規模な環状集落の構造が良好に保存されています。遺跡は公園として整備されており、出土品や縄文中期の社会構造についての解説は、同じ市内の市川考古博物館で閲覧可能です。",
     "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/n411-029.html",
-    "thumbnail": "/images/facilities/soyata_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "土器"
@@ -863,7 +863,7 @@
     "address": "佐賀県唐津市菜畑3359-2",
     "description": "国指定史跡。縄文時代晩期の日本最古級の水田跡が発見された、稲作文化の伝来を象徴する遺跡です。隣接する**末盧館（まつろかん）**では、復元された水田跡や、炭化米、木製農具などが展示されており、縄文から弥生への歴史的転換点を鮮明に伝えています。",
     "url": "https://sitereports.nabunken.go.jp/90345",
-    "thumbnail": "/images/facilities/nabatake_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_rice_paddy.png",
     "tags": [
       "土器"
     ],
@@ -892,7 +892,7 @@
     "address": "北海道函館市臼尻町551-1",
     "description": "北海道唯一の国宝**『中空土偶』（愛称：茅空）を常設展示。近隣の垣ノ島遺跡や大船遺跡**など、世界遺産構成資産から出土した貴重な遺物を多数収蔵しています。最新の展示設備で、北の大地に花開いた縄文文化の精神性と造形美を体系的に学べる最重要拠点です。",
     "url": "http://www.hjcc.jp/",
-    "thumbnail": "/images/facilities/jomon-culture-center_ai.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "tags": [
       "博物館",
       "国宝"
@@ -922,7 +922,7 @@
     "address": "福島県福島市岡島字宮田78",
     "description": "文時代中期〜晩期の重要集落である宮畑遺跡を整備した史跡公園。シンボルである「大規模掘立柱建物」や「土屋根竪穴建物」が精緻に復元されています。体験学習施設では、出土した「土面」などの貴重な資料見学や、当時の生活体験が可能で、福島の縄文文化を五感で楽しめます。",
     "url": "http://www.f-shinkoukousha.or.jp/jyomopia/index.html",
-    "thumbnail": "/images/facilities/jomopia-miyahata_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館"
     ],
@@ -951,7 +951,7 @@
     "address": "石川県鳳珠郡能登町字真脇48-100",
     "description": "国指定史跡。約4,000年にわたる長期定住の跡が見つかった真脇遺跡のガイダンス施設です。巨大な木柱が並ぶ「環状木柱列」や、大量に出土したイルカの骨、精巧な彫刻を施した骨角器などを展示。能登の海と共に生きた縄文人の驚くべき海洋生業の姿を伝えています。",
     "url": "http://www.mawakiiseki.jp/",
-    "thumbnail": "/images/facilities/mawaki-jomon_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_wood_circle.png",
     "tags": [
       "博物館"
     ],
@@ -980,7 +980,7 @@
     "address": "千葉県船橋市海神4-27-2",
     "description": "縄文時代早期の「炉穴（ろあな）」が多数発見された飛ノ台遺跡を保存・展示。最古級の貝塚の一つとしても知られ、海辺への進出を示す貴重な証拠が揃っています。館内では当時の食生活を再現した展示のほか、合葬された人骨など、生々しい生活の痕跡を学ぶことができます。",
     "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0001/p036786.html",
-    "thumbnail": "/images/facilities/tobinodai-museum_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -1010,7 +1010,7 @@
     "address": "埼玉県富士見市水子2003-1",
     "description": "国指定史跡。縄文前期を代表する環状貝塚である水子貝塚を整備した史跡公園内にあります。50基以上の竪穴建物跡が確認されており、展示館では貝層の剥ぎ取り標本や、当時のムラの全貌を再現した模型が見学可能。武蔵野台地における縄文集落の広がりを体感できます。",
     "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/index.html",
-    "thumbnail": "/images/facilities/mizuko-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -1039,7 +1039,7 @@
     "address": "神奈川県相模原市南区磯部1780番ほか",
     "description": "縄文中期の関東を代表する「勝坂式土器」の標式遺跡です。ダイナミックで立体的な装飾を持つ土器の数々は、当時の圧倒的なエネルギーを伝えています。公園内には竪穴住居が復元されており、出土品や詳細な解説は近隣の相模原市立博物館でも充実した展示が行われています。",
     "url": "https://www.city.sagamihara.kanagawa.jp/kurashi/shisetsu/kouen_kankou/kouen_ryokuchi/1003090.html",
-    "thumbnail": "/images/facilities/katsusaka-iseki_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "土器"
     ],
@@ -1068,7 +1068,7 @@
     "address": "山梨県笛吹市一宮町千米寺764",
     "description": "中央自動車道の建設に伴い発見された釈迦堂遺跡群の出土品を展示。一遺跡からの出土数としては日本最多級となる1,116点の土偶（重要文化財）は圧巻です。中央道・釈迦堂パーキングエリアから徒歩で入館できる全国的にも珍しい立地で、土偶の聖地として知られます。",
     "url": "http://www.eps4.comlink.ne.jp/~shakado/",
-    "thumbnail": "/images/facilities/shakado-iseki-museum_ai.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "tags": [
       "博物館",
       "土偶"
@@ -1098,7 +1098,7 @@
     "address": "広島県神石郡神石高原町永野5034-7",
     "description": "名勝・帝釈峡の岩陰に位置し、旧石器から縄文時代にわたる長期の居住痕跡を残す遺跡群。時悠館では、酸性土壌ではない洞窟環境ゆえに美しく残った人骨や動物骨、土器を展示。山間部での高度な狩猟採集生活と、数万年に及ぶ人類の歩みを今に伝える貴重な施設です。",
     "url": "https://www.city.shobara.hiroshima.jp/main/education/shisetsu/cat01/cat/post_1456.html",
-    "thumbnail": "/images/facilities/kamikuroiwa_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
     "tags": [
       "博物館"
     ],
@@ -1127,7 +1127,7 @@
     "address": "千葉県市川市堀之内2-26-1",
     "description": "国指定史跡。後期を代表する「堀之内式土器」の標式遺跡です。U字型の美しい馬蹄形貝塚の景観が保存されています。隣接する博物館では、市川市内の姥山貝塚や曽谷貝塚など、周辺の重要遺跡の資料も一括して学ぶことができ、下総台地の縄文文化の厚みを感じられます。",
     "url": "https://www.city.ichikawa.lg.jp/edu14/1111000001.html",
-    "thumbnail": "/images/facilities/kasori_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -1157,7 +1157,7 @@
     "address": "茨城県稲敷郡美浦村土浦2359",
     "description": "「日本考古学の原点」とされる国指定史跡。明治時代、日本人自らの手で初めて学術的発掘が行われた記念碑的な遺跡です。霞ヶ浦を望む丘陵に広がる国内屈指の規模を誇る貝塚で、センターではその歴史的背景と、長期にわたる定住の変遷を詳しく紹介しています。",
     "url": "https://www.vill.miho.lg.jp/kankou-event/minohobunkazai/mihomurabunkazaicenter/page003523.html",
-    "thumbnail": "/images/facilities/ubayama_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -1186,7 +1186,7 @@
     "address": "岡山県岡山市南区彦崎",
     "description": "国指定史跡。縄文前期から後期にかけての西日本屈指の規模を誇る貝塚です。瀬戸内地域の指標となる「彦崎式土器」のほか、30種類以上の貝類や獣魚骨、多数の人骨が出土。当時の豊かな食生活と瀬戸内を介した広域交流の様子を物語る、岡山を代表する遺跡です。",
     "url": "https://bunka.nii.ac.jp/heritages/detail/163248",
-    "thumbnail": "/images/facilities/hikosaki-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -1215,7 +1215,7 @@
     "address": "岡山県岡山市北区津島東3丁目",
     "description": "縄文前期〜後期の貝塚。約6,000年前の地層から、日本最古級とされる栽培種イネのプラント・オパール（細胞化石）が発見されたことで知られます。日本の稲作の起源論争に一石を投じた極めて重要な遺跡であり、当時の生業の多様性を今に伝えています。",
     "url": "https://townweb.e-okayamacity.jp/mino-rengou/minorekisi/asanebana/asanebana.html",
-    "thumbnail": "/images/facilities/asanebana-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -1244,7 +1244,7 @@
     "address": "滋賀県大津市御陵町2-2",
     "description": "琵琶湖の湖底に眠る日本最大級の淡水貝塚、粟津（あわづ）湖底遺跡の資料を展示。トチの実などの植物遺存体や、巨大なセタシジミの貝層が良好な状態で発見されており、水辺と共に生きた縄文人の独自の食文化と環境適応を視覚的に学ぶことができます。",
     "url": "https://www.rekihaku.otsu.shiga.jp/",
-    "thumbnail": "/images/facilities/awazu-kotei-iseki_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館"
     ],
@@ -1274,7 +1274,7 @@
     "address": "埼玉県蓮田市大字黒浜2799-1",
     "description": "縄文前期を代表する「黒浜式土器」の標式遺跡です。中央に広場を持つ集落（環状集落）の構造が確認されており、関東地方の縄文社会形成期を知る上で欠かせません。隣接する蓮田市文化財展示館では、本遺跡の代表的な土器群や当時の生活資料が公開されています。",
     "url": "https://www.city.hasuda.saitama.jp/kyoiku/bunkazai/bunkazai/kurohamakaizuka/index.html",
-    "thumbnail": "/images/facilities/kurohama-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1305,7 +1305,7 @@
     "address": "愛媛県南宇和郡愛南町城辺甲2420",
     "description": "国指定史跡。四国最大級の規模を誇る縄文後期の貝塚で、「平城（ひらじょう）式土器」の標式遺跡です。多くの人骨や貝製品のほか、九州・瀬戸内との交流を示す遺物が出土。展示は近隣の愛南町レクザム城辺ヒストリーホール内などで見学可能です。",
     "url": "https://www.town.ainan.ehime.jp/kanko/sightseeing/rekishi/hirajo-kaizuka.html",
-    "thumbnail": "/images/facilities/hirajo-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -1336,7 +1336,7 @@
     "description": "笹山遺跡から出土した**国宝「火焔型土器」**57点を収蔵・展示する「火焔型土器のクニ」の拠点。雪国ならではの縄文生活を再現したジオラマが秀逸で、芸術性の極致とも言われる土器群の圧倒的な造形美と、厳しい自然を生き抜いた知恵を同時に体感できます。",
     "copy": "国宝火焔型土器のふるさと",
     "url": "https://www.tokamachi-museum.jp/",
-    "thumbnail": "/images/facilities/tokamachi-city-museum_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
     "tags": [
       "国宝",
       "土器"
@@ -1367,7 +1367,7 @@
     "description": "火焔型土器が世界で初めて発見された馬高遺跡に隣接するガイダンス施設です。「火焔土器」の名称の元となった標式品（重要文化財）を常設展示。隣接する三十稲場（さんじゅういなば）遺跡とあわせ、縄文中期から後期への文化変遷を詳しく学べる聖地です。",
     "copy": "火焔土器、うまれた場所",
     "url": "https://www.museum.city.nagaoka.niigata.jp/umataka/",
-    "thumbnail": "/images/facilities/umataka-sanjyuinaba_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1398,7 +1398,7 @@
     "description": "国指定史跡。沖縄の貝塚時代前期を代表する標式遺跡で、特徴的な文様を持つ「荻堂式土器」が出土しました。本土の縄文文化とは異なる、南島独自の発展を遂げた沖縄縄文文化の到達点を示す重要な拠点であり、九州地方との文化交流の形跡も残されています。",
     "copy": "沖縄縄文前期を映す標式遺跡",
     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3022",
-    "thumbnail": "/images/facilities/ogido-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1428,7 +1428,7 @@
     "address": "山形県最上郡舟形町舟形2679-22",
     "description": "西ノ前遺跡から出土した国宝「縄文の女神」（日本最大の高さ45cmの土偶）の関連施設。均整の取れた八頭身の造形美は縄文芸術の傑作として世界的に評価されています。資料館では本物の迫力を伝える精密レプリカや、最上川流域の歴史資料を展示しています。\n入館料は大人110円。冬季は休館となるため、訪問前に開館状況の確認が必要です。",
     "url": "https://www.town.funagata.yamagata.jp/s029/map/map02/010/020/20210907150405.html",
-    "thumbnail": "/images/facilities/funagata-rekimin_ai.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "tags": [
       "博物館",
       "国宝"
@@ -1460,7 +1460,7 @@
     "description": "奈良時代の「常陸国風土記」に巨人伝説（ダイダラボウ）として記された、文献に記録された世界最古の貝塚です。高さ15mのダイダラボウ像がシンボル。公園内の埋蔵文化財センターでは、縄文前期の貝層断面や出土品を見学でき、神話と史実が交差する体験ができます。",
     "copy": "巨人伝説が息づく貝塚",
     "url": "https://www.city.mito.lg.jp/site/education/4803.html",
-    "thumbnail": "/images/facilities/ogushi-kaizuka-fureai-koen_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -1491,7 +1491,7 @@
     "description": "響灘に面した砂丘上に位置する、縄文早期〜晩期の長期にわたる貝塚です。貝製の腕輪やサメの歯の耳飾りなどを身に纏った女性人骨が出土し、当時の社会構造を解明する上で極めて重要。出土品は近隣の**「芦屋歴史の里（歴史民俗資料館）」**に展示されており、北九州の縄文文化を学べます。",
     "copy": "豊かな装飾品と眠る縄文人",
     "url": "https://www.town.ashiya.lg.jp/site/rekishinosato/31288.html",
-    "thumbnail": "/images/facilities/yamaga-kaizuka_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
     ],
@@ -1520,7 +1520,7 @@
     "address": "佐賀県佐賀市久保泉町大字川久保",
     "description": "「縄文のタイムカプセル」と称される約7,000年前の低湿地遺跡。日本最古級の漆塗り櫛や、精巧な編みかご（編組製品）が腐食せず奇跡的に良好な状態で出土しました。縄文人の高度な技術力を証明する世界的な資料であり、出土品の一部は佐賀市歴史民俗館などで見学可能です。",
     "url": "https://www.city.saga.lg.jp/main/69521.html",
-    "thumbnail": "/images/facilities/052_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "土器"
     ],
@@ -1549,7 +1549,7 @@
     "address": "長野県南佐久郡北相木村2641-1",
     "description": "国指定史跡・栃原岩陰遺跡の出土品を展示。縄文草創期（約1万2千年前）の成人・子供あわせて8体以上の人骨が発見された日本最古級の埋葬跡として知られます。博物館では、草創期の土器や石器に加え、人骨のレプリカなどを通じ、高冷地での人類の歩みを具体的に学べます。",
     "url": "https://www.82bunka.or.jp/bunkashisetsu/detail.php?no=252",
-    "thumbnail": "/images/facilities/053_ai.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1579,7 +1579,7 @@
     "address": "高知県宿毛市宿毛5559",
     "description": "四国最大級の規模を誇る縄文前期〜中期の貝塚です。多様な貝類とともに、埋葬された人骨や、瀬戸内・九州との交流を示す「平城式土器」等が出土。隣接する宿毛市立宿毛歴史館では、これら一級の資料が展示されており、黒潮海域における縄文人の活発な往来を物語っています。",
     "url": "https://www.city.sukumo.kochi.jp/docs-26/p0108041001.html",
-    "thumbnail": "/images/facilities/054_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -1609,7 +1609,7 @@
     "address": "富山県小矢部市桜町2333番地",
     "description": "富山県小矢部市の低湿地遺跡。約4,000年前の建築部材（貫や梁）が良好な状態で出土し、縄文の建築技術の高さを証明しました。ガイダンス施設では、ウルシ塗りの櫛や編みかご等の出土品展示に加え、復元された「縄文の高床建物」や「縄文の森」により当時の環境を体感できます。",
     "url": "https://www.city.oyabe.toyama.jp/bunkasports/1003003/1003016/index.html",
-    "thumbnail": "/images/facilities/055_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_wood_circle.png",
     "tags": [
       "博物館",
       "土器"
@@ -1639,7 +1639,7 @@
     "address": "青森県上北郡七戸町字貝塚35-1",
     "description": "世界遺産「北海道・北東北の縄文遺跡群」の関連遺産。国内屈指の規模を誇る前期〜中期の貝塚です。二ツ森貝塚館では、貝層の剥ぎ取り標本のほか、近隣の風張1遺跡から出土した**国宝「合掌土偶」**の精密レプリカ（※時期により本体展示あり）等、地域の至宝を学ぶことができます。",
     "url": "https://aomori-tourism.com/spot/detail_8655.html",
-    "thumbnail": "/images/facilities/056_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "博物館",
       "国宝"
@@ -1669,7 +1669,7 @@
     "address": "栃木県小山市大字梁2075-4",
     "description": "国内最大級の「環状盛土遺構（かんじょうもりどいこう）」が確認された縄文中期の祭祀遺跡です。直径約165mのドーナツ状の盛り土は圧巻の規模。遺跡公園として整備された**「おやま寺野東遺跡 史跡の広場」**では、復元住居とともに、当時の大規模な土木技術と共同体儀式の姿を体感できます。",
     "url": "https://www.city.oyama.tochigi.jp/kankou-bunka/rekishi_bunka/terano/page000012.html",
-    "thumbnail": "/images/facilities/057_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館",
       "土器"
@@ -1699,7 +1699,7 @@
     "address": "茨城県土浦市上高津1835",
     "description": "国指定史跡。霞ヶ浦を見下ろす台地に築かれた関東最大級の環状貝塚です。「上高津式土器」の標式遺跡。資料館では、膨大な貝殻や魚骨のほか、精巧な骨角器（シカの角で作られた針など）を展示。復元住居や貝層断面が見学できる広場とともに、水辺の豊かな暮らしを伝えます。",
     "url": "https://www.city.tsuchiura.lg.jp/kamitakatsukaizuka/index.html",
-    "thumbnail": "/images/facilities/058_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1729,7 +1729,7 @@
     "address": "北海道千歳市中央",
     "description": "世界遺産。縄文後期の集団墓地で、地面を円形に掘り、その土を周囲に積み上げた「周堤墓」が9基保存されています。最大直径83mに及ぶ土木遺構は、当時の社会組織の強固さを象徴。詳細は近隣の千歳市埋蔵文化財センターで、豊富な出土品とともに深く理解できます。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/kiusu",
-    "thumbnail": "/images/facilities/059_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_earth_ring.png",
     "tags": [
       "世界遺産"
     ],
@@ -1758,7 +1758,7 @@
     "address": "静岡県浜松市中央区蜆塚四丁目22-1",
     "description": "国指定史跡・蜆塚（しじみづか）遺跡に隣接。東海地方を代表する後期〜晩期の貝塚集落です。博物館では、遺跡から出土した貝製品や土器のほか、実際の貝層断面を剥ぎ取った巨大な標本を展示。復元住居が並ぶ遺跡公園とあわせ、縄文時代のムラの構造を多角的に学べる施設です。",
     "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/",
-    "thumbnail": "/images/facilities/060_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -1788,7 +1788,7 @@
     "address": "滋賀県東近江市市子川原町461番地",
     "description": "縄文早期の竪穴建物跡が多数発見された、近畿地方を代表する定住集落跡・興隆寺遺跡（国指定史跡）を管理。センターでは、近江の縄文黎明期を物語る土器や石器を展示しています。鈴鹿山脈の麓で展開された、草創期から早期にかけての生活変遷を学べる重要な拠点です。",
     "url": "https://e-omi-muse.com/maibun/center.html",
-    "thumbnail": "/images/facilities/061_ai.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1818,7 +1818,7 @@
     "address": "徳島県徳島市国府町西矢野85-1",
     "description": "国指定史跡・矢野遺跡に隣接。縄文晩期の西日本最大級の集落跡であり、環状に並ぶ「配石遺構」が見つかっています。資料館では、四国・近畿・九州の文化が交差する独特の文様を持つ土器や、祭祀に使われた土偶などを展示。阿波の縄文文化の到達点を紹介しています。",
     "url": "http://www.tokushima-kouko.jp/",
-    "thumbnail": "/images/facilities/062_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館",
       "土器"
@@ -1848,7 +1848,7 @@
     "address": "北海道北見市常呂町字常呂371番地",
     "description": "オホーツク海沿岸に広がる広大な複合遺跡（国指定史跡）。縄文から擦文、オホーツク文化、アイヌ文化まで数千年の居住跡が残ります。ところ埋蔵文化財センターを併設し、復元された竪穴住居群とともに、厳しい北の自然に適応し独自の文化を築いた人々の歩みを体感できます",
     "url": "https://www.city.kitami.lg.jp/detail.php?content=8321",
-    "thumbnail": "/images/facilities/063_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
       "博物館"
     ],
@@ -1877,7 +1877,7 @@
     "address": "青森県つがる市木造若緑59-1",
     "description": "世界遺産・亀ヶ岡石器時代遺跡のガイダンス施設。愛称「カルコ」はアイヌ語で湿地を意味します。晩期の精緻な「亀ヶ岡式土器」や、重要文化財の土偶、漆器などを展示。ジオラマや映像を通じ、北東北の縄文文化が到達した高度な芸術性と精神世界を詳しく解説しています。",
     "url": "https://www.city.tsugaru.aomori.jp/soshiki/kyoiku/bunkazai/sihakukan/6521.html",
-    "thumbnail": "/images/facilities/064_ai.png",
+    "thumbnail": "/images/survivor-icons/landmark_kamegaoka.png",
     "tags": [
       "博物館"
     ],
@@ -1906,7 +1906,7 @@
     "address": "埼玉県さいたま市岩槻区城南3丁目",
     "description": "縄文前期〜後期の内陸性貝塚です。重要文化財**「みみずく土偶」（東京国立博物館蔵）の出土地として有名。ヤマトシジミ主体の貝層が良好に保存されており、当時の食生活を伝えています。出土品の一部は、さいたま市内の岩槻郷土資料館**などで見学することが可能です。",
     "url": "https://www.city.saitama.lg.jp/004/005/006/001/005/001/001/p002183.html",
-    "thumbnail": "/images/facilities/065_remaster_c.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -1936,7 +1936,7 @@
     "address": "鹿児島県指宿市十二町2290",
     "description": "国指定史跡・橋牟礼川（はしむれがわ）遺跡に隣接。1924年、日本で初めて「縄文土器が弥生土器より古い」ことが層位的に証明された日本考古学史上、極めて重要な地です。館内では火山灰に埋もれた縄文集落のジオラマや出土品を通じ、南九州のダイナミックな歴史を学べます。",
     "url": "https://www.city.ibusuki.lg.jp/cocco/",
-    "thumbnail": "/images/facilities/066_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1966,7 +1966,7 @@
     "address": "長崎県佐世保市瀬戸越町",
     "description": "長崎県佐世保市の洞窟遺跡。約1万6,000年前の世界最古級の土器の一つ**「豆粒文（とうりゅうもん）土器」が発見されたことで世界的に知られます。旧石器から縄文への移行期を解明する上で不可欠な遺跡。出土品は近隣の福井洞窟ミュージアム**に展示・保管されています。",
     "url": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/217",
-    "thumbnail": "/images/facilities/067_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
     "tags": [
       "博物館",
       "土器"
@@ -1996,7 +1996,7 @@
     "address": "新潟県中魚沼郡津南町大字下船渡乙835",
     "description": "国指定史跡・沖ノ原遺跡に隣接。信濃川流域の河岸段丘に花開いた「火焔型土器」文化を、豊富な出土品と体験メニューで紹介しています。豪雪地帯を生き抜いた縄文人の知恵を伝える復元集落も併設。施設名の通り、縄文と現代を繋ぐ体験型博物館として親しまれています。",
     "url": "https://www.najomon.com/page_top/index.php",
-    "thumbnail": "/images/facilities/068_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -2026,7 +2026,7 @@
     "address": "長崎県佐世保市吉井町立石473",
     "description": "国指定史跡・福井洞窟のガイダンス施設。日本で初めて旧石器時代の石器と縄文土器が同じ地層から発見され、時代の連続性を証明した学術的価値が極めて高い遺跡です。最新の映像技術や、近隣の泉福寺洞窟の出土品を含む展示を通じ、日本人のルーツを辿ることができます。",
     "url": "https://fukuicave.jp/",
-    "thumbnail": "/images/facilities/069_remaster_c.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
     "tags": [
       "博物館",
       "土器"
@@ -2071,7 +2071,7 @@
     "name_en": "Hyogo Prefectural Museum of Archaeology",
     "description_en": "Located next to the national historic site 'Oonaka Ruins,' this museum allows visitors to learn about the archaeology of Hyogo Prefecture through hands-on exhibits. It houses and displays a diverse collection of artifacts from the Jomon period to modern times.",
     "needsCheck": true,
-    "thumbnail": "/images/facilities/070_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
   {
@@ -2097,7 +2097,7 @@
     "name_en": "Ina City Creation Museum",
     "description_en": "This museum permanently exhibits artifacts from the Mikoshiba site, a nationally designated historic site that represents the Incipient Jomon period. The polished stone tools, considered among the oldest and 'most beautiful' in Japan, are a must-see.",
     "needsCheck": true,
-    "thumbnail": "/images/facilities/071_remaster_c.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
   {
@@ -2124,7 +2124,7 @@
     "description_en": "A nationally designated historic site, this cave complex was inhabited from the Middle Jomon period to early modern times. It holds archaeological significance as the first cave site in Japan to undergo full-scale investigation.",
     "needsCheck": true,
     "userApproved": true,
-    "thumbnail": "/images/facilities/072_remaster_b.png"
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png"
   },
   {
     "id": "073",
@@ -2148,7 +2148,7 @@
     "copy": "琵琶湖に眠る縄文の食卓",
     "needsCheck": true,
     "userApproved": true,
-    "thumbnail": "/images/facilities/073_remaster_b.png"
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
   },
   {
     "id": "074",
@@ -2170,7 +2170,7 @@
       "rank": "S"
     },
     "copy": "北海道の縄文の鼓動を感じよう",
-    "thumbnail": "/images/facilities/074_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
   {
@@ -2194,7 +2194,7 @@
       "rank": "A"
     },
     "copy": "キウス周堤墓群を育んだ、千歳の縄文文化に触れる。",
-    "thumbnail": "/images/facilities/075_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_earth_ring.png",
     "userApproved": true
   },
   {
@@ -2218,7 +2218,7 @@
       "rank": "A"
     },
     "copy": "噴火湾の恵みと共生した、縄文人の営みを紐解く。",
-    "thumbnail": "/images/facilities/076_remaster_c.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
   {
@@ -2242,7 +2242,7 @@
       "rank": "B"
     },
     "copy": "瀬戸内の縄文晩期文化を象徴する「門田式土器」のふるさと",
-    "thumbnail": "/images/facilities/077_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "userApproved": true,
     "access_public": "JR赤穂線 邑久（おく）駅からタクシーで約5分、または徒歩約25分。JR岡山駅から岡電バス「新山」行き乗車、「新山」バス停下車、徒歩約5分",
     "access_car": "ブルーライン「瀬戸内IC」から約5分"
@@ -2267,7 +2267,7 @@
       "rank": "A"
     },
     "copy": "「四国のヴィーナス」が微笑む、瀬戸内縄文文化の発信拠点。",
-    "thumbnail": "/images/facilities/078_remaster_c.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
     "userApproved": true
   },
   {
@@ -2290,7 +2290,7 @@
       "rank": "A"
     },
     "copy": "縄文の美が息づく、朱塗りの装身具の宝庫。",
-    "thumbnail": "/images/facilities/079_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
   {
@@ -2313,7 +2313,7 @@
       "rank": "A"
     },
     "copy": "黒潮が運んだ縄文の記憶、轟式土器の美に触れる。",
-    "thumbnail": "/images/facilities/080_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "userApproved": true
   },
   {
@@ -2337,7 +2337,7 @@
       "rank": "B"
     },
     "copy": "貝飾りが伝える縄文九州の拠点",
-    "thumbnail": "/images/facilities/081_remaster_a.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "userApproved": true
   },
   {
@@ -2361,7 +2361,7 @@
       "rank": "A"
     },
     "copy": "火山灰が守り抜いた奇跡",
-    "thumbnail": "/images/facilities/082_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "userApproved": true
   },
   {
@@ -2385,7 +2385,7 @@
       "rank": "A"
     },
     "copy": "多摩丘陵に甦る縄文の暮らし",
-    "thumbnail": "/images/facilities/083_remaster_b.png",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
     "access_public": "京王相模原線・小田急多摩線・多摩モノレール「多摩センター駅」より徒歩約5分。なし",
     "access_car": "中央自動車道「国立府中IC」より約20分（近隣の有料駐車場を利用）",
     "userApproved": true
@@ -2411,7 +2411,7 @@
       "rank": "B"
     },
     "copy": "九州最大級の貝層断面は圧巻。",
-    "thumbnail": "/images/facilities/084_ai.png?t=1776000934307"
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
   },
   {
     "id": "085",
@@ -2434,7 +2434,7 @@
       "rank": "A"
     },
     "copy": "「東の縄文」を知る、国内最大",
-    "thumbnail": "/images/facilities/085_ai.png?t=1776001775878"
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
   },
   {
     "id": "086",
@@ -2457,6 +2457,6 @@
       "rank": "A"
     },
     "copy": "瀬戸内の縄文文化を定義する、",
-    "thumbnail": "/images/facilities/086_ai.png?t=1776003866265"
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
   }
 ]

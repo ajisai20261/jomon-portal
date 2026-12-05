@@ -342,14 +342,18 @@
 .cardImageWrapper {
   position: relative;
   width: 100%;
-  height: 240px;
+  height: 210px;
   overflow: hidden;
+  background: radial-gradient(circle at 50% 45%, #fcf8f0 0%, #eadec8 100%);
+  border-bottom: 1px solid rgba(139, 98, 52, 0.12);
 }
 
 .cardImage {
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
-  transition: transform 0.5s ease;
+  padding: 1.25rem;
+  filter: drop-shadow(0 8px 12px rgba(45, 30, 12, 0.2));
+  transition: transform 0.4s ease;
 }
 
 .card:hover .cardImage {
