@@ -152,7 +152,7 @@ window.JomonData = (() => {
     { id: 'mizuko', name: '水子貝塚ムラ', region: '関東（埼玉県富士見市）', nx: 0.62586, ny: 0.52236, appearSec: 200, endSec: 460, landmark: 'shell_mound', desc: '縄文海進で奥深くまで入り込んだ奥東京湾のほとりの環状貝塚ムラ。' },
     { id: 'okadaira', name: '陸平貝塚ムラ', region: '関東（茨城県美浦村）', nx: 0.65299, ny: 0.51758, appearSec: 200, endSec: 460, landmark: 'shell_mound', desc: '香取海（古霞ヶ浦）の半島に築かれた日本考古学発祥地のひとつ。' },
     { id: 'ubayama', name: '姥山貝塚ムラ', region: '関東（千葉県市川市）', nx: 0.64128, ny: 0.52539, appearSec: 560, endSec: 9999, landmark: 'shell_mound', desc: '東京湾最奥部の東岸台地に広がる大規模集落ムラ。' },
-    { id: 'inokashira', name: '井草・井の頭ムラ', region: '関東（東京都三鷹市）', nx: 0.62764, ny: 0.5286, appearSec: 0, endSec: 9999, landmark: 'pit_village', desc: '武蔵野台地の湧水池（井の頭池）のほとりに定住した草創期〜中期のムラ。' },
+    { id: 'inokashira', name: '井の頭ムラ', region: '関東（東京都三鷹市）', nx: 0.62764, ny: 0.5286, appearSec: 0, endSec: 9999, landmark: 'pit_village', desc: '武蔵野台地の湧水池（井の頭池）のほとりに定住した早期〜中期のムラ。' },
     { id: 'hanamiyama', name: '花見山ムラ', region: '関東（神奈川県横浜市）', nx: 0.62661, ny: 0.53511, appearSec: 0, endSec: 9999, landmark: 'pit_village', desc: '鶴見川流域の台地で草創期の隆起線文土器と竪穴住居群が営まれた南関東のムラ。' },
     { id: 'kasori', name: '加曽利貝塚ムラ', region: '関東（千葉県千葉市）', nx: 0.64875, ny: 0.53132, appearSec: 180, endSec: 9999, landmark: 'shell_mound', desc: '東京湾東岸の台地に南北2つの馬蹄形貝塚が連結した日本最大級のムラ。' },
     { id: 'omori', name: '大森貝塚ムラ', region: '関東（東京都品川区）', nx: 0.63346, ny: 0.5293, appearSec: 560, endSec: 9999, landmark: 'shell_mound', desc: '東京湾西岸の崖線に位置し、日本考古学の原点となった海辺のムラ。' },
@@ -165,7 +165,7 @@ window.JomonData = (() => {
     { id: 'motoyashiki', name: '元屋敷ムラ', region: '北陸（新潟県村上市）', nx: 0.62586, ny: 0.43722, appearSec: 760, endSec: 9999, landmark: 'dogu_shrine', desc: '三面川流域の段丘上で美しい石製装身具や漆製品を育んだ北越後の晩期拠点ムラ。' },
     { id: 'umataka', name: '馬高ムラ', region: '北陸（新潟県長岡市）', nx: 0.59922, ny: 0.46635, appearSec: 320, endSec: 9999, landmark: 'flame_pottery', desc: '信濃川中流域で燃え上がる炎の「火焔型土器」を生んだムラ。' },
     { id: 'sasayama', name: '笹山ムラ', region: '北陸（新潟県十日町市）', nx: 0.5985, ny: 0.47636, appearSec: 320, endSec: 9999, landmark: 'flame_pottery', desc: '豪雪の魚沼盆地で国宝・火焔型土器が眠っていたムラ。' },
-    { id: 'nagatake', name: '長竹ムラ', region: '北陸（新潟県上越市）', nx: 0.58029, ny: 0.47922, appearSec: 320, endSec: 9999, landmark: 'jade_workshop', desc: '頸城平野の丘陵でヒスイ原石の加工と日本海交易を担ったムラ。' },
+    { id: 'nagatake', name: '長者ヶ原ムラ', region: '北陸（新潟県糸魚川市）', nx: 0.5675, ny: 0.4835, appearSec: 320, endSec: 9999, landmark: 'jade_workshop', desc: '姫川流域の丘陵で国内最大級のヒスイ加工工房と日本海交易を担った拠点ムラ。' },
     { id: 'sakai_a', name: '境Aムラ', region: '北陸（富山県朝日町）', nx: 0.55986, ny: 0.48486, appearSec: 320, endSec: 9999, landmark: 'jade_workshop', desc: 'ヒスイ海岸と北アルプスの麓で硬玉製大珠を作った工房ムラ。' },
     { id: 'fudodo', name: '不動堂ムラ', region: '北陸（富山県朝日町）', nx: 0.55311, ny: 0.48711, appearSec: 340, endSec: 9999, landmark: 'pillar_tower', desc: '長大な大型竪穴住居が集まる黒部川扇状地の拠点ムラ。' },
     { id: 'mawaki', name: '真脇ムラ', region: '北陸（石川県能登町）', nx: 0.54354, ny: 0.47016, appearSec: 120, endSec: 9999, landmark: 'pillar_tower', desc: '能登半島の富山湾側に面し、イルカ漁と巨大木柱列が栄えた海洋ムラ。' },
@@ -182,7 +182,7 @@ window.JomonData = (() => {
     { id: 'kugou', name: '九合洞窟ムラ', region: '中部（岐阜県山県市）', nx: 0.52911, ny: 0.53436, appearSec: 0, endSec: 9999, landmark: 'cave_shelter', desc: '長良川水系の石灰岩洞窟で草創期の隆起線文土器と狩猟具を残した岩陰ムラ。' },
     { id: 'donoue', name: '堂之上ムラ', region: '中部（岐阜県高山市）', nx: 0.54579, ny: 0.51564, appearSec: 240, endSec: 9999, landmark: 'pit_village', desc: '飛騨山脈の盆地でトチノキやクリの貯蔵穴群を築いた山岳ムラ。' },
     { id: 'shakado', name: '釈迦堂ムラ', region: '中部（山梨県笛吹市）', nx: 0.59593, ny: 0.53022, appearSec: 320, endSec: 9999, landmark: 'dogu_shrine', desc: '甲府盆地を見下ろす扇状地で1,116点の土偶が祈られた祭祀ムラ。' },
-    { id: 'tonai', name: '藤内ムラ', region: '中部（長野県富士見町）', nx: 0.58386, ny: 0.52011, appearSec: 340, endSec: 9999, landmark: 'flame_pottery', desc: '蛇やカエルが躍動する藤内式土器や精巧な「水煙文土器」を生んだ山麓のムラ。' },
+    { id: 'tonai', name: '藤内ムラ', region: '中部（長野県富士見町）', nx: 0.58386, ny: 0.52011, appearSec: 340, endSec: 9999, landmark: 'flame_pottery', desc: '蛇やカエルが躍動する藤内式土器や精巧な顔面把手付土器を生んだ八ヶ岳山麓のムラ。' },
     { id: 'kinsei', name: '金生ムラ', region: '中部（山梨県北杜市）', nx: 0.58911, ny: 0.52461, appearSec: 600, endSec: 9999, landmark: 'stone_circle', desc: '八ヶ岳南麓に築かれた日本最大級の配石遺構と中空土偶が出土した祭祀の聖地。' },
 
     // --- 東海 (3) ---
