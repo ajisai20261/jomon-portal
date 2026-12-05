@@ -81,6 +81,12 @@ export default function EventsPage() {
     fetchEvents();
   }, []);
 
+  const parseLocalDate = (dateStr: string): Date => {
+    const m = String(dateStr || '').match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if (m) return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    return new Date(dateStr);
+  };
+
   const today = new Date();
   today.setHours(0, 0, 0, 0);
 
@@ -89,7 +95,7 @@ export default function EventsPage() {
     const past: JomonEvent[] = [];
 
     events.forEach((event) => {
-      const endDate = new Date(event.date_end || event.date_start);
+      const endDate = parseLocalDate(event.date_end || event.date_start);
       endDate.setHours(23, 59, 59, 999);
 
       if (endDate < today) {
@@ -100,8 +106,8 @@ export default function EventsPage() {
     });
 
     // Sort by date_start ascending
-    upcoming.sort((a, b) => new Date(a.date_start).getTime() - new Date(b.date_start).getTime());
-    past.sort((a, b) => new Date(b.date_end || b.date_start).getTime() - new Date(a.date_end || a.date_start).getTime());
+    upcoming.sort((a, b) => parseLocalDate(a.date_start).getTime() - parseLocalDate(b.date_start).getTime());
+    past.sort((a, b) => parseLocalDate(b.date_end || b.date_start).getTime() - parseLocalDate(a.date_end || a.date_start).getTime());
 
     return { upcomingEvents: upcoming, pastEvents: past };
   }, [events]);
@@ -117,7 +123,7 @@ export default function EventsPage() {
   }, [pastEvents, selectedRegion]);
 
   const isWithinSevenDays = (dateStr: string): boolean => {
-    const eventDate = new Date(dateStr);
+    const eventDate = parseLocalDate(dateStr);
     eventDate.setHours(0, 0, 0, 0);
     const diffTime = eventDate.getTime() - today.getTime();
     const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
@@ -127,10 +133,12 @@ export default function EventsPage() {
   const EventCard = ({ event, isPast }: { event: JomonEvent; isPast: boolean }) => {
     const regionColor = REGION_COLORS[event.region] || '#666';
     const isNew = !isPast && isWithinSevenDays(event.date_start);
-    const startDate = new Date(event.date_start);
-    const endDate = event.date_end ? new Date(event.date_end) : startDate;
+    const startDate = parseLocalDate(event.date_start);
+    const endDate = event.date_end ? parseLocalDate(event.date_end) : startDate;
     const startStr = `${startDate.getMonth() + 1}/${startDate.getDate()}(${['日', '月', '火', '水', '木', '金', '土'][startDate.getDay()]})`;
-    const endStr = event.date_end ? `${endDate.getMonth() + 1}/${endDate.getDate()}(${['日', '月', '火', '水', '木', '金', '土'][endDate.getDay()]})` : null;
+    const endStr = event.date_end && event.date_end !== event.date_start
+      ? `${endDate.getMonth() + 1}/${endDate.getDate()}(${['日', '月', '火', '水', '木', '金', '土'][endDate.getDay()]})`
+      : null;
 
     return (
       <div
