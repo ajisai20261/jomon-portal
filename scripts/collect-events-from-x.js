@@ -31,7 +31,7 @@ try {
 
 const { GoogleGenerativeAI } = require('@google/generative-ai');
 
-const DATA_DIR = path.join(process.cwd(), 'app', 'data');
+const DATA_DIR = path.join(__dirname, '..', 'app', 'data');
 const EVENTS_PATH = path.join(DATA_DIR, 'events.json');
 const FACILITIES_PATH = path.join(DATA_DIR, 'facilities.json');
 const PROCESSED_IDS_PATH = path.join(DATA_DIR, 'processed-x-ids.json');
@@ -174,30 +174,160 @@ function extractJsonArray(rawText) {
 }
 
 /**
- * Gemini を使って投稿群からイベント情報だけを抽出・構造化
+ * ルールベース（無料・API不要）で X 投稿からイベント情報を抽出
+ */
+function parseDatesFromText(text, refDate = new Date()) {
+  const results = [];
+  const clean = String(text || '').replace(/[０-９]/g, (s) =>
+    String.fromCharCode(s.charCodeAt(0) - 0xfee0)
+  );
+
+  // パターン1: YYYY年M月D日 / YYYY/M/D / YYYY.M.D
+  const fullRe = /(20\d{2})\s*[年\/.\-]\s*(\d{1,2})\s*[月\/.\-]\s*(\d{1,2})\s*日?/g;
+  let m;
+  while ((m = fullRe.exec(clean)) !== null) {
+    const y = Number(m[1]);
+    const mo = Number(m[2]);
+    const d = Number(m[3]);
+    if (mo >= 1 && mo <= 12 && d >= 1 && d <= 31) {
+      results.push(`${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`);
+    }
+  }
+
+  // パターン2: M月D日（年省略）
+  if (results.length === 0) {
+    const mdRe = /(\d{1,2})\s*月\s*(\d{1,2})\s*日/g;
+    const curYear = refDate.getFullYear();
+    const curMonth = refDate.getMonth() + 1;
+    while ((m = mdRe.exec(clean)) !== null) {
+      const mo = Number(m[1]);
+      const d = Number(m[2]);
+      if (mo >= 1 && mo <= 12 && d >= 1 && d <= 31) {
+        // 例: 12月に「1月」「2月」とあれば翌年扱い
+        const y = curMonth >= 10 && mo <= 3 ? curYear + 1 : curYear;
+        results.push(`${y}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`);
+      }
+    }
+  }
+
+  return Array.from(new Set(results)).sort();
+}
+
+function detectCategory(text) {
+  if (/特別展|企画展|展覧会|テーマ展|ミニ展示/.test(text)) return '企画展';
+  if (/ワークショップ|体験|づくり|作り|教室/.test(text)) return '体験イベント';
+  if (/講演|講座|シンポジウム|セミナー|トーク|解説会/.test(text)) return '講演会';
+  if (/現地説明会|見学会|発掘/.test(text)) return '現地説明会';
+  return 'イベント';
+}
+
+function detectPrefecture(text) {
+  for (const pref of Object.keys(PREF_TO_REGION)) {
+    if (text.includes(pref)) return pref;
+    const short = pref.replace(/[都府県]$/, '');
+    if (short.length >= 2 && text.includes(short)) return pref;
+  }
+  return '';
+}
+
+function extractTitleFromTweet(text, authorName) {
+  const noUrl = String(text || '')
+    .replace(/https?:\/\/\S+/g, '')
+    .replace(/#\S+/g, '')
+    .trim();
+
+  const bracket = noUrl.match(/[「『]([^」』]{4,45})[」』]/);
+  if (bracket) return bracket[1].trim();
+
+  const sumi = noUrl.match(/【([^】]{4,45})】/);
+  if (sumi && !/公式|お知らせ|案内|告知|募集/.test(sumi[1])) {
+    return sumi[1].trim();
+  }
+
+  const firstLine = noUrl.split(/\r?\n/).map((s) => s.trim()).find((s) => s.length >= 4);
+  if (firstLine) return firstLine.slice(0, 55);
+  return `${authorName || '縄文施設'}のイベント`;
+}
+
+function extractEventsRuleBased(tweets, facilities) {
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const eventKeywordRe =
+    /企画展|特別展|展覧会|テーマ展|ワークショップ|体験|づくり|作り|教室|講演|講座|シンポジウム|セミナー|ギャラリートーク|トーク|解説会|現地説明会|見学会|イベント|まつり|祭り|フェスタ|開催|募集/;
+  const excludeRe = /休館日のお知らせ|臨時休館|本日.*開館|おはようございます/;
+
+  const extracted = [];
+
+  for (const t of tweets) {
+    const text = String(t.text || '');
+    if (!eventKeywordRe.test(text)) continue;
+    if (excludeRe.test(text) && !/企画展|特別展|体験|講座|講演|ワークショップ/.test(text)) {
+      continue;
+    }
+
+    const dates = parseDatesFromText(text);
+    if (dates.length === 0) continue;
+
+    const dateStart = dates[0];
+    const dateEnd = dates[dates.length - 1];
+    if (dateEnd < todayStr) continue;
+
+    // 施設マッチング
+    const combined = `${t.authorName} ${text}`;
+    const matched = facilities.find((f) => {
+      const bare = f.name.replace(/^特別史跡[\s　]*|^国指定史跡[\s　]*|^国史跡[\s　]*|^史跡[\s　]*/, '');
+      return combined.includes(f.name) || (bare.length >= 3 && combined.includes(bare));
+    });
+
+    const prefecture = matched?.prefecture || detectPrefecture(combined);
+    const desc = text
+      .replace(/https?:\/\/\S+/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 140);
+
+    extracted.push({
+      tweet_id: t.id,
+      title: extractTitleFromTweet(text, matched?.name || t.authorName),
+      date_start: dateStart,
+      date_end: dateEnd,
+      facility_name: matched?.name || t.authorName || '縄文関連施設',
+      prefecture,
+      category: detectCategory(text),
+      description: desc,
+      url: t.url,
+    });
+  }
+
+  return extracted;
+}
+
+/**
+ * Gemini を使って投稿群からイベント情報だけを抽出・構造化（失敗時は無料ルールベースへ自動フォールバック）
  */
 async function extractEventsWithGemini(tweets, facilities) {
   if (tweets.length === 0) return [];
   if (!GEMINI_API_KEY) {
-    throw new Error('GEMINI_API_KEY20261336（または GEMINI_API_KEY）が設定されていません');
+    console.log('[X-EVENTS] GEMINI_API_KEY 未設定のため、無料ルールベース抽出を使用します。');
+    return extractEventsRuleBased(tweets, facilities);
   }
 
-  const genAI = new GoogleGenerativeAI(GEMINI_API_KEY);
-  const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash-lite' });
+  try {
+    const genAI = new GoogleGenerativeAI(GEMINI_API_KEY);
+    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash-lite' });
 
-  const todayStr = new Date().toISOString().slice(0, 10);
-  const facilityHints = facilities
-    .map((f) => `${f.id}:${f.name}(${f.prefecture})`)
-    .join(', ');
+    const todayStr = new Date().toISOString().slice(0, 10);
+    const facilityHints = facilities
+      .map((f) => `${f.id}:${f.name}(${f.prefecture})`)
+      .join(', ');
 
-  const tweetListText = tweets
-    .map(
-      (t, i) =>
-        `[${i + 1}] tweet_id=${t.id}\n投稿者: ${t.authorName} (@${t.authorHandle})\n投稿日: ${t.createdAt}\nURL: ${t.url}\n本文: ${t.text}`
-    )
-    .join('\n\n---\n\n');
+    const tweetListText = tweets
+      .map(
+        (t, i) =>
+          `[${i + 1}] tweet_id=${t.id}\n投稿者: ${t.authorName} (@${t.authorHandle})\n投稿日: ${t.createdAt}\nURL: ${t.url}\n本文: ${t.text}`
+      )
+      .join('\n\n---\n\n');
 
-  const prompt = `あなたは日本の縄文遺跡・博物館のイベント情報を整理する編集者です。
+    const prompt = `あなたは日本の縄文遺跡・博物館のイベント情報を整理する編集者です。
 今日は ${todayStr} です。
 以下のX（Twitter）投稿一覧から、**「企画展・特別展・講演会・ワークショップ・体験会・現地説明会など、具体的な開催日（または期間）があるイベント告知」だけ**を抽出してください。
 
@@ -227,9 +357,13 @@ ${facilityHints.slice(0, 3500)}
 【X投稿一覧】
 ${tweetListText}`;
 
-  const result = await model.generateContent(prompt);
-  const responseText = result.response.text();
-  return extractJsonArray(responseText);
+    const result = await model.generateContent(prompt);
+    const responseText = result.response.text();
+    return extractJsonArray(responseText);
+  } catch (err) {
+    console.warn(`[X-EVENTS] Gemini API unavailable (${err.status || err.message}). Falling back to free rule-based extractor.`);
+    return extractEventsRuleBased(tweets, facilities);
+  }
 }
 
 function matchFacility(eventObj, facilities) {

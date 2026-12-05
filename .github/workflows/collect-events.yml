@@ -46,6 +46,7 @@ jobs:
           GEMINI_API_KEY20261336: ${{ secrets.GEMINI_API_KEY20261336 }}
 
       - name: Commit and push updated events
+        id: commit_events
         if: github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -55,7 +56,26 @@ jobs:
             git commit -m "chore(events): Xリストから最新イベント情報を自動更新"
             git pull --rebase origin main
             git push origin main
-            echo "✅ events.json を更新してプッシュしました（自動デプロイが連動します）"
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+            echo "✅ events.json を更新してプッシュしました"
           else
+            echo "updated=false" >> "$GITHUB_OUTPUT"
             echo "ℹ️ 新規イベントはありませんでした"
           fi
+
+      - name: Sync updated events to ConoHa VPS
+        if: steps.commit_events.outputs.updated == 'true'
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "${{ secrets.CONOHA_SSH_KEY }}" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          ssh-keyscan -H ${{ secrets.CONOHA_SERVER_IP }} >> ~/.ssh/known_hosts 2>&1
+          ssh -i ~/.ssh/id_deploy ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} << 'DEPLOY_EOF'
+          set -e
+          export NVM_DIR="$HOME/.nvm"
+          [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+          cd /root/jomon-portal
+          git pull --rebase --autostash origin main
+          pm2 restart jomon-portal
+          echo "✅ ConoHa 本番のイベント情報を更新しました"
+          DEPLOY_EOF
