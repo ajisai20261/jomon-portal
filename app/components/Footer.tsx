@@ -18,6 +18,15 @@ export default function Footer() {
             縄文サバイバー
           </Link>
           <span className={styles.sep}>|</span>
+          <a
+            href="https://x.com/Jomon_Portal"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.linkBtn}
+          >
+            𝕏 公式X
+          </a>
+          <span className={styles.sep}>|</span>
           <Link href="/privacy-policy" className={styles.linkBtn}>
             プライバシーポリシー
           </Link>

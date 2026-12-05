@@ -288,10 +288,33 @@ export default function EventsPage() {
             ← トップへ
           </Link>
         </div>
-        <h1 style={{ margin: '0 0 4px 0', fontSize: 'clamp(20px, 5vw, 28px)', color: '#1C150A' }}>
-          🏺 縄文イベント情報（試験運用中）
+        <h1 style={{ margin: '0 0 6px 0', fontSize: 'clamp(20px, 5vw, 28px)', color: '#1C150A' }}>
+          🏺 縄文イベント情報
         </h1>
-        <p style={{ margin: 0, fontSize: '13px', color: '#666' }}>{monthYearStr}</p>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', flexWrap: 'wrap' }}>
+          <p style={{ margin: 0, fontSize: '13px', color: '#666' }}>
+            {monthYearStr} ・ 公式Xの遺跡・博物館リストから毎日自動更新
+          </p>
+          <a
+            href="https://x.com/Jomon_Portal"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '5px',
+              backgroundColor: '#1C150A',
+              color: '#fff',
+              fontSize: '12px',
+              fontWeight: 'bold',
+              padding: '5px 12px',
+              borderRadius: '999px',
+              textDecoration: 'none',
+            }}
+          >
+            𝕏 @Jomon_Portal をフォロー
+          </a>
+        </div>
       </header>
 
       {/* Region Tabs */}

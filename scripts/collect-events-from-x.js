@@ -379,15 +379,26 @@ function isValidIsoDate(str) {
   return typeof str === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(str);
 }
 
+function detectRegionFallback(text) {
+  if (/北海道/.test(text)) return 'Hokkaido';
+  if (/東北|青森|岩手|宮城|秋田|山形|福島/.test(text)) return 'Tohoku';
+  if (/九州|沖縄|福岡|佐賀|長崎|熊本|大分|宮崎|鹿児島/.test(text)) return 'KyushuOkinawa';
+  if (/中国|四国|鳥取|島根|岡山|広島|山口|徳島|香川|愛媛|高知/.test(text)) return 'ChugokuShikoku';
+  if (/近畿|関西|三重|滋賀|京都|大阪|兵庫|奈良|和歌山/.test(text)) return 'Kinki';
+  if (/中部|北陸|甲信越|新潟|富山|石川|福井|山梨|長野|岐阜|静岡|愛知/.test(text)) return 'Chubu';
+  return 'Kanto';
+}
+
 function normalizeEvent(raw, facilities) {
   if (!raw || !raw.title || !isValidIsoDate(raw.date_start)) return null;
 
   const matched = matchFacility(raw, facilities);
   const prefecture = String(raw.prefecture || matched?.prefecture || '').trim();
+  const combinedForRegion = `${raw.facility_name || ''} ${prefecture} ${raw.description || ''}`;
   const region =
     (matched?.region && VALID_REGIONS.has(matched.region) ? matched.region : null) ||
     PREF_TO_REGION[prefecture] ||
-    'Kanto';
+    detectRegionFallback(combinedForRegion);
 
   const dateStart = raw.date_start;
   const dateEnd = isValidIsoDate(raw.date_end) ? raw.date_end : dateStart;

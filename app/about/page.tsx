@@ -74,7 +74,16 @@ export default function AboutPage() {
               <Link href="/events" style={{ textDecoration: "underline", margin: "0 4px", fontWeight: 700 }}>
                 イベント情報
               </Link>
-              も発信しています。
+              も発信しています。最新の更新や遺跡・博物館のイベント情報は
+              <a
+                href="https://x.com/Jomon_Portal"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ textDecoration: "underline", margin: "0 4px", fontWeight: 700 }}
+              >
+                公式X（@Jomon_Portal）
+              </a>
+              でもお届けしています。
             </p>
           </section>
 
