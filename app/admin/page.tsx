@@ -70,6 +70,50 @@ export default function AdminPage() {
   const [facilities, setFacilities] = useState<Facility[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [sortKey, setSortKey] = useState<"default" | "icon" | "id" | "name" | "prefecture">("default");
+  const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
+
+  const handleColumnSort = (key: "default" | "icon" | "id" | "name" | "prefecture") => {
+    if (sortKey === key) {
+      setSortDir((prev) => (prev === "asc" ? "desc" : "asc"));
+    } else {
+      setSortKey(key);
+      setSortDir("asc");
+    }
+  };
+
+  const getSortArrow = (key: "default" | "icon" | "id" | "name" | "prefecture") => {
+    if (sortKey !== key) return " ↕";
+    return sortDir === "asc" ? " ▲" : " ▼";
+  };
+
+  const displayedFacilities = (() => {
+    const list = facilities.map((f, idx) => ({ facility: f, originalIndex: idx }));
+    if (sortKey === "default") {
+      return sortDir === "asc" ? list : [...list].reverse();
+    }
+    const dir = sortDir === "asc" ? 1 : -1;
+    return [...list].sort((a, b) => {
+      let va = "";
+      let vb = "";
+      if (sortKey === "icon") {
+        va = a.facility.thumbnail || "";
+        vb = b.facility.thumbnail || "";
+      } else if (sortKey === "id") {
+        va = a.facility.id || "";
+        vb = b.facility.id || "";
+      } else if (sortKey === "name") {
+        va = a.facility.name || "";
+        vb = b.facility.name || "";
+      } else if (sortKey === "prefecture") {
+        va = a.facility.prefecture || "";
+        vb = b.facility.prefecture || "";
+      }
+      const cmp = va.localeCompare(vb, "ja", { numeric: true });
+      if (cmp !== 0) return cmp * dir;
+      return (a.originalIndex - b.originalIndex) * dir;
+    });
+  })();
 
   // 保存状態（文字列のみ：これでError #130を回避）
   const [saveStatus, setSaveStatus] = useState<"" | "saving" | "saved" | "error">("");
@@ -716,18 +760,48 @@ export default function AdminPage() {
             }}>
               <thead>
                 <tr style={{ backgroundColor: "#f5f5f5", borderBottom: "2px solid #ddd" }}>
-                  <th style={{ padding: "10px", textAlign: "left", width: "40px" }}>No.</th>
-                  <th style={{ padding: "10px", textAlign: "center", width: "56px" }}>アイコン</th>
-                  <th style={{ padding: "10px", textAlign: "left", minWidth: "60px" }}>ID</th>
-                  <th style={{ padding: "10px", textAlign: "left", minWidth: "150px" }}>名称</th>
-                  <th style={{ padding: "10px", textAlign: "left", minWidth: "100px" }}>都道府県</th>
+                  <th
+                    onClick={() => handleColumnSort("default")}
+                    style={{ padding: "10px", textAlign: "left", width: "54px", cursor: "pointer", userSelect: "none", whiteSpace: "nowrap" }}
+                    title="登録順で昇順/降順切替"
+                  >
+                    No.{getSortArrow("default")}
+                  </th>
+                  <th
+                    onClick={() => handleColumnSort("icon")}
+                    style={{ padding: "10px", textAlign: "center", width: "80px", cursor: "pointer", userSelect: "none", whiteSpace: "nowrap" }}
+                    title="アイコン種別で昇順/降順切替"
+                  >
+                    アイコン{getSortArrow("icon")}
+                  </th>
+                  <th
+                    onClick={() => handleColumnSort("id")}
+                    style={{ padding: "10px", textAlign: "left", minWidth: "70px", cursor: "pointer", userSelect: "none", whiteSpace: "nowrap" }}
+                    title="IDで昇順/降順切替"
+                  >
+                    ID{getSortArrow("id")}
+                  </th>
+                  <th
+                    onClick={() => handleColumnSort("name")}
+                    style={{ padding: "10px", textAlign: "left", minWidth: "150px", cursor: "pointer", userSelect: "none", whiteSpace: "nowrap" }}
+                    title="名称で昇順/降順切替"
+                  >
+                    名称{getSortArrow("name")}
+                  </th>
+                  <th
+                    onClick={() => handleColumnSort("prefecture")}
+                    style={{ padding: "10px", textAlign: "left", minWidth: "110px", cursor: "pointer", userSelect: "none", whiteSpace: "nowrap" }}
+                    title="都道府県で昇順/降順切替"
+                  >
+                    都道府県{getSortArrow("prefecture")}
+                  </th>
                   <th style={{ padding: "10px", textAlign: "center", minWidth: "160px" }}>アクション</th>
                 </tr>
               </thead>
               <tbody>
-                {facilities.map((facility, index) => (
+                {displayedFacilities.map(({ facility, originalIndex }, index) => (
                   <tr key={facility.id} style={{ borderBottom: "1px solid #eee" }}>
-                    <td style={{ padding: "10px", textAlign: "center", color: "#999" }}>{index + 1}</td>
+                    <td style={{ padding: "10px", textAlign: "center", color: "#999" }}>{originalIndex + 1}</td>
                     <td style={{ padding: "6px", textAlign: "center" }}>
                       {facility.thumbnail ? (
                         <img
@@ -782,9 +856,9 @@ export default function AdminPage() {
                       >
                         🗑️ 削除
                       </button>
-                      {index > 0 && (
+                      {sortKey === "default" && sortDir === "asc" && index > 0 && (
                         <button
-                          onClick={() => handleMoveUp(index)}
+                          onClick={() => handleMoveUp(originalIndex)}
                           style={{
                             padding: "5px 8px",
                             backgroundColor: "#666",
@@ -798,9 +872,9 @@ export default function AdminPage() {
                           ↑
                         </button>
                       )}
-                      {index < facilities.length - 1 && (
+                      {sortKey === "default" && sortDir === "asc" && index < facilities.length - 1 && (
                         <button
-                          onClick={() => handleMoveDown(index)}
+                          onClick={() => handleMoveDown(originalIndex)}
                           style={{
                             padding: "5px 8px",
                             backgroundColor: "#666",
