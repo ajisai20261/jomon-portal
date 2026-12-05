@@ -269,15 +269,22 @@ export default function PageContent({
 
   const mapRegionToDisplay = (rawRegion: string): string => rawRegion;
 
+  const carouselSlides = useMemo(() => {
+    const slides: Array<{ kind: 'event'; event: JomonEvent } | { kind: 'survivor' }> =
+      upcomingEvents.map((ev) => ({ kind: 'event' as const, event: ev }));
+    slides.push({ kind: 'survivor' });
+    return slides;
+  }, [upcomingEvents]);
+
   useEffect(() => {
-    if (upcomingEvents.length === 0) return;
+    if (carouselSlides.length <= 1) return;
 
     const interval = setInterval(() => {
-      setCurrentEventIndex((prev) => (prev + 1) % upcomingEvents.length);
-    }, 3000);
+      setCurrentEventIndex((prev) => (prev + 1) % carouselSlides.length);
+    }, 5000);
 
     return () => clearInterval(interval);
-  }, [upcomingEvents.length]);
+  }, [carouselSlides.length]);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -288,7 +295,7 @@ export default function PageContent({
   }, [HERO_BACKGROUNDS.length]);
 
   const displayedFacilities = filteredAndSortedFacilities.slice(0, visibleCount);
-  const currentEvent = upcomingEvents[currentEventIndex];
+  const activeSlide = carouselSlides[currentEventIndex % carouselSlides.length];
 
   return (
     <>
@@ -379,107 +386,141 @@ export default function PageContent({
           </div>
         </header>
 
-        {/* ── 1.5 直近イベントバナー（カルーセル） ── */}
-        {upcomingEventCount > 0 && currentEvent && (
-          <div
-            style={{
-              background: "linear-gradient(135deg, #3D2817 0%, #2B1F12 100%)",
-              color: "white",
-              padding: "24px",
-              margin: "20px auto",
-              maxWidth: "900px",
-              borderRadius: "12px",
-              boxShadow: "0 8px 24px rgba(61, 40, 23, 0.5)",
-              transition: "all 0.3s ease",
-            }}
-          >
-            <div style={{ marginBottom: "16px" }}>
-              <div style={{ fontSize: "14px", opacity: 0.85, marginBottom: "8px" }}>
-                🔥 直近イベント（{currentEventIndex + 1} / {upcomingEvents.length}件表示中）
-              </div>
-              <h3 style={{ fontSize: "20px", fontWeight: "bold", margin: "8px 0", lineHeight: 1.3 }}>
-                {currentEvent.title}
-              </h3>
-              <div
-                style={{
-                  fontSize: "14px",
-                  opacity: 0.9,
-                  marginTop: "12px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "6px",
-                }}
-              >
-                <div>
-                  📅 <strong>{currentEvent.date_start}</strong>
-                  {currentEvent.date_end && currentEvent.date_end !== currentEvent.date_start && ` ～ ${currentEvent.date_end}`}
-                </div>
-                {currentEvent.time && <div>⏰ {currentEvent.time}</div>}
-                <div>
-                  📍 {currentEvent.prefecture}
-                  {currentEvent.facility_name && ` / ${currentEvent.facility_name}`}
-                  {currentEvent.location && ` (${currentEvent.location})`}
-                </div>
-              </div>
-            </div>
-
+        {/* ── 1.5 直近イベント＆縄文サバイバー ローテーションバナー ── */}
+        {activeSlide && (
+          <div style={{ padding: "0 14px", maxWidth: "928px", margin: "20px auto 4px" }}>
             <div
               style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "space-between",
-                gap: "16px",
-                flexWrap: "wrap",
+                background:
+                  activeSlide.kind === "survivor"
+                    ? "linear-gradient(135deg, rgba(18, 12, 6, 0.80) 0%, rgba(55, 25, 10, 0.76) 100%), url('/images/survivor-icons/hero_1.webp') center/cover no-repeat"
+                    : "linear-gradient(135deg, #3D2817 0%, #2B1F12 100%)",
+                color: "white",
+                padding: "clamp(16px, 4vw, 24px)",
+                borderRadius: "14px",
+                border:
+                  activeSlide.kind === "survivor"
+                    ? "1px solid rgba(217, 119, 6, 0.5)"
+                    : "1px solid rgba(255, 255, 255, 0.12)",
+                boxShadow: "0 8px 24px rgba(61, 40, 23, 0.42)",
+                transition: "all 0.3s ease",
               }}
             >
-              <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
-                {upcomingEvents.map((_, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => setCurrentEventIndex(idx)}
+              {activeSlide.kind === "event" ? (
+                <div style={{ marginBottom: "14px" }}>
+                  <div style={{ fontSize: "13px", opacity: 0.85, marginBottom: "6px" }}>
+                    🔥 直近イベント（{(currentEventIndex % carouselSlides.length) + 1} / {carouselSlides.length}）
+                  </div>
+                  <h3 style={{ fontSize: "clamp(17px, 4.3vw, 20px)", fontWeight: "bold", margin: "6px 0", lineHeight: 1.35 }}>
+                    {activeSlide.event.title}
+                  </h3>
+                  <div
                     style={{
-                      width: "12px",
-                      height: "12px",
-                      borderRadius: "50%",
-                      border: "none",
-                      backgroundColor: idx === currentEventIndex ? "white" : "rgba(255, 255, 255, 0.4)",
-                      cursor: "pointer",
-                      transition: "all 0.2s ease",
+                      fontSize: "13.5px",
+                      opacity: 0.92,
+                      marginTop: "10px",
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: "5px",
                     }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.transform = "scale(1.2)";
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.transform = "scale(1)";
-                    }}
-                    aria-label={`Event ${idx + 1}`}
-                  />
-                ))}
-              </div>
+                  >
+                    <div>
+                      📅 <strong>{activeSlide.event.date_start}</strong>
+                      {activeSlide.event.date_end &&
+                        activeSlide.event.date_end !== activeSlide.event.date_start &&
+                        ` ～ ${activeSlide.event.date_end}`}
+                    </div>
+                    {activeSlide.event.time && <div>⏰ {activeSlide.event.time}</div>}
+                    <div>
+                      📍 {activeSlide.event.prefecture}
+                      {activeSlide.event.facility_name &&
+                        `${activeSlide.event.prefecture ? " / " : ""}${activeSlide.event.facility_name}`}
+                      {activeSlide.event.location && ` (${activeSlide.event.location})`}
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <div style={{ marginBottom: "14px" }}>
+                  <div style={{ fontSize: "12.5px", color: "#fde68a", fontWeight: 700, marginBottom: "6px" }}>
+                    🎮 無料ブラウザゲーム・登録不要（{(currentEventIndex % carouselSlides.length) + 1} / {carouselSlides.length}）
+                  </div>
+                  <h3 style={{ fontSize: "clamp(17px, 4.3vw, 21px)", fontWeight: 800, margin: "6px 0", lineHeight: 1.35 }}>
+                    縄文サバイバーで1万年を生き抜こう！
+                  </h3>
+                  <p style={{ fontSize: "13px", opacity: 0.92, margin: "8px 0 0", lineHeight: 1.6 }}>
+                    全国の縄文遺跡を巡りながら狩猟・採集・土偶の力で生き残るサバイバルアクション。スマホでもPCでもそのまま遊べます！
+                  </p>
+                </div>
+              )}
 
-              <Link
-                href="/events"
+              <div
                 style={{
-                  backgroundColor: "white",
-                  color: "#B8401A",
-                  padding: "10px 20px",
-                  borderRadius: "6px",
-                  fontWeight: "bold",
-                  fontSize: "14px",
-                  whiteSpace: "nowrap",
-                  textDecoration: "none",
-                  transition: "all 0.2s ease",
-                  display: "inline-block",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = "scale(1.05)";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.transform = "scale(1)";
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: "12px",
+                  flexWrap: "wrap",
                 }}
               >
-                詳しく見る →
-              </Link>
+                <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
+                  {carouselSlides.map((_, idx) => (
+                    <button
+                      key={idx}
+                      onClick={() => setCurrentEventIndex(idx)}
+                      style={{
+                        width: "11px",
+                        height: "11px",
+                        borderRadius: "50%",
+                        border: "none",
+                        backgroundColor:
+                          idx === currentEventIndex % carouselSlides.length
+                            ? "white"
+                            : "rgba(255, 255, 255, 0.4)",
+                        cursor: "pointer",
+                        transition: "all 0.2s ease",
+                      }}
+                      aria-label={`Slide ${idx + 1}`}
+                    />
+                  ))}
+                </div>
+
+                {activeSlide.kind === "event" ? (
+                  <Link
+                    href="/events"
+                    style={{
+                      backgroundColor: "white",
+                      color: "#B8401A",
+                      padding: "9px 18px",
+                      borderRadius: "999px",
+                      fontWeight: "bold",
+                      fontSize: "13.5px",
+                      whiteSpace: "nowrap",
+                      textDecoration: "none",
+                      display: "inline-block",
+                    }}
+                  >
+                    イベント一覧を見る →
+                  </Link>
+                ) : (
+                  <Link
+                    href="/survivor"
+                    style={{
+                      background: "linear-gradient(135deg, #ea7528 0%, #b8401a 100%)",
+                      color: "#fff",
+                      padding: "9px 18px",
+                      borderRadius: "999px",
+                      fontWeight: "bold",
+                      fontSize: "13.5px",
+                      whiteSpace: "nowrap",
+                      textDecoration: "none",
+                      border: "1px solid rgba(255, 255, 255, 0.3)",
+                      display: "inline-block",
+                    }}
+                  >
+                    🎮 今すぐ遊ぶ →
+                  </Link>
+                )}
+              </div>
             </div>
           </div>
         )}

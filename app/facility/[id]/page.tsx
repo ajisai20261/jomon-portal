@@ -7,6 +7,7 @@ import fs from "fs";
 import path from "path";
 import styles from "./page.module.css";
 import newsData from "../../data/news.json";
+import SurvivorBanner from "../../components/SurvivorBanner";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -478,6 +479,8 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     </div>
                 </section>
             )}
+            {/* 縄文サバイバー宣伝バナー */}
+            <SurvivorBanner marginTop="28px" marginBottom="12px" />
         </main>
     );
 }
