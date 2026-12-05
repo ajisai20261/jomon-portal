@@ -28,7 +28,7 @@ jobs:
           echo "[DEPLOY] npm run build..."
           npm run build
           echo "[DEPLOY] pm2 restart..."
-          pm2 restart jomon-web || pm2 start ecosystem.config.js --only jomon-web
+          pm2 restart jomon-portal || pm2 start ecosystem.config.js --only jomon-web
           pm2 save
           echo "[DEPLOY] ✅ Deployment complete"
           DEPLOY_EOF

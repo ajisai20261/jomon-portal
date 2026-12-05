@@ -11,23 +11,29 @@ export default function SurvivorPage() {
   return (
     <main
       style={{
-        minHeight: '100vh',
+        position: 'fixed',
+        inset: 0,
+        zIndex: 9999,
+        width: '100vw',
+        height: '100dvh',
         background: '#0c0a09',
         color: '#f5f5f4',
         display: 'flex',
         flexDirection: 'column',
+        overflow: 'hidden',
       }}
     >
       <header
         style={{
+          flexShrink: 0,
+          height: '48px',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
           gap: '12px',
-          padding: '10px 16px',
-          background: 'rgba(28, 25, 23, 0.96)',
+          padding: '0 14px',
+          background: 'rgba(28, 25, 23, 0.98)',
           borderBottom: '1px solid rgba(217, 119, 6, 0.4)',
-          flexWrap: 'wrap',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
@@ -37,22 +43,24 @@ export default function SurvivorPage() {
               color: '#fde68a',
               textDecoration: 'none',
               fontWeight: 700,
-              fontSize: '0.9rem',
-              padding: '6px 12px',
+              fontSize: '0.85rem',
+              padding: '5px 10px',
               borderRadius: '8px',
               border: '1px solid rgba(251, 191, 36, 0.4)',
               background: 'rgba(251, 191, 36, 0.08)',
+              whiteSpace: 'nowrap',
             }}
           >
-            ← Jomon Portal へ戻る
+            ← ポータルへ戻る
           </Link>
           <h1
             style={{
               margin: 0,
-              fontSize: '1.05rem',
+              fontSize: '0.98rem',
               fontWeight: 700,
               color: '#fef3c7',
               letterSpacing: '0.04em',
+              whiteSpace: 'nowrap',
             }}
           >
             🎮 縄文サバイバー
@@ -66,11 +74,12 @@ export default function SurvivorPage() {
           style={{
             color: '#f5f5f4',
             textDecoration: 'none',
-            fontSize: '0.82rem',
-            padding: '6px 12px',
+            fontSize: '0.8rem',
+            padding: '5px 10px',
             borderRadius: '8px',
             border: '1px solid rgba(255, 255, 255, 0.25)',
             background: 'rgba(255, 255, 255, 0.08)',
+            whiteSpace: 'nowrap',
           }}
         >
           全画面で開く ↗
@@ -81,15 +90,16 @@ export default function SurvivorPage() {
         style={{
           flex: 1,
           width: '100%',
-          height: 'calc(100vh - 54px)',
-          minHeight: '600px',
           position: 'relative',
+          minHeight: 0,
         }}
       >
         <iframe
           src="/survivor-game/index.html"
           title="縄文サバイバー"
           style={{
+            position: 'absolute',
+            inset: 0,
             width: '100%',
             height: '100%',
             border: 'none',
