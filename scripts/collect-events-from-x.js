@@ -1,0 +1,354 @@
+/**
+ * Jomon Portal - X List Event Auto Collector (Apify + Gemini)
+ *
+ * 処理フロー:
+ * 1. Apify API 経由で X 公開リスト（X_LIST_URL）の最新投稿を取得
+ * 2. 処理済みツイートID（app/data/processed-x-ids.json）をスキップ
+ * 3. Gemini API で「開催日があるイベント・企画展・体験会・講座」だけを抽出＆構造化
+ * 4. facilities.json を参照して location_id / prefecture / region を補完
+ * 5. 終了済みの古いイベントを整理し、app/data/events.json を更新
+ *
+ * 環境変数:
+ *   APIFY_TOKEN               : Apify API Token（必須 / --sample時は不要）
+ *   X_LIST_URL                : X公開リストURL（例: https://x.com/i/lists/1234567890）
+ *   APIFY_ACTOR_ID            : 任意（デフォルト: apidojo~tweet-scraper）
+ *   GEMINI_API_KEY20261336    : Gemini API Key（または GEMINI_API_KEY）
+ *   MAX_TWEETS                : 1回の取得上限（デフォルト: 30）
+ *
+ * ローカルテスト:
+ *   node scripts/collect-events-from-x.js --dry-run --sample
+ */
+
+const fs = require('fs');
+const path = require('path');
+
+// .env.local があれば読み込む（ローカル実行用）
+try {
+  require('dotenv').config({ path: path.join(process.cwd(), '.env.local') });
+} catch {
+  // dotenv 未インストールでも環境変数から動作可能
+}
+
+const { GoogleGenerativeAI } = require('@google/generative-ai');
+
+const DATA_DIR = path.join(process.cwd(), 'app', 'data');
+const EVENTS_PATH = path.join(DATA_DIR, 'events.json');
+const FACILITIES_PATH = path.join(DATA_DIR, 'facilities.json');
+const PROCESSED_IDS_PATH = path.join(DATA_DIR, 'processed-x-ids.json');
+
+const ARGS = new Set(process.argv.slice(2));
+const IS_DRY_RUN = ARGS.has('--dry-run');
+const USE_SAMPLE = ARGS.has('--sample');
+
+const APIFY_TOKEN = process.env.APIFY_TOKEN || '';
+const X_LIST_URL = process.env.X_LIST_URL || '';
+const APIFY_ACTOR_ID = process.env.APIFY_ACTOR_ID || 'apidojo~tweet-scraper';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY20261336 || process.env.GEMINI_API_KEY || '';
+const MAX_TWEETS = Math.max(5, Math.min(100, Number(process.env.MAX_TWEETS) || 30));
+
+const VALID_REGIONS = new Set([
+  'Hokkaido',
+  'Tohoku',
+  'Kanto',
+  'Chubu',
+  'Kinki',
+  'ChugokuShikoku',
+  'KyushuOkinawa',
+]);
+
+const PREF_TO_REGION = {
+  '北海道': 'Hokkaido',
+  '青森県': 'Tohoku', '岩手県': 'Tohoku', '宮城県': 'Tohoku', '秋田県': 'Tohoku', '山形県': 'Tohoku', '福島県': 'Tohoku',
+  '茨城県': 'Kanto', '栃木県': 'Kanto', '群馬県': 'Kanto', '埼玉県': 'Kanto', '千葉県': 'Kanto', '東京都': 'Kanto', '神奈川県': 'Kanto',
+  '新潟県': 'Chubu', '富山県': 'Chubu', '石川県': 'Chubu', '福井県': 'Chubu', '山梨県': 'Chubu', '長野県': 'Chubu', '岐阜県': 'Chubu', '静岡県': 'Chubu', '愛知県': 'Chubu',
+  '三重県': 'Kinki', '滋賀県': 'Kinki', '京都府': 'Kinki', '大阪府': 'Kinki', '兵庫県': 'Kinki', '奈良県': 'Kinki', '和歌山県': 'Kinki',
+  '鳥取県': 'ChugokuShikoku', '島根県': 'ChugokuShikoku', '岡山県': 'ChugokuShikoku', '広島県': 'ChugokuShikoku', '山口県': 'ChugokuShikoku',
+  '徳島県': 'ChugokuShikoku', '香川県': 'ChugokuShikoku', '愛媛県': 'ChugokuShikoku', '高知県': 'ChugokuShikoku',
+  '福岡県': 'KyushuOkinawa', '佐賀県': 'KyushuOkinawa', '長崎県': 'KyushuOkinawa', '熊本県': 'KyushuOkinawa', '大分県': 'KyushuOkinawa', '宮崎県': 'KyushuOkinawa', '鹿児島県': 'KyushuOkinawa', '沖縄県': 'KyushuOkinawa',
+};
+
+function loadJsonSafe(filePath, fallback) {
+  try {
+    if (!fs.existsSync(filePath)) return fallback;
+    return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+  } catch (err) {
+    console.warn(`[WARN] Failed to load ${filePath}:`, err.message);
+    return fallback;
+  }
+}
+
+function getSampleTweets() {
+  return [
+    {
+      id: 'sample_tweet_001',
+      url: 'https://x.com/sannai_maruyama/status/1900000000000000001',
+      authorName: '三内丸山遺跡センター【公式】',
+      authorHandle: 'sannai_maruyama',
+      createdAt: new Date().toISOString(),
+      text: '【冬の特別企画展のお知らせ】2026年12月12日(土)〜2027年2月28日(日)まで、特別企画展「北の縄文と冬の暮らし」を開催します！期間中は週末に土偶づくり体験ワークショップも実施。ぜひお越しください。',
+    },
+    {
+      id: 'sample_tweet_002',
+      url: 'https://x.com/kasori_kaizuka/status/1900000000000000002',
+      authorName: '加曽利貝塚博物館',
+      authorHandle: 'kasori_kaizuka',
+      createdAt: new Date().toISOString(),
+      text: 'おはようございます！本日の加曽利貝塚は快晴です。復元住居の茅葺き屋根が朝日に映えています。本日も9時より開館しております。',
+    },
+  ];
+}
+
+/**
+ * Apify の同期実行エンドポイントから X リストの最新投稿を取得
+ */
+async function fetchTweetsFromApify() {
+  if (!APIFY_TOKEN) {
+    throw new Error('APIFY_TOKEN が設定されていません');
+  }
+  if (!X_LIST_URL) {
+    throw new Error('X_LIST_URL が設定されていません（例: https://x.com/i/lists/1234567890）');
+  }
+
+  const endpoint = `https://api.apify.com/v2/acts/${encodeURIComponent(APIFY_ACTOR_ID)}/run-sync-get-dataset-items?token=${encodeURIComponent(APIFY_TOKEN)}&timeout=180`;
+
+  const payload = {
+    startUrls: [X_LIST_URL],
+    maxItems: MAX_TWEETS,
+    sort: 'Latest',
+  };
+
+  console.log(`[APIFY] Fetching up to ${MAX_TWEETS} tweets from ${X_LIST_URL} via ${APIFY_ACTOR_ID}...`);
+
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => '');
+    throw new Error(`Apify API error (${res.status}): ${errText.slice(0, 300)}`);
+  }
+
+  const items = await res.json();
+  if (!Array.isArray(items)) {
+    console.warn('[APIFY] Unexpected response format (not an array).');
+    return [];
+  }
+
+  // Actor 間のフィールド差異を吸収して正規化
+  return items
+    .map((item) => {
+      const id = String(item.id || item.id_str || item.tweetId || '').trim();
+      const text = String(item.text || item.fullText || item.full_text || '').trim();
+      const author = item.author || item.user || {};
+      const authorHandle = String(author.userName || author.screen_name || item.authorHandle || '').trim();
+      const authorName = String(author.name || item.authorName || authorHandle || '').trim();
+      const url = String(
+        item.url ||
+          item.twitterUrl ||
+          (authorHandle && id ? `https://x.com/${authorHandle}/status/${id}` : '')
+      ).trim();
+      const createdAt = String(item.createdAt || item.created_at || '').trim();
+
+      if (!id || !text) return null;
+      return { id, url, authorName, authorHandle, createdAt, text };
+    })
+    .filter(Boolean);
+}
+
+function extractJsonArray(rawText) {
+  const cleaned = String(rawText || '')
+    .replace(/```(?:json)?\s*/gi, '')
+    .replace(/```\s*$/g, '')
+    .trim();
+  const match = cleaned.match(/\[[\s\S]*\]/);
+  if (!match) return [];
+  try {
+    const parsed = JSON.parse(match[0]);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (err) {
+    console.warn('[GEMINI] JSON parse failed:', err.message);
+    return [];
+  }
+}
+
+/**
+ * Gemini を使って投稿群からイベント情報だけを抽出・構造化
+ */
+async function extractEventsWithGemini(tweets, facilities) {
+  if (tweets.length === 0) return [];
+  if (!GEMINI_API_KEY) {
+    throw new Error('GEMINI_API_KEY20261336（または GEMINI_API_KEY）が設定されていません');
+  }
+
+  const genAI = new GoogleGenerativeAI(GEMINI_API_KEY);
+  const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash-lite' });
+
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const facilityHints = facilities
+    .map((f) => `${f.id}:${f.name}(${f.prefecture})`)
+    .join(', ');
+
+  const tweetListText = tweets
+    .map(
+      (t, i) =>
+        `[${i + 1}] tweet_id=${t.id}\n投稿者: ${t.authorName} (@${t.authorHandle})\n投稿日: ${t.createdAt}\nURL: ${t.url}\n本文: ${t.text}`
+    )
+    .join('\n\n---\n\n');
+
+  const prompt = `あなたは日本の縄文遺跡・博物館のイベント情報を整理する編集者です。
+今日は ${todayStr} です。
+以下のX（Twitter）投稿一覧から、**「企画展・特別展・講演会・ワークショップ・体験会・現地説明会など、具体的な開催日（または期間）があるイベント告知」だけ**を抽出してください。
+
+【除外する投稿】
+- 単なる挨拶、開館/休館案内、天気、日常のつぶやき、グッズ紹介、過去の振り返り報告
+- 開催日が特定できないもの
+- すでに開催終了しているイベント（終了日が ${todayStr} より前のもの）
+
+【出力形式】
+JSON配列のみを返してください（説明文やマークダウン装飾は不要）。該当イベントが0件なら \`[]\` を返してください。
+各要素のフォーマット:
+{
+  "tweet_id": "元のtweet_id",
+  "title": "イベント名（簡潔でわかりやすく）",
+  "date_start": "YYYY-MM-DD",
+  "date_end": "YYYY-MM-DD（単日イベントなら date_start と同じか省略）",
+  "facility_name": "開催施設・博物館名",
+  "prefecture": "都道府県名（例: 青森県）",
+  "category": "企画展 | 特別展 | ワークショップ | 講演会 | 体験イベント | 現地説明会 のいずれか",
+  "description": "100文字以内の簡潔な概要",
+  "url": "元のX投稿URL"
+}
+
+【参考：ポータル掲載施設一覧】
+${facilityHints.slice(0, 3500)}
+
+【X投稿一覧】
+${tweetListText}`;
+
+  const result = await model.generateContent(prompt);
+  const responseText = result.response.text();
+  return extractJsonArray(responseText);
+}
+
+function matchFacility(eventObj, facilities) {
+  const fName = String(eventObj.facility_name || '').trim();
+  if (!fName) return null;
+  return (
+    facilities.find((f) => f.name.includes(fName) || fName.includes(f.name.replace(/^特別史跡[\s　]*|^国指定史跡[\s　]*|^国史跡[\s　]*|^史跡[\s　]*/, ''))) ||
+    null
+  );
+}
+
+function isValidIsoDate(str) {
+  return typeof str === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(str);
+}
+
+function normalizeEvent(raw, facilities) {
+  if (!raw || !raw.title || !isValidIsoDate(raw.date_start)) return null;
+
+  const matched = matchFacility(raw, facilities);
+  const prefecture = String(raw.prefecture || matched?.prefecture || '').trim();
+  const region =
+    (matched?.region && VALID_REGIONS.has(matched.region) ? matched.region : null) ||
+    PREF_TO_REGION[prefecture] ||
+    'Kanto';
+
+  const dateStart = raw.date_start;
+  const dateEnd = isValidIsoDate(raw.date_end) ? raw.date_end : dateStart;
+
+  return {
+    id: `evt-x-${raw.tweet_id || Date.now()}`,
+    title: String(raw.title).trim().slice(0, 100),
+    date_start: dateStart,
+    date_end: dateEnd,
+    ...(matched?.id ? { location_id: matched.id } : {}),
+    facility_name: String(raw.facility_name || matched?.name || '').trim(),
+    prefecture,
+    region,
+    url: String(raw.url || matched?.url || '').trim(),
+    category: String(raw.category || 'イベント').trim(),
+    description: String(raw.description || '').trim().slice(0, 200),
+    source: 'x',
+  };
+}
+
+function pruneExpiredEvents(events) {
+  const cutoff = new Date();
+  cutoff.setDate(cutoff.getDate() - 7); // 終了から7日過ぎたイベントを削除
+  const cutoffStr = cutoff.toISOString().slice(0, 10);
+
+  return events.filter((e) => {
+    const end = e.date_end || e.date_start;
+    if (!isValidIsoDate(end)) return true;
+    return end >= cutoffStr;
+  });
+}
+
+async function main() {
+  console.log(`[X-EVENTS] Start (dryRun=${IS_DRY_RUN}, sample=${USE_SAMPLE})`);
+
+  const facilities = loadJsonSafe(FACILITIES_PATH, []);
+  const existingEvents = loadJsonSafe(EVENTS_PATH, []);
+  const processedIdsArr = loadJsonSafe(PROCESSED_IDS_PATH, []);
+  const processedIds = new Set(Array.isArray(processedIdsArr) ? processedIdsArr : []);
+
+  const tweets = USE_SAMPLE ? getSampleTweets() : await fetchTweetsFromApify();
+  console.log(`[X-EVENTS] Fetched ${tweets.length} tweets.`);
+
+  const newTweets = USE_SAMPLE ? tweets : tweets.filter((t) => !processedIds.has(t.id));
+  console.log(`[X-EVENTS] Unprocessed tweets: ${newTweets.length}`);
+
+  let extracted = [];
+  if (newTweets.length > 0) {
+    extracted = await extractEventsWithGemini(newTweets, facilities);
+    console.log(`[X-EVENTS] Gemini extracted ${extracted.length} event(s).`);
+  }
+
+  const normalizedNew = extracted
+    .map((item) => normalizeEvent(item, facilities))
+    .filter(Boolean);
+
+  // 重複排除（同一ID または 同一施設+同一開始日+同一タイトル）
+  const existingKeys = new Set(
+    existingEvents.map((e) => `${e.facility_name}|${e.date_start}|${e.title}`)
+  );
+  const existingIds = new Set(existingEvents.map((e) => e.id));
+
+  const added = [];
+  for (const ev of normalizedNew) {
+    const key = `${ev.facility_name}|${ev.date_start}|${ev.title}`;
+    if (existingIds.has(ev.id) || existingKeys.has(key)) continue;
+    existingIds.add(ev.id);
+    existingKeys.add(key);
+    added.push(ev);
+  }
+
+  const merged = pruneExpiredEvents([...added, ...existingEvents]);
+  merged.sort((a, b) => String(a.date_start).localeCompare(String(b.date_start)));
+
+  console.log(`[X-EVENTS] Added: ${added.length}, Total after pruning: ${merged.length}`);
+  if (added.length > 0) {
+    console.log('[X-EVENTS] Newly added events:');
+    console.log(JSON.stringify(added, null, 2));
+  }
+
+  if (IS_DRY_RUN) {
+    console.log('[X-EVENTS] Dry run complete (no files written).');
+    return;
+  }
+
+  // 処理済みツイートIDを最大500件まで保持
+  for (const t of newTweets) processedIds.add(t.id);
+  const updatedProcessed = Array.from(processedIds).slice(-500);
+
+  fs.writeFileSync(EVENTS_PATH, JSON.stringify(merged, null, 2) + '\n', 'utf-8');
+  fs.writeFileSync(PROCESSED_IDS_PATH, JSON.stringify(updatedProcessed, null, 2) + '\n', 'utf-8');
+  console.log('[X-EVENTS] Updated events.json and processed-x-ids.json successfully.');
+}
+
+main().catch((err) => {
+  console.error('[X-EVENTS] Fatal error:', err);
+  process.exit(1);
+});

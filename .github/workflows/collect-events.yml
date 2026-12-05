@@ -1,40 +1,63 @@
-name: Collect Jomon Events
+name: Collect Jomon Events from X (Apify + Gemini)
 
 on:
-  # ⚠️ DISABLED: Automatic execution suspended during Vercel to Cloudflare Pages migration
+  # Xアカウント＆Apify Secretsの設定・手動テスト完了後にコメント解除してください
   # schedule:
-  #   # 毎週日曜 0:00 UTC = 毎週日曜 9:00 JST
-  #   - cron: '0 0 * * 0'
-  workflow_dispatch:  # 手動実行のみ可能（テスト時用）
+  #   # 毎日 7:00 JST (= 22:00 UTC 前日)
+  #   - cron: '0 22 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'テスト実行（true にすると events.json を書き換えずにログ確認のみ）'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
 
 jobs:
-  collect:
+  collect-from-x:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          cache: 'npm'
 
       - name: Install dependencies
-        run: npm install cheerio axios @google/generative-ai @octokit/rest
+        run: npm install --legacy-peer-deps
 
-      - name: Run event collector
-        run: node scripts/collect-events.js
+      - name: Collect events from X list
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            node scripts/collect-events-from-x.js --dry-run
+          else
+            node scripts/collect-events-from-x.js
+          fi
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY20261336 }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-          # イベント情報のみの更新時はビルドをスキップ
-          # Vercel への負荷軽減: SKIP_CI=true で [skip ci] をコミットメッセージに追加
-          SKIP_CI: true
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          X_LIST_URL: ${{ secrets.X_LIST_URL }}
+          APIFY_ACTOR_ID: ${{ vars.APIFY_ACTOR_ID || 'apidojo~tweet-scraper' }}
+          GEMINI_API_KEY20261336: ${{ secrets.GEMINI_API_KEY20261336 }}
 
-      # コミット＆プッシュはスクリプト内で一括実行
-      # git push を1回に統一してVercelビルド回数を削減
+      - name: Commit and push updated events
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add app/data/events.json app/data/processed-x-ids.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(events): Xリストから最新イベント情報を自動更新"
+            git pull --rebase origin main
+            git push origin main
+            echo "✅ events.json を更新してプッシュしました（自動デプロイが連動します）"
+          else
+            echo "ℹ️ 新規イベントはありませんでした"
+          fi
