@@ -2,6 +2,7 @@ import { NextResponse, NextRequest } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import fs from 'fs/promises';
 import fsSyncOps from 'fs';
+import path from 'path';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -12,8 +13,13 @@ interface Facility {
   [key: string]: unknown;
 }
 
-// 🔴 唯一の正解：/root/jomon-portal/app/data/facilities.json
-const DATA_FACILITIES_PATH = '/root/jomon-portal/app/data/facilities.json';
+function resolveFacilitiesPath(): string {
+  const prodPath = '/root/jomon-portal/app/data/facilities.json';
+  if (fsSyncOps.existsSync(prodPath)) return prodPath;
+  return path.join(process.cwd(), 'app', 'data', 'facilities.json');
+}
+
+const DATA_FACILITIES_PATH = resolveFacilitiesPath();
 
 export async function POST(request: NextRequest) {
   try {

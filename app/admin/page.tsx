@@ -351,29 +351,21 @@ export default function AdminPage() {
     setSaveMessage("");
 
     try {
-      const response = await fetch(`/api/facilities/${editingFacility.id}`, {
-        method: "PUT",
+      const updatedFacilities = facilities.map((f) =>
+        f.id === editingFacility.id ? editingFacility : f
+      );
+      const response = await fetch("/api/save-facilities", {
+        method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(editingFacility),
+        body: JSON.stringify({ facilities: updatedFacilities }),
       });
 
       if (!response.ok) {
-        // PUTが対応していない場合はPATCHを試す
-        if (response.status === 405) {
-          const patchResponse = await fetch(`/api/facilities/${editingFacility.id}`, {
-            method: "PATCH",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(editingFacility),
-          });
-          if (!patchResponse.ok) throw new Error(`HTTP ${patchResponse.status}`);
-        } else {
-          throw new Error(`HTTP ${response.status}`);
-        }
+        const errData = await response.json().catch(() => null);
+        throw new Error(errData?.error || `HTTP ${response.status}`);
       }
 
-      // 成功時：施設一覧をリロード
-      await loadFacilities();
-
+      setFacilities(updatedFacilities);
       setSaveStatus("saved");
       setSaveMessage("✓ 施設情報を更新しました！");
       setShowEditModal(false);
@@ -381,10 +373,47 @@ export default function AdminPage() {
       setTimeout(() => {
         setSaveStatus("");
         setSaveMessage("");
-      }, 2000);
+      }, 2500);
     } catch (err) {
       setSaveStatus("error");
       const msg = err instanceof Error ? err.message : "Failed to save";
+      setSaveMessage(msg);
+    }
+  };
+
+  // 施設を削除
+  const handleDeleteFacility = async (facility: Facility) => {
+    const confirmed = window.confirm(
+      `「${facility.name}」（ID: ${facility.id}）を削除しますか？\n※この操作は取り消せません。`
+    );
+    if (!confirmed) return;
+
+    setSaveStatus("saving");
+    setSaveMessage("");
+
+    try {
+      const updatedFacilities = facilities.filter((f) => f.id !== facility.id);
+      const response = await fetch("/api/save-facilities", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ facilities: updatedFacilities }),
+      });
+
+      if (!response.ok) {
+        const errData = await response.json().catch(() => null);
+        throw new Error(errData?.error || `HTTP ${response.status}`);
+      }
+
+      setFacilities(updatedFacilities);
+      setSaveStatus("saved");
+      setSaveMessage(`✓ 「${facility.name}」を削除しました（残り ${updatedFacilities.length} 件）`);
+      setTimeout(() => {
+        setSaveStatus("");
+        setSaveMessage("");
+      }, 3000);
+    } catch (err) {
+      setSaveStatus("error");
+      const msg = err instanceof Error ? err.message : "Failed to delete";
       setSaveMessage(msg);
     }
   };
@@ -412,12 +441,10 @@ export default function AdminPage() {
     setSortError("");
 
     try {
-      const response = await fetch("/api/facilities/order", {
+      const response = await fetch("/api/save-facilities", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          facilityIds: facilities.map((f) => f.id),
-        }),
+        body: JSON.stringify({ facilities }),
       });
 
       if (!response.ok) {
@@ -739,6 +766,21 @@ export default function AdminPage() {
                         }}
                       >
                         ✎ Edit
+                      </button>
+                      <button
+                        onClick={() => handleDeleteFacility(facility)}
+                        style={{
+                          padding: "5px 10px",
+                          backgroundColor: "#dc2626",
+                          color: "white",
+                          border: "none",
+                          borderRadius: "3px",
+                          cursor: "pointer",
+                          fontSize: "11px",
+                          fontWeight: "bold"
+                        }}
+                      >
+                        🗑️ 削除
                       </button>
                       {index > 0 && (
                         <button
