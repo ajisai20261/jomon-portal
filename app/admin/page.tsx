@@ -27,6 +27,40 @@ interface Facility {
   [key: string]: any;
 }
 
+const SURVIVOR_ICONS: { label: string; path: string }[] = [
+  { label: "三内丸山", path: "/images/survivor-icons/landmark_sannai.png" },
+  { label: "尖石", path: "/images/survivor-icons/landmark_togariishi.png" },
+  { label: "加曽利貝塚", path: "/images/survivor-icons/landmark_kasori.png" },
+  { label: "大湯環状列石", path: "/images/survivor-icons/landmark_oyu.png" },
+  { label: "亀ヶ岡", path: "/images/survivor-icons/landmark_kamegaoka.png" },
+  { label: "貝塚", path: "/images/survivor-icons/landmark_kaizuka.png" },
+  { label: "集落跡", path: "/images/survivor-icons/landmark_village.png" },
+  { label: "環状列石", path: "/images/survivor-icons/landmark_stone_circle.png" },
+  { label: "周堤墓", path: "/images/survivor-icons/landmark_earth_ring.png" },
+  { label: "環状木柱列", path: "/images/survivor-icons/landmark_wood_circle.png" },
+  { label: "洞窟・岩陰", path: "/images/survivor-icons/landmark_rock_shelter.png" },
+  { label: "黒曜石", path: "/images/survivor-icons/landmark_obsidian_mine.png" },
+  { label: "ヒスイ工房", path: "/images/survivor-icons/landmark_jade_workshop.png" },
+  { label: "火焔型土器", path: "/images/survivor-icons/landmark_kaen_doki.png" },
+  { label: "水田跡", path: "/images/survivor-icons/landmark_rice_paddy.png" },
+  { label: "祭祀遺跡", path: "/images/survivor-icons/landmark_shrine.png" },
+  { label: "遮光器土偶", path: "/images/survivor-icons/dogu_shakoki.png" },
+  { label: "ハート形土偶", path: "/images/survivor-icons/dogu_heart.png" },
+  { label: "火焔土偶", path: "/images/survivor-icons/dogu_flame.png" },
+  { label: "縄文土器", path: "/images/survivor-icons/doki.png" },
+  { label: "竪穴住居", path: "/images/survivor-icons/hut.png" },
+  { label: "富士山", path: "/images/survivor-icons/landmark_nat_fuji.png" },
+  { label: "阿蘇山", path: "/images/survivor-icons/landmark_nat_aso.png" },
+  { label: "桜島", path: "/images/survivor-icons/landmark_nat_sakurajima.png" },
+  { label: "琵琶湖", path: "/images/survivor-icons/landmark_nat_biwako.png" },
+  { label: "ヒスイ海岸", path: "/images/survivor-icons/landmark_nat_jade_coast.png" },
+  { label: "山岳", path: "/images/survivor-icons/landmark_nat_mountain.png" },
+  { label: "火山", path: "/images/survivor-icons/landmark_nat_volcano.png" },
+  { label: "カルデラ", path: "/images/survivor-icons/landmark_nat_caldera.png" },
+  { label: "湖", path: "/images/survivor-icons/landmark_nat_lake.png" },
+  { label: "海峡", path: "/images/survivor-icons/landmark_nat_strait.png" },
+];
+
 export default function AdminPage() {
   // 認証
   const [password, setPassword] = useState("");
@@ -596,65 +630,6 @@ export default function AdminPage() {
         </div>
       )}
 
-      {/* ========== 自動発掘セクション ========== */}
-      <section style={{
-        backgroundColor: "#f9f5ff",
-        border: "2px solid #e0d0ff",
-        borderRadius: "8px",
-        padding: "20px",
-        marginBottom: "30px"
-      }}>
-        <h2 style={{ margin: "0 0 15px 0", fontSize: "20px", color: "#3d1a6e" }}>🔍 新しい遺跡を自動発掘</h2>
-
-        {discoveryError && (
-          <div style={{
-            backgroundColor: "#fee",
-            color: "#c00",
-            padding: "10px",
-            borderRadius: "4px",
-            marginBottom: "15px",
-            fontSize: "13px"
-          }}>
-            {discoveryError}
-          </div>
-        )}
-
-        <div style={{ display: "flex", gap: "10px" }}>
-          <input
-            type="text"
-            value={discoveryKeyword}
-            onChange={(e) => setDiscoveryKeyword(e.target.value)}
-            onKeyPress={(e) => e.key === "Enter" && handleDiscover()}
-            placeholder="キーワード入力（例：北海道 縄文）"
-            style={{
-              flex: 1,
-              padding: "10px",
-              border: "1px solid #d0c0ff",
-              borderRadius: "4px",
-              fontSize: "14px",
-              boxSizing: "border-box"
-            }}
-          />
-          <button
-            onClick={handleDiscover}
-            disabled={discovering || !discoveryKeyword.trim()}
-            style={{
-              padding: "10px 20px",
-              backgroundColor: discovering ? "#ccc" : "#7B2FBE",
-              color: "white",
-              border: "none",
-              borderRadius: "4px",
-              cursor: discovering ? "not-allowed" : "pointer",
-              fontSize: "14px",
-              fontWeight: "bold",
-              whiteSpace: "nowrap"
-            }}
-          >
-            {discovering ? "🔍 発掘中..." : "🔍 発掘"}
-          </button>
-        </div>
-      </section>
-
       {/* ========== 施設一覧セクション ========== */}
       <section>
         <div style={{
@@ -715,16 +690,37 @@ export default function AdminPage() {
               <thead>
                 <tr style={{ backgroundColor: "#f5f5f5", borderBottom: "2px solid #ddd" }}>
                   <th style={{ padding: "10px", textAlign: "left", width: "40px" }}>No.</th>
+                  <th style={{ padding: "10px", textAlign: "center", width: "56px" }}>アイコン</th>
                   <th style={{ padding: "10px", textAlign: "left", minWidth: "60px" }}>ID</th>
                   <th style={{ padding: "10px", textAlign: "left", minWidth: "150px" }}>名称</th>
                   <th style={{ padding: "10px", textAlign: "left", minWidth: "100px" }}>都道府県</th>
-                  <th style={{ padding: "10px", textAlign: "center", minWidth: "200px" }}>アクション</th>
+                  <th style={{ padding: "10px", textAlign: "center", minWidth: "160px" }}>アクション</th>
                 </tr>
               </thead>
               <tbody>
                 {facilities.map((facility, index) => (
                   <tr key={facility.id} style={{ borderBottom: "1px solid #eee" }}>
                     <td style={{ padding: "10px", textAlign: "center", color: "#999" }}>{index + 1}</td>
+                    <td style={{ padding: "6px", textAlign: "center" }}>
+                      {facility.thumbnail ? (
+                        <img
+                          src={facility.thumbnail}
+                          alt={facility.name}
+                          style={{
+                            width: "36px",
+                            height: "36px",
+                            objectFit: "contain",
+                            background: "#f7f1e3",
+                            borderRadius: "6px",
+                            padding: "2px",
+                            border: "1px solid #e5d8bf",
+                            verticalAlign: "middle"
+                          }}
+                        />
+                      ) : (
+                        <span style={{ color: "#ccc", fontSize: "11px" }}>-</span>
+                      )}
+                    </td>
                     <td style={{ padding: "10px" }}><code style={{ fontSize: "12px" }}>{facility.id}</code></td>
                     <td style={{ padding: "10px" }}>{facility.name}</td>
                     <td style={{ padding: "10px" }}>{facility.prefecture}</td>
@@ -1041,21 +1037,92 @@ export default function AdminPage() {
                 </div>
 
                 <div style={{ marginBottom: "12px" }}>
-                  <label style={{ display: "block", marginBottom: "5px", fontWeight: "bold", fontSize: "13px" }}>サムネイル画像パス</label>
-                  <input
-                    type="text"
-                    value={editingFacility.thumbnail || ""}
-                    onChange={(e) => setEditingFacility({ ...editingFacility, thumbnail: e.target.value })}
-                    placeholder="/images/facilities/..."
-                    style={{
-                      width: "100%",
-                      padding: "8px",
-                      border: "1px solid #ddd",
-                      borderRadius: "4px",
-                      fontSize: "13px",
-                      boxSizing: "border-box"
-                    }}
-                  />
+                  <label style={{ display: "block", marginBottom: "8px", fontWeight: "bold", fontSize: "13px" }}>
+                    遺跡アイコン（クリックで差し替え）
+                  </label>
+                  <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "10px" }}>
+                    <div style={{
+                      width: "64px",
+                      height: "64px",
+                      flexShrink: 0,
+                      borderRadius: "10px",
+                      background: "radial-gradient(circle, #fcf8f0 0%, #eadec8 100%)",
+                      border: "1px solid #d8c6a6",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      padding: "6px"
+                    }}>
+                      {editingFacility.thumbnail ? (
+                        <img
+                          src={editingFacility.thumbnail}
+                          alt="プレビュー"
+                          style={{ width: "100%", height: "100%", objectFit: "contain" }}
+                        />
+                      ) : (
+                        <span style={{ fontSize: "11px", color: "#999" }}>未設定</span>
+                      )}
+                    </div>
+                    <input
+                      type="text"
+                      value={editingFacility.thumbnail || ""}
+                      onChange={(e) => setEditingFacility({ ...editingFacility, thumbnail: e.target.value })}
+                      placeholder="/images/survivor-icons/..."
+                      style={{
+                        flex: 1,
+                        padding: "8px",
+                        border: "1px solid #ddd",
+                        borderRadius: "4px",
+                        fontSize: "13px",
+                        boxSizing: "border-box"
+                      }}
+                    />
+                  </div>
+                  <div style={{
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fill, minmax(76px, 1fr))",
+                    gap: "6px",
+                    maxHeight: "220px",
+                    overflowY: "auto",
+                    padding: "8px",
+                    background: "#faf7f0",
+                    border: "1px solid #e5d8bf",
+                    borderRadius: "8px"
+                  }}>
+                    {SURVIVOR_ICONS.map((icon) => {
+                      const isSelected = editingFacility.thumbnail === icon.path;
+                      return (
+                        <button
+                          key={icon.path}
+                          type="button"
+                          onClick={() => setEditingFacility({ ...editingFacility, thumbnail: icon.path })}
+                          style={{
+                            display: "flex",
+                            flexDirection: "column",
+                            alignItems: "center",
+                            gap: "3px",
+                            padding: "6px 4px",
+                            borderRadius: "6px",
+                            border: isSelected ? "2px solid #d96b27" : "1px solid #e0d6c3",
+                            background: isSelected ? "#fff3e6" : "#fff",
+                            cursor: "pointer",
+                            fontSize: "10px",
+                            color: "#333",
+                            fontWeight: isSelected ? "bold" : "normal"
+                          }}
+                        >
+                          <img
+                            src={icon.path}
+                            alt={icon.label}
+                            style={{ width: "36px", height: "36px", objectFit: "contain" }}
+                          />
+                          <span style={{ lineHeight: 1.1, textAlign: "center", wordBreak: "keep-all" }}>
+                            {icon.label}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
 

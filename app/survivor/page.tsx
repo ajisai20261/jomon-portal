@@ -26,63 +26,68 @@ export default function SurvivorPage() {
       <header
         style={{
           flexShrink: 0,
-          height: '48px',
+          height: '44px',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          gap: '12px',
-          padding: '0 14px',
+          gap: '8px',
+          padding: '0 10px',
           background: 'rgba(28, 25, 23, 0.98)',
           borderBottom: '1px solid rgba(217, 119, 6, 0.4)',
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <Link
-            href="/"
-            style={{
-              color: '#fde68a',
-              textDecoration: 'none',
-              fontWeight: 700,
-              fontSize: '0.85rem',
-              padding: '5px 10px',
-              borderRadius: '8px',
-              border: '1px solid rgba(251, 191, 36, 0.4)',
-              background: 'rgba(251, 191, 36, 0.08)',
-              whiteSpace: 'nowrap',
-            }}
-          >
-            ← ポータルへ戻る
-          </Link>
-          <h1
-            style={{
-              margin: 0,
-              fontSize: '0.98rem',
-              fontWeight: 700,
-              color: '#fef3c7',
-              letterSpacing: '0.04em',
-              whiteSpace: 'nowrap',
-            }}
-          >
-            🎮 縄文サバイバー
-          </h1>
-        </div>
+        <Link
+          href="/"
+          style={{
+            flexShrink: 0,
+            color: '#fde68a',
+            textDecoration: 'none',
+            fontWeight: 700,
+            fontSize: '0.78rem',
+            padding: '5px 9px',
+            borderRadius: '7px',
+            border: '1px solid rgba(251, 191, 36, 0.4)',
+            background: 'rgba(251, 191, 36, 0.08)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          ← 戻る
+        </Link>
+
+        <h1
+          style={{
+            margin: 0,
+            fontSize: '0.88rem',
+            fontWeight: 700,
+            color: '#fef3c7',
+            letterSpacing: '0.03em',
+            whiteSpace: 'nowrap',
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+            textAlign: 'center',
+            minWidth: 0,
+          }}
+        >
+          🎮 縄文サバイバー
+        </h1>
 
         <a
           href="/survivor-game/index.html"
           target="_blank"
           rel="noopener noreferrer"
           style={{
+            flexShrink: 0,
             color: '#f5f5f4',
             textDecoration: 'none',
-            fontSize: '0.8rem',
-            padding: '5px 10px',
-            borderRadius: '8px',
+            fontSize: '0.75rem',
+            padding: '5px 8px',
+            borderRadius: '7px',
             border: '1px solid rgba(255, 255, 255, 0.25)',
             background: 'rgba(255, 255, 255, 0.08)',
             whiteSpace: 'nowrap',
           }}
         >
-          全画面で開く ↗
+          全画面 ↗
         </a>
       </header>
 
