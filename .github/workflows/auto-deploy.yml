@@ -20,6 +20,9 @@ jobs:
 
           ssh -i ~/.ssh/id_deploy ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} << 'DEPLOY_EOF'
           set -e
+          export NVM_DIR="$HOME/.nvm"
+          [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+          export PATH="$HOME/.local/bin:/usr/local/bin:$PATH"
           cd /root/jomon-portal
           echo "[DEPLOY] Git pull..."
           git pull origin main
@@ -35,4 +38,4 @@ jobs:
 
       - name: Verify Deploy
         run: |
-          ssh -i ~/.ssh/id_deploy ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} "pm2 status"
+          ssh -i ~/.ssh/id_deploy ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} 'export NVM_DIR="$HOME/.nvm"; [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"; pm2 status'
