@@ -131,9 +131,9 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
         openGraph: {
             title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
             description: metaDesc,
-            url: `https://jomon-portal.web.app/facility/${facility.id}/`,
+            url: `https://www.jomon-portal.jp/facility/${facility.id}/`,
             siteName: 'JOMON PORTAL',
-            images: facility.thumbnail ? [{ url: `https://jomon-portal.web.app${facility.thumbnail}`, alt: facility.name }] : [],
+            images: facility.thumbnail ? [{ url: `https://www.jomon-portal.jp${facility.thumbnail}`, alt: facility.name }] : [],
             locale: 'ja_JP',
             type: 'article',
         },
@@ -182,7 +182,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             .slice(0, 3)
         : [];
 
-    const BASE_URL = "https://jomon-portal.web.app";
+    const BASE_URL = "https://www.jomon-portal.jp";
     const regionLabel = REGION_LABELS[facility.region] ?? facility.region;
 
     const schemaType = facility.tags.some(t => ["博物館", "資料館"].includes(t))
@@ -358,9 +358,11 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     ) : (
                         <span className={styles.actionBtnDisabled}>公式サイト（準備中）</span>
                     )}
-                    {facility.lat && facility.lng ? (
+                    {(facility.address || (facility.lat && facility.lng)) ? (
                         <a
-                            href={`https://maps.google.com/?q=${facility.lat},${facility.lng}`}
+                            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                                facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`
+                            )}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className={`${styles.actionBtn} ${styles.actionBtnMap}`}
