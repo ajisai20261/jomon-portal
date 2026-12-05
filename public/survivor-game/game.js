@@ -2264,14 +2264,42 @@
     document.getElementById('resultScreen').classList.remove('hidden');
 
     const rankBox = document.getElementById('resultRankSubmitBox');
-    const rankInput = document.getElementById('rankPlayerNameInput');
+    const rankPrefixSel = document.getElementById('rankPrefixSelect');
+    const rankSuffixSel = document.getElementById('rankSuffixSelect');
+    const rankRandomBtn = document.getElementById('rankRandomNameBtn');
     const rankBtn = document.getElementById('submitRankBtn');
     const rankMsg = document.getElementById('rankSubmitMsg');
     if (rankBox) {
-      const canSubmitRank = !isTourMode && !isOnogoroTest && !shouldTriggerOnogoroTwist && p.shells > 0 && window.JomonRanking;
+      const canSubmitRank = !isTourMode && !isOnogoroTest && !shouldTriggerOnogoroTwist && p.shells > 0 && sec >= 10 && window.JomonRanking;
       rankBox.classList.toggle('hidden', !canSubmitRank);
-      if (canSubmitRank && rankInput && rankBtn) {
-        rankInput.value = window.JomonRanking.getSavedPlayerName();
+      if (canSubmitRank && rankPrefixSel && rankSuffixSel && rankBtn) {
+        if (rankPrefixSel.options.length === 0) {
+          window.JomonRanking.PREFIXES.forEach((pre) => {
+            const opt = document.createElement('option');
+            opt.value = pre;
+            opt.textContent = pre;
+            rankPrefixSel.appendChild(opt);
+          });
+        }
+        if (rankSuffixSel.options.length === 0) {
+          window.JomonRanking.SUFFIXES.forEach((suf) => {
+            const opt = document.createElement('option');
+            opt.value = suf;
+            opt.textContent = suf;
+            rankSuffixSel.appendChild(opt);
+          });
+        }
+        const saved = window.JomonRanking.getSavedPreset();
+        rankPrefixSel.value = saved.prefix;
+        rankSuffixSel.value = saved.suffix;
+        if (rankRandomBtn) {
+          rankRandomBtn.onclick = () => {
+            const rnd = window.JomonRanking.getRandomPreset();
+            rankPrefixSel.value = rnd.prefix;
+            rankSuffixSel.value = rnd.suffix;
+            window.JomonRanking.setSavedPreset(rnd.prefix, rnd.suffix);
+          };
+        }
         rankBtn.disabled = false;
         rankBtn.textContent = '登録する';
         if (rankMsg) { rankMsg.style.color = '#a8a29e'; rankMsg.textContent = `対象記録：🐚 ${p.shells.toLocaleString()}枚（${sec}秒）`; }
@@ -2279,7 +2307,8 @@
           rankBtn.disabled = true;
           rankBtn.textContent = '送信中...';
           const res = await window.JomonRanking.submitRanking({
-            name: rankInput.value,
+            prefix: rankPrefixSel.value,
+            suffix: rankSuffixSel.value,
             shells: p.shells,
             diff: rankDiffId,
             char: rankChar,
@@ -2290,9 +2319,13 @@
             rankBtn.textContent = '登録済';
             if (rankMsg) {
               rankMsg.style.color = '#4ade80';
-              rankMsg.textContent = res.mode === 'online'
-                ? '✓ オンラインランキングに登録しました！'
-                : '✓ ローカル自己ベストに記録しました！（Vercel公開時にオンライン対応）';
+              if (res.mode === 'online' && res.keptBest) {
+                rankMsg.textContent = '✓ 過去の自己ベストの方が高いため、既存記録を維持しました！';
+              } else {
+                rankMsg.textContent = res.mode === 'online'
+                  ? `✓ 「${rankPrefixSel.value}${rankSuffixSel.value}」でオンラインランキングに登録しました！`
+                  : '✓ ローカル自己ベストに記録しました！';
+              }
             }
           } else {
             rankBtn.disabled = false;

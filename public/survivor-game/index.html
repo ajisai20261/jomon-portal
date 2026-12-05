@@ -840,9 +840,11 @@
       <div class="result-cell">今回新発見ムラ<b id="resNewMura">0</b>ヶ所（累計<span id="resTotalMura">1</span>）</div>
     </div>
     <div id="resultRankSubmitBox" class="hidden" style="margin:8px 0 10px;padding:10px;border-radius:10px;background:rgba(28,25,23,0.85);border:1px solid rgba(251,191,36,0.45);text-align:left;font-family:sans-serif;">
-      <div style="font-size:11.5px;font-weight:bold;color:#fde68a;margin-bottom:6px;">🏆 今回の獲得貝殻をランキングに登録</div>
-      <div style="display:flex;gap:6px;align-items:center;">
-        <input id="rankPlayerNameInput" type="text" maxlength="12" placeholder="名前（12文字まで）" style="flex:1;min-width:0;padding:7px 9px;border-radius:7px;border:1px solid #78716c;background:#1c1917;color:#fef3c7;font-size:13px;">
+      <div style="font-size:11.5px;font-weight:bold;color:#fde68a;margin-bottom:6px;">🏆 縄文の二つ名を選んでランキングに登録</div>
+      <div style="display:flex;gap:5px;align-items:center;flex-wrap:wrap;">
+        <select id="rankPrefixSelect" aria-label="通り名" style="flex:1;min-width:95px;padding:7px 6px;border-radius:7px;border:1px solid #78716c;background:#1c1917;color:#fef3c7;font-size:12.5px;"></select>
+        <select id="rankSuffixSelect" aria-label="称号" style="flex:1;min-width:88px;padding:7px 6px;border-radius:7px;border:1px solid #78716c;background:#1c1917;color:#fef3c7;font-size:12.5px;"></select>
+        <button type="button" class="btn-secondary" id="rankRandomNameBtn" title="ランダム変更" style="margin:0;padding:7px 9px;font-size:12.5px;white-space:nowrap;">🎲</button>
         <button type="button" class="btn-primary" id="submitRankBtn" style="margin:0;padding:7px 12px;font-size:12.5px;white-space:nowrap;">登録する</button>
       </div>
       <div id="rankSubmitMsg" style="font-size:11px;color:#a8a29e;margin-top:5px;"></div>
@@ -921,13 +923,13 @@
 
 <script src="jomon_dem.js?v=20261203a"></script>
 <script src="data.js?v=20261203a"></script>
-<script src="ranking.js?v=20261203a"></script>
+<script src="ranking.js?v=20261205a"></script>
 <script src="audio.js?v=20261203a"></script>
 <script src="assets.js?v=20261203a"></script>
 <script src="ui.js?v=20261203a"></script>
 <script src="entities.js?v=20261203a"></script>
 <script src="world.js?v=20261203a"></script>
 <script src="render.js?v=20261203a"></script>
-<script src="game.js?v=20261203a"></script>
+<script src="game.js?v=20261205a"></script>
 </body>
 </html>

@@ -1,16 +1,75 @@
 // =========================================================================
-// ranking.js : 1プレイ獲得貝殻ランキング（Vercel API ＋ ローカルフォールバック）
+// ranking.js : 1プレイ獲得貝殻ランキング（縄文風二つ名選択式 ＋ API対策対応）
 // =========================================================================
 window.JomonRanking = (() => {
   const LOCAL_RANK_KEY = 'jomon_survivor_local_ranking_v1';
-  const NAME_KEY = 'jomon_survivor_player_name_v1';
+  const PRESET_KEY = 'jomon_survivor_player_preset_v1';
+  const CLIENT_ID_KEY = 'jomon_survivor_client_id_v1';
 
-  function getSavedPlayerName() {
-    try { return localStorage.getItem(NAME_KEY) || ''; } catch (_) { return ''; }
+  const PREFIXES = [
+    '黒曜石の', '翡翠の', '火焔の', '貝塚の', '縄文の', '深森の',
+    '朝霧の', '星詠みの', '荒海の', '大地の', '白雪の', '紅蓮の',
+    '三内丸山の', '加曽利の', '大湯の', '尖石の', '亀ヶ岡の', '八ヶ岳の',
+    '津軽の', '阿蘇の', '桜島の', '北国の', '南風の', '古の'
+  ];
+
+  const SUFFIXES = [
+    '狩人', '採集民', '長老', '族長', '土偶使い', '土器職人',
+    '丸木舟乗り', '旅人', '守り人', '語り部', '開拓者', '弓使い',
+    '槍使い', '見張り番', '焚き火守', '貝殻集め', '森の民', '海の民',
+    '山の民', '生存者'
+  ];
+
+  function getClientId() {
+    try {
+      let id = localStorage.getItem(CLIENT_ID_KEY);
+      if (!id) {
+        id = 'jp_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 10);
+        localStorage.setItem(CLIENT_ID_KEY, id);
+      }
+      return id;
+    } catch (_) {
+      return 'jp_anon_' + Math.random().toString(36).slice(2, 10);
+    }
   }
 
-  function setSavedPlayerName(name) {
-    try { localStorage.setItem(NAME_KEY, String(name || '').trim().slice(0, 12)); } catch (_) {}
+  function getRandomPreset() {
+    const prefix = PREFIXES[Math.floor(Math.random() * PREFIXES.length)];
+    const suffix = SUFFIXES[Math.floor(Math.random() * SUFFIXES.length)];
+    return { prefix, suffix };
+  }
+
+  function getSavedPreset() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(PRESET_KEY) || 'null');
+      if (raw && PREFIXES.includes(raw.prefix) && SUFFIXES.includes(raw.suffix)) {
+        return raw;
+      }
+    } catch (_) {}
+    const init = getRandomPreset();
+    setSavedPreset(init.prefix, init.suffix);
+    return init;
+  }
+
+  function setSavedPreset(prefix, suffix) {
+    if (!PREFIXES.includes(prefix) || !SUFFIXES.includes(suffix)) return;
+    try {
+      localStorage.setItem(PRESET_KEY, JSON.stringify({ prefix, suffix }));
+    } catch (_) {}
+  }
+
+  function getSavedPlayerName() {
+    const p = getSavedPreset();
+    return p.prefix + p.suffix;
+  }
+
+  function isValidPresetName(name) {
+    for (const pre of PREFIXES) {
+      if (name.startsWith(pre) && SUFFIXES.includes(name.slice(pre.length))) {
+        return true;
+      }
+    }
+    return false;
   }
 
   function loadLocalEntries() {
@@ -48,7 +107,7 @@ window.JomonRanking = (() => {
         }
       }
     } catch (_) {
-      // GitHub Pages やローカル環境ではローカル自己ベストにフォールバック
+      // オフライン時はローカル自己ベストにフォールバック
     }
 
     const allLocal = loadLocalEntries();
@@ -59,20 +118,26 @@ window.JomonRanking = (() => {
     return { mode: 'local', entries: filtered.slice(0, 30) };
   }
 
-  async function submitRanking({ name, shells, diff, char, sec, ending }) {
-    const cleanName = String(name || '').trim().slice(0, 12);
-    if (!cleanName) return { ok: false, error: '名前を入力してください（1〜12文字）' };
+  async function submitRanking({ prefix, suffix, name, shells, diff, char, sec, ending }) {
+    const finalName = (prefix && suffix) ? (String(prefix) + String(suffix)) : String(name || '').trim();
+    if (!isValidPresetName(finalName)) {
+      return { ok: false, error: '通り名と称号の組み合わせを選んでください' };
+    }
     const cleanShells = Math.max(0, Math.floor(Number(shells) || 0));
     if (cleanShells <= 0) return { ok: false, error: '貝殻を1枚以上獲得した記録のみ登録できます' };
+    const cleanSec = Math.max(0, Math.min(1200, Math.floor(Number(sec) || 0)));
+    if (cleanSec < 10) return { ok: false, error: '10秒以上生存した記録から登録できます' };
 
-    setSavedPlayerName(cleanName);
+    if (prefix && suffix) setSavedPreset(prefix, suffix);
+
     const entry = {
       id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`,
-      name: cleanName,
+      clientId: getClientId(),
+      name: finalName,
       shells: cleanShells,
       diff: Number(diff) || 0,
       char: char === 'girl' ? 'girl' : 'boy',
-      sec: Math.max(0, Math.min(1000, Math.floor(Number(sec) || 0))),
+      sec: cleanSec,
       ending: String(ending || '').slice(0, 24),
       at: Date.now()
     };
@@ -81,7 +146,7 @@ window.JomonRanking = (() => {
 
     try {
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 4000);
+      const t = setTimeout(() => ctrl.abort(), 5000);
       const res = await fetch('/api/ranking', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -89,22 +154,27 @@ window.JomonRanking = (() => {
         signal: ctrl.signal
       });
       clearTimeout(t);
-      if (res.ok) {
-        const data = await res.json();
-        if (data && data.ok) {
-          return { ok: true, mode: 'online', entry };
-        }
+      const data = await res.json().catch(() => null);
+      if (res.ok && data && data.ok) {
+        return { ok: true, mode: 'online', keptBest: Boolean(data.keptBest), entry: data.entry || entry };
+      }
+      if (data && data.error) {
+        return { ok: false, error: data.error };
       }
     } catch (_) {
-      // ローカル保存済みなのでフォールバック成功扱い
+      // 通信失敗時はローカル保存済みとしてフォールバック
     }
 
     return { ok: true, mode: 'local', entry };
   }
 
   return {
+    PREFIXES,
+    SUFFIXES,
+    getRandomPreset,
+    getSavedPreset,
+    setSavedPreset,
     getSavedPlayerName,
-    setSavedPlayerName,
     fetchRanking,
     submitRanking
   };
