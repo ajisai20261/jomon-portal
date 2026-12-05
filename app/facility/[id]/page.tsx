@@ -60,6 +60,16 @@ const REGION_COLORS: Record<string, string> = {
   "KyushuOkinawa":  "#9B2B2B",
 };
 
+const REGION_HERO_BG: Record<string, string> = {
+  "Hokkaido":       "linear-gradient(135deg, #f3f9fc 0%, #dbe9f4 100%)",
+  "Tohoku":         "linear-gradient(135deg, #f4faf3 0%, #dcebd7 100%)",
+  "Kanto":          "linear-gradient(135deg, #f3f8fc 0%, #dbe7f2 100%)",
+  "Chubu":          "linear-gradient(135deg, #fcf9ef 0%, #efe1c2 100%)",
+  "Kinki":          "linear-gradient(135deg, #faf5fb 0%, #e9dbe9 100%)",
+  "ChugokuShikoku": "linear-gradient(135deg, #f2fafa 0%, #d6ebeb 100%)",
+  "KyushuOkinawa":  "linear-gradient(135deg, #fdf6f3 0%, #f0dad3 100%)",
+};
+
 interface Facility {
     id: string;
     name: string;
@@ -259,15 +269,73 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     <p className={styles.location}>📍 {facility.address}</p>
                 </header>
 
-                {/* Thumbnail Section */}
-                <div className={styles.imageWrapper}>
-                    <Image
-                        src={facility.thumbnail || '/images/survivor-icons/landmark_village.png'}
-                        alt={`${facility.name} の遺跡アイコン`}
-                        fill
-                        className={styles.image}
-                        priority
-                    />
+                {/* Thumbnail / Zukan Hero Section */}
+                <div
+                    className={styles.heroShowcase}
+                    style={{
+                        background:
+                            REGION_HERO_BG[facility.region] ??
+                            "linear-gradient(135deg, #fcf8f0 0%, #eadec8 100%)",
+                    }}
+                >
+                    <div className={styles.iconStage}>
+                        <span
+                            className={styles.stageWatermark}
+                            aria-hidden="true"
+                            style={{ color: REGION_COLORS[facility.region] ?? "#7A5C1E" }}
+                        >
+                            {regionLabel}
+                        </span>
+                        <div
+                            className={styles.stageRing}
+                            style={{ borderColor: `${REGION_COLORS[facility.region] ?? "#8b6234"}38` }}
+                        />
+                        <div className={styles.stageShadow} aria-hidden="true" />
+                        <div className={styles.stageImageBox}>
+                            <Image
+                                src={facility.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                                alt={`${facility.name} の遺跡アイコン`}
+                                fill
+                                className={styles.image}
+                                priority
+                            />
+                        </div>
+                    </div>
+
+                    <div className={styles.heroSummary}>
+                        <div className={styles.heroBadgeRow}>
+                            <span className={styles.heroIndexBadge}>図鑑 No.{facility.id}</span>
+                            <span
+                                className={styles.heroRegionBadge}
+                                style={{ color: REGION_COLORS[facility.region] ?? "#7A5C1E" }}
+                            >
+                                {regionLabel}エリア
+                            </span>
+                        </div>
+                        <p className={styles.heroCatchCopy}>
+                            {facility.copy || `${facility.prefecture}の縄文文化を伝える史跡・施設`}
+                        </p>
+                        <div className={styles.quickFacts}>
+                            <div className={styles.factChip}>
+                                <span className={styles.factLabel}>📍 エリア</span>
+                                <span className={styles.factValue}>{facility.prefecture}</span>
+                            </div>
+                            {facility.lat != null && facility.lng != null && (
+                                <div className={styles.factChip}>
+                                    <span className={styles.factLabel}>🧭 座標</span>
+                                    <span className={styles.factValue}>
+                                        N {facility.lat.toFixed(2)}° / E {facility.lng.toFixed(2)}°
+                                    </span>
+                                </div>
+                            )}
+                            {facility.access?.rank && (
+                                <div className={styles.factChip}>
+                                    <span className={styles.factLabel}>🚃 アクセス目安</span>
+                                    <span className={styles.factValue}>ランク {facility.access.rank}</span>
+                                </div>
+                            )}
+                        </div>
+                    </div>
                 </div>
 
                 {/* Action Buttons */}

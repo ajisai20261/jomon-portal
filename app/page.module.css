@@ -347,15 +347,108 @@
   height: 210px;
   overflow: hidden;
   background: radial-gradient(circle at 50% 45%, #fcf8f0 0%, #eadec8 100%);
-  border-bottom: 1px solid rgba(139, 98, 52, 0.12);
+  border-bottom: 1px solid rgba(139, 98, 52, 0.14);
+}
+
+/* 古地図・縄目模様のオーバーレイ */
+.cardImageWrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cpath d='M0 16 C8 8 16 8 24 16 C32 24 40 24 48 16 C56 8 64 8 72 16' stroke='%23603820' stroke-width='1' fill='none' opacity='0.07'/%3E%3Cpath d='M0 16 C8 24 16 24 24 16 C32 8 40 8 48 16 C56 24 64 24 72 16' stroke='%23603820' stroke-width='0.8' fill='none' opacity='0.05'/%3E%3C/svg%3E");
+  background-size: 64px 32px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cardWatermark {
+  position: absolute;
+  left: 12px;
+  bottom: 6px;
+  font-family: var(--font-heading);
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  opacity: 0.07;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.cardIndexNo {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(60, 42, 20, 0.55);
+  background: rgba(255, 255, 255, 0.55);
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(139, 98, 52, 0.16);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cardIconRing {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 146px;
+  height: 146px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(139, 98, 52, 0.22);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.08) 72%, transparent 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cardGroundShadow {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 112px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(60, 40, 15, 0.24) 0%, transparent 72%);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .cardImage {
+  position: relative;
+  z-index: 2;
   object-fit: contain;
   object-position: center;
-  padding: 1.25rem;
-  filter: drop-shadow(0 8px 12px rgba(45, 30, 12, 0.2));
+  padding: 1.35rem;
+  filter: drop-shadow(0 8px 10px rgba(45, 30, 12, 0.18));
   transition: transform 0.4s ease;
+}
+
+@media (max-width: 640px) {
+  .cardImageWrapper {
+    height: 170px;
+  }
+  .cardIconRing {
+    width: 118px;
+    height: 118px;
+  }
+  .cardGroundShadow {
+    bottom: 18px;
+    width: 92px;
+    height: 14px;
+  }
+  .cardWatermark {
+    font-size: 1.8rem;
+  }
+  .cardImage {
+    padding: 1rem;
+  }
 }
 
 .card:hover .cardImage {

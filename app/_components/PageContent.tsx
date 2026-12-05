@@ -25,6 +25,16 @@ const REGION_COLORS: Record<string, string> = {
   "KyushuOkinawa":  "#9B2B2B",
 };
 
+const REGION_BG_THEMES: Record<string, { bg: string; accent: string }> = {
+  "Hokkaido":       { bg: "radial-gradient(circle at 50% 42%, #f4f9fc 0%, #dceaf4 100%)", accent: "#1A5276" },
+  "Tohoku":         { bg: "radial-gradient(circle at 50% 42%, #f5faf4 0%, #ddecd9 100%)", accent: "#2E6B35" },
+  "Kanto":          { bg: "radial-gradient(circle at 50% 42%, #f4f8fc 0%, #dce8f2 100%)", accent: "#1B6FA8" },
+  "Chubu":          { bg: "radial-gradient(circle at 50% 42%, #fcf9f0 0%, #efe2c4 100%)", accent: "#7A5C1E" },
+  "Kinki":          { bg: "radial-gradient(circle at 50% 42%, #faf5fb 0%, #eadce9 100%)", accent: "#6B3A6E" },
+  "ChugokuShikoku": { bg: "radial-gradient(circle at 50% 42%, #f3fafa 0%, #d8ecec 100%)", accent: "#1A7070" },
+  "KyushuOkinawa":  { bg: "radial-gradient(circle at 50% 42%, #fdf6f4 0%, #f1dcd6 100%)", accent: "#9B2B2B" },
+};
+
 const REGION_ICONS: Record<string, string> = {
   "Hokkaido": "❄️",
   "Tohoku":   "🌲",
@@ -596,7 +606,32 @@ export default function PageContent({
                   data-card-index={index}
                 >
                   <Link href={`/facility/${facility.id}`} className={styles.card}>
-                    <div className={styles.cardImageWrapper}>
+                    <div
+                      className={styles.cardImageWrapper}
+                      style={{
+                        background:
+                          REGION_BG_THEMES[mapRegionToDisplay(facility.region)]?.bg ??
+                          "radial-gradient(circle at 50% 42%, #fcf8f0 0%, #eadec8 100%)",
+                      }}
+                    >
+                      <span
+                        className={styles.cardWatermark}
+                        aria-hidden="true"
+                        style={{
+                          color:
+                            REGION_BG_THEMES[mapRegionToDisplay(facility.region)]?.accent ?? "#7A5C1E",
+                        }}
+                      >
+                        {REGION_LABELS[mapRegionToDisplay(facility.region)] ?? "縄文"}
+                      </span>
+                      <span className={styles.cardIndexNo}>No.{facility.id}</span>
+                      <div
+                        className={styles.cardIconRing}
+                        style={{
+                          borderColor: `${REGION_BG_THEMES[mapRegionToDisplay(facility.region)]?.accent ?? "#8b6234"}2e`,
+                        }}
+                      />
+                      <div className={styles.cardGroundShadow} aria-hidden="true" />
                       <Image
                         src={getImageUrl(facility)}
                         alt={`${facility.name} の遺跡アイコン`}
