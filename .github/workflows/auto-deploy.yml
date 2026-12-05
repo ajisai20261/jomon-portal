@@ -14,13 +14,13 @@ jobs:
       - name: Deploy to ConoHa
         run: |
           mkdir -p ~/.ssh
-          echo "${{ secrets.CONOHA_SSH_KEY }}" > ~/.ssh/id_rsa
-          chmod 600 ~/.ssh/id_rsa
-          ssh-keyscan -t rsa ${{ secrets.CONOHA_SERVER_IP }} >> ~/.ssh/known_hosts 2>&1
+          printf '%s\n' "${{ secrets.CONOHA_SSH_KEY }}" > ~/.ssh/id_deploy
+          chmod 600 ~/.ssh/id_deploy
+          ssh-keyscan -H ${{ secrets.CONOHA_SERVER_IP }} >> ~/.ssh/known_hosts 2>&1
 
-          ssh ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} << 'DEPLOY_EOF'
+          ssh -i ~/.ssh/id_deploy ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} << 'DEPLOY_EOF'
           set -e
-          cd ~/jomon-portal
+          cd /root/jomon-portal
           echo "[DEPLOY] Git pull..."
           git pull origin main
           echo "[DEPLOY] npm install..."
@@ -35,4 +35,4 @@ jobs:
 
       - name: Verify Deploy
         run: |
-          ssh ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} "pm2 status"
+          ssh -i ~/.ssh/id_deploy ${{ secrets.CONOHA_USER }}@${{ secrets.CONOHA_SERVER_IP }} "pm2 status"
