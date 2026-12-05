@@ -14,7 +14,7 @@ export function middleware(request: NextRequest) {
   return response;
 }
 
-// API と全ページに適用
+// API と HTML ページのみに適用（画像・ゲームアセット等の静的ファイルはキャッシュさせる）
 export const config = {
-  matcher: ['/((?!_next/static|_next/image|favicon|public).*)'],
+  matcher: ['/((?!_next/static|_next/image|favicon|images|survivor-game|.*\\.(?:png|jpg|jpeg|webp|gif|svg|ico|mp3|ogg|wav|js|css|woff2?)$).*)'],
 };

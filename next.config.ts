@@ -27,6 +27,23 @@ const nextConfig: NextConfig = {
     dangerouslyAllowSVG: true,
     unoptimized: true,
   },
+  // 静的画像・ゲームアセットをブラウザで積極キャッシュして表示を高速化
+  async headers() {
+    return [
+      {
+        source: '/images/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' },
+        ],
+      },
+      {
+        source: '/survivor-game/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' },
+        ],
+      },
+    ];
+  },
   // Cloudflare Pages compatibility: use Edge Runtime where possible
   experimental: {
     serverMinification: true,

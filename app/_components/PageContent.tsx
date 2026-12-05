@@ -239,10 +239,18 @@ export default function PageContent({
   }, []);
 
   const HERO_BACKGROUNDS = [
-    "/images/survivor-icons/story_prologue.png",
-    "/images/survivor-icons/story_end_true_jomon.jpg",
-    "/images/survivor-icons/story_end_kaizuka.jpg",
+    "/images/survivor-icons/hero_1.webp",
+    "/images/survivor-icons/hero_2.webp",
+    "/images/survivor-icons/hero_3.webp",
   ];
+
+  // ヒーロー背景を事前読み込みして切り替え時の待ち時間をなくす
+  useEffect(() => {
+    HERO_BACKGROUNDS.forEach((src) => {
+      const img = new window.Image();
+      img.src = src;
+    });
+  }, []);
 
   const getImageUrl = (facility?: { thumbnail?: string; id: string }) => {
     if (facility?.thumbnail) return facility.thumbnail;
