@@ -309,7 +309,7 @@ export default function PageContent({
               全国 {facilitiesData.length} カ所の縄文遺跡を公開中
             </p>
             <h1 className={styles.heroTitle}>Jomon Portal</h1>
-            <div style={{ marginTop: "8px", display: "flex", gap: "10px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
+            <div style={{ marginTop: "8px", display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
               <Link
                 href="/survivor"
                 style={{
@@ -319,10 +319,10 @@ export default function PageContent({
                   gap: "6px",
                   background: "linear-gradient(135deg, #d96b27 0%, #b8401a 100%)",
                   color: "#fff",
-                  padding: "10px 18px",
+                  padding: "9px 15px",
                   borderRadius: "999px",
                   fontWeight: 700,
-                  fontSize: "0.9rem",
+                  fontSize: "0.86rem",
                   textDecoration: "none",
                   boxShadow: "0 4px 14px rgba(184, 64, 26, 0.45)",
                   border: "1px solid rgba(255, 255, 255, 0.25)",
@@ -341,10 +341,10 @@ export default function PageContent({
                   background: "rgba(255, 255, 255, 0.14)",
                   backdropFilter: "blur(8px)",
                   color: "#fff",
-                  padding: "10px 18px",
+                  padding: "9px 15px",
                   borderRadius: "999px",
                   fontWeight: 600,
-                  fontSize: "0.9rem",
+                  fontSize: "0.86rem",
                   textDecoration: "none",
                   border: "1px solid rgba(255, 255, 255, 0.3)",
                   whiteSpace: "nowrap",
@@ -352,6 +352,29 @@ export default function PageContent({
               >
                 📅 イベント情報
               </Link>
+              <a
+                href="https://x.com/Jomon_Portal"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "6px",
+                  background: "rgba(15, 15, 15, 0.72)",
+                  backdropFilter: "blur(8px)",
+                  color: "#fff",
+                  padding: "9px 15px",
+                  borderRadius: "999px",
+                  fontWeight: 600,
+                  fontSize: "0.86rem",
+                  textDecoration: "none",
+                  border: "1px solid rgba(255, 255, 255, 0.3)",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                𝕏 公式X
+              </a>
             </div>
           </div>
         </header>
