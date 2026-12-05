@@ -24,8 +24,9 @@ jobs:
           [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
           export PATH="$HOME/.local/bin:/usr/local/bin:$PATH"
           cd /root/jomon-portal
-          echo "[DEPLOY] Git pull..."
-          git pull --rebase --autostash origin main
+          echo "[DEPLOY] Git sync..."
+          git fetch origin
+          git reset --hard origin/main
           echo "[DEPLOY] npm install..."
           npm install --legacy-peer-deps
           echo "[DEPLOY] npm run build..."
