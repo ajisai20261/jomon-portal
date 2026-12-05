@@ -1,10 +1,9 @@
 name: ConoHa Auto Deploy & Remaster
 
 on:
-  # 定期クローラー停止に伴い、スケジュール自動デプロイを無効化（必要な時に手動実行）
-  # schedule:
-  #   - cron: '0 16 * * *'
-  #   - cron: '0 20 * * 5'
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
