@@ -295,49 +295,52 @@ export default function PageContent({
           }}
         >
           <div className={styles.heroContent}>
-            <p style={{ fontSize: "0.95rem", opacity: 0.9, marginBottom: "12px", letterSpacing: "0.08em" }}>
+            <p style={{ fontSize: "0.9rem", opacity: 0.9, margin: 0, letterSpacing: "0.08em" }}>
               全国 {facilitiesData.length} カ所の縄文遺跡を公開中
             </p>
             <h1 className={styles.heroTitle}>Jomon Portal</h1>
-            <p className={styles.heroSubtitle}>10,000 Years of Survival</p>
-            <div style={{ marginTop: "24px", display: "flex", gap: "12px", justifyContent: "center", flexWrap: "wrap" }}>
+            <div style={{ marginTop: "8px", display: "flex", gap: "10px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
               <Link
                 href="/survivor"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
-                  gap: "8px",
+                  justifyContent: "center",
+                  gap: "6px",
                   background: "linear-gradient(135deg, #d96b27 0%, #b8401a 100%)",
                   color: "#fff",
-                  padding: "12px 24px",
+                  padding: "10px 18px",
                   borderRadius: "999px",
                   fontWeight: 700,
-                  fontSize: "0.95rem",
+                  fontSize: "0.9rem",
                   textDecoration: "none",
-                  boxShadow: "0 6px 20px rgba(184, 64, 26, 0.45)",
+                  boxShadow: "0 4px 14px rgba(184, 64, 26, 0.45)",
                   border: "1px solid rgba(255, 255, 255, 0.25)",
+                  whiteSpace: "nowrap",
                 }}
               >
-                🎮 縄文サバイバーを遊ぶ
+                🎮 縄文サバイバー
               </Link>
               <Link
                 href="/events"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
-                  gap: "8px",
+                  justifyContent: "center",
+                  gap: "6px",
                   background: "rgba(255, 255, 255, 0.14)",
                   backdropFilter: "blur(8px)",
                   color: "#fff",
-                  padding: "12px 22px",
+                  padding: "10px 18px",
                   borderRadius: "999px",
                   fontWeight: 600,
-                  fontSize: "0.95rem",
+                  fontSize: "0.9rem",
                   textDecoration: "none",
                   border: "1px solid rgba(255, 255, 255, 0.3)",
+                  whiteSpace: "nowrap",
                 }}
               >
-                📅 イベント情報を見る
+                📅 イベント情報
               </Link>
             </div>
           </div>
