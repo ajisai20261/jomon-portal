@@ -33,7 +33,7 @@ const SURVIVOR_ICONS: { label: string; path: string }[] = [
   { label: "中空土偶", path: "/images/survivor-icons/unique_chuku_dogu.png" },
   { label: "縄文の女神", path: "/images/survivor-icons/unique_jomon_megami.png" },
   { label: "縄文ビーナス", path: "/images/survivor-icons/unique_jomon_venus.png" },
-  { label: "釈迦堂土偶", path: "/images/survivor-icons/unique_shakado_dogu.png" },
+  { label: "釈迦堂土偶", path: "/images/survivor-icons/unique_shakado_head.png" },
   { label: "井戸尻土器", path: "/images/survivor-icons/unique_idojiri_doki.png" },
   { label: "水煙文土器", path: "/images/survivor-icons/unique_suien_doki.png" },
   { label: "縄文丸木舟", path: "/images/survivor-icons/unique_marukibune.png" },
