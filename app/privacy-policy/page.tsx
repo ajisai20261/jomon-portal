@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
           <section className={styles.section}>
             <h2 className={styles.sectionTitle}>5. 著作権・肖像権について</h2>
             <p>当サイトで掲載しているすべてのコンテンツ（文章、画像、動画、音声など）の著作権・肖像権等は、当サイト所有者または各権利所有者が保有し、許可なく無断転載することを禁止します。</p>
-            <p>なお、当サイトではAIによって生成されたイメージ画像を使用している箇所があり、それらについては「AI生成画像」である旨を明記し、適切に運用しております。</p>
+            <p>なお、当サイトの遺跡ページ等で使用しているアイコンイラストは、当サイト内ゲーム『縄文サバイバー』と共通のオリジナルイラストであり、実在する史跡の現地写真ではありません。</p>
           </section>
 
           <section className={styles.section}>

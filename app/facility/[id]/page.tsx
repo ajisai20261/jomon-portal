@@ -325,7 +325,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                 <div className={styles.factChip}>
                                     <span className={styles.factLabel}>🧭 座標</span>
                                     <span className={styles.factValue}>
-                                        N {facility.lat.toFixed(2)}° / E {facility.lng.toFixed(2)}°
+                                        N {facility.lat.toFixed(4)}° / E {facility.lng.toFixed(4)}°
                                     </span>
                                 </div>
                             )}
