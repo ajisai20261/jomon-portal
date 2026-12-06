@@ -19,12 +19,12 @@ export const viewport: Viewport = {
 const SITE_URL = "https://www.jomon-portal.jp";
 const SITE_NAME = "JOMON PORTAL（縄文ポータル）";
 const DEFAULT_DESC =
-  "全国84カ所の縄文遺跡・博物館・資料館の見どころ・アクセス情報、最新の縄文企画展・イベント情報、無料ブラウザゲーム『縄文サバイバー』を網羅する縄文文化ポータルサイト。";
+  "全国106カ所の縄文遺跡・博物館・資料館の見どころ・アクセス情報、最新の縄文企画展・イベント情報、無料ブラウザゲーム『縄文サバイバー』を網羅する縄文文化ポータルサイト。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "JOMON PORTAL｜全国84カ所の縄文遺跡・博物館・イベント情報",
+    default: "JOMON PORTAL｜全国106カ所の縄文遺跡・博物館・イベント情報",
     template: "%s | JOMON PORTAL",
   },
   description: DEFAULT_DESC,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     locale: "ja_JP",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "JOMON PORTAL｜全国84カ所の縄文遺跡・博物館・イベント情報",
+    title: "JOMON PORTAL｜全国106カ所の縄文遺跡・博物館・イベント情報",
     description: DEFAULT_DESC,
     images: [
       {
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@Jomon_Portal",
     creator: "@Jomon_Portal",
-    title: "JOMON PORTAL｜全国84カ所の縄文遺跡・博物館・イベント情報",
+    title: "JOMON PORTAL｜全国106カ所の縄文遺跡・博物館・イベント情報",
     description: DEFAULT_DESC,
     images: ["/images/survivor-icons/hero_1.webp"],
   },
