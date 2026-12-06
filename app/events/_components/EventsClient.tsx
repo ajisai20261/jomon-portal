@@ -25,8 +25,8 @@ const REGION_MAP: Record<string, string> = {
   Kanto: '関東',
   Chubu: '中部',
   Kinki: '近畿',
-  ChugokuShikoku: '中国・四国',
-  KyushuOkinawa: '九州・沖縄',
+  ChugokuShikoku: '中国四国',
+  KyushuOkinawa: '九州沖縄',
 };
 
 const REGION_TABS = ['all', 'Hokkaido', 'Tohoku', 'Kanto', 'Chubu', 'Kinki', 'ChugokuShikoku', 'KyushuOkinawa'] as const;
@@ -293,7 +293,7 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
         </h1>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', flexWrap: 'wrap' }}>
           <p style={{ margin: 0, fontSize: '13px', color: '#666' }}>
-            {monthYearStr} ・ 公式Xの遺跡・博物館リストから毎日自動更新
+            {monthYearStr} ・ 全国の遺跡・博物館公式サイトおよびニュースから毎日自動更新
           </p>
           <a
             href="https://x.com/Jomon_Portal"
