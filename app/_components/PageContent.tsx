@@ -294,7 +294,7 @@ export default function PageContent({
     return () => clearInterval(interval);
   }, [HERO_BACKGROUNDS.length]);
 
-  const displayedFacilities = filteredAndSortedFacilities.slice(0, visibleCount);
+  const displayedFacilities = filteredAndSortedFacilities;
   const activeSlide = carouselSlides[currentEventIndex % carouselSlides.length];
 
   return (
@@ -731,14 +731,6 @@ export default function PageContent({
               );
             })}
           </div>
-
-          {visibleCount < filteredAndSortedFacilities.length && (
-            <div className={styles.loadMoreContainer}>
-              <button className={styles.loadMoreBtn} onClick={() => setVisibleCount((prev) => prev + 20)}>
-                もっと見る
-              </button>
-            </div>
-          )}
         </section>
       </main>
 
