@@ -596,6 +596,9 @@ export default function HistoryPage() {
         </p>
 
         <div className={styles.tocRow}>
+          <a href="#basics" className={styles.tocLink}>
+            縄文のきほん
+          </a>
           <a href="#east-west" className={styles.tocLink}>
             東日本 vs 西日本
           </a>
@@ -612,6 +615,69 @@ export default function HistoryPage() {
             よくある質問
           </a>
         </div>
+      </section>
+
+      {/* ①.5 まずはここから！中学生でもわかる縄文時代のきほん */}
+      <section id="basics" className={styles.section}>
+        <h2 className={styles.h2}>まずはここから！3分でわかる「縄文時代のきほん」</h2>
+        <p className={styles.sectionLead}>
+          縄文時代は、世界史でいう<strong>「新石器時代」</strong>にあたります。本格的なお米づくり（弥生時代）が始まる前、人々が自然の恵みと工夫だけで<strong>1万年以上</strong>も平和に暮らし続けた時代です。まずは生活の基本を6つのポイントでおさえておきましょう。
+        </p>
+
+        <div className={styles.basicsGrid}>
+          <article className={styles.basicCard}>
+            <div className={styles.basicIcon}>📅</div>
+            <h3 className={styles.basicTitle}>1万年以上つづいた超ロング時代</h3>
+            <p className={styles.basicText}>
+              約1万6,000年前〜約2,400年前まで続きました。氷河期が終わって気候が暖かくなり、海面が上がって今の日本列島のかたちができた時代です。
+            </p>
+          </article>
+
+          <article className={styles.basicCard}>
+            <div className={styles.basicIcon}>🏠</div>
+            <h3 className={styles.basicTitle}>竪穴住居と「定住」のはじまり</h3>
+            <p className={styles.basicText}>
+              移動生活だった旧石器時代から一転、地面を掘ってカヤぶき屋根をかけた<strong>竪穴（たてあな）住居</strong>をつくり、同じムラに長く住む「定住生活」が始まりました。
+            </p>
+          </article>
+
+          <article className={styles.basicCard}>
+            <div className={styles.basicIcon}>🌰</div>
+            <h3 className={styles.basicTitle}>狩猟・漁労・採集と「貝塚」</h3>
+            <p className={styles.basicText}>
+              森で<strong>クリ・クルミ・ドングリ</strong>を集め、山で<strong>シカ・イノシシ</strong>を狩り、海や川で<strong>魚や貝</strong>をとって暮らしました。食べた貝殻や道具を積んだ跡が<strong>貝塚</strong>です。
+            </p>
+          </article>
+
+          <article className={styles.basicCard}>
+            <div className={styles.basicIcon}>🏺</div>
+            <h3 className={styles.basicTitle}>縄文土器と磨製石器・弓矢</h3>
+            <p className={styles.basicText}>
+              粘土を焼いた<strong>縄文土器</strong>（縄目の文様が名前の由来）の発明で、ドングリのアク抜きや煮炊きが可能に！石を磨いた<strong>磨製石器</strong>や<strong>弓矢</strong>も大活躍しました。
+            </p>
+          </article>
+
+          <article className={styles.basicCard}>
+            <div className={styles.basicIcon}>🗿</div>
+            <h3 className={styles.basicTitle}>祈りとおしゃれ（土偶・列石）</h3>
+            <p className={styles.basicText}>
+              命の誕生や無事を祈る<strong>土偶（どぐう）</strong>や、石を輪に並べた祈りの場<strong>環状列石</strong>を築きました。ヒスイのアクセサリーや漆塗りのクシなどおしゃれも豊かです。
+            </p>
+          </article>
+
+          <article className={styles.basicCard}>
+            <div className={styles.basicIcon}>🛶</div>
+            <h3 className={styles.basicTitle}>丸木舟でつながる広域ネットワーク</h3>
+            <p className={styles.basicText}>
+              閉じたムラだけで暮らしていたわけではありません。<strong>丸木舟</strong>で海を渡り、切れ味バツグンの<strong>黒曜石</strong>や<strong>ヒスイ</strong>を何百kmも先と交換していました。
+            </p>
+          </article>
+        </div>
+
+        <p className={styles.basicsBridge}>
+          💡 <strong>ここからが面白いところ：</strong>
+          実はこの「基本の暮らし」も、<strong>東日本と西日本、そして時代によってまったく姿が違います</strong>。下のセクションで地域ごとの違いをのぞいてみましょう！
+        </p>
       </section>
 
       {/* ② 東日本 vs 西日本 対比カード */}
