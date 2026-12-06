@@ -700,7 +700,29 @@ export default function AdminPage() {
         paddingBottom: "15px",
         borderBottom: "2px solid #ddd"
       }}>
-        <h1 style={{ margin: 0, fontSize: "28px" }}>Admin Dashboard</h1>
+        <div style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap" }}>
+          <h1 style={{ margin: 0, fontSize: "28px" }}>Admin Dashboard</h1>
+          <a
+            href="/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "5px",
+              padding: "6px 14px",
+              backgroundColor: "#b8401a",
+              color: "white",
+              textDecoration: "none",
+              borderRadius: "999px",
+              fontSize: "13px",
+              fontWeight: 700,
+              boxShadow: "0 2px 6px rgba(184, 64, 26, 0.25)",
+            }}
+          >
+            🏛 ポータルを開く ↗
+          </a>
+        </div>
         <button
           onClick={() => setIsAuthenticated(false)}
           style={{
