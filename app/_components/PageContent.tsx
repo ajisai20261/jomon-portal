@@ -313,7 +313,7 @@ export default function PageContent({
         >
           <div className={styles.heroContent}>
             <p style={{ fontSize: "0.9rem", opacity: 0.9, margin: 0, letterSpacing: "0.08em" }}>
-              全国 {facilitiesData.length} カ所の縄文遺跡を公開中
+              全国 {facilitiesData.length} カ所の縄文遺跡・博物館を公開中
             </p>
             <h1 className={styles.heroTitle}>Jomon Portal</h1>
             <div style={{ marginTop: "8px", display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
@@ -724,7 +724,7 @@ export default function PageContent({
                         ))}
                       </div>
                       <h3 className={styles.cardTitle}>{facility.name}</h3>
-                      {facility.copy && <p className={styles.cardText}>{(facility.copy as string).slice(0, 14)}</p>}
+                      {facility.copy && <p className={styles.cardText}>{facility.copy as string}</p>}
                     </div>
                   </Link>
                 </div>
