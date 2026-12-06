@@ -547,9 +547,7 @@ window.JomonData = (() => {
     { id: 0, minKaizukaLv: 1, name: '平穏（通常）', desc: '標準（XP×1 / 貝殻×1）', enemyHpMult: 1.0, enemyAtkMult: 1.0, enemySpdMult: 1.0, xpMult: 1.0, shellMult: 1.0 },
     { id: 1, minKaizukaLv: 4, name: '荒ぶる大地', desc: '敵強（XP×1.25 / 貝殻×1.5）', enemyHpMult: 1.35, enemyAtkMult: 1.2, enemySpdMult: 1.08, xpMult: 1.25, shellMult: 1.5 },
     { id: 2, minKaizukaLv: 7, name: '修羅の列島', desc: '敵激強（XP×1.5 / 貝殻×2.5）', enemyHpMult: 1.85, enemyAtkMult: 1.45, enemySpdMult: 1.15, xpMult: 1.5, shellMult: 2.5 },
-    { id: 3, minKaizukaLv: 10, name: '神話の試練', desc: '超強い（XP×2.0 / 貝殻×4.0）', enemyHpMult: 2.6, enemyAtkMult: 1.8, enemySpdMult: 1.22, xpMult: 2.0, shellMult: 4.0 },
-    { id: -1, minKaizukaLv: 1, isTourMode: true, name: '観光モード（地形探索）', desc: '高速移動・無限丸木船・無敵（※記録は残りません）', enemyHpMult: 1.0, enemyAtkMult: 0, enemySpdMult: 1.0, xpMult: 1.0, shellMult: 0 },
-    { id: 99, minKaizukaLv: 1, isOnogoroTest: true, name: '【テスト】オノゴロ決戦', desc: '「許サン…！」演出〜淡路島オノゴロ戦を即座にテスト（※記録は残りません）', enemyHpMult: 1.0, enemyAtkMult: 1.0, enemySpdMult: 1.0, xpMult: 1.0, shellMult: 1.0 }
+    { id: 3, minKaizukaLv: 10, name: '神話の試練', desc: '超強い（XP×2.0 / 貝殻×4.0）', enemyHpMult: 2.6, enemyAtkMult: 1.8, enemySpdMult: 1.22, xpMult: 2.0, shellMult: 4.0 }
   ];
 
   const ONOGORO_DEF = {
