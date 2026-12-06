@@ -3,7 +3,7 @@
 // =========================================================================
 window.JomonUI = (() => {
   const {
-    WORLD_SIZE, MURAS, NATURAL_LANDMARKS, DOGU_DEFS, MAX_DOGU_LV, REGION_BOSS_DEFS, ONOGORO_DEF, ENDING_DEFS, CHARMS, UPGRADE_POOL, EVOLUTIONS, REGION_LORE, REGION_BONUSES,
+    WORLD_SIZE, MURAS, MURA_PORTAL_IDS, NATURAL_LANDMARKS, DOGU_DEFS, MAX_DOGU_LV, REGION_BOSS_DEFS, ONOGORO_DEF, ENDING_DEFS, CHARMS, UPGRADE_POOL, EVOLUTIONS, REGION_LORE, REGION_BONUSES,
     DIFFICULTY_TIERS,
     getMuraGroupRegion, isRegionConquered, getEquipmentMaxLevel, getKaizukaInfo, getActiveDifficultyConfig,
     saveData, save, exportSaveCode, importSaveCode, resetAllSaveData, getElevation, getSeaLevel, getMuraState
@@ -634,10 +634,14 @@ window.JomonUI = (() => {
       regMuras.forEach(m => {
         const found = saveData.discoveredMuras.includes(m.id);
         const isHub = REGIONAL_HUB_IDS.includes(m.id);
+        const portalId = MURA_PORTAL_IDS && MURA_PORTAL_IDS[m.id];
+        const portalLinkHtml = portalId
+          ? `<div style="margin-top:6px;"><a href="https://www.jomon-portal.jp/facility/${portalId}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:#fde68a;background:rgba(184,64,26,0.42);border:1px solid rgba(251,191,36,0.5);padding:3px 10px;border-radius:999px;text-decoration:none;">🏛 縄文ポータルで詳しく見る ↗</a></div>`
+          : '';
         const card = document.createElement('div');
         card.className = 'mura-card' + (found ? '' : ' locked') + (isHub ? ' hub-mura' : '');
         card.innerHTML = found
-          ? `<div style="font-size:13px;font-weight:bold;color:#fde68a;">${m.name} <span style="font-size:11px;color:#a8a29e;">(${m.region})</span>${isHub ? ' <span style="font-size:10.5px;color:#7dd3fc;">[拠点]</span>' : ''}</div><div style="font-size:11.5px;color:#e7e5e4;margin-top:2px;line-height:1.45;">${m.desc}</div>`
+          ? `<div style="font-size:13px;font-weight:bold;color:#fde68a;">${m.name} <span style="font-size:11px;color:#a8a29e;">(${m.region})</span>${isHub ? ' <span style="font-size:10.5px;color:#7dd3fc;">[拠点]</span>' : ''}</div><div style="font-size:11.5px;color:#e7e5e4;margin-top:2px;line-height:1.45;">${m.desc}</div>${portalLinkHtml}`
           : `<div style="font-size:12.5px;font-weight:bold;color:#a8a29e;">？？？ <span style="font-size:11px;">(${m.region})</span>${isHub ? ' <span style="font-size:10.5px;color:#7dd3fc;">[拠点]</span>' : ''}</div><div style="font-size:11px;color:#78716c;margin-top:2px;">未発見のムラ（出現目安: ${m.appearSec}秒〜）</div>`;
         body.appendChild(card);
       });
