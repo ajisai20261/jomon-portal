@@ -2320,11 +2320,11 @@
             if (rankMsg) {
               rankMsg.style.color = '#4ade80';
               if (res.mode === 'online' && res.keptBest) {
-                rankMsg.textContent = '✓ 過去の自己ベストの方が高いため、既存記録を維持しました！';
+                rankMsg.textContent = '✓ 過去の自己ベストの方が高いため既存記録を維持しました（貝殻はそのまま引き継ぎ済）';
               } else {
                 rankMsg.textContent = res.mode === 'online'
-                  ? `✓ 「${rankPrefixSel.value}${rankSuffixSel.value}」でオンラインランキングに登録しました！`
-                  : '✓ ローカル自己ベストに記録しました！';
+                  ? `✓ 「${rankPrefixSel.value}${rankSuffixSel.value}」で登録しました！（所持貝殻はそのまま引き継ぎ済）`
+                  : '✓ ローカル自己ベストに記録しました！（所持貝殻はそのまま引き継ぎ済）';
               }
             }
           } else {
@@ -2405,7 +2405,10 @@
     }
     document.getElementById('resYear').textContent = bc.toLocaleString();
     document.getElementById('resTime').textContent = sec;
-    document.getElementById('resShells').textContent = gotFirstDefeatBonus ? `${p.shells} (+500)` : p.shells;
+    const shellsLabel = gotFirstDefeatBonus ? `${p.shells} (+500)` : `${p.shells}`;
+    document.getElementById('resShells').textContent = isTourMode
+      ? `${p.shells}（観光モード）`
+      : `${shellsLabel}（所持計 ${saveData.shells.toLocaleString()}）`;
     document.getElementById('resNewMura').textContent = newMuraCnt;
     document.getElementById('resTotalMura').textContent = saveData.discoveredMuras.length;
   }

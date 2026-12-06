@@ -340,6 +340,8 @@ window.JomonData = (() => {
   };
 
   let saveData = Object.assign({}, defaultSave, JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'));
+  saveData.shells = Math.max(0, Math.floor(Number(saveData.shells) || 0));
+  saveData.totalDeposited = Math.max(0, Math.floor(Number(saveData.totalDeposited) || 0));
   if (!saveData.discoveredMuras || !saveData.discoveredMuras.length) saveData.discoveredMuras = ['odai'];
   if (!Array.isArray(saveData.conqueredRegions)) saveData.conqueredRegions = [];
   if (!Array.isArray(saveData.unlockedRegionEquips)) saveData.unlockedRegionEquips = [];
@@ -359,7 +361,13 @@ window.JomonData = (() => {
   if (typeof saveData.selectedDifficulty !== 'number') saveData.selectedDifficulty = 0;
 
   function save() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(saveData));
+    try {
+      saveData.shells = Math.max(0, Math.floor(Number(saveData.shells) || 0));
+      saveData.totalDeposited = Math.max(0, Math.floor(Number(saveData.totalDeposited) || 0));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(saveData));
+    } catch (e) {
+      console.warn('[JomonData] Failed to save localStorage:', e);
+    }
   }
 
   function fnv1aHex(str) {
