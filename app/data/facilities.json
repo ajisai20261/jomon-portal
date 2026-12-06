@@ -2491,7 +2491,7 @@
     "address": "青森県東津軽郡外ヶ浜町字蟹田大平沢辺46-4",
     "description": "世界遺産「北海道・北東北の縄文遺跡群」の構成資産・国指定史跡。日本最古級の土器や石器が出土した重要拠点で、出土品一括570点は2025年9月に国指定重要文化財となりました。ガイダンス施設「むーもん館」で展示公開中（※月曜［祝日の場合翌日］・年末年始休館。旧・大山ふるさと資料館は2024年3月末閉館）。",
     "url": "https://www.town.sotogahama.lg.jp/bunka/bunka/shiryoukan.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_odai_yamamoto_doki.png",
     "tags": [
       "世界遺産",
       "博物館",
@@ -2522,7 +2522,7 @@
     "address": "青森県弘前市大字大森字勝山495（ガイダンス施設：弘前市大字十面沢字轡8-9）",
     "description": "世界遺産「北海道・北東北の縄文遺跡群」の構成資産・国指定史跡。77基の組石・約1,200個の石で築かれた環状列石で、冬至に岩木山山頂へ沈む夕日を望む祭祀遺跡です。2026年刷新の無料ガイダンス施設「おおもりん」（車で約10分）で出土品を公開（※遺跡本体は11月下旬〜4月下旬冬期閉鎖、公開期も9:00〜16:00限定）。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/omori-katsuyama",
-    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
+    "thumbnail": "/images/survivor-icons/unique_omori_katsuyama.png",
     "tags": [
       "世界遺産",
       "環状列石"
@@ -2552,7 +2552,7 @@
     "address": "青森県つがる市木造館岡田小屋野",
     "description": "世界遺産「北海道・北東北の縄文遺跡群」の構成資産・国指定史跡。縄文前期〜中期の貝塚を伴う集落遺跡で、海獣骨や骨角器、ベンケイガイ製貝輪の未製品が出土。至近の亀ヶ岡石器時代遺跡（徒歩約5分）や「カルコ」とあわせて見学できます（※現地駐車場なし、亀ヶ岡側案内所駐車場利用。12月1日〜冬期閉鎖）。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/tagoyano",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_tagoyano_shell_ring.png",
     "tags": [
       "世界遺産",
       "貝塚"
@@ -2582,7 +2582,7 @@
     "address": "群馬県北群馬郡榛東村大字山子田1912",
     "description": "約3,000年前（縄文後・晩期）の集落跡・茅野遺跡から出土した国指定重要文化財の耳飾りを中心に、世界各国の耳飾り等を展示する専門博物館。縄文人の豊かな身体装飾文化と造形美を間近に学べます（※月曜［祝日の場合翌平日］・年末年始［12/27〜1/5］休館）。",
     "url": "https://www.vill.shinto.gunma.jp/mimikazari/index.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_mimikazari.png",
     "tags": [
       "博物館",
       "土器"
@@ -2672,7 +2672,7 @@
     "address": "京都府舞鶴市字南田辺1番地（舞鶴西総合会館1階）",
     "description": "「縄文のタイムカプセル」と称される桑飼下（くわがいしも）遺跡の埋葬用かめ・土製耳飾りや、縄文丸木舟で知られる浦入（うらにゅう）遺跡の資料など、日本海沿岸の豊かな縄文文化を展示しています（※毎週月曜・祝日の翌日休館。展示室100円）。",
     "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000005245.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_marukibune.png",
     "tags": [
       "博物館",
       "土器"
@@ -2702,7 +2702,7 @@
     "address": "大阪府藤井寺市藤井寺3丁目1-20（史跡国府遺跡：藤井寺市惣社2丁目）",
     "description": "1917年に日本初の本格的学術発掘が行われた記念碑的遺跡（国指定史跡）。縄文〜弥生時代の人骨90体や、藤井寺市章の由来となった「玦状耳飾り」等が出土。近隣の「アイセル シュラ ホール」2階歴史展示ゾーン（無料・月曜・年末年始休館）で装身具や解説を見学できます（※史跡現地駐車場なし）。",
     "url": "https://www.city.fujiidera.lg.jp/kanko/spot/kankospotall/1459306979156.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_ketsujo_earring.png",
     "tags": [
       "史跡",
       "博物館"
@@ -2732,7 +2732,7 @@
     "address": "奈良県橿原市畝傍町50-2",
     "description": "西日本の縄文晩期を代表する中核集落・橿原遺跡の出土品（国指定重要文化財）を常設展示。西日本突出の土偶群に加え、東北の大洞式土器や北陸系土器、クジラ・タイ等の骨から、東西を結んだ縄文広域交流の拠点像を学べます（※月曜［祝日の場合翌日］・年末年始・臨時休館あり）。",
     "url": "https://www.kashikoken.jp/museum/info/info.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_kashihara_dogu.png",
     "tags": [
       "博物館",
       "土偶"
@@ -2882,7 +2882,7 @@
     "address": "香川県高松市玉藻町5-5",
     "description": "西日本で広く使われた石器石材「サヌカイト（讃岐岩）」の主要産地である香川県の歴史を体系展示する県立総合博物館。採集禁止の原産地（坂出市金山等）の背景を含め、サヌカイト石器と讃岐の縄文遺物を高松駅至近で通年学べます（※月曜［祝日の場合原則翌火曜］・年末年始休館）。",
     "url": "https://www.kmuseum.pref.kagawa.lg.jp/visitor/access/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_sanukite.png",
     "tags": [
       "博物館"
     ],
@@ -3031,7 +3031,7 @@
     "address": "山形県東置賜郡高畠町大字安久津2117",
     "description": "縄文前期の「タイムカプセル」と称される押出（おしだし）遺跡の「彩漆土器」（国指定重要文化財）や、微隆起線文土器が出土した日向（ひなた）洞窟など、約1万年前からの置賜地方の考古資料を展示する県立資料館（※月曜・祝日［一部臨時開館日あり］・年末年始休館）。",
     "url": "https://www.pref.yamagata.jp/020077/bunkyo/bunka/bunkazai/ukitamu/ukitamu_tenji.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_oshidashi_lacquer.png",
     "tags": [
       "博物館",
       "土器"
@@ -3061,7 +3061,7 @@
     "address": "山梨県北杜市大泉町谷戸2414",
     "description": "八ヶ岳南麓の国指定史跡・金生（きんせい）遺跡をはじめ周辺遺跡の縄文考古資料を展示する資料館。著名な「出産文土器」も展示されており、中部高地の豊かな縄文文化を学べます（※火曜・水曜［祝日の場合直後の平日休］・祝日翌日・年末年始休館のため休館日に注意）。",
     "url": "https://www.city.hokuto.yamanashi.jp/docs/4772.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/unique_shussanmon_doki.png",
     "tags": [
       "博物館",
       "土器"
