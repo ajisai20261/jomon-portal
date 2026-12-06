@@ -349,7 +349,7 @@ export default function PageContent({
                   whiteSpace: "nowrap",
                 }}
               >
-                🎮 縄文サバイバー
+                🎮 ゲーム
               </Link>
               <Link
                 href="/events"
@@ -370,7 +370,7 @@ export default function PageContent({
                   whiteSpace: "nowrap",
                 }}
               >
-                📅 イベント情報
+                📅 イベント
               </Link>
               <a
                 href="https://x.com/Jomon_Portal"
