@@ -277,7 +277,7 @@
     "address": "北海道函館市大船町575-1",
     "description": "世界遺産。最大で深さ2メートルを超える巨大な竪穴建物跡が特徴で、長期にわたる安定した居住と祭祀の痕跡が保存されています。この深い住居構造は、地中熱を利用して厳冬期の熱損失を抑えるという、北の大地ならではの高度な熱力学的合理性に基づいています。厳しい自然への創意工夫に満ちた適応と、複雑な社会組織化を物語る貴重な遺跡です。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/ofune",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_ofune_pit_house.png",
     "tags": [
       "世界遺産"
     ],
@@ -336,7 +336,7 @@
     "address": "秋田県北秋田市脇神字伊勢堂岱",
     "description": "世界遺産。4つの環状列石が集中して発見された稀有な祭祀遺跡。隣接する伊勢堂岱縄文館では、本遺跡を象徴する板状土偶など約300点の出土品が展示されており、当時の集団儀式の様子を詳しく知ることができます。（※環状列石保護のため11月〜4月中旬は遺跡本体が冬季閉鎖。伊勢堂岱縄文館は通年開館・月曜休館）",
     "url": "https://www.city.kitaakita.akita.jp/isedotai/",
-    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
+    "thumbnail": "/images/survivor-icons/unique_isedotai_dogu.png",
     "tags": [
       "環状列石",
       "世界遺産"
@@ -366,7 +366,7 @@
     "address": "青森県青森市野沢字小牧野41",
     "description": "世界遺産。斜面を造成して築かれた「小牧野式」配石構造が特徴。出土品は、遺跡から約1.5km離れた「縄文の学び舎・小牧野館」（旧野沢小学校）に展示・保管されており、当時の高度な土木技術と祭祀の姿を伝えています。",
     "url": "https://komakinosite.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
+    "thumbnail": "/images/survivor-icons/unique_komakino_stone_circle.png",
     "tags": [
       "環状列石",
       "世界遺産"
@@ -426,7 +426,7 @@
     "address": "北海道伊達市北黄金町75",
     "description": "世界遺産。噴火湾を望む高台にあり、水場遺構から発見された祭祀の痕跡が特徴。隣接する北黄金貝塚情報センターでは、クジラの骨で作られた刀状の道具（骨刀）など、海洋資源を高度に活用した生活の証拠が展示されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/kitakogane",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_kitakogane_ritual.png",
     "tags": [
       "世界遺産",
       "貝塚"
@@ -456,7 +456,7 @@
     "address": "北海道函館市臼尻町252-1",
     "description": "世界遺産。国内最大級の盛り土遺構が特徴。なお、世界最古級（約9000年前）の漆製品が出土したのは隣接する「垣ノ島B遺跡」です。本遺跡の出土品は、近隣の函館市縄文文化交流センター（国宝・中空土偶を所蔵）で展示されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/kakinoshima",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_kakinoshima_footprint.png",
     "tags": [
       "世界遺産"
     ],
@@ -515,7 +515,7 @@
     "address": "岩手県二戸郡一戸町岩舘字御所野2",
     "description": "世界遺産。土を被せた「土屋根」の竪穴建物が復元された御所野縄文公園が広がっています。隣接する御所野縄文博物館では、焼失住居跡から発見された炭化材など、当時の建築技術を裏付ける貴重な資料が展示されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/goshono",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_goshono_earth_roof.png",
     "tags": [
       "世界遺産"
     ],
@@ -718,7 +718,7 @@
     "address": "愛媛県上浮穴郡久万高原町上黒岩1092",
     "description": "【お知らせ】上部岩塊の亀裂・落石の危険性により遺跡内の見学を中止中（安全確認まで）。隣接する考古館は開館していますが、12月1日〜3月31日は冬季休館です（最新情報は久万高原町公式告知 https://www.kumakogen.jp/soshiki/12/26800.html をご確認ください）。国指定史跡。草創期の線刻礫（女神像とされる）や、国内最古級の犬の埋葬跡が出土したことで知られる岩陰遺跡。縄文社会の黎明期の暮らしを今に伝えています。",
     "url": "https://www.kumakogen.jp/site/education/1666.html",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/unique_kamikuroiwa_venus.png",
     "tags": [
       "土器"
     ],
@@ -1455,7 +1455,7 @@
     "description": "奈良時代の「常陸国風土記」に巨人伝説（ダイダラボウ）として記された、文献に記録された世界最古の貝塚です。高さ15mのダイダラボウ像がシンボル。公園内の埋蔵文化財センターでは、縄文前期の貝層断面や出土品を見学でき、神話と史実が交差する体験ができます。",
     "copy": "巨人伝説が息づく貝塚",
     "url": "https://www.city.mito.lg.jp/site/education/4803.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_ogushi_daidarabo.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -1513,7 +1513,7 @@
     "address": "佐賀県佐賀市金立町大字千布（東名縄文館併設）",
     "description": "有明海の最奥部・低湿地から約7,000〜8,000年前（縄文時代早期）の日本最古級の編み籠や木製品、貝塚が奇跡的な保存状態で見つかった国指定史跡。併設のガイダンス施設「東名縄文館」で当時の高度な植物利用文化を学べます。",
     "url": "https://www.city.saga.lg.jp/bunka-sports/rekishi-bunkazai/4/4/1508.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_higashimyo_basket.png",
     "tags": [
       "土器"
     ],
@@ -1631,7 +1631,7 @@
     "address": "青森県上北郡七戸町字鉢森平181-26",
     "description": "世界遺産「北海道・北東北の縄文遺跡群」の構成資産である二ツ森貝塚のガイダンス施設（旧小学校を改修し2021年開館）。迫力ある貝層の大型剥ぎ取り標本や、二ツ森貝塚から出土した青森県重宝の鯨骨製青竜刀型骨器・鹿角製櫛などを展示しています。",
     "url": "https://www.shichinohe-kankou.jp/futatsumorikaizuka/exhibition.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_futatsumori_comb.png",
     "tags": [
       "世界遺産",
       "貝塚",
