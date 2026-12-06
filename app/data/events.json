@@ -56,19 +56,6 @@
     "source": "official"
   },
   {
-    "id": "evt-web-132fe474c717",
-    "title": "三都県連携事業公開セミナー『接合から探る遺跡』",
-    "date_start": "2027-01-30",
-    "date_end": "2027-01-30",
-    "facility_name": "公益財団法人かながわ考古学財団",
-    "prefecture": "神奈川県",
-    "region": "Kanto",
-    "url": "https://koukogakuzaidan.or.jp/?p=6720&post_type=seminar",
-    "category": "講演会",
-    "description": "【2027年1月30日(土)開催】三都県連携事業公開セミナー『接合から探る遺跡』（公益財団法人かながわ考古学財団）",
-    "source": "official"
-  },
-  {
     "id": "evt-web-7b898f8e67fb",
     "title": "チャレンジ博物館第9回「縄文と干支の土鈴づくり」",
     "date_start": "2026-11-06",
@@ -190,5 +177,18 @@
     "category": "現地説明会",
     "description": "整理室の見学ツアーと縄文時代の大集落・稲荷木遺跡を解説する講座および遺物紹介を実施。参加費無料・要事前申込（申込締切：2027年1月5日）。午前の部9:00〜11:50／午後の部13:30〜16:20。",
     "source": "x"
+  },
+  {
+    "id": "evt-web-132fe474c717",
+    "title": "三都県連携事業公開セミナー『接合から探る遺跡』",
+    "date_start": "2027-01-30",
+    "date_end": "2027-01-30",
+    "facility_name": "公益財団法人かながわ考古学財団",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://koukogakuzaidan.or.jp/?p=6720&post_type=seminar",
+    "category": "講演会",
+    "description": "【2027年1月30日(土)開催】三都県連携事業公開セミナー『接合から探る遺跡』（公益財団法人かながわ考古学財団）",
+    "source": "official"
   }
 ]
