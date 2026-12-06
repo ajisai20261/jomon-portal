@@ -383,6 +383,23 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 <div className={styles.contentGrid}>
                     <section className={styles.mainInfo}>
                         <h2 className={styles.sectionTitle}>施設概要</h2>
+                        <p
+                            style={{
+                                margin: "0 0 14px",
+                                padding: "12px 14px",
+                                borderRadius: "10px",
+                                background: "rgba(252, 248, 240, 0.9)",
+                                borderLeft: `3.5px solid ${REGION_COLORS[facility.region] ?? "#b8401a"}`,
+                                fontSize: "0.92rem",
+                                lineHeight: 1.7,
+                                color: "#3d2817",
+                            }}
+                        >
+                            <strong>{facility.name}</strong>は、{facility.prefecture}（{regionLabel}エリア）にある縄文時代の
+                            {facility.tags.length > 0 ? facility.tags.join("・") : "史跡・関連"}スポットです。
+                            所在地は{facility.address}
+                            {facility.access?.train ? `で、主なアクセスは${facility.access.train}` : ""}。
+                        </p>
                         <p className={styles.description}>{facility.description}</p>
 
                         {facility.access ? (

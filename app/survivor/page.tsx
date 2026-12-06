@@ -31,6 +31,21 @@ export const metadata: Metadata = {
   },
 };
 
+const SURVIVOR_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoGame',
+  name: '縄文サバイバー（Jomon Survivor）',
+  description:
+    '日本列島1万年の縄文時代を生き抜く完全無料・登録不要のブラウザサバイバルアクションゲーム。スマホ・PC対応。',
+  url: 'https://www.jomon-portal.jp/survivor',
+  image: 'https://www.jomon-portal.jp/images/survivor-icons/hero_1.webp',
+  inLanguage: 'ja',
+  genre: ['Action', 'Survival', 'Roguelite'],
+  gamePlatform: ['Web Browser'],
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'JPY' },
+};
+
 export default function SurvivorPage() {
   return (
     <main
@@ -47,6 +62,10 @@ export default function SurvivorPage() {
         overflow: 'hidden',
       }}
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(SURVIVOR_JSON_LD) }}
+      />
       <header
         style={{
           flexShrink: 0,

@@ -1,0 +1,46 @@
+# JOMON PORTAL（縄文ポータル）
+
+> 日本全国106カ所の縄文遺跡・博物館・資料館の見どころ・アクセス情報、毎日自動更新の全国縄文イベント情報、および完全無料の縄文ブラウザゲーム『縄文サバイバー』を提供する日本の縄文文化ポータルサイトです。
+
+- 公式サイト: https://www.jomon-portal.jp/
+- 公式X: https://x.com/Jomon_Portal
+- サイトマップ: https://www.jomon-portal.jp/sitemap.xml
+
+## 主なコンテンツ
+
+- [全国の縄文遺跡・博物館一覧（106カ所）](https://www.jomon-portal.jp/): 北海道から九州・沖縄まで全国106カ所の縄文遺跡・貝塚・環状列石・博物館を、エリア別・タグ別（世界遺産・国宝・博物館・貝塚・土偶・土器・環状列石・黒曜石）・現在地からの距離順で横断検索できます。
+- [全国の縄文イベント・企画展情報](https://www.jomon-portal.jp/events): 全国106施設の公式サイトおよびニュースから毎日自動更新される、企画展・特別展・講演会・体験ワークショップの一覧ページです。
+- [縄文サバイバー（無料ブラウザゲーム）](https://www.jomon-portal.jp/survivor): 登録不要・完全無料でスマホ・PCからそのまま遊べる、日本列島1万年の縄文時代を生き抜くサバイバルアクションゲームです。
+- [縄文サバイバー 遊び方・特徴・登場遺跡ガイド](https://www.jomon-portal.jp/survivor/guide): 『縄文サバイバー』のゲーム概要、遊び方、全国112ムラ・縄文図鑑・全国ランキングの詳細紹介ページです。
+- [このサイトについて](https://www.jomon-portal.jp/about): 運営方針、アイコンイラスト方針、お問い合わせ案内。
+
+## 地域別ショートカット
+
+- [北海道の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=Hokkaido)
+- [東北の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=Tohoku)
+- [関東の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=Kanto)
+- [中部の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=Chubu)
+- [近畿の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=Kinki)
+- [中国・四国の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=ChugokuShikoku)
+- [九州・沖縄の縄文遺跡・博物館](https://www.jomon-portal.jp/?region=KyushuOkinawa)
+
+## 代表的な掲載施設（一部抜粋）
+
+- [特別史跡 三内丸山遺跡（青森県）](https://www.jomon-portal.jp/facility/001)
+- [茅野市尖石縄文考古館（長野県・国宝土偶2体）](https://www.jomon-portal.jp/facility/002)
+- [特別史跡 加曽利貝塚（千葉県）](https://www.jomon-portal.jp/facility/003)
+- [八戸市埋蔵文化財センター 是川縄文館（青森県・国宝合掌土偶）](https://www.jomon-portal.jp/facility/004)
+- [若狭三方縄文博物館（福井県・鳥浜貝塚）](https://www.jomon-portal.jp/facility/006)
+- [上野原縄文の森（鹿児島県）](https://www.jomon-portal.jp/facility/008)
+- [大湯環状列石（秋田県・世界遺産）](https://www.jomon-portal.jp/facility/011)
+- [亀ヶ岡石器時代遺跡（青森県・世界遺産）](https://www.jomon-portal.jp/facility/014)
+- [函館市縄文文化交流センター（北海道・国宝中空土偶）](https://www.jomon-portal.jp/facility/031)
+- [釈迦堂遺跡博物館（山梨県・土偶1,116点）](https://www.jomon-portal.jp/facility/037)
+- [十日町市博物館（新潟県・国宝火焔型土器）](https://www.jomon-portal.jp/facility/046)
+- [舟形町歴史民俗資料館（山形県・国宝縄文の女神）](https://www.jomon-portal.jp/facility/049)
+- [大平山元遺跡 むーもん館（青森県・世界遺産・日本最古級の土器）](https://www.jomon-portal.jp/facility/085)
+
+## 特徴と引用時のご案内
+
+- 各遺跡ページには一次公式情報（自治体・博物館・文化庁データベース等）に基づく所在地・緯度経度・交通アクセス・見どころ・公式サイトURLを掲載しています。
+- 休館日・展示替・冬季閉鎖などの最新状況は各施設の公式リンク先で最終確認することを推奨しています。
