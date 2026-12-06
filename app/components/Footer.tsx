@@ -31,6 +31,15 @@ export default function Footer() {
             𝕏 公式X
           </a>
           <span className={styles.sep}>|</span>
+          <a
+            href="https://note.com/jomon_portal"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.linkBtn}
+          >
+            📝 公式note
+          </a>
+          <span className={styles.sep}>|</span>
           <Link href="/privacy-policy" className={styles.linkBtn}>
             プライバシーポリシー
           </Link>

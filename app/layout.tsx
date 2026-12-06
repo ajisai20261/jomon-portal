@@ -100,7 +100,7 @@ const WEBSITE_JSON_LD = {
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
-      sameAs: ["https://x.com/Jomon_Portal"],
+      sameAs: ["https://x.com/Jomon_Portal", "https://note.com/jomon_portal"],
       logo: `${SITE_URL}/favicon.svg`,
     },
   ],

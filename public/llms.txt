@@ -4,6 +4,7 @@
 
 - 公式サイト: https://www.jomon-portal.jp/
 - 公式X: https://x.com/Jomon_Portal
+- 公式note: https://note.com/jomon_portal
 - サイトマップ: https://www.jomon-portal.jp/sitemap.xml
 
 ## 主なコンテンツ

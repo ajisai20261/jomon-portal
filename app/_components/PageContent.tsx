@@ -395,6 +395,29 @@ export default function PageContent({
               >
                 𝕏 公式X
               </a>
+              <a
+                href="https://note.com/jomon_portal/n/n906557d252df"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "6px",
+                  background: "rgba(255, 255, 255, 0.16)",
+                  backdropFilter: "blur(8px)",
+                  color: "#fff",
+                  padding: "9px 15px",
+                  borderRadius: "999px",
+                  fontWeight: 600,
+                  fontSize: "0.86rem",
+                  textDecoration: "none",
+                  border: "1px solid rgba(255, 255, 255, 0.3)",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                📝 note
+              </a>
             </div>
           </div>
         </header>
