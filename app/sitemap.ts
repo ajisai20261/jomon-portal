@@ -1,42 +1,66 @@
 import { MetadataRoute } from "next";
-import { readFileSync } from "fs";
+import fs from "fs";
+import path from "path";
 
 export const dynamic = "force-dynamic";
 
-// 🔴 唯一の正解：/root/jomon-portal/app/data/facilities.json
-const DATA_FACILITIES_PATH = '/root/jomon-portal/app/data/facilities.json';
-const BASE_URL = "https://jomon-portal.web.app";
+const BASE_URL = "https://www.jomon-portal.jp";
+
+function loadFacilities(): Array<{ id: string }> {
+  const prodPath = "/root/jomon-portal/app/data/facilities.json";
+  const targetPath = fs.existsSync(prodPath)
+    ? prodPath
+    : path.join(process.cwd(), "app", "data", "facilities.json");
+  const content = fs.readFileSync(targetPath, "utf-8");
+  return JSON.parse(content);
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  try {
-    const facilitiesContent = readFileSync(DATA_FACILITIES_PATH, 'utf-8');
-    const facilitiesData = JSON.parse(facilitiesContent);
+  const now = new Date();
+  const staticPages: MetadataRoute.Sitemap = [
+    {
+      url: `${BASE_URL}/`,
+      lastModified: now,
+      changeFrequency: "daily",
+      priority: 1.0,
+    },
+    {
+      url: `${BASE_URL}/events`,
+      lastModified: now,
+      changeFrequency: "daily",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/survivor`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/about`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
+      url: `${BASE_URL}/privacy-policy`,
+      lastModified: now,
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
+  ];
 
-    const facilityPages: MetadataRoute.Sitemap = facilitiesData.map((f: any) => ({
-      url: `${BASE_URL}/facility/${f.id}/`,
-      lastModified: new Date(),
-      changeFrequency: "daily" as const,
+  try {
+    const facilitiesData = loadFacilities();
+    const facilityPages: MetadataRoute.Sitemap = facilitiesData.map((f) => ({
+      url: `${BASE_URL}/facility/${f.id}`,
+      lastModified: now,
+      changeFrequency: "weekly",
       priority: 0.8,
     }));
-
-    return [
-      {
-        url: `${BASE_URL}/`,
-        lastModified: new Date(),
-        changeFrequency: "daily" as const,
-        priority: 1.0,
-      },
-      ...facilityPages,
-    ];
+    return [...staticPages, ...facilityPages];
   } catch (error) {
-    console.error('[sitemap] Error reading facilities:', error);
-    return [
-      {
-        url: `${BASE_URL}/`,
-        lastModified: new Date(),
-        changeFrequency: "daily" as const,
-        priority: 1.0,
-      },
-    ];
+    console.error("[sitemap] Error reading facilities:", error);
+    return staticPages;
   }
 }

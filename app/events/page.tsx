@@ -9,9 +9,19 @@ export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: '縄文イベント情報｜JOMON PORTAL',
+  title: '縄文イベント情報・企画展カレンダー',
   description:
-    '日本全国の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。公式Xの遺跡・博物館リストから毎日自動更新しています。',
+    '日本全国の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。全国の公式サイトから毎日自動更新しています。',
+  alternates: {
+    canonical: '/events',
+  },
+  openGraph: {
+    title: '縄文イベント情報・企画展カレンダー｜JOMON PORTAL',
+    description:
+      '日本全国の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。',
+    url: 'https://www.jomon-portal.jp/events',
+    type: 'website',
+  },
 };
 
 function resolveEventsPath(): string {
@@ -36,5 +46,38 @@ function loadEventsSync(): JomonEvent[] {
 
 export default async function EventsPage() {
   const events = loadEventsSync();
-  return <EventsClient initialEvents={events} />;
+  const eventListJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: '全国の縄文イベント・企画展一覧',
+    itemListElement: events.slice(0, 20).map((ev, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      item: {
+        '@type': 'Event',
+        name: ev.title,
+        startDate: ev.date_start,
+        endDate: ev.date_end || ev.date_start,
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        eventStatus: 'https://schema.org/EventScheduled',
+        location: {
+          '@type': 'Place',
+          name: ev.facility_name || ev.prefecture || '縄文関連施設',
+          address: ev.prefecture || '日本',
+        },
+        description: ev.description || ev.title,
+        url: ev.url || 'https://www.jomon-portal.jp/events',
+      },
+    })),
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(eventListJsonLd) }}
+      />
+      <EventsClient initialEvents={events} />
+    </>
+  );
 }

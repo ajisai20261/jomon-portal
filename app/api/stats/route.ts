@@ -1,227 +1,164 @@
-import { NextResponse, NextRequest } from 'next/server';
+import { NextResponse } from "next/server";
+import fs from "fs";
+import path from "path";
+import { getJstDateString, loadAnalytics } from "../../lib/analytics";
 
-interface VercelStatsResponse {
-  data?: {
-    total?: number;
-    archives?: Array<{ timestamp: number; count: number }>;
-  };
+export const dynamic = "force-dynamic";
+
+function resolveDataFile(filename: string): string {
+  const prodPath = `/root/jomon-portal/app/data/${filename}`;
+  if (fs.existsSync(prodPath)) return prodPath;
+  return path.join(process.cwd(), "app", "data", filename);
 }
 
-interface StatsData {
-  pageviews: number;
-  visitors: number;
-  daily: Array<{ date: string; views: number; visitors: number }>;
-  error?: string;
+function loadJsonArray(filename: string): any[] {
+  try {
+    const filePath = resolveDataFile(filename);
+    if (!fs.existsSync(filePath)) return [];
+    const parsed = JSON.parse(fs.readFileSync(filePath, "utf-8"));
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function getDateDaysAgo(daysAgo: number): string {
+  const d = new Date(Date.now() - daysAgo * 24 * 60 * 60 * 1000);
+  return getJstDateString(d);
 }
 
 /**
- * Vercel Analytics API から統計データを取得
+ * 自社アクセス解析＆サイト統計 API
  * GET /api/stats
  */
-export async function GET(request: NextRequest) {
-  const projectId = process.env.PROJECT_ID;
-  const token = process.env.VERCEL_AUTH_TOKEN;
-
-  console.log('[STATS] API request started');
-  console.log(`  PROJECT_ID: ${projectId ? '✓ set' : '✗ missing'}`);
-  console.log(`  VERCEL_AUTH_TOKEN: ${token ? '✓ set' : '✗ missing'}`);
-
-  // 認証情報チェック - デバッグ情報を詳しく返す
-  if (!projectId || !token) {
-    const debugInfo = [
-      `PROJECT_ID: ${projectId ? '✓ set (' + projectId.substring(0, 10) + '...)' : '✗ MISSING'}`,
-      `VERCEL_AUTH_TOKEN: ${token ? '✓ set (' + token.substring(0, 10) + '...)' : '✗ MISSING'}`
-    ].join(' | ');
-
-    console.warn('[STATS] Missing Vercel credentials:', debugInfo);
-    return NextResponse.json({
-      pageviews: 0,
-      visitors: 0,
-      daily: [],
-      error: `環境変数が正しく設定されていません → ${debugInfo}`
-    }, { status: 200 });
-  }
-
+export async function GET() {
   try {
-    // 過去7日間のタイムスタンプを計算
-    const now = new Date();
-    const sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
-    const since = Math.floor(sevenDaysAgo.getTime() / 1000);
-    const until = Math.floor(now.getTime() / 1000);
+    const store = loadAnalytics();
+    const facilities = loadJsonArray("facilities.json");
+    const events = loadJsonArray("events.json");
+    const ranking = loadJsonArray("survivor-ranking.json");
 
-    console.log('[STATS] Fetching Vercel Analytics...');
-    console.log(`  Period: ${new Date(since * 1000).toISOString()} to ${new Date(until * 1000).toISOString()}`);
+    const facilityNameMap = new Map<string, string>(
+      facilities.map((f: any) => [`/facility/${f.id}`, `${f.name}（${f.prefecture}）`])
+    );
 
-    // Pageviews データ取得
-    console.log('[STATS] Fetching pageviews...');
-    const pageviewsUrl = `https://api.vercel.com/v1/analytics/stats?projectId=${projectId}&since=${since}&until=${until}`;
-    console.log(`  URL: ${pageviewsUrl.split('?')[0]}?...`);
+    const todayStr = getJstDateString();
+    const last14Dates: string[] = [];
+    for (let i = 13; i >= 0; i--) {
+      last14Dates.push(getDateDaysAgo(i));
+    }
+    const last7Set = new Set(last14Dates.slice(-7));
+    const last30Dates: string[] = [];
+    for (let i = 29; i >= 0; i--) {
+      last30Dates.push(getDateDaysAgo(i));
+    }
+    const last30Set = new Set(last30Dates);
 
-    const pageviewsRes = await fetch(pageviewsUrl, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Content-Type': 'application/json',
-      },
-    });
+    let todayPv = 0;
+    let todayUu = 0;
+    let pv7d = 0;
+    let uu7d = 0;
+    let pv30d = 0;
+    let uu30d = 0;
+    let totalPv = 0;
 
-    if (!pageviewsRes.ok) {
-      const errText = await pageviewsRes.text();
-      console.error(`[STATS] Pageviews API error: HTTP ${pageviewsRes.status}`);
-      console.error(`  Response: ${errText.substring(0, 300)}`);
-      throw new Error(`Vercel API error: ${pageviewsRes.status}`);
+    const devices30d = { mobile: 0, desktop: 0 };
+    const referrers30d = { google: 0, x: 0, yahoo: 0, direct: 0, other: 0 };
+    const pathCounts30d = new Map<string, number>();
+
+    for (const [dateStr, day] of Object.entries(store.daily)) {
+      totalPv += day.pv || 0;
+      if (dateStr === todayStr) {
+        todayPv = day.pv || 0;
+        todayUu = day.uu || 0;
+      }
+      if (last7Set.has(dateStr)) {
+        pv7d += day.pv || 0;
+        uu7d += day.uu || 0;
+      }
+      if (last30Set.has(dateStr)) {
+        pv30d += day.pv || 0;
+        uu30d += day.uu || 0;
+        devices30d.mobile += day.devices?.mobile || 0;
+        devices30d.desktop += day.devices?.desktop || 0;
+        referrers30d.google += day.referrers?.google || 0;
+        referrers30d.x += day.referrers?.x || 0;
+        referrers30d.yahoo += day.referrers?.yahoo || 0;
+        referrers30d.direct += day.referrers?.direct || 0;
+        referrers30d.other += day.referrers?.other || 0;
+
+        for (const [p, cnt] of Object.entries(day.paths || {})) {
+          pathCounts30d.set(p, (pathCounts30d.get(p) || 0) + cnt);
+        }
+      }
     }
 
-    const pageviewsData = await pageviewsRes.json();
-    console.log('[STATS] Pageviews response received');
-    console.log(`  Data structure:`, Object.keys(pageviewsData));
-
-    // Visitors データ取得
-    console.log('[STATS] Fetching visitors...');
-    const visitorsUrl = `https://api.vercel.com/v1/analytics/stats?projectId=${projectId}&since=${since}&until=${until}&metric=visitors`;
-    const visitorsRes = await fetch(visitorsUrl, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Content-Type': 'application/json',
-      },
-    });
-
-    if (!visitorsRes.ok) {
-      const errText = await visitorsRes.text();
-      console.error(`[STATS] Visitors API error: HTTP ${visitorsRes.status}`);
-      console.error(`  Response: ${errText.substring(0, 300)}`);
-      throw new Error(`Vercel API error: ${visitorsRes.status}`);
-    }
-
-    const visitorsData = await visitorsRes.json();
-    console.log('[STATS] Visitors response received');
-
-    // データをパース
-    const stats = parseVercelResponse(pageviewsData, visitorsData);
-
-    console.log('[STATS] ✓ Successfully parsed data');
-    console.log(`  Total pageviews: ${stats.pageviews}`);
-    console.log(`  Total visitors: ${stats.visitors}`);
-    console.log(`  Daily data points: ${stats.daily.length}`);
-
-    return NextResponse.json(stats);
-  } catch (error) {
-    console.error('[STATS] ✗ Exception in stats API:');
-    console.error(`  ${error instanceof Error ? error.message : String(error)}`);
-    console.error(`  Stack: ${error instanceof Error ? error.stack : 'N/A'}`);
-
-    // エラー時も正常な JSON を返す
-    return NextResponse.json({
-      pageviews: 0,
-      visitors: 0,
-      daily: [],
-      error: error instanceof Error ? error.message : 'Unknown error'
-    }, { status: 200 });
-  }
-}
-
-/**
- * Vercel API レスポンスをパース
- */
-function parseVercelResponse(pageviewsData: any, visitorsData: any): StatsData {
-  console.log('[STATS] Parsing Vercel response...');
-
-  // データ構造の確認
-  console.log(`  Pageviews data type: ${typeof pageviewsData}`);
-  console.log(`  Pageviews keys: ${pageviewsData ? Object.keys(pageviewsData).join(', ') : 'null'}`);
-
-  // 複数のデータ構造パターンに対応
-  const pageviewsTotal = extractTotal(pageviewsData);
-  const pageviewsArchives = extractArchives(pageviewsData);
-  const visitorsTotal = extractTotal(visitorsData);
-  const visitorsArchives = extractArchives(visitorsData);
-
-  console.log(`  Pageviews total: ${pageviewsTotal}`);
-  console.log(`  Pageviews archives: ${pageviewsArchives.length} points`);
-  console.log(`  Visitors total: ${visitorsTotal}`);
-  console.log(`  Visitors archives: ${visitorsArchives.length} points`);
-
-  // 日ごとのデータを構築
-  const daily: StatsData['daily'] = [];
-  const dateMap = new Map<string, { views: number; visitors: number }>();
-
-  // ページビューデータを追加
-  pageviewsArchives.forEach(({ timestamp, count }) => {
-    const date = new Date(timestamp * 1000).toISOString().split('T')[0];
-    if (!dateMap.has(date)) {
-      dateMap.set(date, { views: 0, visitors: 0 });
-    }
-    dateMap.get(date)!.views += count;
-  });
-
-  // ビジターデータを追加
-  visitorsArchives.forEach(({ timestamp, count }) => {
-    const date = new Date(timestamp * 1000).toISOString().split('T')[0];
-    if (!dateMap.has(date)) {
-      dateMap.set(date, { views: 0, visitors: 0 });
-    }
-    dateMap.get(date)!.visitors += count;
-  });
-
-  // ソートして daily に追加
-  Array.from(dateMap.entries())
-    .sort((a, b) => a[0].localeCompare(b[0]))
-    .forEach(([date, data]) => {
-      daily.push({
+    const daily14 = last14Dates.map((date) => {
+      const d = store.daily[date];
+      return {
         date,
-        views: data.views,
-        visitors: data.visitors,
-      });
+        label: date.slice(5).replace("-", "/"),
+        pv: d?.pv || 0,
+        uu: d?.uu || 0,
+      };
     });
 
-  return {
-    pageviews: pageviewsTotal,
-    visitors: visitorsTotal,
-    daily,
-  };
-}
+    const STATIC_LABELS: Record<string, string> = {
+      "/": "トップページ",
+      "/events": "イベント情報",
+      "/survivor": "縄文サバイバー（ゲーム）",
+      "/about": "このサイトについて",
+      "/privacy-policy": "プライバシーポリシー",
+    };
 
-/**
- * レスポンスから total を抽出（複数のパターンに対応）
- */
-function extractTotal(data: any): number {
-  if (!data) return 0;
+    const topPages = Array.from(pathCounts30d.entries())
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 15)
+      .map(([p, views]) => ({
+        path: p,
+        label: STATIC_LABELS[p] || facilityNameMap.get(p) || p,
+        views,
+      }));
 
-  // パターン1: data.total
-  if (typeof data.total === 'number') {
-    return data.total;
-  }
+    // 今後のイベント件数
+    const activeEventsCount = events.filter((e: any) => {
+      const end = e.date_end || e.date_start || "";
+      return end >= todayStr;
+    }).length;
 
-  // パターン2: data.data.total
-  if (data.data && typeof data.data.total === 'number') {
-    return data.data.total;
-  }
+    const topScore =
+      ranking.length > 0
+        ? Math.max(...ranking.map((r: any) => Number(r.score) || 0))
+        : 0;
 
-  // パターン3: archives から集計
-  const archives = extractArchives(data);
-  return archives.reduce((sum, item) => sum + item.count, 0);
-}
-
-/**
- * レスポンスから archives を抽出（複数のパターンに対応）
- */
-function extractArchives(
-  data: any
-): Array<{ timestamp: number; count: number }> {
-  if (!data) return [];
-
-  // パターン1: data.archives
-  if (Array.isArray(data.archives)) {
-    return data.archives.filter(
-      (item: any) => typeof item.timestamp === 'number' && typeof item.count === 'number'
+    return NextResponse.json({
+      updatedAt: store.updatedAt,
+      summary: {
+        todayPv,
+        todayUu,
+        pv7d,
+        uu7d,
+        pv30d,
+        uu30d,
+        totalPv,
+      },
+      daily14,
+      topPages,
+      devices30d,
+      referrers30d,
+      siteMetrics: {
+        facilitiesCount: facilities.length,
+        activeEventsCount,
+        totalEventsCount: events.length,
+        survivorPlayersCount: ranking.length,
+        survivorTopScore: topScore,
+      },
+    });
+  } catch (error) {
+    console.error("[STATS] Error:", error);
+    return NextResponse.json(
+      { error: error instanceof Error ? error.message : "Failed to load stats" },
+      { status: 500 }
     );
   }
-
-  // パターン2: data.data.archives
-  if (data.data && Array.isArray(data.data.archives)) {
-    return data.data.archives.filter(
-      (item: any) => typeof item.timestamp === 'number' && typeof item.count === 'number'
-    );
-  }
-
-  return [];
 }

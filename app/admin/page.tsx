@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import AnalyticsPanel from "./_components/AnalyticsPanel";
 
 interface Facility {
   id: string;
@@ -76,6 +77,7 @@ export default function AdminPage() {
   // 認証
   const [password, setPassword] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [activeTab, setActiveTab] = useState<"analytics" | "facilities">("analytics");
 
   // 施設管理
   const [facilities, setFacilities] = useState<Facility[]>([]);
@@ -712,7 +714,45 @@ export default function AdminPage() {
         </div>
       )}
 
+      {/* タブ切り替え */}
+      <div style={{ display: "flex", gap: "10px", marginBottom: "24px", borderBottom: "1px solid #e5e7eb", paddingBottom: "12px" }}>
+        <button
+          onClick={() => setActiveTab("analytics")}
+          style={{
+            padding: "10px 18px",
+            backgroundColor: activeTab === "analytics" ? "#b8401a" : "#f3f4f6",
+            color: activeTab === "analytics" ? "#fff" : "#374151",
+            border: "none",
+            borderRadius: "8px",
+            cursor: "pointer",
+            fontSize: "14px",
+            fontWeight: 700,
+          }}
+        >
+          📊 アナリティクス & SEO
+        </button>
+        <button
+          onClick={() => setActiveTab("facilities")}
+          style={{
+            padding: "10px 18px",
+            backgroundColor: activeTab === "facilities" ? "#b8401a" : "#f3f4f6",
+            color: activeTab === "facilities" ? "#fff" : "#374151",
+            border: "none",
+            borderRadius: "8px",
+            cursor: "pointer",
+            fontSize: "14px",
+            fontWeight: 700,
+          }}
+        >
+          🏛️ 施設管理 ({facilities.length})
+        </button>
+      </div>
+
+      {/* ========== アナリティクスセクション ========== */}
+      {activeTab === "analytics" && <AnalyticsPanel />}
+
       {/* ========== 施設一覧セクション ========== */}
+      {activeTab === "facilities" && (
       <section>
         <div style={{
           display: "flex",
@@ -926,6 +966,7 @@ export default function AdminPage() {
           </div>
         )}
       </section>
+      )}
 
       {/* ========== 編集モーダル ========== */}
       {showEditModal && editingFacility && (

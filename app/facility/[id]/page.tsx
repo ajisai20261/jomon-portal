@@ -128,10 +128,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
         title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
         description: metaDesc,
         keywords: [facility.name, facility.prefecture, ...facility.tags, '縄文', '遺跡', '博物館', '縄文時代', 'JOMON PORTAL'],
+        alternates: {
+            canonical: `https://www.jomon-portal.jp/facility/${facility.id}`,
+        },
         openGraph: {
             title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
             description: metaDesc,
-            url: `https://www.jomon-portal.jp/facility/${facility.id}/`,
+            url: `https://www.jomon-portal.jp/facility/${facility.id}`,
             siteName: 'JOMON PORTAL',
             images: facility.thumbnail ? [{ url: `https://www.jomon-portal.jp${facility.thumbnail}`, alt: facility.name }] : [],
             locale: 'ja_JP',
