@@ -3170,7 +3170,7 @@
     "address": "北海道苫小牧市字静川93番地7〜11",
     "description": "苫小牧市東部の厚真台地に立地する縄文時代中期の大規模集落跡（1987年国指定史跡）。東西2つの台地から33軒の竪穴建物跡と、延長約139m・上幅2〜3m・深さ1〜1.8mに及ぶ全国的にも極めて珍しい縄文時代の環壕（かんごう）が発見されました。関連資料は苫小牧市美術博物館で収蔵・展示されています（※現地周辺道路は行き帰りで一方通行規制あり）。",
     "url": "https://www.city.tomakomai.hokkaido.jp/kyoiku/shogaigakushu/bunka/bunkazai/shinobunkazai/shizukawaiseki.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_shizukawa_moat.png",
     "tags": [
       "土器"
     ],
@@ -3228,7 +3228,7 @@
     "address": "山形県飽海郡遊佐町大字女鹿字三崎山",
     "description": "1954年に採石作業中、中国・殷時代（紀元前11世紀頃）の系統とされる青銅刀子（東京国立博物館蔵）が発見され、周辺から縄文時代後・晩期（加曽利B1式期など）の土器やシカ骨が確認された著名な遺跡。縄文時代の日本海沿岸と東アジア大陸との交流を考える上で極めて貴重な文化財です（※現地に展示施設はなく、複製や伴出土器は遊佐町や山形県立博物館等で関連展示されることがあります）。",
     "url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-ruins/ruin-misakiyama-a",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_misakiyama_bronze.png",
     "tags": [
       "土器"
     ],
@@ -3286,7 +3286,7 @@
     "address": "岩手県大船渡市赤崎町字大洞",
     "description": "三陸海岸中央・大船渡湾奥の小半島丘陵（標高約31m）を中心に営まれた縄文時代晩期の貝塚（2001年国指定史跡）。東北の縄文晩期を代表する「大洞式土器」の標式遺跡として知られます。陸前赤崎駅前の「大洞ふれあい交流館」（赤崎町字大洞111-2）で解説パネルを見学できるほか、出土品は大船渡市立博物館（末崎町字大浜221-86）で展示されています。",
     "url": "https://www.city.ofunato.iwate.jp/archive/p20260205140304",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_obora_doki.png",
     "tags": [
       "貝塚",
       "土器"
@@ -3522,7 +3522,7 @@
     "address": "神奈川県横須賀市夏島町",
     "description": "かつて東京湾に浮かぶ孤島だった夏島（現在は埋立てにより陸続き）の斜面に形成された縄文時代早期〜前期の貝塚（国指定史跡）。日本で最も古い貝塚の一つとして考古学史上極めて重要です。※横須賀市の管理地につき普段は入口が施錠され一般立入禁止。NPO法人よこすかシティガイド協会等の公認ガイドツアー参加により現地見学が可能です。",
     "url": "https://www.city.yokosuka.kanagawa.jp/8120/bunkazai/kuni10.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_natsushima_doki.png",
     "tags": [
       "貝塚",
       "土器"
@@ -3552,7 +3552,7 @@
     "address": "東京都神津島村砂糠崎（関連展示：神津島郷土資料館 東京都神津島村118）",
     "description": "後期旧石器時代から縄文時代にかけて、海を越えて伊豆半島・伊豆大島・本州各地へ運ばれた良質な黒曜石の代表的原産地。海食崖に黒曜石の地層がダイナミックに露出しています。砂糠崎本体への直接立ち入りは困難ですが、多幸湾の船客待合所から徒歩約3分の「黒曜石展望地」から露頭を間近に望めるほか、神津島郷土資料館（大人300円・月曜休館［7〜8月・年末年始無休］）で詳細を学べます。",
     "url": "https://www.vill.kouzushima.tokyo.jp/kankou/",
-    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
+    "thumbnail": "/images/survivor-icons/unique_kozushima_obsidian.png",
     "tags": [
       "黒曜石",
       "博物館"
@@ -3611,7 +3611,7 @@
     "address": "新潟県村上市岩崩612-118（遺跡本体は奥三面ダムに水没）",
     "description": "奥三面ダム建設により水没した山間部の縄文時代後・晩期の大規模遺跡。2015年に国指定重要文化財となった出土品1,718点（人面付土器残欠や磨製石斧製作資料など）は、日本海側と太平洋側を結ぶ広域交流と豊かな精神文化を伝えます。出土品は体験型ミュージアム「縄文の里・朝日（奥三面歴史交流館）」（月曜［祝日の場合翌日］・年末年始休館）で展示されています。",
     "url": "https://www.city.murakami.lg.jp/site/kanko/joumonnnosato-asahi.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_motoyashiki_jade.png",
     "tags": [
       "博物館",
       "土器"
@@ -3671,7 +3671,7 @@
     "address": "富山県下新川郡朝日町不動堂5",
     "description": "黒部川旧扇状地上に営まれた縄文時代中期初頭〜中葉の大規模集落跡（国指定史跡）。東西17m・南北8mに及ぶ縄文中期日本最大級の大型竪穴住居跡が発掘されたことで知られ、現在は史跡公園（無料・散策自由）として整備されています。近隣の「まいぶんKAN」（不動堂214）とあわせて見学できます（※火曜・祝日・積雪時等一部利用制限あり）。",
     "url": "https://www.town.asahi.toyama.jp/soshiki/maibunkan/1545442407289.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_fudodo_longhouse.png",
     "tags": [
       "博物館"
     ],
@@ -3844,7 +3844,7 @@
     "address": "愛知県田原市伊川津町郷中87-1・87-2",
     "description": "渥美半島先端近くの伊川津神明社境内周辺に広がる縄文時代後期〜晩期の大型貝塚（1974年愛知県指定史跡）。多数の埋葬人骨や遺物が出土し、なかでも歯を加工した「叉状研歯（さじょうけんし）」のある頭骨や「有髯（ゆうぜん）土偶」は全国的に著名です。関連資料は田原市博物館や吉胡貝塚資料館等で学べます（※現地に専用駐車場なし）。",
     "url": "https://www.taharakankou.gr.jp/spot/spot.php?search_category1=&spot_id=49",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_ikawazu_dogu.png",
     "tags": [
       "貝塚",
       "土偶"
@@ -4254,7 +4254,7 @@
     "address": "長崎県対馬市上県町越高（関連展示：対馬博物館 対馬市厳原町今屋敷668-2）",
     "description": "対馬最古の縄文遺跡となる早期末〜前期前葉（約6,000年前）の重要遺跡（2025年3月10日国指定史跡）。九州の縄文文化と朝鮮半島南部の新石器文化双方の特徴を有する土器・石器・黒曜石や炉跡が検出され、海峡を越えた日韓交流の境界域の実態を物語ります。関連展示は対馬博物館（木曜［祝日の場合翌平日］休館）で見学できます。",
     "url": "https://online.bunka.go.jp/heritages/detail/569411",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_koshidaka_sobata.png",
     "tags": [
       "土器",
       "黒曜石"
@@ -4344,7 +4344,7 @@
     "address": "沖縄県うるま市石川伊波485",
     "description": "1920年（大正9年）に大山柏氏が発掘調査を実施した沖縄先史考古学の記念碑的な国指定史跡。厚さ約60cmの貝層から各種貝類・魚骨・獣骨とともに、石器・土器・骨製品・貝製品が豊富に出土しました。近隣の石川歴史民俗資料館とあわせて見学できます（※住宅地裏手に所在・無料駐車場3台）。",
     "url": "https://online.bunka.go.jp/heritages/detail/139844",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_iha_doki.png",
     "tags": [
       "貝塚",
       "土器"
