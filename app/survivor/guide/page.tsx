@@ -93,6 +93,8 @@ const STRUCTURED_DATA = {
         'https://www.jomon-portal.jp/images/game/jomon-survivor-title.jpg',
         'https://www.jomon-portal.jp/images/game/jomon-survivor-play.jpg',
         'https://www.jomon-portal.jp/images/game/jomon-survivor-mura.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-ending.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-kaizuka.jpg',
         'https://www.jomon-portal.jp/images/game/jomon-survivor-result.jpg',
       ],
       inLanguage: 'ja',
@@ -290,38 +292,66 @@ export default function SurvivorGuidePage() {
           </figure>
         </div>
 
-        {/* 特徴3 */}
-        <div className={styles.featureSingle}>
-          <h3 className={styles.h3}>3. 1,000秒の生存だけではない「全11種類のマルチエンディング」</h3>
-          <p className={styles.featureBody}>
-            ゴールはただ1,000秒を生き残るだけではありません。
-            丸木舟で日本列島の境界を越えて朝鮮半島・大陸・南島・北方など外海へ旅立つフロンティアルートや、膨大な貝殻を積み上げて迎えるルート、
-            さらには特定条件を満たした者だけが辿り着く真エンディングなど、<strong>プレイスタイルと探索次第で分岐する全11種類のマルチエンディング</strong>を収録しています。
-          </p>
+        {/* 特徴3 + マルチエンディング画面 */}
+        <div className={styles.featureBlock}>
+          <div>
+            <h3 className={styles.h3}>3. 1,000秒の生存だけではない「全11種類のマルチエンディング」</h3>
+            <p className={styles.featureBody}>
+              ゴールはただ1,000秒を生き残るだけではありません。
+              丸木舟で日本列島の境界を越えて朝鮮半島・大陸・南島・北方など外海へ旅立つフロンティアルートや、膨大な貝殻を積み上げて迎えるルート、
+              さらには特定条件を満たした者だけが辿り着く真エンディングなど、<strong>プレイスタイルと探索次第で分岐する全11種類のマルチエンディング</strong>を収録しています。
+            </p>
+          </div>
+          <figure className={`${styles.figureLight} ${styles.figureCompact}`}>
+            <Image
+              src="/images/game/jomon-survivor-ending.jpg"
+              alt="縄文サバイバーのマルチエンディング例「縄文からの遠航 END III 蒼き日本海を越え、沿海州へ」"
+              width={315}
+              height={412}
+              className={styles.screenshotImg}
+            />
+            <figcaption className={styles.captionLight}>
+              マルチエンディング例：丸木舟で外海へ漕ぎ出し、対岸の大陸を目指す「縄文からの遠航」ルート。
+            </figcaption>
+          </figure>
         </div>
 
-        {/* 特徴4 + リザルト画面 */}
-        <div className={styles.featureBlock}>
+        {/* 特徴4 + マイ貝塚（成長）＆リザルト画面 */}
+        <div className={styles.featureStacked}>
           <div>
             <h3 className={styles.h3}>4. 石器・土偶・丸木舟、そして「マイ貝塚」での強化＆ランキング</h3>
             <p className={styles.featureBody}>
               黒曜石の槍・磨製石斧・火焔土器・相棒の縄文犬・携帯丸木舟などの装備を組み合わせて強力な「超進化」を狙うローグライト要素が充実。
-              旅の途中で倒れても、持ち帰った貝殻は<strong>「マイ貝塚」</strong>に積み上がり、基礎ステータスの永続強化や高難度モードの解放に活用できます。
+              旅の途中で倒れても、持ち帰った貝殻は<strong>「マイ貝塚」</strong>に積み上がり、攻撃力・最大HP・移動速度・回収範囲などの基礎ステータス強化や、能力振り直し・祖霊の復活といった永続成長、高難度モードの解放に活用できます。
               リザルト画面からは、480通りの<strong>「縄文の二つ名」</strong>を選んで全国オンラインランキングへ記録を登録可能です。
             </p>
           </div>
-          <figure className={styles.figureLight}>
-            <Image
-              src="/images/game/jomon-survivor-result.jpg"
-              alt="サバイバル記録のリザルト画面。マイ貝塚での強化や縄文の二つ名ランキング登録"
-              width={1024}
-              height={835}
-              className={styles.screenshotImg}
-            />
-            <figcaption className={styles.captionLight}>
-              リザルト画面：獲得した貝殻はマイ貝塚へ引き継がれ、そのまま「縄文の二つ名」でランキング登録できます。
-            </figcaption>
-          </figure>
+          <div className={styles.figurePair}>
+            <figure className={styles.figureLight}>
+              <Image
+                src="/images/game/jomon-survivor-kaizuka.jpg"
+                alt="マイ貝塚の永続強化画面。持ち帰った貝殻で攻撃力・最大HP・移動速度・回収範囲などを強化"
+                width={315}
+                height={319}
+                className={styles.screenshotImg}
+              />
+              <figcaption className={styles.captionLight}>
+                マイ貝塚（成長の例）：持ち帰った貝殻を積み上げて貝塚をレベルアップし、基礎ステータスや特殊能力を永続強化。
+              </figcaption>
+            </figure>
+            <figure className={styles.figureLight}>
+              <Image
+                src="/images/game/jomon-survivor-result.jpg"
+                alt="サバイバル記録のリザルト画面。マイ貝塚での強化や縄文の二つ名ランキング登録"
+                width={1024}
+                height={835}
+                className={styles.screenshotImg}
+              />
+              <figcaption className={styles.captionLight}>
+                リザルト画面：獲得した貝殻はマイ貝塚へ引き継がれ、そのまま「縄文の二つ名」でランキング登録できます。
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
