@@ -47,8 +47,13 @@ const GEMINI_API_KEY = process.env.GEMINI_API_KEY20261336 || process.env.GEMINI_
 const MAX_TWEETS = Math.max(5, Math.min(100, Number(process.env.MAX_TWEETS) || 50));
 const SEARCH_MAX_TWEETS = Math.max(5, Math.min(100, Number(process.env.SEARCH_MAX_TWEETS) || 40));
 const DEFAULT_SEARCH_TERMS = [
-  '縄文 (企画展 OR 特別展 OR 見学会 OR 講座 OR ワークショップ OR 体験) lang:ja',
-  '(土偶 OR 貝塚 OR 環状列石) (企画展 OR 特別展 OR 見学会 OR 講座 OR 体験) lang:ja',
+  '縄文 企画展',
+  '縄文 特別展',
+  '縄文 見学会',
+  '縄文 講座',
+  '縄文 ワークショップ',
+  '土偶 企画展',
+  '貝塚 企画展',
 ];
 const X_SEARCH_TERMS = process.env.X_SEARCH_TERMS
   ? process.env.X_SEARCH_TERMS.split('||').map((s) => s.trim()).filter(Boolean)
@@ -118,7 +123,8 @@ function normalizeApifyItems(items) {
   if (!Array.isArray(items)) return [];
   return items
     .map((item) => {
-      if (item.isRetweet || item.retweetedStatus || item.retweeted_status) return null;
+      if (!item || typeof item !== 'object') return null;
+      if (item.isRetweet === true) return null;
       const id = String(item.id || item.id_str || item.tweetId || '').trim();
       const text = String(item.text || item.fullText || item.full_text || '').trim();
       if (!id || !text || text.startsWith('RT @')) return null;
@@ -154,6 +160,11 @@ async function callApifyActor(payload, label) {
   }
 
   const items = await res.json();
+  const rawCount = Array.isArray(items) ? items.length : 0;
+  console.log(`[APIFY:${label}] Raw items: ${rawCount}`);
+  if (rawCount > 0 && (!items[0].id && !items[0].id_str && !items[0].tweetId)) {
+    console.log(`[APIFY:${label}] Sample raw item[0]:`, JSON.stringify(items[0]).slice(0, 300));
+  }
   const normalized = normalizeApifyItems(items);
   console.log(`[APIFY:${label}] Retrieved ${normalized.length} non-RT tweet(s).`);
   return normalized;
