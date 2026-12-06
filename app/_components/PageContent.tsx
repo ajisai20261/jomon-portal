@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useState, useMemo, useEffect, useRef } from "react";
 import styles from "../page.module.css";
 
@@ -83,6 +84,7 @@ export default function PageContent({
   facilitiesData: Facility[];
   eventsData: JomonEvent[];
 }) {
+  const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedType, setSelectedType] = useState("");
   const [selectedRegion, setSelectedRegion] = useState("");
@@ -390,6 +392,29 @@ export default function PageContent({
         {activeSlide && (
           <div style={{ padding: "0 14px", maxWidth: "928px", margin: "20px auto 4px" }}>
             <div
+              role="link"
+              tabIndex={0}
+              onClick={() => {
+                if (activeSlide.kind === "survivor") {
+                  router.push("/survivor");
+                } else if (activeSlide.event.url && /^https?:\/\//.test(activeSlide.event.url)) {
+                  window.open(activeSlide.event.url, "_blank", "noopener,noreferrer");
+                } else {
+                  router.push("/events");
+                }
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  if (activeSlide.kind === "survivor") {
+                    router.push("/survivor");
+                  } else if (activeSlide.event.url && /^https?:\/\//.test(activeSlide.event.url)) {
+                    window.open(activeSlide.event.url, "_blank", "noopener,noreferrer");
+                  } else {
+                    router.push("/events");
+                  }
+                }
+              }}
               style={{
                 background:
                   activeSlide.kind === "survivor"
@@ -404,6 +429,7 @@ export default function PageContent({
                     : "1px solid rgba(255, 255, 255, 0.12)",
                 boxShadow: "0 8px 24px rgba(61, 40, 23, 0.42)",
                 transition: "all 0.3s ease",
+                cursor: "pointer",
               }}
             >
               {activeSlide.kind === "event" ? (
@@ -466,7 +492,10 @@ export default function PageContent({
                   {carouselSlides.map((_, idx) => (
                     <button
                       key={idx}
-                      onClick={() => setCurrentEventIndex(idx)}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setCurrentEventIndex(idx);
+                      }}
                       style={{
                         width: "11px",
                         height: "11px",
@@ -487,6 +516,7 @@ export default function PageContent({
                 {activeSlide.kind === "event" ? (
                   <Link
                     href="/events"
+                    onClick={(e) => e.stopPropagation()}
                     style={{
                       backgroundColor: "white",
                       color: "#B8401A",
@@ -504,6 +534,7 @@ export default function PageContent({
                 ) : (
                   <Link
                     href="/survivor"
+                    onClick={(e) => e.stopPropagation()}
                     style={{
                       background: "linear-gradient(135deg, #ea7528 0%, #b8401a 100%)",
                       color: "#fff",

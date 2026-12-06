@@ -8,8 +8,12 @@ export default function SurvivorBanner({
   marginBottom?: string;
 }) {
   return (
-    <section
+    <Link
+      href="/survivor"
+      aria-label="縄文サバイバーを今すぐ遊ぶ"
       style={{
+        display: 'block',
+        textDecoration: 'none',
         marginTop,
         marginBottom,
         borderRadius: '18px',
@@ -23,6 +27,8 @@ export default function SurvivorBanner({
         boxShadow: '0 10px 28px rgba(30, 18, 8, 0.22)',
         padding: 'clamp(18px, 4vw, 24px) clamp(16px, 4vw, 24px)',
         color: '#fef3c7',
+        cursor: 'pointer',
+        transition: 'transform 0.2s ease, box-shadow 0.2s ease',
       }}
     >
       <div
@@ -74,8 +80,7 @@ export default function SurvivorBanner({
           </p>
         </div>
 
-        <Link
-          href="/survivor"
+        <span
           style={{
             flexShrink: 0,
             display: 'inline-flex',
@@ -88,15 +93,14 @@ export default function SurvivorBanner({
             borderRadius: '999px',
             fontWeight: 800,
             fontSize: '14px',
-            textDecoration: 'none',
             boxShadow: '0 6px 18px rgba(184, 64, 26, 0.5)',
             border: '1px solid rgba(255, 255, 255, 0.3)',
             whiteSpace: 'nowrap',
           }}
         >
           🎮 今すぐ遊ぶ →
-        </Link>
+        </span>
       </div>
-    </section>
+    </Link>
   );
 }
