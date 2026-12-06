@@ -1,302 +1,371 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
+import styles from './page.module.css';
+
+const PAGE_URL = 'https://www.jomon-portal.jp/survivor/guide';
+const PLAY_URL = 'https://www.jomon-portal.jp/survivor';
+const OGP_IMAGE_URL = 'https://www.jomon-portal.jp/images/game/jomon-survivor-title.jpg';
+
+const PAGE_TITLE =
+  '【無料ブラウザゲーム】縄文サバイバー 〜1,000秒・日本列島1万年の旅〜 | 11種のマルチエンディング搭載 | Jomon Portal';
+const PAGE_DESCRIPTION =
+  'インストール不要・完全無料で遊べる縄文時代サバイバルアクションRPG『縄文サバイバー』。時代ごとの土偶の精霊ボスや、ナウマンゾウ・ダイダラボッチなどの地域ボスに挑み、11種類のマルチエンディングを目指そう。PC・スマホ対応。';
 
 export const metadata: Metadata = {
-  title: '縄文サバイバーとは？遊び方・登場遺跡・特徴ガイド',
-  description:
-    '縄文時代をテーマにした完全無料・登録不要のブラウザゲーム『縄文サバイバー』の公式紹介ページ。スマホ・PC対応で、日本列島1万年・全国112の縄文ムラを巡りながら狩猟・採集・土偶の力で生き抜くサバイバルアクションです。',
+  title: {
+    absolute: PAGE_TITLE,
+  },
+  description: PAGE_DESCRIPTION,
   keywords: [
     '縄文サバイバー',
-    '縄文 ゲーム',
-    '縄文時代 ブラウザゲーム',
-    '無料 ブラウザゲーム',
-    '歴史 ゲーム 無料',
-    '土偶 ゲーム',
-    'JOMON PORTAL',
+    '無料ブラウザゲーム',
+    '縄文時代 無料 ブラウザゲーム',
+    'サバイバルアクションRPG',
+    '精霊（土偶）ボス',
+    'ナウマンゾウ',
+    'ダイダラボッチ',
+    '全11種類のマルチエンディング',
+    'Jomon Portal',
   ],
   alternates: {
     canonical: '/survivor/guide',
   },
   openGraph: {
-    title: '縄文サバイバーとは？遊び方・登場遺跡ガイド｜JOMON PORTAL',
-    description:
-      '縄文時代をテーマにした完全無料・登録不要のブラウザゲーム『縄文サバイバー』。スマホ・PCでそのまま遊べます。',
-    url: 'https://www.jomon-portal.jp/survivor/guide',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    url: PAGE_URL,
     type: 'article',
+    siteName: 'JOMON PORTAL（縄文ポータル）',
+    locale: 'ja_JP',
     images: [
       {
-        url: '/images/survivor-icons/hero_1.webp',
-        width: 1200,
-        height: 630,
-        alt: '縄文サバイバー 公式ガイド',
+        url: OGP_IMAGE_URL,
+        width: 695,
+        height: 701,
+        alt: '縄文サバイバーのタイトル画面。キャラクター選択（ナギ・ナミ）や旅立ちのムラ設定',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: '縄文サバイバーとは？遊び方・登場遺跡ガイド｜JOMON PORTAL',
-    description:
-      '縄文時代をテーマにした完全無料・登録不要のブラウザゲーム『縄文サバイバー』。スマホ・PCで今すぐプレイ！',
-    images: ['/images/survivor-icons/hero_1.webp'],
+    site: '@Jomon_Portal',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    images: [OGP_IMAGE_URL],
   },
 };
 
-const VIDEO_GAME_JSON_LD = [
+const FAQ_ITEMS = [
   {
-    '@context': 'https://schema.org',
-    '@type': 'VideoGame',
-    name: '縄文サバイバー（Jomon Survivor）',
-    alternateName: 'Jomon Survivor',
-    description:
-      '日本列島1万年の縄文時代（紀元前11,000年〜）を生き抜く、完全無料・登録不要のブラウザ向けサバイバルアクションゲーム。全国112カ所の縄文ムラや自然名勝を巡り、黒曜石の槍・火焔土器・縄文犬・土偶の力で生き残ります。',
-    url: 'https://www.jomon-portal.jp/survivor',
-    image: 'https://www.jomon-portal.jp/images/survivor-icons/hero_1.webp',
-    inLanguage: 'ja',
-    genre: ['Action', 'Survival', 'Roguelite', 'Educational'],
-    gamePlatform: ['Web Browser', 'Mobile Web', 'Desktop Web'],
-    operatingSystem: 'iOS, Android, Windows, macOS',
-    applicationCategory: 'Game',
-    playMode: 'SinglePlayer',
-    isAccessibleForFree: true,
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'JPY',
-      availability: 'https://schema.org/InStock',
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'JOMON PORTAL（縄文ポータル）',
-      url: 'https://www.jomon-portal.jp/',
-    },
+    q: '本当に無料で遊べますか？会員登録やインストールは必要ですか？',
+    a: 'はい、完全無料で遊べます。会員登録・アプリのインストール・課金要素は一切なく、ブラウザから起動ボタンを押すだけですぐにプレイを開始できます。セーブデータはお使いのブラウザに自動保存され、データ引継ぎコードでの移行にも対応しています。',
   },
   {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://www.jomon-portal.jp/' },
-      { '@type': 'ListItem', position: 2, name: '縄文サバイバー', item: 'https://www.jomon-portal.jp/survivor' },
-      { '@type': 'ListItem', position: 3, name: '遊び方・公式ガイド', item: 'https://www.jomon-portal.jp/survivor/guide' },
-    ],
+    q: 'スマートフォンでも遊べますか？',
+    a: 'はい、PC・スマートフォンの両方に対応しています。スマートフォンでは画面のドラッグ操作、PCでは矢印キー・WASDキーまたはマウスドラッグで直感的に操作でき、攻撃は自動で行われます。',
+  },
+  {
+    q: 'クリア条件やエンディングはいくつありますか？',
+    a: 'エンディングは全11種類のマルチエンディングを搭載しています。1,000秒（縄文時代1万年）を生き抜く標準ルートや真エンディングに加え、丸木舟で日本列島の外海へ旅立つルート、特定条件の達成で分岐する多彩な結末が用意されています。',
+  },
+  {
+    q: 'ゲームに出てくる遺跡は実在するものですか？',
+    a: 'はい、三内丸山遺跡・加曽利貝塚・尖石遺跡・大湯環状列石・大平山元遺跡など、日本全国に実在する112カ所の縄文遺跡（ムラ）が登場します。発見したムラは「縄文図鑑」に記録され、Jomon Portal内の各施設詳細ページへ直接リンクして実際の見どころやアクセス情報も調べられます。',
   },
 ];
 
-const FEATURED_SITES = [
-  { id: '001', name: '特別史跡 三内丸山遺跡', pref: '青森県' },
-  { id: '085', name: '大平山元遺跡', pref: '青森県' },
-  { id: '003', name: '特別史跡 加曽利貝塚', pref: '千葉県' },
-  { id: '002', name: '茅野市尖石縄文考古館', pref: '長野県' },
-  { id: '004', name: '是川縄文館', pref: '青森県' },
-  { id: '011', name: '大湯環状列石', pref: '秋田県' },
-  { id: '037', name: '釈迦堂遺跡博物館', pref: '山梨県' },
-  { id: '046', name: '十日町市博物館（笹山遺跡）', pref: '新潟県' },
-  { id: '100', name: '長者ケ原遺跡', pref: '新潟県' },
-  { id: '023', name: '鳥浜貝塚', pref: '福井県' },
-  { id: '093', name: '橿原遺跡', pref: '奈良県' },
-  { id: '008', name: '上野原縄文の森', pref: '鹿児島県' },
+const STRUCTURED_DATA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'VideoGame',
+      '@id': `${PLAY_URL}#videogame`,
+      name: '縄文サバイバー 〜1,000秒・日本列島1万年の旅〜',
+      alternateName: ['縄文サバイバー', 'Jomon Survivor'],
+      description:
+        'インストール不要・完全無料で遊べる縄文時代テーマの2DサバイバルアクションRPG（無料ブラウザゲーム）。草創期〜晩期の1万年を1,000秒で生き抜き、時代ごとの精霊（土偶）ボスや、ナウマンゾウ・ダイダラボッチなどの地域ボスに挑み、全11種類のマルチエンディングを目指す。PC・スマホ対応。',
+      keywords:
+        '無料ブラウザゲーム, 縄文サバイバー, 縄文時代, 2DサバイバルアクションRPG, 精霊（土偶）ボス, ナウマンゾウ, ダイダラボッチ, 全11種類のマルチエンディング, 縄文遺跡, Jomon Portal',
+      url: PLAY_URL,
+      mainEntityOfPage: PAGE_URL,
+      image: [
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-title.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-play.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-mura.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-result.jpg',
+      ],
+      inLanguage: 'ja',
+      genre: ['Action RPG', 'Survival', 'Roguelite', '2D Action'],
+      gamePlatform: ['Web Browser', 'PC', 'Smartphone'],
+      operatingSystem: 'iOS, Android, Windows, macOS',
+      applicationCategory: 'Game',
+      playMode: 'SinglePlayer',
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'JPY',
+        availability: 'https://schema.org/InStock',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Ajisai Game Studio',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Jomon Portal',
+        url: 'https://www.jomon-portal.jp/',
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${PAGE_URL}#faq`,
+      mainEntity: FAQ_ITEMS.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${PAGE_URL}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://www.jomon-portal.jp/' },
+        { '@type': 'ListItem', position: 2, name: '縄文サバイバー', item: PLAY_URL },
+        { '@type': 'ListItem', position: 3, name: 'ゲーム紹介・ガイド', item: PAGE_URL },
+      ],
+    },
+  ],
+};
+
+const PORTAL_SITES = [
+  { id: '001', name: '特別史跡 三内丸山遺跡', pref: '青森県', note: '世界遺産・日本最大級の縄文集落' },
+  { id: '003', name: '特別史跡 加曽利貝塚', pref: '千葉県', note: '日本最大級の環状貝塚' },
+  { id: '002', name: '茅野市尖石縄文考古館', pref: '長野県', note: '国宝「縄文のビーナス」「仮面の女神」' },
+  { id: '011', name: '大湯環状列石', pref: '秋田県', note: '世界遺産・大規模ストーンサークル' },
+  { id: '085', name: '大平山元遺跡（むーもん館）', pref: '青森県', note: '世界遺産・日本最古級の土器出土地' },
+  { id: '050', name: '大串貝塚ふれあい公園', pref: '茨城県', note: 'ダイダラボウ伝説の貝塚' },
+  { id: '037', name: '釈迦堂遺跡博物館', pref: '山梨県', note: '1,116点の土偶が出土した聖地' },
+  { id: '008', name: '上野原縄文の森', pref: '鹿児島県', note: '南九州・縄文早期の大規模定住集落' },
 ];
 
 export default function SurvivorGuidePage() {
   return (
-    <main style={{ maxWidth: '860px', margin: '0 auto', padding: '24px 16px 64px', color: '#2b1f12' }}>
+    <main className={styles.page}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(VIDEO_GAME_JSON_LD) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
       />
 
-      <nav style={{ fontSize: '13px', marginBottom: '16px', color: '#78716c' }}>
-        <Link href="/" style={{ color: '#b8401a', textDecoration: 'none' }}>ホーム</Link>
+      <nav className={styles.breadcrumb} aria-label="パンくずリスト">
+        <Link href="/">ホーム</Link>
         {' / '}
-        <Link href="/survivor" style={{ color: '#b8401a', textDecoration: 'none' }}>縄文サバイバー</Link>
+        <Link href="/survivor">縄文サバイバー</Link>
         {' / '}
-        <span>公式ガイド</span>
+        <span>公式紹介・ガイド</span>
       </nav>
 
-      {/* ヒーロー */}
-      <section
-        style={{
-          borderRadius: '18px',
-          padding: 'clamp(22px, 5vw, 36px)',
-          backgroundImage:
-            "linear-gradient(135deg, rgba(18, 12, 6, 0.82) 0%, rgba(50, 22, 10, 0.78) 100%), url('/images/survivor-icons/hero_1.webp')",
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-          color: '#fef3c7',
-          marginBottom: '28px',
-          boxShadow: '0 10px 28px rgba(30, 18, 8, 0.22)',
-        }}
-      >
-        <span
-          style={{
-            display: 'inline-block',
-            fontSize: '12px',
-            fontWeight: 700,
-            background: 'rgba(217, 119, 6, 0.3)',
-            border: '1px solid rgba(251, 191, 36, 0.5)',
-            padding: '4px 12px',
-            borderRadius: '999px',
-            marginBottom: '10px',
-          }}
-        >
-          🎮 無料ブラウザゲーム・登録不要・スマホ＆PC対応
-        </span>
-        <h1 style={{ margin: '0 0 12px', fontSize: 'clamp(22px, 5vw, 32px)', color: '#fff', lineHeight: 1.3 }}>
-          『縄文サバイバー』公式ガイド
-        </h1>
-        <p style={{ margin: '0 0 20px', fontSize: '14.5px', lineHeight: 1.75, color: 'rgba(254, 243, 199, 0.94)' }}>
-          <strong>『縄文サバイバー』</strong>は、JOMON PORTAL が提供する<strong>完全無料・登録不要の縄文時代サバイバルアクションゲーム</strong>です。
-          スマホでもPCでもブラウザを開くだけで即プレイでき、日本列島1万年（1,000秒）の時代変化を生き抜きながら、実在する全国112カ所の縄文ムラを巡って図鑑を埋めていきます。
-        </p>
-        <Link
-          href="/survivor"
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '8px',
-            background: 'linear-gradient(135deg, #ea7528 0%, #b8401a 100%)',
-            color: '#fff',
-            padding: '12px 26px',
-            borderRadius: '999px',
-            fontWeight: 800,
-            fontSize: '15px',
-            textDecoration: 'none',
-            boxShadow: '0 6px 18px rgba(184, 64, 26, 0.5)',
-            border: '1px solid rgba(255, 255, 255, 0.3)',
-          }}
-        >
-          🎮 今すぐ『縄文サバイバー』を遊ぶ →
-        </Link>
+      {/* ファーストビュー */}
+      <section className={styles.hero}>
+        <div className={styles.heroText}>
+          <span className={styles.badge}>🎮 インストール不要・完全無料・PC＆スマホ対応</span>
+          <h1 className={styles.h1}>
+            縄文サバイバー 〜1,000秒・日本列島1万年の旅〜【無料ブラウザゲーム】
+          </h1>
+          <p className={styles.lead}>
+            インストール不要・完全無料で遊べる縄文時代テーマの2DサバイバルアクションRPG。旧石器〜縄文晩期の1万年を1,000秒で生き抜き、実在する全国の縄文遺跡（ムラ）を巡る。PC・スマホ対応。
+          </p>
+          <div className={styles.ctaRow}>
+            <Link href="/survivor" className={styles.ctaPrimary}>
+              🎮 今すぐ無料でプレイする（ブラウザ起動）
+            </Link>
+          </div>
+        </div>
+
+        <figure className={styles.figure}>
+          <Image
+            src="/images/game/jomon-survivor-title.jpg"
+            alt="縄文サバイバーのタイトル画面。キャラクター選択（ナギ・ナミ）や旅立ちのムラ設定"
+            width={695}
+            height={701}
+            priority
+            className={styles.screenshotImg}
+          />
+          <figcaption className={styles.caption}>
+            タイトル画面：ナギ・ナミの選択や旅立ちのムラ、難易度設定からすぐに1万年の旅へ出発できます。
+          </figcaption>
+        </figure>
       </section>
 
-      {/* 基本スペック表 */}
-      <section style={sectionStyle}>
-        <h2 style={h2Style}>ゲーム概要・特徴</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '12px' }}>
-          <div style={cardStyle}>
-            <div style={cardTitleStyle}>🗺️ 実在する日本列島マップ</div>
-            <p style={cardBodyStyle}>
-              地形データをもとにした日本列島を自由に探索。時代が進むにつれ縄文海進で海岸線が変化し、丸木舟で海峡を渡って北海道〜沖縄まで旅できます。
+      {/* 基本情報テーブル */}
+      <section className={styles.section}>
+        <h2 className={styles.h2}>基本情報</h2>
+        <table className={styles.specTable}>
+          <tbody>
+            <tr>
+              <th>タイトル</th>
+              <td>縄文サバイバー 〜1,000秒・日本列島1万年の旅〜</td>
+            </tr>
+            <tr>
+              <th>ジャンル</th>
+              <td>2DサバイバルアクションRPG</td>
+            </tr>
+            <tr>
+              <th>料金</th>
+              <td>完全無料（課金要素なし・登録不要）</td>
+            </tr>
+            <tr>
+              <th>対応環境</th>
+              <td>PC・スマホ（Webブラウザ／インストール不要）</td>
+            </tr>
+            <tr>
+              <th>1プレイ目安</th>
+              <td>最大1,000秒（倍速対応・途中帰還でも貝殻を引き継ぎ可能）</td>
+            </tr>
+            <tr>
+              <th>エンディング数</th>
+              <td>全11種類（マルチエンディング）</td>
+            </tr>
+            <tr>
+              <th>制作</th>
+              <td>Ajisai Game Studio / Jomon Portal</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      {/* 4つの特徴 */}
+      <section className={styles.section}>
+        <h2 className={styles.h2}>『縄文サバイバー』4つの特徴</h2>
+
+        {/* 特徴1 + プレイ画面 */}
+        <div className={styles.featureBlock}>
+          <div>
+            <h3 className={styles.h3}>1. 縄文1万年の時代進行と「精霊（土偶）ボス」</h3>
+            <p className={styles.featureBody}>
+              紀元前11,000年の草創期から早期・前期・中期・後期・晩期まで、<strong>縄文時代1万年の歴史が1,000秒の中でダイナミックに進行</strong>します。
+              時代が進むと温暖化による「縄文海進」で海岸線が変化し、約7,300年前の「鬼界アカホヤ大噴火」などの歴史的災害も発生。
+              各時代の節目には、合掌土偶・遮光器土偶などをモチーフにした<strong>時代ごとの「精霊（土偶）ボス」</strong>がオリジナルBGMとともに立ち塞がります。
             </p>
           </div>
-          <div style={cardStyle}>
-            <div style={cardTitleStyle}>🏺 全国112の縄文ムラ＆図鑑</div>
-            <p style={cardBodyStyle}>
-              三内丸山・加曽利貝塚・尖石など実在の縄文遺跡が112ムラ登場。発見したムラは「縄文図鑑」に記録され、63遺跡はJOMON PORTALの実地ガイドページへ直接リンクしています。
+          <figure className={styles.figureLight}>
+            <Image
+              src="/images/game/jomon-survivor-play.jpg"
+              alt="縄文サバイバーのプレイ画面。貝鳥貝塚ムラ周辺でのサバイバルバトルと探索"
+              width={1003}
+              height={865}
+              className={styles.screenshotImg}
+            />
+            <figcaption className={styles.captionLight}>
+              プレイ画面：実在の地形とムラを舞台に、黒曜石の槍や火焔土器を駆使して生き抜くサバイバルバトル。
+            </figcaption>
+          </figure>
+        </div>
+
+        {/* 特徴2 + 遺跡発見ポップアップ */}
+        <div className={styles.featureBlock}>
+          <div>
+            <h3 className={styles.h3}>2. 実在の日本列島マップと「地域ボス」</h3>
+            <p className={styles.featureBody}>
+              北海道から沖縄まで実在の地形データをもとに構成された広大な日本列島マップを自由に探索できます。
+              各地に点在する<strong>112の実在縄文遺跡（ムラ）</strong>を発見すると「縄文ムラ図鑑」に登録され、地方を制覇すると強力な制覇ボーナスが解放。
+              さらに野尻湖の<strong>ナウマンゾウ</strong>、大串貝塚の<strong>ダイダラボッチ</strong>、鬼界カルデラの火霊など、特定の場所に出現する「地域ボス」との熱いバトルも楽しめます。
             </p>
           </div>
-          <div style={cardStyle}>
-            <div style={cardTitleStyle}>🔥 縄文装備・土偶・超進化</div>
-            <p style={cardBodyStyle}>
-              黒曜石の槍・火焔土器・鹿角の弓・縄文犬などの装備や、遮光器土偶・合掌土偶などの守護土偶を強化して、自然の脅威や地方ボスに挑みます。
+          <figure className={styles.figureLight}>
+            <Image
+              src="/images/game/jomon-survivor-mura.jpg"
+              alt="実在の縄文遺跡「蛇王洞洞窟ムラ（岩手県住田町）」を発見したポップアップ画面"
+              width={1024}
+              height={719}
+              className={styles.screenshotImg}
+            />
+            <figcaption className={styles.captionLight}>
+              遺跡発見ポップアップ：旅の途中で実在する全国の縄文ムラを発見し、図鑑を埋めていく楽しさ。
+            </figcaption>
+          </figure>
+        </div>
+
+        {/* 特徴3 */}
+        <div className={styles.featureSingle}>
+          <h3 className={styles.h3}>3. 1,000秒の生存だけではない「全11種類のマルチエンディング」</h3>
+          <p className={styles.featureBody}>
+            ゴールはただ1,000秒を生き残るだけではありません。
+            丸木舟で日本列島の境界を越えて朝鮮半島・大陸・南島・北方など外海へ旅立つフロンティアルートや、膨大な貝殻を積み上げて迎えるルート、
+            さらには特定条件を満たした者だけが辿り着く真エンディングなど、<strong>プレイスタイルと探索次第で分岐する全11種類のマルチエンディング</strong>を収録しています。
+          </p>
+        </div>
+
+        {/* 特徴4 + リザルト画面 */}
+        <div className={styles.featureBlock}>
+          <div>
+            <h3 className={styles.h3}>4. 石器・土偶・丸木舟、そして「マイ貝塚」での強化＆ランキング</h3>
+            <p className={styles.featureBody}>
+              黒曜石の槍・磨製石斧・火焔土器・相棒の縄文犬・携帯丸木舟などの装備を組み合わせて強力な「超進化」を狙うローグライト要素が充実。
+              旅の途中で倒れても、持ち帰った貝殻は<strong>「マイ貝塚」</strong>に積み上がり、基礎ステータスの永続強化や高難度モードの解放に活用できます。
+              リザルト画面からは、480通りの<strong>「縄文の二つ名」</strong>を選んで全国オンラインランキングへ記録を登録可能です。
             </p>
           </div>
-          <div style={cardStyle}>
-            <div style={cardTitleStyle}>🏆 貝塚強化＆全国ランキング</div>
-            <p style={cardBodyStyle}>
-              持ち帰った貝殻はマイ貝塚に積み上がり、基礎能力の永続強化や高難度モード解放が可能。1プレイの獲得貝殻数で全国オンラインランキングにも挑戦できます。
-            </p>
-          </div>
+          <figure className={styles.figureLight}>
+            <Image
+              src="/images/game/jomon-survivor-result.jpg"
+              alt="サバイバル記録のリザルト画面。マイ貝塚での強化や縄文の二つ名ランキング登録"
+              width={1024}
+              height={835}
+              className={styles.screenshotImg}
+            />
+            <figcaption className={styles.captionLight}>
+              リザルト画面：獲得した貝殻はマイ貝塚へ引き継がれ、そのまま「縄文の二つ名」でランキング登録できます。
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      {/* 遊び方 */}
-      <section style={sectionStyle}>
-        <h2 style={h2Style}>基本的な遊び方</h2>
-        <ol style={{ paddingLeft: '20px', lineHeight: 1.85, fontSize: '14.5px', color: '#3f3224' }}>
-          <li><strong>移動はドラッグ（スマホ）または矢印／WASDキー（PC）</strong>：攻撃は自動で行われるため、回避と位置取りに集中できます。</li>
-          <li><strong>ドングリと貝殻を集めてレベルアップ</strong>：レベルアップ時に3択の縄文装備・スキルを選んでビルドを強化します。</li>
-          <li><strong>各地の縄文ムラを発見して回復＆交易</strong>：ムラに辿り着くと回復や貝殻ボーナスを獲得でき、地方の全ムラを制覇すると強力な地方特典が解放されます。</li>
-          <li><strong>持ち帰った貝殻でマイ貝塚を育成</strong>：タイトル画面の「マイ貝塚（強化）」で基礎ステータスを伸ばし、1万年の完走や真エンディングを目指しましょう。</li>
-        </ol>
-      </section>
-
-      {/* ゲームに登場する代表的な実在遺跡 */}
-      <section style={sectionStyle}>
-        <h2 style={h2Style}>ゲームに登場する代表的な実在遺跡（一部）</h2>
-        <p style={{ fontSize: '13.5px', color: '#5c4932', marginBottom: '12px' }}>
-          ゲーム内で見つけた遺跡は、JOMON PORTAL で実際のアクセス・見どころ・公式情報をそのまま調べられます。
+      {/* ポータル連携セクション */}
+      <section className={styles.section}>
+        <h2 className={styles.h2}>ゲームに登場する実在遺跡を Jomon Portal で調べる</h2>
+        <p className={styles.featureBody}>
+          『縄文サバイバー』に登場する遺跡の多くは、Jomon Portal 内の施設詳細ページと連携しています。
+          ゲームで見つけた気になるムラの実地情報・見どころ・アクセス方法を、ぜひあわせてチェックしてみてください。
         </p>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-          {FEATURED_SITES.map((s) => (
-            <Link
-              key={s.id}
-              href={`/facility/${s.id}`}
-              style={{
-                display: 'inline-block',
-                padding: '6px 12px',
-                borderRadius: '999px',
-                background: '#fff',
-                border: '1px solid rgba(139, 98, 52, 0.25)',
-                color: '#3d2817',
-                fontSize: '13px',
-                fontWeight: 600,
-                textDecoration: 'none',
-              }}
-            >
-              🏛 {s.name}（{s.pref}）
+        <div className={styles.siteGrid}>
+          {PORTAL_SITES.map((site) => (
+            <Link key={site.id} href={`/facility/${site.id}`} className={styles.siteLink}>
+              <span className={styles.siteLinkName}>🏛 {site.name}</span>
+              <span className={styles.siteLinkMeta}>
+                {site.pref} ／ {site.note}
+              </span>
             </Link>
           ))}
         </div>
       </section>
 
-      <div style={{ textAlign: 'center', marginTop: '32px' }}>
-        <Link
-          href="/survivor"
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '8px',
-            background: 'linear-gradient(135deg, #ea7528 0%, #b8401a 100%)',
-            color: '#fff',
-            padding: '13px 30px',
-            borderRadius: '999px',
-            fontWeight: 800,
-            fontSize: '15px',
-            textDecoration: 'none',
-            boxShadow: '0 6px 18px rgba(184, 64, 26, 0.35)',
-          }}
-        >
-          🎮 今すぐプレイする →
+      {/* よくある質問（FAQ） */}
+      <section className={styles.section}>
+        <h2 className={styles.h2}>よくある質問（FAQ）</h2>
+        <div className={styles.faqList}>
+          {FAQ_ITEMS.map((item) => (
+            <div key={item.q} className={styles.faqItem}>
+              <h3 className={styles.faqQ}>Q. {item.q}</h3>
+              <p className={styles.faqA}>A. {item.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 下部 CTA */}
+      <section className={styles.bottomCta}>
+        <p style={{ margin: '0 0 14px', fontSize: '15px', fontWeight: 700 }}>
+          登録不要・完全無料。今すぐブラウザで1万年の縄文の旅へ！
+        </p>
+        <Link href="/survivor" className={styles.ctaPrimary}>
+          🎮 今すぐ無料でプレイする（ブラウザ起動）
         </Link>
-      </div>
+      </section>
     </main>
   );
 }
-
-const sectionStyle: React.CSSProperties = {
-  background: 'rgba(255, 252, 246, 0.9)',
-  border: '1px solid rgba(139, 98, 52, 0.16)',
-  borderRadius: '16px',
-  padding: '22px',
-  marginBottom: '20px',
-};
-
-const h2Style: React.CSSProperties = {
-  margin: '0 0 14px',
-  fontSize: '19px',
-  fontWeight: 800,
-  color: '#3d2817',
-  borderBottom: '2px solid rgba(184, 64, 26, 0.25)',
-  paddingBottom: '6px',
-};
-
-const cardStyle: React.CSSProperties = {
-  background: '#fff',
-  border: '1px solid rgba(139, 98, 52, 0.15)',
-  borderRadius: '12px',
-  padding: '14px',
-};
-
-const cardTitleStyle: React.CSSProperties = {
-  fontWeight: 700,
-  fontSize: '14px',
-  color: '#b8401a',
-  marginBottom: '6px',
-};
-
-const cardBodyStyle: React.CSSProperties = {
-  margin: 0,
-  fontSize: '13px',
-  lineHeight: 1.65,
-  color: '#4b3b2a',
-};
