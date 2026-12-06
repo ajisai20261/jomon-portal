@@ -15,10 +15,10 @@ export const metadata: Metadata = {
     url: 'https://www.jomon-portal.jp/survivor',
     images: [
       {
-        url: '/images/survivor-icons/hero_1.webp',
-        width: 1200,
-        height: 630,
-        alt: '縄文サバイバー',
+        url: '/images/game/jomon-survivor-title.jpg',
+        width: 695,
+        height: 701,
+        alt: '縄文サバイバーのタイトル画面',
       },
     ],
   },
@@ -27,21 +27,23 @@ export const metadata: Metadata = {
     title: '縄文サバイバー｜JOMON PORTAL',
     description:
       '日本列島1万年の縄文時代を生き抜く無料サバイバルアクションゲーム。スマホ・PCで登録不要！',
-    images: ['/images/survivor-icons/hero_1.webp'],
+    images: ['/images/game/jomon-survivor-title.jpg'],
   },
 };
 
 const SURVIVOR_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'VideoGame',
-  name: '縄文サバイバー（Jomon Survivor）',
+  name: '縄文サバイバー 〜1,000秒・日本列島1万年の旅〜',
+  alternateName: ['縄文サバイバー', 'Jomon Survivor'],
   description:
-    '日本列島1万年の縄文時代を生き抜く完全無料・登録不要のブラウザサバイバルアクションゲーム。スマホ・PC対応。',
+    '日本列島1万年の縄文時代を生き抜く完全無料・登録不要のブラウザサバイバルアクションRPG。時代ごとの精霊（土偶）ボスや地域ボス、全11種類のマルチエンディング、実在112遺跡を収録。スマホ・PC対応。',
   url: 'https://www.jomon-portal.jp/survivor',
-  image: 'https://www.jomon-portal.jp/images/survivor-icons/hero_1.webp',
+  mainEntityOfPage: 'https://www.jomon-portal.jp/survivor/guide',
+  image: 'https://www.jomon-portal.jp/images/game/jomon-survivor-title.jpg',
   inLanguage: 'ja',
-  genre: ['Action', 'Survival', 'Roguelite'],
-  gamePlatform: ['Web Browser'],
+  genre: ['Action RPG', 'Survival', 'Roguelite'],
+  gamePlatform: ['Web Browser', 'PC', 'Smartphone'],
   isAccessibleForFree: true,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'JPY' },
 };
@@ -114,24 +116,43 @@ export default function SurvivorPage() {
           🎮 縄文サバイバー
         </h1>
 
-        <a
-          href="/survivor-game/index.html"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{
-            flexShrink: 0,
-            color: '#f5f5f4',
-            textDecoration: 'none',
-            fontSize: '0.75rem',
-            padding: '5px 8px',
-            borderRadius: '7px',
-            border: '1px solid rgba(255, 255, 255, 0.25)',
-            background: 'rgba(255, 255, 255, 0.08)',
-            whiteSpace: 'nowrap',
-          }}
-        >
-          全画面 ↗
-        </a>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
+          <Link
+            href="/survivor/guide"
+            style={{
+              flexShrink: 0,
+              color: '#fde68a',
+              textDecoration: 'none',
+              fontWeight: 700,
+              fontSize: '0.75rem',
+              padding: '5px 8px',
+              borderRadius: '7px',
+              border: '1px solid rgba(251, 191, 36, 0.35)',
+              background: 'rgba(251, 191, 36, 0.1)',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            📖 ガイド
+          </Link>
+          <a
+            href="/survivor-game/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              flexShrink: 0,
+              color: '#f5f5f4',
+              textDecoration: 'none',
+              fontSize: '0.75rem',
+              padding: '5px 8px',
+              borderRadius: '7px',
+              border: '1px solid rgba(255, 255, 255, 0.25)',
+              background: 'rgba(255, 255, 255, 0.08)',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            全画面 ↗
+          </a>
+        </div>
       </header>
 
       <div

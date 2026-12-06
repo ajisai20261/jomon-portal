@@ -182,7 +182,7 @@ function parseEventDates(text, refDate = new Date()) {
   const primaryLines = lines.filter(
     (line) =>
       /開催日|開催期間|会期|日時|日程|実施日|展示期間/.test(line) &&
-      !/締切|締め切り|必着|申込期間|応募期間|更新日|公開日|掲載日|休館|年末年始/.test(line)
+      !/締切|締め切り|必着|申込期間|応募期間|更新日|公開日|掲載日|休館|休業|年末年始|元日|元旦/.test(line)
   );
   if (primaryLines.length > 0) {
     const dates = extractRawDates(primaryLines.join('\n'), refDate);
@@ -191,9 +191,14 @@ function parseEventDates(text, refDate = new Date()) {
 
   // 締切・更新日・休館日などのノイズ行を除去して抽出
   const filtered = String(text || '')
-    .replace(/[（(][^）)]*(?:締切|締め切り|必着|申込|応募|更新|公開|休館|年末年始)[^）)]*[）)]/g, ' ')
+    .replace(/[（(][^）)]*(?:締切|締め切り|必着|申込|応募|更新|公開|休館|休業|年末年始|元日|元旦)[^）)]*[）)]/g, ' ')
     .split(/\r?\n/)
-    .filter((line) => !/(?:申込締切|応募締切|締め切り|締切|必着|更新日|公開日|掲載日|最終更新|休館日|年末年始)/.test(line))
+    .filter(
+      (line) =>
+        !/(?:申込締切|応募締切|締め切り|締切|必着|更新日|公開日|掲載日|最終更新|休館|休業|年末年始|元日|元旦|12月2[89]日|12月3[01]日)/.test(
+          line
+        )
+    )
     .join('\n');
 
   return extractRawDates(filtered, refDate);
@@ -363,8 +368,23 @@ async function scrapeOfficialSource(source, todayStr) {
                 !EXCLUDE_TITLE_RE.test(l) &&
                 !/ナビゲーション|学校見学について|撮影・収蔵資料/.test(l)
             );
-          const hitLine = lines.find((l) => /開催|会期|展示|体験|講座|見学|縄文/.test(l)) || lines[0] || cand.rawText;
-          description = hitLine.slice(0, 160);
+          // タイトルのキーワード付近の行を優先し、別イベントの見出し混入を防ぐ
+          const titleAnchor = cand.title.replace(/[「」『』【】（）()\s]/g, '').slice(0, 8);
+          const anchorIdx = titleAnchor.length >= 4
+            ? lines.findIndex((l) => l.replace(/[「」『』【】（）()\s]/g, '').includes(titleAnchor))
+            : -1;
+          const searchWindow = anchorIdx >= 0 ? lines.slice(anchorIdx, anchorIdx + 6) : lines.slice(0, 8);
+          const candidateDesc =
+            searchWindow.find((l) => l !== cand.title && /開催|会期|展示|体験|講座|見学|縄文|遺跡|土器|土偶/.test(l)) ||
+            searchWindow[0] ||
+            '';
+          // 別企画の『...』や「...」が混入していて元タイトルと無関係なら安全に rawText を使う
+          const hasUnrelatedQuote =
+            anchorIdx < 0 &&
+            /[『「][^』」]{4,}[』」]/.test(candidateDesc) &&
+            titleAnchor.length >= 4 &&
+            !candidateDesc.replace(/[「」『』【】（）()\s]/g, '').includes(titleAnchor.slice(0, 5));
+          description = (!candidateDesc || hasUnrelatedQuote ? cand.rawText : candidateDesc).slice(0, 160);
         }
       }
     } catch {

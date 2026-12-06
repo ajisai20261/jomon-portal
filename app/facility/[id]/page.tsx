@@ -26,6 +26,40 @@ function resolveDataPath(filename: string): string {
 }
 
 const DATA_FACILITIES_PATH = resolveDataPath('facilities.json');
+const DATA_EVENTS_PATH = resolveDataPath('events.json');
+
+interface EventItem {
+    id: string;
+    title: string;
+    date_start: string;
+    date_end: string;
+    location_id: string | null;
+    facility_name: string;
+    prefecture: string;
+    region: string;
+    url: string;
+    category: string;
+    description?: string;
+}
+
+const ACCESS_RANK_INFO: Record<string, { short: string; desc: string }> = {
+    S: { short: "駅チカ", desc: "最寄り駅から徒歩圏内・公共交通で気軽に訪問可能" },
+    A: { short: "公共交通良好", desc: "駅徒歩圏内またはバス便が多く公共交通で行きやすい" },
+    B: { short: "バス・車併用", desc: "最寄り駅からバス・タクシー、または車での訪問が便利" },
+    C: { short: "車推奨", desc: "郊外・山間部のためマイカーやレンタカーでの訪問を推奨" },
+};
+
+function loadActiveEvents(): EventItem[] {
+    try {
+        if (!fs.existsSync(DATA_EVENTS_PATH)) return [];
+        const raw = JSON.parse(fs.readFileSync(DATA_EVENTS_PATH, 'utf-8')) as EventItem[];
+        const jstNow = new Date(Date.now() + 9 * 60 * 60 * 1000);
+        const today = jstNow.toISOString().slice(0, 10);
+        return raw.filter((e) => (e.date_end || e.date_start) >= today);
+    } catch {
+        return [];
+    }
+}
 
 function loadFacilities(): Facility[] {
     console.log('[loadFacilities] Reading from:', DATA_FACILITIES_PATH);
@@ -163,6 +197,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     }
 
     const facilityNews = newsData.filter((news) => news.facilityId === id);
+    const activeEvents = loadActiveEvents();
+    const directEvents = activeEvents.filter((e) => e.location_id === facility.id);
+    const prefEvents = directEvents.length > 0
+        ? directEvents.slice(0, 4)
+        : activeEvents.filter((e) => e.prefecture === facility.prefecture).slice(0, 3);
+    const isDirectEventMatch = directEvents.length > 0;
+    const hasSidebarContent = facilityNews.length > 0 || prefEvents.length > 0 || Boolean(facility.twitter);
 
     // 近くの関連施設（自分を除いて距離順3件）
     const haversine = (lat1: number, lon1: number, lat2: number, lon2: number) => {
@@ -335,7 +376,12 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             {facility.access?.rank && (
                                 <div className={styles.factChip}>
                                     <span className={styles.factLabel}>🚃 アクセス目安</span>
-                                    <span className={styles.factValue}>ランク {facility.access.rank}</span>
+                                    <span className={styles.factValue}>
+                                        ランク {facility.access.rank}
+                                        {ACCESS_RANK_INFO[facility.access.rank]
+                                            ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
+                                            : ""}
+                                    </span>
                                 </div>
                             )}
                         </div>
@@ -380,7 +426,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 </div>
 
                 {/* Main Content */}
-                <div className={styles.contentGrid}>
+                <div className={hasSidebarContent ? styles.contentGrid : styles.contentGridSingle}>
                     <section className={styles.mainInfo}>
                         <h2 className={styles.sectionTitle}>施設概要</h2>
                         <p
@@ -426,6 +472,20 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     ) : (
                                         <p className={styles.accessInfoText}>{facility.access.info}</p>
                                     )}
+                                    {facility.access.rank && (
+                                        <div className={styles.rankLegend}>
+                                            <span className={styles.rankLegendTitle}>アクセス目安ランク凡例：</span>
+                                            {(["S", "A", "B", "C"] as const).map((r) => (
+                                                <span
+                                                    key={r}
+                                                    className={`${styles.rankLegendItem} ${facility.access?.rank === r ? styles.rankLegendItemActive : ""}`}
+                                                    title={ACCESS_RANK_INFO[r].desc}
+                                                >
+                                                    <strong>{r}</strong> {ACCESS_RANK_INFO[r].short}
+                                                </span>
+                                            ))}
+                                        </div>
+                                    )}
                                 </div>
                             </div>
                         ) : (
@@ -437,37 +497,63 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
 
                     </section>
 
-                    <aside className={styles.sidebar}>
-                        <div className={styles.widget}>
-                            <h3 className={styles.widgetTitle}>最新トピック</h3>
-                            {facilityNews.length > 0 ? (
-                                <ul className={styles.newsList}>
-                                    {facilityNews.map((item, idx) => (
-                                        <li key={idx} className={styles.newsItem}>
-                                            <span className={styles.newsDate}>{item.date}</span>
-                                            <a href={item.link} target="_blank" rel="noopener noreferrer" className={styles.newsLink}>
-                                                {item.title}
-                                            </a>
-                                        </li>
-                                    ))}
-                                </ul>
-                            ) : (
-                                <p className={styles.widgetText}>
-                                    現在、最新のお知らせはありません。
-                                </p>
-                            )}
-                        </div>
-
-                        {facility.twitter && (
-                            <div className={styles.widget}>
-                                <h3 className={styles.widgetTitle}>公式X（Twitter）</h3>
-                                <div className={styles.twitterWrapper}>
-                                    <a className="twitter-timeline" data-height="400" href={facility.twitter}>Tweets by {facility.name}</a>
-                                    <script async src="https://platform.twitter.com/widgets.js" charSet="utf-8"></script>
+                    {hasSidebarContent && (
+                        <aside className={styles.sidebar}>
+                            {prefEvents.length > 0 && (
+                                <div className={styles.widget}>
+                                    <h3 className={styles.widgetTitle}>
+                                        {isDirectEventMatch ? "開催中・予定のイベント" : `${facility.prefecture}の縄文イベント`}
+                                    </h3>
+                                    <ul className={styles.newsList}>
+                                        {prefEvents.map((ev) => (
+                                            <li key={ev.id} className={styles.newsItem}>
+                                                <span className={styles.newsDate}>
+                                                    {ev.date_start}
+                                                    {ev.date_end && ev.date_end !== ev.date_start ? ` 〜 ${ev.date_end}` : ""}
+                                                    {ev.category ? `｜${ev.category}` : ""}
+                                                </span>
+                                                <a href={ev.url} target="_blank" rel="noopener noreferrer" className={styles.newsLink}>
+                                                    {ev.title}
+                                                </a>
+                                                {!isDirectEventMatch && ev.facility_name && (
+                                                    <span className={styles.eventFacilityMeta}>📍 {ev.facility_name}</span>
+                                                )}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                    <Link href="/events" className={styles.widgetMoreLink}>
+                                        全国の縄文イベント一覧を見る →
+                                    </Link>
                                 </div>
-                            </div>
-                        )}
-                    </aside>
+                            )}
+
+                            {facilityNews.length > 0 && (
+                                <div className={styles.widget}>
+                                    <h3 className={styles.widgetTitle}>最新トピック</h3>
+                                    <ul className={styles.newsList}>
+                                        {facilityNews.map((item, idx) => (
+                                            <li key={idx} className={styles.newsItem}>
+                                                <span className={styles.newsDate}>{item.date}</span>
+                                                <a href={item.link} target="_blank" rel="noopener noreferrer" className={styles.newsLink}>
+                                                    {item.title}
+                                                </a>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            )}
+
+                            {facility.twitter && (
+                                <div className={styles.widget}>
+                                    <h3 className={styles.widgetTitle}>公式X（Twitter）</h3>
+                                    <div className={styles.twitterWrapper}>
+                                        <a className="twitter-timeline" data-height="400" href={facility.twitter}>Tweets by {facility.name}</a>
+                                        <script async src="https://platform.twitter.com/widgets.js" charSet="utf-8"></script>
+                                    </div>
+                                </div>
+                            )}
+                        </aside>
+                    )}
                 </div>
             </article>
 
