@@ -138,7 +138,7 @@ window.JomonData = (() => {
     { id: 'satohama', name: '里浜ムラ', region: '東北（宮城県東松島市）', nx: 0.68424, ny: 0.43164, appearSec: 150, endSec: 9999, landmark: 'shell_mound', desc: '松島湾の島々に抱かれた列島最大級の貝塚ムラ。' },
     { id: 'hinata', name: '日向洞窟ムラ', region: '東北（山形県高畠町）', nx: 0.65586, ny: 0.44286, appearSec: 0, endSec: 9999, landmark: 'cave_shelter', desc: '置賜盆地東縁の岩陰で草創期の隆起線文・爪形文土器を残した最古級のムラ。' },
     { id: 'oshidashi', name: '押出ムラ', region: '東北（山形県高畠町）', nx: 0.64875, ny: 0.44671, appearSec: 680, endSec: 9999, landmark: 'dogu_shrine', desc: '置賜盆地の湿地帯で鮮やかな赤と黒の漆塗り土器が眠っていたムラ。' },
-    { id: 'tokoyo', name: '常世ムラ', region: '東北（福島県西会津町）', nx: 0.63636, ny: 0.45411, appearSec: 30, endSec: 9999, landmark: 'pit_village', desc: '阿賀川流域の河岸段丘で草創期の微隆起線文土器と石鏃を育んだ会津のムラ。' },
+    { id: 'tokoyo', name: '常世ムラ', region: '東北（福島県喜多方市）', nx: 0.63636, ny: 0.45411, appearSec: 30, endSec: 9999, landmark: 'pit_village', desc: '阿賀川流域の河岸段丘で草創期の微隆起線文土器と石鏃を育んだ会津のムラ。' },
     { id: 'miyahata', name: '宮畑ムラ', region: '東北（福島県福島市）', nx: 0.66078, ny: 0.45421, appearSec: 340, endSec: 9999, landmark: 'pillar_tower', desc: '福島盆地の阿武隈川沿いで巨大な掘立柱建物が立ち並んだムラ。' },
     { id: 'terawaki', name: '寺脇貝塚ムラ', region: '東北（福島県いわき市）', nx: 0.67383, ny: 0.48242, appearSec: 180, endSec: 9999, landmark: 'shell_mound', desc: '太平洋の黒潮と親潮が交わる岬で外洋漁労が栄えた沿岸ムラ。' },
 
