@@ -98,7 +98,6 @@ export default function PageContent({
   const [upcomingEventCount, setUpcomingEventCount] = useState(0);
   const [upcomingEvents, setUpcomingEvents] = useState<JomonEvent[]>([]);
   const [currentEventIndex, setCurrentEventIndex] = useState(0);
-  const [heroImageIndex, setHeroImageIndex] = useState(0);
 
   const cardWrapperRefs = useRef<(HTMLDivElement | null)[]>([]);
   const observerRef = useRef<IntersectionObserver | null>(null);
@@ -262,20 +261,6 @@ export default function PageContent({
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const HERO_BACKGROUNDS = [
-    "/images/survivor-icons/hero_1.webp",
-    "/images/survivor-icons/hero_2.webp",
-    "/images/survivor-icons/hero_3.webp",
-  ];
-
-  // ヒーロー背景を事前読み込みして切り替え時の待ち時間をなくす
-  useEffect(() => {
-    HERO_BACKGROUNDS.forEach((src) => {
-      const img = new window.Image();
-      img.src = src;
-    });
-  }, []);
-
   const getImageUrl = (facility?: { thumbnail?: string; id: string }) => {
     if (facility?.thumbnail) return facility.thumbnail;
     return "/images/survivor-icons/landmark_village.png";
@@ -300,29 +285,20 @@ export default function PageContent({
     return () => clearInterval(interval);
   }, [carouselSlides.length]);
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setHeroImageIndex((prev) => (prev + 1) % HERO_BACKGROUNDS.length);
-    }, 6000);
-
-    return () => clearInterval(interval);
-  }, [HERO_BACKGROUNDS.length]);
-
   const displayedFacilities = filteredAndSortedFacilities;
   const activeSlide = carouselSlides[currentEventIndex % carouselSlides.length];
 
   return (
     <>
       <main className={styles.mainWithBar}>
-        {/* ── 1. ヒーローセクション（画像スライドショー） ── */}
+        {/* ── 1. ヒーローセクション（公式ヘッダー固定） ── */}
         <header
           className={styles.hero}
           style={{
-            backgroundImage: `linear-gradient(135deg, rgba(16, 12, 8, 0.45) 0%, rgba(16, 12, 8, 0.62) 100%), url('${HERO_BACKGROUNDS[heroImageIndex % HERO_BACKGROUNDS.length]}')`,
+            backgroundImage:
+              "linear-gradient(135deg, rgba(16, 12, 8, 0.36) 0%, rgba(16, 12, 8, 0.56) 100%), url('/images/jomon_portal_hero.webp')",
             backgroundSize: "cover",
             backgroundPosition: "center",
-            backgroundAttachment: "fixed",
-            transition: "background-image 0.8s ease-in-out",
           }}
         >
           <div className={styles.heroContent}>
