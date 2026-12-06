@@ -3132,5 +3132,1297 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true
+  },
+  {
+    "id": "107",
+    "name": "ユカンボシ遺跡（ユカンボシ遺跡群）",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道恵庭市戸磯・駒場町周辺（関連展示：恵庭市郷土資料館 恵庭市南島松157-2）",
+    "description": "千歳市との境を流れるユカンボシ川流域に点在する、縄文時代早期〜晩期（さらに続縄文・擦文・アイヌ期）にわたる遺跡群（ユカンボシE7・E10遺跡など）。床面に土器囲い炉を持つ住居跡やTピット（落とし穴）、土坑墓などが多数確認されています。川沿いはユカンボシ川河川緑地として整備されており、恵庭市内の縄文資料は恵庭市郷土資料館で紹介されています（※周辺緑地は冬期閉鎖）。",
+    "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/kyouikuiinkaikyouikubu/kyodoshiryokan/eniwashikyodoshiryokan/3/3372.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 42.8694,
+    "lng": 141.585,
+    "access": {
+      "train": "JR千歳線「恵庭駅」西口からユカンボシ川河川緑地周辺まで徒歩約23〜30分、または車で約15分",
+      "bus": "",
+      "car": "JR恵庭駅から車で約15分（ユカンボシ川河川緑地に駐車場あり）",
+      "rank": "B"
+    },
+    "copy": "ユカンボシ川沿いに広がる多時期の縄文遺跡群",
+    "name_en": "Yukanboshi Sites",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "108",
+    "name": "国指定史跡 静川遺跡",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道苫小牧市字静川93番地7〜11",
+    "description": "苫小牧市東部の厚真台地に立地する縄文時代中期の大規模集落跡（1987年国指定史跡）。東西2つの台地から33軒の竪穴建物跡と、延長約139m・上幅2〜3m・深さ1〜1.8mに及ぶ全国的にも極めて珍しい縄文時代の環壕（かんごう）が発見されました。関連資料は苫小牧市美術博物館で収蔵・展示されています（※現地周辺道路は行き帰りで一方通行規制あり）。",
+    "url": "https://www.city.tomakomai.hokkaido.jp/kyoiku/shogaigakushu/bunka/bunkazai/shinobunkazai/shizukawaiseki.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 42.6643,
+    "lng": 141.7966,
+    "access": {
+      "train": "JR日高本線「浜厚真駅」から車で約15分（※公共交通の直行便なし、車利用推奨）",
+      "bus": "なし（車・タクシー利用推奨）",
+      "car": "日高自動車道「苫東中央IC」から約7分、苫小牧市街地から約40分（駐車場あり・周辺道路一方通行注意）",
+      "rank": "C"
+    },
+    "copy": "全国的にも稀有な縄文中期の大環壕集落",
+    "name_en": "Shizukawa Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "109",
+    "name": "長者久保遺跡",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "address": "青森県上北郡東北町字横沢（県重宝出土品展示：野辺地町立歴史民俗資料館 野辺地町字野辺地1-3）",
+    "description": "旧石器時代最末期から縄文時代草創期にかけての「神子柴・長者久保文化」の標式遺跡。丸鑿（まるのみ）・局部磨製石斧・打製石斧・石槍などの精巧な石器群が出土し、縄文時代黎明期の技術革新を物語ります。遺跡本体は一般公開されておらず、青森県重宝指定の出土品28点は隣接する野辺地町の野辺地町立歴史民俗資料館（月曜［祝日の場合は翌日も］・祝日・年末年始休館、一般210円）で公開されています。",
+    "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kouko_30.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館"
+    ],
+    "lat": 40.8477,
+    "lng": 141.2018,
+    "access": {
+      "train": "野辺地町立歴史民俗資料館は「野辺地駅」から徒歩約20分（東北町歴史民俗資料館は「上北町駅」から徒歩約20分）",
+      "bus": "",
+      "car": "野辺地町立歴史民俗資料館は青森自動車道「青森東IC」から車で約60分（駐車場あり）",
+      "rank": "C"
+    },
+    "copy": "旧石器から縄文へ架ける神子柴・長者久保文化",
+    "name_en": "Chojakubo Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "110",
+    "name": "三崎山遺跡（三崎山A遺跡）",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県飽海郡遊佐町大字女鹿字三崎山",
+    "description": "1954年に採石作業中、中国・殷時代（紀元前11世紀頃）の系統とされる青銅刀子（東京国立博物館蔵）が発見され、周辺から縄文時代後・晩期（加曽利B1式期など）の土器やシカ骨が確認された著名な遺跡。縄文時代の日本海沿岸と東アジア大陸との交流を考える上で極めて貴重な文化財です（※現地に展示施設はなく、複製や伴出土器は遊佐町や山形県立博物館等で関連展示されることがあります）。",
+    "url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-ruins/ruin-misakiyama-a",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 39.0148,
+    "lng": 139.9087,
+    "access": {
+      "train": "JR羽越本線「吹浦駅」から車で約10分（※遺跡付近はバス乗入不可、車利用推奨）",
+      "bus": "なし",
+      "car": "JR吹浦駅から車で約10分",
+      "rank": "C"
+    },
+    "copy": "大陸製青銅刀子が出土した日本海交流の謎",
+    "name_en": "Misakiyama Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "111",
+    "name": "蛇王洞洞窟遺跡（蛇王洞洞穴遺跡）",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県気仙郡住田町上有住葉山64-1",
+    "description": "北上山地南部の石灰岩地帯に位置する洞穴遺跡（幅約10m・奥行約4m・高さ約2m）。縄文時代早期〜晩期の押型文土器・蛇王洞Ⅱ式土器をはじめ、早期の女性埋葬人骨や獣骨・貝類・石器が出土し、東北地方の洞窟利用と埋葬風習の研究上極めて重要です。国道沿いに標柱と案内板があり、出土資料は東北大学・岩手県立博物館・大船渡市立博物館等に保管されています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/148318",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 39.2189,
+    "lng": 141.6315,
+    "access": {
+      "train": "JR釜石線「上有住駅」エリア（近隣の滝観洞は同駅から徒歩約3分。葉山地区へは車利用推奨）",
+      "bus": "",
+      "car": "釜石自動車道「滝観洞IC」から国道340号経由でアクセス可能（国道沿いに標柱・案内板あり）",
+      "rank": "C"
+    },
+    "copy": "北上山地の石灰岩洞穴と縄文早期人骨",
+    "name_en": "Jaodo Cave Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "112",
+    "name": "国指定史跡 大洞貝塚",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県大船渡市赤崎町字大洞",
+    "description": "三陸海岸中央・大船渡湾奥の小半島丘陵（標高約31m）を中心に営まれた縄文時代晩期の貝塚（2001年国指定史跡）。東北の縄文晩期を代表する「大洞式土器」の標式遺跡として知られます。陸前赤崎駅前の「大洞ふれあい交流館」（赤崎町字大洞111-2）で解説パネルを見学できるほか、出土品は大船渡市立博物館（末崎町字大浜221-86）で展示されています。",
+    "url": "https://www.city.ofunato.iwate.jp/archive/p20260205140304",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 39.0689,
+    "lng": 141.7397,
+    "access": {
+      "train": "三陸鉄道リアス線「陸前赤崎駅」から徒歩約5〜10分（JR大船渡線BRT・三陸鉄道「盛駅」から列車約6分）",
+      "bus": "なし（陸前赤崎駅から徒歩圏）",
+      "car": "三陸自動車道「大船渡IC」から車で約10分",
+      "rank": "A"
+    },
+    "copy": "縄文晩期編年の基準・大洞式土器の標式貝塚",
+    "name_en": "Obora Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "113",
+    "name": "岩手県指定史跡 貝鳥貝塚",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県一関市花泉町貝鳥（涌津・油島・花泉地内）",
+    "description": "縄文時代中期から晩期・弥生時代にかけて形成された貝塚（1966年岩手県指定史跡）。発掘調査で多数の埋葬人骨（90体以上とされる）が出土したことで知られ、東北南部における貝塚形成と葬送・生業の実態を解明する上で重要な遺跡です。",
+    "url": "http://www.bunka.pref.iwate.jp/archive/hist491",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚"
+    ],
+    "lat": 38.8054,
+    "lng": 141.2023,
+    "access": {
+      "train": "一関市花泉地区エリア（現地へは車・タクシー利用推奨）",
+      "bus": "",
+      "car": "一関市花泉町貝鳥周辺へ車でアクセス（※周辺は私有地等を含むため見学時は配慮が必要）",
+      "rank": "C"
+    },
+    "copy": "多数の埋葬人骨が出土した花泉の県指定史跡",
+    "name_en": "Kaitori Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "114",
+    "name": "福島県指定史跡 常世遺跡（常世原田遺跡）",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "address": "福島県喜多方市塩川町常世字原田",
+    "description": "会津地方の縄文時代早期を代表する貝殻文土器「常世（とこよ）式土器」の標式遺跡（福島県指定史跡「常世原田遺跡」）。東北地方における縄文早期土器編年の確立に重要な役割を果たした学術的価値の高い遺跡です（※史跡の正式所在地は旧塩川町＝現・喜多方市塩川町常世）。",
+    "url": "https://www.city.kitakata.fukushima.jp/soshiki/bunka/",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 37.6135,
+    "lng": 139.9527,
+    "access": {
+      "train": "JR磐越西線「塩川駅」エリア（車・タクシー利用推奨）",
+      "bus": "",
+      "car": "喜多方市塩川町常世字原田周辺へ車でアクセス",
+      "rank": "C"
+    },
+    "copy": "会津の縄文早期を刻む常世式土器の標式遺跡",
+    "name_en": "Tokoyo Site (Tokoyo-Harada Site)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "115",
+    "name": "寺脇貝塚（いわき市考古資料館）",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "address": "福島県いわき市常磐藤原町手這50-1（寺脇貝塚：いわき市小名浜字古湊・字寺ノ脇）",
+    "description": "太平洋に突き出した小名浜の丘陵上に営まれた縄文時代後期〜晩期の貝塚で、いわき市を代表する貝塚遺跡。親潮と黒潮が交わる豊かな漁場での海洋生業を物語る出土品は福島県指定重要文化財に指定されています。遺跡本体は現在住宅団地（港ケ丘団地）となっており、出土品はいわき市考古資料館（入館無料・第3火曜［祝日の場合翌日］・1/1休館）で展示されています。",
+    "url": "https://iwaki-museum.com/3d/17/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館"
+    ],
+    "lat": 36.995,
+    "lng": 140.825,
+    "access": {
+      "train": "いわき市考古資料館はJR常磐線「湯本駅」から新常磐交通バス約10分",
+      "bus": "JR湯本駅から遠野方面行きバスで約10分",
+      "car": "常磐自動車道「いわき湯本IC」からいわき市考古資料館まで約3分（無料駐車場50台）",
+      "rank": "B"
+    },
+    "copy": "潮目の海が育んだいわき代表の縄文貝塚",
+    "name_en": "Terawaki Shell Mound (Iwaki City Archaeological Museum)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "116",
+    "name": "大谷寺洞穴遺跡",
+    "region": "Kanto",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市大谷町1198",
+    "description": "国特別史跡・重要文化財「大谷磨崖仏」を安置する大谷寺の岩窟境内に所在する、縄文時代から弥生時代にかけての洞穴住居・埋葬遺跡。お堂の下からは縄文最古級の人骨が発見され、日本遺産「大谷石文化が息づくまち宇都宮」の構成文化財にも認定されています（※大谷寺拝観料：大人500円。木曜［祝日営業］・12/26〜31休館）。",
+    "url": "https://www.ooyaji.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 36.5962,
+    "lng": 139.8209,
+    "access": {
+      "train": "JR「宇都宮駅」西口6番乗り場から関東バス（大谷・立岩行き）で約30分",
+      "bus": "関東バス「大谷観音前」バス停下車、徒歩約3分",
+      "car": "東北自動車道「宇都宮IC」から国道293号経由で約10分（参拝者無料駐車場20台）",
+      "rank": "B"
+    },
+    "copy": "大谷観音の岩窟に眠る最古級の縄文人骨",
+    "name_en": "Oyaji Cave Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "117",
+    "name": "国指定史跡 西鹿田中島遺跡",
+    "region": "Kanto",
+    "prefecture": "群馬県",
+    "address": "群馬県みどり市笠懸町西鹿田882-1ほか",
+    "description": "東日本を代表する縄文時代草創期（紀元前11,000年頃）の重要遺跡（2004年国指定史跡）。多数の草創期土器とともに竪穴遺構や貯蔵穴・土坑が確認され、移動生活から定着的なくらしへ移行する様子をうかがうことができます。史跡公園とガイダンス施設（9:00〜17:00・月曜［祝日の場合翌日］休館）が整備され、復元模型や出土品を見学できます。",
+    "url": "https://www.city.midori.gunma.jp/kosodate/1001647/1001800/1002429/1002517.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 36.4073,
+    "lng": 139.2568,
+    "access": {
+      "train": "上毛電気鉄道上毛線「新川駅」が最寄り駅",
+      "bus": "",
+      "car": "みどり市笠懸町西鹿田の西鹿田中島遺跡史跡公園・ガイダンス施設へ車でアクセス",
+      "rank": "B"
+    },
+    "copy": "定住の始まりを告げる東日本草創期の国史跡",
+    "name_en": "Saishikada-Nakajima Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "118",
+    "name": "東京都指定史跡 井の頭池遺跡群",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都三鷹市井の頭3・4・5丁目（都立井の頭恩賜公園周辺）",
+    "description": "武蔵野の豊かな湧水地・井の頭池を囲む台地上に広がる、旧石器時代〜縄文時代（草創期〜後期）の大規模遺跡群（1979年東京都指定史跡）。竪穴住居跡・炉穴・集石・埋甕のほか、多数の縄文土器・石器・大珠等が出土し、水辺を拠点とした長期定住を物語ります。出土品の一部は三鷹市の歴史文化財展示室や武蔵野ふるさと歴史館等で公開されています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/48249",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 35.6995,
+    "lng": 139.5769,
+    "access": {
+      "train": "京王井の頭線「井の頭公園駅」から徒歩約1〜3分、またはJR中央線・京王井の頭線「吉祥寺駅」から徒歩約5〜10分",
+      "bus": "なし（最寄り駅から徒歩圏）",
+      "car": "首都高速4号新宿線「高井戸出口」から井の頭通り経由で約20分（井の頭恩賜公園有料駐車場あり・右折入庫不可）",
+      "rank": "S"
+    },
+    "copy": "武蔵野の湧水・井の頭池を囲む縄文遺跡群",
+    "name_en": "Inokashira Pond Site Group",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "119",
+    "name": "花見山遺跡",
+    "region": "Kanto",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市都筑区見花山15・35周辺（出土品展示：横浜市歴史博物館）",
+    "description": "港北ニュータウン開発に伴う調査で発見された、旧石器時代〜縄文時代草創期（約1万2,000〜1万5,000年前）を主体とする複合遺跡。復元土器32個体を含む約3,000点の草創期土器・石器（横浜市指定文化財）が一括出土し、土器出現期の様相を示す屈指の資料群です。遺跡本体は宅地化されており、出土品は横浜市歴史博物館や東京国立博物館で展示されています。",
+    "url": "https://rekihaku.yokohama-history.org/events/10/",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "tags": [
+      "土器",
+      "博物館"
+    ],
+    "lat": 35.5384,
+    "lng": 139.5536,
+    "access": {
+      "train": "遺跡跡地は横浜市都筑区見花山周辺（※現地は宅地化されているため、出土品が展示されている横浜市歴史博物館での見学を推奨）",
+      "bus": "",
+      "car": "横浜市都筑区・港北ニュータウンエリア（※見学は横浜市歴史博物館を推奨）",
+      "rank": "B"
+    },
+    "copy": "約3千点の草創期資料が出土した横浜の原点",
+    "name_en": "Hanamiyama Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "120",
+    "name": "国指定史跡 夏島貝塚",
+    "region": "Kanto",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横須賀市夏島町",
+    "description": "かつて東京湾に浮かぶ孤島だった夏島（現在は埋立てにより陸続き）の斜面に形成された縄文時代早期〜前期の貝塚（国指定史跡）。日本で最も古い貝塚の一つとして考古学史上極めて重要です。※横須賀市の管理地につき普段は入口が施錠され一般立入禁止。NPO法人よこすかシティガイド協会等の公認ガイドツアー参加により現地見学が可能です。",
+    "url": "https://www.city.yokosuka.kanagawa.jp/8120/bunkazai/kuni10.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 35.3228,
+    "lng": 139.6496,
+    "access": {
+      "train": "京急本線「追浜駅」または「野島公園駅」エリア（※通常立入禁止のため、追浜駅発着等のガイドツアー参加必須）",
+      "bus": "なし（公認ガイドツアー参加必須）",
+      "car": "首都高速湾岸線「幸浦出入口」・横浜横須賀道路「朝比奈IC」から約15分圏内（※現地一般立入禁止）",
+      "rank": "C"
+    },
+    "copy": "国内最古級の貝塚と東京湾海進の幕開け",
+    "name_en": "Natsushima Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "121",
+    "name": "神津島・砂糠崎遺跡（黒曜石原産地）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都神津島村砂糠崎（関連展示：神津島郷土資料館 東京都神津島村118）",
+    "description": "後期旧石器時代から縄文時代にかけて、海を越えて伊豆半島・伊豆大島・本州各地へ運ばれた良質な黒曜石の代表的原産地。海食崖に黒曜石の地層がダイナミックに露出しています。砂糠崎本体への直接立ち入りは困難ですが、多幸湾の船客待合所から徒歩約3分の「黒曜石展望地」から露頭を間近に望めるほか、神津島郷土資料館（大人300円・月曜休館［7〜8月・年末年始無休］）で詳細を学べます。",
+    "url": "https://www.vill.kouzushima.tokyo.jp/kankou/",
+    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
+    "tags": [
+      "黒曜石",
+      "博物館"
+    ],
+    "lat": 34.2045,
+    "lng": 139.1752,
+    "access": {
+      "train": "神津島港または多幸湾へ渡航（多幸湾船客待合所から黒曜石展望地は徒歩約3分、神津島郷土資料館は神津島港から徒歩約15分）",
+      "bus": "神津島港（まっちゃーれ）からバス約15分＋徒歩約3分",
+      "car": "黒曜石展望地に駐車場あり（トイレなし）",
+      "rank": "C"
+    },
+    "copy": "海を越えて運ばれた黒曜石の断崖露頭",
+    "name_en": "Kozushima Sanukazaki Obsidian Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "122",
+    "name": "八丈島・倉輪遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都八丈町樫立84",
+    "description": "伊豆諸島南部・八丈島に位置する縄文時代前期（約5,000年前）の重要遺跡。1977年に発見され、住居跡や埋葬人骨、本土の同時代のものとは様相・特徴が大きく異なる独自の土器・石器などが出土し、同時代の文化圏の違いや縄文人の離島進出・適応を考察する上で重要な拠点です。関連資料は八丈島歴史民俗資料館等で紹介されています。",
+    "url": "https://www.hihfm.jp/guide_JP/4/17/48.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 33.064,
+    "lng": 139.7986,
+    "access": {
+      "train": "八丈島へ渡航後、底土港からタクシー・車で約40分（見学自由）",
+      "bus": "島内路線バスまたはタクシー・レンタカー利用",
+      "car": "底土港からタクシー・車で約40分",
+      "rank": "C"
+    },
+    "copy": "黒潮を越えて到達した縄文前期の離島集落",
+    "name_en": "Hachijojima Kurawa Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "123",
+    "name": "元屋敷遺跡（縄文の里・朝日 奥三面歴史交流館）",
+    "region": "Chubu",
+    "prefecture": "新潟県",
+    "address": "新潟県村上市岩崩612-118（遺跡本体は奥三面ダムに水没）",
+    "description": "奥三面ダム建設により水没した山間部の縄文時代後・晩期の大規模遺跡。2015年に国指定重要文化財となった出土品1,718点（人面付土器残欠や磨製石斧製作資料など）は、日本海側と太平洋側を結ぶ広域交流と豊かな精神文化を伝えます。出土品は体験型ミュージアム「縄文の里・朝日（奥三面歴史交流館）」（月曜［祝日の場合翌日］・年末年始休館）で展示されています。",
+    "url": "https://www.city.murakami.lg.jp/site/kanko/joumonnnosato-asahi.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 38.2426,
+    "lng": 139.6149,
+    "access": {
+      "train": "JR羽越本線「村上駅」からバスで約40分",
+      "bus": "村上市コミュニティバスあべっ車『縄文の里朝日線』「縄文の里朝日」下車すぐ",
+      "car": "日本海東北自動車道「朝日まほろばIC」から約15〜30分（駐車場34台・無料）",
+      "rank": "B"
+    },
+    "copy": "ダム湖底に眠る奥三面の国重文1,718点",
+    "name_en": "Motoyashiki Site (Jomon no Sato Asahi)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "124",
+    "name": "境A遺跡（朝日町埋蔵文化財保存活用施設 まいぶんKAN）",
+    "region": "Chubu",
+    "prefecture": "富山県",
+    "address": "富山県下新川郡朝日町境（出土品展示：まいぶんKAN 朝日町不動堂214）",
+    "description": "富山県東端の日本海を望む海岸段丘に営まれた縄文時代中期〜晩期の拠点集落跡。硬玉（ヒスイ）を原石から大珠や勾玉へと加工した玉類製作遺物や、磨製石斧製作資料、釣手土器などの出土品が国指定重要文化財に指定されています。出土品は「まいぶんKAN」（入館料200円・火曜［祝日の場合翌日］・年末年始休館）で公開されています。",
+    "url": "https://www.town.asahi.toyama.jp/soshiki/kyoiku/syougaigakusyuu/bunkazai/2309.html",
+    "thumbnail": "/images/survivor-icons/landmark_jade_workshop.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 36.9756,
+    "lng": 137.6176,
+    "access": {
+      "train": "あいの風とやま鉄道「泊駅」から車で約10分（まいぶんKANまでタクシー約15分）",
+      "bus": "",
+      "car": "北陸自動車道「朝日IC」から車で約10分（まいぶんKAN駐車場20台）",
+      "rank": "B"
+    },
+    "copy": "ヒスイ海岸を望む国重文の玉作り拠点",
+    "name_en": "Sakai A Site (Maibun KAN)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "125",
+    "name": "国指定史跡 不動堂遺跡",
+    "region": "Chubu",
+    "prefecture": "富山県",
+    "address": "富山県下新川郡朝日町不動堂5",
+    "description": "黒部川旧扇状地上に営まれた縄文時代中期初頭〜中葉の大規模集落跡（国指定史跡）。東西17m・南北8mに及ぶ縄文中期日本最大級の大型竪穴住居跡が発掘されたことで知られ、現在は史跡公園（無料・散策自由）として整備されています。近隣の「まいぶんKAN」（不動堂214）とあわせて見学できます（※火曜・祝日・積雪時等一部利用制限あり）。",
+    "url": "https://www.town.asahi.toyama.jp/soshiki/maibunkan/1545442407289.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館"
+    ],
+    "lat": 36.92,
+    "lng": 137.553,
+    "access": {
+      "train": "あいの風とやま鉄道「泊駅」から車で約10分",
+      "bus": "",
+      "car": "北陸自動車道「朝日IC」から国道8号経由で約5〜10分（無料駐車場50台）",
+      "rank": "B"
+    },
+    "copy": "東西17mの超大型竪穴住居跡が残る国史跡",
+    "name_en": "Fudodo Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "126",
+    "name": "糞置遺跡",
+    "region": "Chubu",
+    "prefecture": "福井県",
+    "address": "福井県福井市半田町・二上町",
+    "description": "文殊山北麓の水田地帯に広がる、縄文時代〜弥生・古墳・奈良・平安・中世にわたる複合低湿地遺跡。古代の東大寺領荘園として著名ですが、縄文晩期の板状土偶や自然流路から良好に出土した木製品、さらに採集食物と初期のイネが共存した痕跡も確認され、北陸の縄文晩期から農耕への移行期を伝える重要遺跡です。",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/155452-%E7%B3%9E%E7%BD%AE%E9%81%BA%E8%B7%A1.html",
+    "thumbnail": "/images/survivor-icons/landmark_rice_paddy.png",
+    "tags": [
+      "土偶",
+      "土器"
+    ],
+    "lat": 36.0056,
+    "lng": 136.2236,
+    "access": {
+      "train": "福井市南部・文殊山北麓エリア（※遺跡本体は水田地帯のため車利用推奨、現地展示施設なし）",
+      "bus": "",
+      "car": "福井市半田町・二上町（文殊山北麓）周辺へ車でアクセス",
+      "rank": "C"
+    },
+    "copy": "文殊山麓に重なる縄文晩期と初期農耕の地層",
+    "name_en": "Kusooki Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "127",
+    "name": "国指定史跡 長者ヶ平遺跡",
+    "region": "Chubu",
+    "prefecture": "新潟県",
+    "address": "新潟県佐渡市小木",
+    "description": "佐渡島南部・小木半島中央部の標高約175mの丘陵頂部に広がる、縄文時代前期〜後期の佐渡随一の大規模集落跡（1984年国指定史跡）。東西約100m・南北約150mの平坦地に展開し、日本海の離島における本格的な定住拠点の姿を今に伝えています。",
+    "url": "https://www.city.sado.niigata.jp/site/bunkazai/5178.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 37.8203,
+    "lng": 138.2344,
+    "access": {
+      "train": "佐渡島へ渡航後、小木エリアから車・バス等でアクセス（丘陵上のため車利用推奨）",
+      "bus": "島内路線バスまたはレンタカー利用",
+      "car": "佐渡市小木・小木半島中央部の丘陵上（標高約175m）へ車でアクセス",
+      "rank": "C"
+    },
+    "copy": "佐渡島小木半島の丘陵に広がる随一の縄文集落",
+    "name_en": "Chojagadaira Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "128",
+    "name": "柳又遺跡",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県木曽郡木曽町開田高原西野6503-1ほか（関連展示：開田高原西野2730-5 考古博物館）",
+    "description": "開田高原に位置する、木曽地域最古級（約2万年前）の後期旧石器時代から縄文時代移行期にかけての重要遺跡。中部・関東地方の石器群の変遷を解明する希少な石器類が出土しました。近隣の西野地区にある考古博物館（一般400円・月曜および12月〜3月冬季休館）で出土資料が展示されています。",
+    "url": "https://db.go-nagano.net/topics_detail6/id=5489",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館"
+    ],
+    "lat": 35.9306,
+    "lng": 137.5883,
+    "access": {
+      "train": "JR中央本線「木曽福島駅」からバスで約60分",
+      "bus": "木曽福島駅から路線バスで約60分、下車徒歩約3分（考古博物館）",
+      "car": "中央自動車道「伊那IC」から約80分、「中津川IC」から約120分（考古博物館に駐車場8台）",
+      "rank": "C"
+    },
+    "copy": "開田高原に刻まれた旧石器〜縄文移行期の軌跡",
+    "name_en": "Yanagimata Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "129",
+    "name": "九合洞窟遺跡",
+    "region": "Chubu",
+    "prefecture": "岐阜県",
+    "address": "岐阜県山県市美山町谷合",
+    "description": "石灰岩層が河川に削られてできた東海地方でも極めて珍しい鍾乳洞住居跡。入口幅約15m・奥行約30m・高さ約5mの洞窟内から縄文〜弥生時代の土器や石器が多数出土し、数千年にわたり住居として使われていたことが判明しています。※危険なため洞窟内への立ち入りは禁止されています（外観見学のみ。ジオラマや復元土器・石器は岐阜県博物館等で展示）。",
+    "url": "https://www.city.yamagata.gifu.jp/site/yamanavi/1128.html",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 35.5061,
+    "lng": 136.7814,
+    "access": {
+      "train": "山県市美山町谷合エリア（山間部につき車利用推奨）",
+      "bus": "",
+      "car": "国道418号経由で山県市美山町谷合方面へ（※洞窟内は立入禁止）",
+      "rank": "C"
+    },
+    "copy": "数千年の居住痕を残す東海希少の鍾乳洞遺跡",
+    "name_en": "Kugo Cave Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "130",
+    "name": "国指定史跡 休場遺跡",
+    "region": "Chubu",
+    "prefecture": "静岡県",
+    "address": "静岡県沼津市宮本字元野231-12ほか（足高441付近）",
+    "description": "愛鷹山中腹の標高約280mの尾根上に立地し、駿河湾と伊豆半島を望む国指定史跡（1979年指定）。旧石器時代末期の細石器文化の内容と年代を明らかにし、石囲炉や細石器が検出されたことで、旧石器から縄文時代への転換期を解明する日本考古学史上の重要遺跡となっています。",
+    "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020970.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [],
+    "lat": 35.1667,
+    "lng": 138.8375,
+    "access": {
+      "train": "公共交通機関はありません（車・タクシー利用）",
+      "bus": "なし",
+      "car": "東名高速道路「沼津IC」から車で約5分",
+      "rank": "C"
+    },
+    "copy": "細石器文化と石囲炉が語る縄文前夜の国史跡",
+    "name_en": "Yasumiba Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "131",
+    "name": "愛知県指定史跡 伊川津貝塚",
+    "region": "Chubu",
+    "prefecture": "愛知県",
+    "address": "愛知県田原市伊川津町郷中87-1・87-2",
+    "description": "渥美半島先端近くの伊川津神明社境内周辺に広がる縄文時代後期〜晩期の大型貝塚（1974年愛知県指定史跡）。多数の埋葬人骨や遺物が出土し、なかでも歯を加工した「叉状研歯（さじょうけんし）」のある頭骨や「有髯（ゆうぜん）土偶」は全国的に著名です。関連資料は田原市博物館や吉胡貝塚資料館等で学べます（※現地に専用駐車場なし）。",
+    "url": "https://www.taharakankou.gr.jp/spot/spot.php?search_category1=&spot_id=49",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土偶"
+    ],
+    "lat": 34.6453,
+    "lng": 137.143,
+    "access": {
+      "train": "豊橋鉄道渥美線「三河田原駅」から豊鉄バス伊良湖本線を利用",
+      "bus": "豊鉄バス伊良湖本線「伊川津」バス停下車、徒歩約3分",
+      "car": "国道259号経由、伊川津交差点付近（※現地に専用駐車場なし）",
+      "rank": "B"
+    },
+    "copy": "叉状研歯人骨と有髯土偶が出土した渥美の貝塚",
+    "name_en": "Ikawazu Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "132",
+    "name": "神戸市指定史跡 大歳山遺跡（大歳山遺跡公園）",
+    "region": "Kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県神戸市垂水区西舞子4丁目",
+    "description": "明石海峡と淡路島を一望する標高約30mの高台に立地する複合遺跡（2012年神戸市指定史跡）。1922年に直良信夫博士によって発見された縄文時代前期の爪形文土器は「大歳山（おおとしやま）式土器」の標式となり、西日本の編年基準となっています。現在は大歳山遺跡公園として整備され、弥生時代後期の復元竪穴住居や前方後円墳も見学できます（※駐車場なし）。",
+    "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/spots/tarumi/ootosi.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 34.6451,
+    "lng": 135.03,
+    "access": {
+      "train": "山陽電鉄「西舞子駅」から北へ徒歩約15分（JR「舞子駅」・山陽「舞子公園駅」からは上り坂のためバス利用推奨）",
+      "bus": "JR舞子駅から神戸市バス・山陽バス（52・53・54・191系統）「舞子坂1丁目」下車、徒歩約3分",
+      "car": "駐車場なし（公共交通機関の利用を推奨）",
+      "rank": "A"
+    },
+    "copy": "明石海峡を望む大歳山式土器の標式遺跡",
+    "name_en": "Otoshiyama Site (Otoshiyama Site Park)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "133",
+    "name": "冠遺跡（冠遺跡群）",
+    "region": "ChugokuShikoku",
+    "prefecture": "広島県",
+    "address": "広島県廿日市市吉和（冠高原一帯）",
+    "description": "西中国山地国定公園内の標高約800mの冠高原一帯に広がる、後期旧石器時代前半期から縄文時代前期にかけての安山岩石器原産地遺跡。石器の材料となる安山岩の原石や石器群が確認され、広島市域や山口県岩国市域など周辺地域の縄文遺跡へも広く供給されました。関連出土品は廿日市市の「吉和歴史民俗資料館」等で紹介されることがあります。",
+    "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/59/143357.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [],
+    "lat": 34.4383,
+    "lng": 132.0828,
+    "access": {
+      "train": "公共交通機関は限られるため車利用推奨（西中国山地国定公園・冠高原エリア）",
+      "bus": "",
+      "car": "廿日市市吉和・冠高原一帯へ車でアクセス",
+      "rank": "C"
+    },
+    "copy": "西中国山地に広がる安山岩石器の巨大原産地",
+    "name_en": "Kanmuri Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "134",
+    "name": "鷲羽山遺跡",
+    "region": "ChugokuShikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県倉敷市下津井田之浦",
+    "description": "瀬戸内海を望む景勝地・鷲羽山（標高133m）に所在する、1952年の発掘調査により西日本で初めて発見された旧石器時代（約2万年前）の記念碑的遺跡。瀬戸内地域における旧石器から縄文時代へ連なる先史文化の幕開けを語る重要拠点であり、出土石器は倉敷市内の考古展示施設等で紹介されています。",
+    "url": "https://www.kurashiki-tabi.jp/see/see-1272/",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [],
+    "lat": 34.4352,
+    "lng": 133.8113,
+    "access": {
+      "train": "JR瀬戸大橋線「児島駅」からタクシーで約10分、またはバスで約30分",
+      "bus": "下津井循環バス「とこはい号」で「鷲羽山第二展望台」下車、徒歩約5分",
+      "car": "瀬戸中央自動車道「児島IC」から車で約5分（無料駐車場あり）",
+      "rank": "B"
+    },
+    "copy": "西日本初の旧石器発見地・瀬戸内先史の原点",
+    "name_en": "Washuzan Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "135",
+    "name": "西川津遺跡",
+    "region": "ChugokuShikoku",
+    "prefecture": "島根県",
+    "address": "島根県松江市西川津町（海崎地区ほか朝酌川流域）",
+    "description": "松江市北部の朝酌（あさくみ）川流域に広がる、旧石器時代・縄文時代から弥生・古墳・近世に至る大規模な複合低湿地遺跡。1974年以降の断続的な発掘調査で、縄文時代の杭群や土器をはじめ、弥生時代の銅鐸や隠岐産黒曜石製石器など膨大な遺物が出土し、山陰の低湿地における長期的な暮らしと交易の変遷を伝えています。",
+    "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shiseki/sanninshisekinwkaigi/shiseki-exploration/asakumigawaisekigun.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器",
+      "黒曜石"
+    ],
+    "lat": 35.4745,
+    "lng": 133.0788,
+    "access": {
+      "train": "JR山陰本線「松江駅」から車または市内路線バスで西川津町エリアへ",
+      "bus": "",
+      "car": "JR松江駅から車でアクセス（※遺跡本体は河川・市街地エリアで現地展示施設なし）",
+      "rank": "C"
+    },
+    "copy": "朝酌川流域に息づく縄文〜弥生の低湿地遺跡",
+    "name_en": "Nishikawatsu Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "136",
+    "name": "国指定史跡 不動ガ岩屋洞窟遺跡",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県高岡郡佐川町西山（西山1237-8付近）",
+    "description": "佐川町西山の聖嶽（ひじりだけ）中腹に開口する石灰岩洞窟遺跡（国指定史跡）。洞内に不動尊像が祀られていることからこの名があり、縄文時代草創期（約1万2,000〜1万年前）の国内最古級の一群に属する土器をはじめ、石器・骨角器・装身具が出土しました。高知県・四国の縄文時代草創期を代表する重要拠点です。",
+    "url": "https://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=859",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 33.484,
+    "lng": 133.2631,
+    "access": {
+      "train": "JR「佐川駅」から車で約15〜20分（最寄り駅は「斗賀野駅」）",
+      "bus": "",
+      "car": "JR佐川駅から車で約15〜20分",
+      "rank": "C"
+    },
+    "copy": "国内最古級の草創期土器が出土した聖嶽の洞窟",
+    "name_en": "Fudogaiwaya Cave Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "137",
+    "name": "居徳遺跡（居徳遺跡群）",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県土佐市高岡町乙居徳ほか（関連展示：高知県立埋蔵文化財センター 南国市篠原1437-1）",
+    "description": "仁淀川流域の土佐市高岡町乙に広がる、縄文時代晩期から弥生・古墳・中世にわたる複合遺跡群。縄文晩期の土偶をはじめ多様な遺物が出土しており、南四国における縄文時代から弥生時代への転換期の暮らしを物語ります。出土品の一部は高知県立埋蔵文化財センター等で収蔵・紹介されています。",
+    "url": "https://www.kochi-maibun.jp/kochi_prefecture_historical_ruins_detail5.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土偶",
+      "土器"
+    ],
+    "lat": 33.5028,
+    "lng": 133.4207,
+    "access": {
+      "train": "遺跡跡地は土佐市高岡町乙周辺（※関連資料を収蔵する高知県立埋蔵文化財センターはJR「後免駅」からタクシー約10分）",
+      "bus": "",
+      "car": "高知県土佐市高岡町乙周辺へ車でアクセス（※現地整備公園なし）",
+      "rank": "C"
+    },
+    "copy": "仁淀川流域に残る縄文晩期〜弥生の複合遺跡",
+    "name_en": "Itoku Site Group",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "138",
+    "name": "掃除山遺跡",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市下福元町後迫字掃除山（関連展示：鹿児島市立ふるさと考古歴史館）",
+    "description": "南九州の縄文時代草創期を代表する国内最古級の集落跡の一つ。草創期の包含層から土器・石器約800点（鹿児島市指定有形文化財）が出土し、南九州でいち早く定住的な生活が展開していたことを示しました。鹿児島市立ふるさと考古歴史館では、掃除山遺跡を国内最大級の大規模模型で復元展示しています。",
+    "url": "https://www.k-kb.or.jp/koukokan/kikaku/h30kikaku9.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 31.498,
+    "lng": 130.4703,
+    "access": {
+      "train": "鹿児島市立ふるさと考古歴史館はJR指宿枕崎線「慈眼寺駅」から徒歩約20分",
+      "bus": "鹿児島市コミュニティバスあいばす「ふるさと考古歴史館前」下車すぐ（日曜・12/31〜1/3運休）、または「慈眼寺公園前」徒歩約15分",
+      "car": "指宿スカイライン「谷山IC」からふるさと考古歴史館まで車で約10分",
+      "rank": "B"
+    },
+    "copy": "南九州に花開いた国内最古級の草創期集落",
+    "name_en": "Sojiyama Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "139",
+    "name": "長崎県指定史跡 里田原遺跡（平戸市立里田原歴史民俗資料館）",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県平戸市田平町里免236-2（里田原遺跡：田平町里免239-3ほか）",
+    "description": "縄文時代晩期末の初期稲作期から弥生時代にかけて営まれた低湿地遺跡（1973年長崎県指定史跡）。農具・工具・生活用具・建築材・祭祀具など約750点もの木製品（県指定有形文化財）が出土し「西の登呂」と呼ばれます。隣接する平戸市立里田原歴史民俗資料館（一般200円・水曜・年末年始休館）で出土品を展示しています。",
+    "url": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/359",
+    "thumbnail": "/images/survivor-icons/landmark_rice_paddy.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 33.3584,
+    "lng": 129.5912,
+    "access": {
+      "train": "松浦鉄道西九州線「たびら平戸口駅」から徒歩約14分、またはバスで約3分",
+      "bus": "たびら平戸口駅から路線バスで約3分",
+      "car": "平戸大橋周辺（平戸市田平町里免）へ車でアクセス",
+      "rank": "B"
+    },
+    "copy": "「西の登呂」と称される初期農耕と木製品の宝庫",
+    "name_en": "Satotabaru Site (Satotabaru Historical and Folk Museum)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "140",
+    "name": "早水台遺跡",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県速見郡日出町大字川崎字西深江（川崎4680-14）",
+    "description": "別府湾を見渡す丘陵上に立地する重要遺跡。1960年代の発掘調査により縄文時代早期（約8,000年前）の大集落跡であることが確認されたほか、下層から出土した石器をめぐり日本の前期旧石器時代（3万年以前）の存否を問う論争の舞台ともなりました。関連資料は日出町歴史資料館（月曜［祝日の場合翌日］休館）等で紹介されています（※現地駐車場なし）。",
+    "url": "https://hijinavi.com/spots/detail/28",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 33.3538,
+    "lng": 131.5483,
+    "access": {
+      "train": "JR日豊本線「日出駅」からバス利用",
+      "bus": "「早水台」バス停下車、徒歩約8分",
+      "car": "「日出IC」から車で約5分（※遺跡現地に駐車場なし）",
+      "rank": "B"
+    },
+    "copy": "別府湾を望む縄文早期の大集落と旧石器論争の舞台",
+    "name_en": "Sozudai Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "141",
+    "name": "大石遺跡（豊後大野市資料館）",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県豊後大野市三重町内田881（大石遺跡：豊後大野市緒方町大石）",
+    "description": "大野川支流の十角川沿いの台地上に営まれた縄文時代晩期前半〜弥生時代の重要集落跡。1962〜1966年に別府大学や石田英一郎・泉靖一らによる発掘調査が行われ、九州における縄文晩期社会の研究上重要な位置を占めます。市内の考古・歴史資料は「豊後大野市資料館」（無料・月曜・祝日・年末年始休館）で収蔵・展示されています。",
+    "url": "https://www.bungo-ohno.jp/docs/2015021800131/",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 32.9767,
+    "lng": 131.5848,
+    "access": {
+      "train": "豊後大野市中心部（三重町内田の豊後大野市資料館、遺跡は緒方町大石）へ車利用推奨",
+      "bus": "",
+      "car": "豊後大野市三重町内田の豊後大野市資料館へ車でアクセス",
+      "rank": "C"
+    },
+    "copy": "大野川流域に展開した縄文晩期前半の拠点集落",
+    "name_en": "Oishi Site (Bungo-Ono City Museum)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "142",
+    "name": "宇土市指定史跡 曽畑貝塚",
+    "region": "KyushuOkinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県宇土市岩古曽町（国道3号松橋バイパス周辺）",
+    "description": "宇土半島基部の貝塚群の一つで、他の遺跡では残存しない貴重な情報を大量に包含する宇土市指定史跡の貝塚。近隣の国指定史跡・轟貝塚とあわせ、九州の縄文文化を知る上で極めて重要度の高い遺跡です。",
+    "url": "https://www.city.uto.lg.jp/museum/article/view/46/338.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 32.6881,
+    "lng": 130.6867,
+    "access": {
+      "train": "JR鹿児島本線「宇土駅」から車・タクシー利用",
+      "bus": "",
+      "car": "JR宇土駅から国道3号松橋バイパス経由で南下（宇土市公式サイトに道案内あり）",
+      "rank": "C"
+    },
+    "copy": "宇土半島基部に眠る九州縄文の重要貝塚",
+    "name_en": "Sobata Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "143",
+    "name": "国指定史跡 横峯遺跡（立切遺跡・横峯遺跡）",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県熊毛郡南種子町島間（横峯地区）",
+    "description": "種子島南部の標高120m台地上に立地する国指定史跡（中種子町の立切遺跡と一括指定）。種子島初の旧石器遺跡として約3万5,000年前の火山灰層下位から落とし穴遺構や礫群9基が検出されたほか、縄文時代草創期・早期の苦浜式・塞ノ神式土器や石皿・磨石・石鏃・磨製石斧が出土し、南西諸島北部の人類史を伝えます（※現地駐車場・トイレなし）。",
+    "url": "https://online.bunka.go.jp/heritages/detail/594443",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 30.4556,
+    "lng": 130.8786,
+    "access": {
+      "train": "種子島へ渡航後、西之表港から車で約80分、種子島空港から車で約60分",
+      "bus": "島内路線バスまたはレンタカー利用（車利用推奨）",
+      "car": "西之表港から車で約80分、種子島空港から車で約60分（国道58号沿いに案内板あり・駐車場なし）",
+      "rank": "C"
+    },
+    "copy": "3万5千年の記憶を刻む種子島南部の国史跡",
+    "name_en": "Yokomine Site (Tanegashima)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "144",
+    "name": "国指定史跡 面縄貝塚",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県大島郡伊仙町面縄",
+    "description": "徳之島最南端のサンゴ礁の浅海に面した海岸砂丘・石灰岩地帯に立地する、第1〜第4の4つの貝塚からなる国指定史跡。縄文時代後期（貝塚時代前4期）を中心とした集落跡で、土器・石器・骨製品・貝製品に加え、集落の生活跡や埋葬人骨が発見されており、奄美・南島先史文化の重要拠点です。",
+    "url": "https://online.bunka.go.jp/heritages/detail/400168",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 27.6897,
+    "lng": 128.9633,
+    "access": {
+      "train": "徳之島へ渡航後、島内路線バスまたはレンタカー利用（車利用推奨）",
+      "bus": "島内路線バスまたはレンタカー利用",
+      "car": "県道83号沿い・面縄小学校周辺エリア（関連資料は伊仙町内の資料館等で展示）",
+      "rank": "C"
+    },
+    "copy": "徳之島南端・サンゴ礁の海が育んだ国史跡貝塚",
+    "name_en": "Omonawa Shell Mound (Tokunoshima)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "145",
+    "name": "国指定史跡 越高遺跡",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県対馬市上県町越高（関連展示：対馬博物館 対馬市厳原町今屋敷668-2）",
+    "description": "対馬最古の縄文遺跡となる早期末〜前期前葉（約6,000年前）の重要遺跡（2025年3月10日国指定史跡）。九州の縄文文化と朝鮮半島南部の新石器文化双方の特徴を有する土器・石器・黒曜石や炉跡が検出され、海峡を越えた日韓交流の境界域の実態を物語ります。関連展示は対馬博物館（木曜［祝日の場合翌平日］休館）で見学できます。",
+    "url": "https://online.bunka.go.jp/heritages/detail/569411",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器",
+      "黒曜石"
+    ],
+    "lat": 34.5519,
+    "lng": 129.3286,
+    "access": {
+      "train": "対馬へ渡航後、対馬やまねこ空港から車で約60分（坂道・山道が多いためレンタカー推奨）",
+      "bus": "島内路線バスまたはレンタカー利用",
+      "car": "対馬やまねこ空港から車で約60分（対馬博物館から車で約90分）",
+      "rank": "C"
+    },
+    "copy": "約6千年前の日韓海峡交流を語る国指定史跡",
+    "name_en": "Koshitaka Site (Tsushima)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "146",
+    "name": "沖縄市指定史跡 室川貝塚",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県沖縄市仲宗根町26-1（関連展示：沖縄市立郷土博物館 沖縄市上地2-19-6）",
+    "description": "沖縄本島中部に立地する縄文時代の重要貝塚（沖縄市指定記念物・史跡）。1974年の発見以来、沖縄国際大学により5次にわたる発掘調査が行われ、沖縄先史時代の解明に大きな成果をもたらしました。関連資料は沖縄市立郷土博物館（入館無料・月曜・公休日・年末年始休館）で展示されています（※貝塚現地に駐車場なし）。",
+    "url": "https://online.bunka.go.jp/heritages/detail/610453",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 26.3345,
+    "lng": 127.8052,
+    "access": {
+      "train": "沖縄本島中部のため那覇バスターミナル等から路線バスまたは車利用",
+      "bus": "沖縄市立郷土博物館へは那覇バスターミナルからバス約60分「園田」バス停下車、徒歩すぐ",
+      "car": "沖縄自動車道「沖縄南IC」エリア（※室川貝塚現地は駐車場なし。沖縄市立郷土博物館は沖縄南ICから約2分・無料駐車場あり）",
+      "rank": "B"
+    },
+    "copy": "沖縄先史編年の礎を築いた本島中部の貝塚",
+    "name_en": "Murokawa Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "147",
+    "name": "沖縄県指定史跡 野国貝塚（野国貝塚群）",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県中頭郡嘉手納町字野国（関連展示：かでな未来館 嘉手納町字嘉手納603-8）",
+    "description": "沖縄本島中部の嘉手納町字野国に所在する沖縄県指定史跡の貝塚群。沖縄先史時代（貝塚時代）の展開を知る上で重要な遺跡群です。町の歴史・文化資料は「かでな未来館」（9:00〜17:00・月曜・祝日・年末年始休館）等で紹介されています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/20309",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 26.3618,
+    "lng": 127.7554,
+    "access": {
+      "train": "那覇エリアから路線バスまたは車利用",
+      "bus": "路線バス（20・28・29・120・228番）「嘉手納町役場前」下車（町中心部・かでな未来館エリア）",
+      "car": "那覇市中心部・那覇空港から国道58号を北上し約35〜50分",
+      "rank": "B"
+    },
+    "copy": "嘉手納に残る沖縄先史時代の県指定史跡",
+    "name_en": "Noguni Shell Mounds",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "148",
+    "name": "国指定史跡 伊波貝塚",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県うるま市石川伊波485",
+    "description": "1920年（大正9年）に大山柏氏が発掘調査を実施した沖縄先史考古学の記念碑的な国指定史跡。厚さ約60cmの貝層から各種貝類・魚骨・獣骨とともに、石器・土器・骨製品・貝製品が豊富に出土しました。近隣の石川歴史民俗資料館とあわせて見学できます（※住宅地裏手に所在・無料駐車場3台）。",
+    "url": "https://online.bunka.go.jp/heritages/detail/139844",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 26.4256,
+    "lng": 127.8112,
+    "access": {
+      "train": "那覇バスターミナルから路線バスで約95分、または車利用推奨",
+      "bus": "那覇バスターミナルから路線バス約95分",
+      "car": "沖縄自動車道「石川IC」から約3km、「沖縄北IC」から約6.5km（無料駐車場3台）",
+      "rank": "B"
+    },
+    "copy": "沖縄考古学の夜明けを告げた国指定史跡の貝塚",
+    "name_en": "Iha Shell Mound",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "149",
+    "name": "国指定史跡 宇佐浜遺跡",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県国頭郡国頭村字辺戸817（辺戸中畑）",
+    "description": "沖縄本島北端・国頭半島先端の高さ20m以上の断崖直上に位置する縄文時代末〜弥生時代初頭（沖縄貝塚時代）の集落跡（国指定史跡）。沖縄の先史時代の遺構として初めて住居跡が発見された画期的な遺跡です（※現地は説明板・石柱のみで駐車場なし）。",
+    "url": "https://online.bunka.go.jp/heritages/detail/192272",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器"
+    ],
+    "lat": 26.858,
+    "lng": 128.265,
+    "access": {
+      "train": "那覇空港から高速バス（111・117番）で名護BT約1時間40分→67番辺土名線で辺土名BT約1時間→国頭村営バス乗継（レンタカー推奨）",
+      "bus": "名護BTから67番辺土名線＋国頭村営バス（1日4便・午前2便は要予約）",
+      "car": "沖縄自動車道「許田IC」から国道58号を北上し約1時間超（ヤンバルクイナ展望台付近・駐車場なし）",
+      "rank": "C"
+    },
+    "copy": "沖縄本島最北端の断崖上に残る先史住居跡",
+    "name_en": "Uzahama Site",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "150",
+    "name": "国指定史跡 下田原貝塚",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県八重山郡竹富町字波照間小字下田原5994ほか",
+    "description": "日本最南端の有人島・波照間島の北海岸（標高3〜9m）に位置する国指定史跡。本土の縄文時代後期と同じ頃に形成された八重山諸島を代表する先史貝塚で、沖縄本島とは異なる先島諸島独自の先史海洋文化を解明する上で極めて重要な拠点です。",
+    "url": "https://sitereports.nabunken.go.jp/ja/22413",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "lat": 24.0586,
+    "lng": 123.7824,
+    "access": {
+      "train": "石垣空港から離島ターミナルへバス約30〜50分→安栄観光高速船等で波照間島へ約60〜90分（1日3便程度・天候欠航注意）",
+      "bus": "波照間港から徒歩約30分、または島内レンタサイクル・レンタバイク利用",
+      "car": "石垣港離島ターミナルから高速船で波照間島へ渡航後、北海岸方面へ",
+      "rank": "C"
+    },
+    "copy": "日本最南端の島に息づく先島先史文化の貝塚",
+    "name_en": "Shimotabaru Shell Mound (Hateruma Island)",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
   }
 ]
