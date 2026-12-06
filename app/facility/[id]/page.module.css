@@ -1,7 +1,7 @@
 .container {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 2rem 24px;
+    padding: 1.2rem 20px 2rem;
 }
 
 .nav {
@@ -20,7 +20,7 @@
 
 /* ===== パンくずリスト ===== */
 .breadcrumb {
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.7rem;
 }
 
 .breadcrumbList {
@@ -68,21 +68,21 @@
     max-width: 18ch;
 }
 
-/* ===== 前後の遺跡ナビゲーション（クリック・スワイプ・矢印キー） ===== */
+/* ===== 前後の遺跡ナビゲーション（極薄1行バー＋PCフローティング矢印） ===== */
 .facilityPagerBar {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: center;
-    gap: 0.6rem;
-    margin-bottom: 1rem;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
 }
 
 .pagerLink {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 0.75rem;
-    border-radius: 12px;
+    gap: 0.35rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 999px;
     background: rgba(255, 252, 246, 0.9);
     border: 1px solid rgba(139, 98, 52, 0.2);
     text-decoration: none;
@@ -94,7 +94,7 @@
 .pagerLink:hover {
     border-color: var(--accent-terracotta);
     transform: translateY(-1px);
-    box-shadow: 0 3px 10px rgba(184, 64, 26, 0.12);
+    box-shadow: 0 2px 8px rgba(184, 64, 26, 0.12);
 }
 
 .pagerLinkNext {
@@ -103,27 +103,14 @@
 }
 
 .pagerArrow {
-    font-size: 1rem;
+    font-size: 0.85rem;
     font-weight: 800;
     color: var(--accent-terracotta);
     flex-shrink: 0;
 }
 
-.pagerText {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-}
-
-.pagerSub {
-    font-size: 0.68rem;
-    color: #78716c;
-    font-weight: 600;
-    line-height: 1.2;
-}
-
 .pagerName {
-    font-size: 0.82rem;
+    font-size: 0.78rem;
     font-weight: 700;
     color: #2b1f12;
     overflow: hidden;
@@ -131,24 +118,11 @@
     white-space: nowrap;
 }
 
-.pagerCenter {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    padding: 0 0.25rem;
-    flex-shrink: 0;
-}
-
 .pagerCount {
-    font-size: 0.76rem;
-    font-weight: 800;
-    color: #5c4932;
-}
-
-.pagerHint {
-    font-size: 0.64rem;
-    color: #8c7a66;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #78716c;
+    padding: 0 0.25rem;
     white-space: nowrap;
 }
 
@@ -196,21 +170,16 @@
 
 @media (max-width: 640px) {
     .facilityPagerBar {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        gap: 0.45rem;
-    }
-    .pagerCenter {
-        grid-column: 1 / -1;
-        order: -1;
-        flex-direction: row;
-        justify-content: center;
-        gap: 0.5rem;
+        gap: 0.35rem;
     }
     .pagerLink {
-        padding: 0.45rem 0.6rem;
+        padding: 0.32rem 0.5rem;
     }
     .pagerName {
-        font-size: 0.76rem;
+        font-size: 0.72rem;
+    }
+    .pagerCount {
+        font-size: 0.68rem;
     }
 }
 
@@ -222,13 +191,55 @@
     border-radius: 20px;
     overflow: hidden;
     box-shadow: var(--shadow-sm);
-    padding: 3rem;
+    padding: 1.75rem 2.25rem;
     animation: fadeIn 0.6s ease-out;
 }
 
 .header {
-    margin-bottom: 2rem;
+    margin-bottom: 1.15rem;
     text-align: center;
+}
+
+.titleRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.55rem 0.75rem;
+    margin-bottom: 0.55rem;
+}
+
+.officialBtnInline {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: var(--accent-terracotta);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    border: 1.5px solid transparent;
+    transition: all 0.15s ease;
+}
+
+.officialBtnInline:hover {
+    background: #fff;
+    color: var(--accent-terracotta);
+    border-color: var(--accent-terracotta);
+}
+
+.officialBtnDisabled {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.05);
+    color: var(--text-secondary);
+    font-size: 0.74rem;
+    white-space: nowrap;
 }
 
 .tags {
@@ -270,9 +281,10 @@
 }
 
 .title {
-    font-size: 2.5rem;
+    font-size: clamp(1.5rem, 3.2vw, 2.1rem);
     color: var(--accent-forest);
-    margin-bottom: 0.5rem;
+    margin: 0;
+    line-height: 1.3;
     font-family: var(--font-base);
 }
 
@@ -280,8 +292,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.6rem;
-    margin-bottom: 0.5rem;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0;
 }
 
 .regionTag {
@@ -308,13 +321,13 @@
 .heroShowcase {
     position: relative;
     display: grid;
-    grid-template-columns: 240px 1fr;
+    grid-template-columns: 196px 1fr;
     align-items: center;
-    gap: 1.75rem;
-    border-radius: 20px;
+    gap: 1.35rem;
+    border-radius: 16px;
     overflow: hidden;
-    margin-bottom: 1.5rem;
-    padding: 1.5rem 2rem;
+    margin-bottom: 1.4rem;
+    padding: 1.15rem 1.45rem;
     box-shadow: var(--shadow-sm);
     border: 1px solid rgba(139, 98, 52, 0.18);
 }
@@ -427,6 +440,99 @@
     margin: 0;
 }
 
+.heroInfoCard {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(139, 98, 52, 0.18);
+    border-radius: 12px;
+    padding: 0.65rem 0.85rem;
+}
+
+.heroInfoRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.5rem;
+    font-size: 0.82rem;
+    color: #2b1f12;
+}
+
+.heroInfoItem {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.heroInfoDivider {
+    color: rgba(139, 98, 52, 0.35);
+}
+
+.heroAddressRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed rgba(139, 98, 52, 0.2);
+}
+
+.heroAddressText {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    text-align: left;
+}
+
+.heroAddressMain {
+    font-size: 0.82rem;
+    color: #2b1f12;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.heroCoordSub {
+    font-size: 0.7rem;
+    color: #78716c;
+    font-variant-numeric: tabular-nums;
+}
+
+.inlineMapBtn {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--accent-forest);
+    color: #fff;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    border: 1.5px solid transparent;
+    transition: all 0.15s ease;
+}
+
+.inlineMapBtn:hover {
+    background: #fff;
+    color: var(--accent-forest);
+    border-color: var(--accent-forest);
+}
+
+.aiSummaryNote {
+    margin-top: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    background: rgba(252, 248, 240, 0.75);
+    border: 1px solid rgba(139, 98, 52, 0.14);
+    font-size: 0.75rem;
+    line-height: 1.65;
+    color: #6b5a42;
+}
+
 .quickFacts {
     display: flex;
     flex-wrap: wrap;
@@ -484,6 +590,12 @@
         text-align: center;
     }
     .heroBadgeRow {
+        justify-content: center;
+    }
+    .heroInfoCard {
+        width: 100%;
+    }
+    .heroInfoRow {
         justify-content: center;
     }
     .quickFacts {

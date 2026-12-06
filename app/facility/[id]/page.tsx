@@ -312,7 +312,21 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             <article className={styles.article}>
                 {/* Header Section */}
                 <header className={styles.header}>
-                    <h1 className={styles.title}>{facility.name}</h1>
+                    <div className={styles.titleRow}>
+                        <h1 className={styles.title}>{facility.name}</h1>
+                        {facility.url ? (
+                            <a
+                                href={facility.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={styles.officialBtnInline}
+                            >
+                                公式サイト ↗
+                            </a>
+                        ) : (
+                            <span className={styles.officialBtnDisabled}>公式サイト準備中</span>
+                        )}
+                    </div>
                     <div className={styles.regionMeta}>
                         <span
                             className={styles.regionTag}
@@ -325,7 +339,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             <span key={tag} className={styles.tag}>{tag}</span>
                         ))}
                     </div>
-                    <p className={styles.location}>📍 {facility.address}</p>
                 </header>
 
                 {/* Thumbnail / Zukan Hero Section */}
@@ -364,102 +377,58 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     <div className={styles.heroSummary}>
                         <div className={styles.heroBadgeRow}>
                             <span className={styles.heroIndexBadge}>図鑑 No.{facility.id}</span>
-                            <span
-                                className={styles.heroRegionBadge}
-                                style={{ color: REGION_COLORS[facility.region] ?? "#7A5C1E" }}
-                            >
-                                {regionLabel}エリア
-                            </span>
                         </div>
                         <p className={styles.heroCatchCopy}>
                             {facility.copy || `${facility.prefecture}の縄文文化を伝える史跡・施設`}
                         </p>
-                        <div className={styles.quickFacts}>
-                            <div className={styles.factChip}>
-                                <span className={styles.factLabel}>📍 エリア</span>
-                                <span className={styles.factValue}>{facility.prefecture}</span>
+                        <div className={styles.heroInfoCard}>
+                            <div className={styles.heroInfoRow}>
+                                <span className={styles.heroInfoItem}>
+                                    🗾 <strong>{facility.prefecture}</strong>（{regionLabel}）
+                                </span>
+                                {facility.access?.rank && (
+                                    <>
+                                        <span className={styles.heroInfoDivider} aria-hidden="true">｜</span>
+                                        <span className={styles.heroInfoItem}>
+                                            🚃 <strong>ランク {facility.access.rank}</strong>
+                                            {ACCESS_RANK_INFO[facility.access.rank]
+                                                ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
+                                                : ""}
+                                        </span>
+                                    </>
+                                )}
                             </div>
-                            {facility.lat != null && facility.lng != null && (
-                                <div className={styles.factChip}>
-                                    <span className={styles.factLabel}>🧭 座標</span>
-                                    <span className={styles.factValue}>
-                                        N {facility.lat.toFixed(4)}° / E {facility.lng.toFixed(4)}°
-                                    </span>
+
+                            <div className={styles.heroAddressRow}>
+                                <div className={styles.heroAddressText}>
+                                    <span className={styles.heroAddressMain}>📍 {facility.address}</span>
+                                    {facility.lat != null && facility.lng != null && (
+                                        <span className={styles.heroCoordSub}>
+                                            N {facility.lat.toFixed(4)}° / E {facility.lng.toFixed(4)}°
+                                        </span>
+                                    )}
                                 </div>
-                            )}
-                            {facility.access?.rank && (
-                                <div className={styles.factChip}>
-                                    <span className={styles.factLabel}>🚃 アクセス目安</span>
-                                    <span className={styles.factValue}>
-                                        ランク {facility.access.rank}
-                                        {ACCESS_RANK_INFO[facility.access.rank]
-                                            ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
-                                            : ""}
-                                    </span>
-                                </div>
-                            )}
+                                {(facility.address || (facility.lat && facility.lng)) && (
+                                    <a
+                                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                                            facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`
+                                        )}`}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className={styles.inlineMapBtn}
+                                    >
+                                        🗺 地図 ↗
+                                    </a>
+                                )}
+                            </div>
                         </div>
                     </div>
-                </div>
-
-                {/* Action Buttons */}
-                <div className={styles.actionButtons}>
-                    {facility.url ? (
-                        <a
-                            href={facility.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className={styles.actionBtn}
-                        >
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                <polyline points="15 3 21 3 21 9"></polyline>
-                                <line x1="10" y1="14" x2="21" y2="3"></line>
-                            </svg>
-                            公式サイト
-                        </a>
-                    ) : (
-                        <span className={styles.actionBtnDisabled}>公式サイト（準備中）</span>
-                    )}
-                    {(facility.address || (facility.lat && facility.lng)) ? (
-                        <a
-                            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                                facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`
-                            )}`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className={`${styles.actionBtn} ${styles.actionBtnMap}`}
-                        >
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                                <circle cx="12" cy="10" r="3"></circle>
-                            </svg>
-                            地図アプリで開く
-                        </a>
-                    ) : null}
                 </div>
 
                 {/* Main Content */}
                 <div className={hasSidebarContent ? styles.contentGrid : styles.contentGridSingle}>
                     <section className={styles.mainInfo}>
                         <h2 className={styles.sectionTitle}>施設概要</h2>
-                        <p
-                            style={{
-                                margin: "0 0 14px",
-                                padding: "12px 14px",
-                                borderRadius: "10px",
-                                background: "rgba(252, 248, 240, 0.9)",
-                                borderLeft: `3.5px solid ${REGION_COLORS[facility.region] ?? "#b8401a"}`,
-                                fontSize: "0.92rem",
-                                lineHeight: 1.7,
-                                color: "#3d2817",
-                            }}
-                        >
-                            <strong>{facility.name}</strong>は、{facility.prefecture}（{regionLabel}エリア）にある縄文時代の
-                            {facility.tags.length > 0 ? facility.tags.join("・") : "史跡・関連"}スポットです。
-                            所在地は{facility.address}
-                            {facility.access?.train ? `で、主なアクセスは${facility.access.train}` : ""}。
-                        </p>
                         <p className={styles.description}>{facility.description}</p>
 
                         {facility.access ? (
@@ -602,7 +571,15 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 </section>
             )}
             {/* 縄文サバイバー宣伝バナー */}
-            <SurvivorBanner marginTop="28px" marginBottom="12px" />
+            <SurvivorBanner marginTop="24px" marginBottom="16px" />
+
+            {/* 検索・AIクローラー向け基本情報まとめ（ページ最下部に控えめ配置） */}
+            <aside className={styles.aiSummaryNote} aria-label="基本情報まとめ">
+                <strong>{facility.name}</strong>は、{facility.prefecture}（{regionLabel}エリア）にある縄文時代の
+                {facility.tags.length > 0 ? facility.tags.join("・") : "史跡・関連"}スポットです。
+                所在地は{facility.address}
+                {facility.access?.train ? `で、主なアクセスは${facility.access.train}` : ""}。
+            </aside>
         </main>
     );
 }

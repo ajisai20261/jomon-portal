@@ -90,30 +90,21 @@ export default function FacilityPager({ prev, next, currentId, total }: Facility
         ›
       </Link>
 
-      {/* 上部インライン前後ナビバー（スマホのスワイプ案内付き） */}
+      {/* 上部インライン前後ナビバー */}
       <nav aria-label="前後の遺跡ナビゲーション" className={styles.facilityPagerBar}>
-        <Link href={`/facility/${prev.id}`} className={styles.pagerLink} title={`${prev.name}（${prev.prefecture}）`}>
+        <Link href={`/facility/${prev.id}`} className={styles.pagerLink} title={`前の遺跡：${prev.name}（${prev.prefecture}）`}>
           <span className={styles.pagerArrow}>←</span>
-          <span className={styles.pagerText}>
-            <span className={styles.pagerSub}>前の遺跡 No.{prev.id}</span>
-            <span className={styles.pagerName}>{prev.name}</span>
-          </span>
+          <span className={styles.pagerName}>{prev.name}</span>
         </Link>
 
-        <div className={styles.pagerCenter}>
-          <span className={styles.pagerCount}>No.{currentId} / {total}</span>
-          <span className={styles.pagerHint}>← スワイプ・矢印キーで切替 →</span>
-        </div>
+        <span className={styles.pagerCount}>{currentId} / {total}</span>
 
         <Link
           href={`/facility/${next.id}`}
           className={`${styles.pagerLink} ${styles.pagerLinkNext}`}
-          title={`${next.name}（${next.prefecture}）`}
+          title={`次の遺跡：${next.name}（${next.prefecture}）`}
         >
-          <span className={styles.pagerText}>
-            <span className={styles.pagerSub}>次の遺跡 No.{next.id}</span>
-            <span className={styles.pagerName}>{next.name}</span>
-          </span>
+          <span className={styles.pagerName}>{next.name}</span>
           <span className={styles.pagerArrow}>→</span>
         </Link>
       </nav>
