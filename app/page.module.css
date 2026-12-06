@@ -1051,3 +1051,222 @@
     padding: 0.38rem 0.8rem;
   }
 }
+
+/* ===== スマホ最適化 統合検索・絞り込みパネル ===== */
+.filterPanel {
+  background: rgba(255, 252, 246, 0.92);
+  border: 1px solid rgba(139, 98, 52, 0.18);
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 16px rgba(60, 40, 15, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filterSearchRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.filterSearchBox {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1.5px solid rgba(139, 98, 52, 0.22);
+  border-radius: 10px;
+  padding: 0 10px;
+  height: 40px;
+  transition: border-color 0.15s ease;
+}
+
+.filterSearchBox:focus-within {
+  border-color: #b8401a;
+}
+
+.filterSearchIcon {
+  font-size: 0.9rem;
+  margin-right: 6px;
+  opacity: 0.65;
+  flex-shrink: 0;
+}
+
+.filterSearchInput {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-family: var(--font-base);
+}
+
+.filterClearBtn {
+  border: none;
+  background: rgba(0, 0, 0, 0.08);
+  color: #555;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nearToggleBtn {
+  flex-shrink: 0;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1.5px solid rgba(139, 98, 52, 0.28);
+  background: #fff;
+  color: #5c4022;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: var(--font-base);
+  transition: all 0.15s ease;
+}
+
+.nearToggleBtnActive {
+  background: #b8401a;
+  border-color: #b8401a;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(184, 64, 26, 0.28);
+}
+
+.regionGridCompact {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 6px;
+}
+
+.regionChipBtn {
+  padding: 7px 4px;
+  border-radius: 9px;
+  border: 1.5px solid rgba(28, 21, 10, 0.18);
+  background: #fff;
+  color: #3a2d1c;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: var(--font-base);
+  transition: all 0.15s ease;
+}
+
+.regionChipBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.regionChipBtnActive {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.tagRowCompact {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tagRowCompact::-webkit-scrollbar {
+  display: none;
+}
+
+.tagPill {
+  flex-shrink: 0;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(139, 98, 52, 0.22);
+  background: #fff;
+  color: #5c4932;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: var(--font-base);
+  transition: all 0.15s ease;
+}
+
+.tagPillPriority {
+  border-color: rgba(184, 64, 26, 0.35);
+  color: #9a3412;
+  background: rgba(254, 243, 199, 0.45);
+}
+
+.tagPillActive {
+  background: #3d2817;
+  border-color: #3d2817;
+  color: #fff;
+}
+
+.filterStatusRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(139, 98, 52, 0.2);
+  font-size: 0.8rem;
+  color: #5c4932;
+}
+
+.filterResetBtn {
+  border: none;
+  background: rgba(184, 64, 26, 0.1);
+  color: #b8401a;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-base);
+}
+
+@media (max-width: 768px) {
+  .filterPanel {
+    padding: 10px;
+    border-radius: 14px;
+    gap: 8px;
+  }
+
+  .regionGridCompact {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+  }
+
+  .regionChipBtn {
+    padding: 8px 2px;
+    font-size: 0.72rem;
+  }
+
+  .filterSearchBox {
+    height: 38px;
+  }
+
+  .filterSearchInput {
+    font-size: 0.84rem;
+  }
+
+  .nearToggleBtn {
+    height: 38px;
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+}

@@ -166,10 +166,10 @@ export default function PageContent({
     return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   };
 
-  const handleLocationSort = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const checked = e.target.checked;
-    setSortByDistance(checked);
-    if (checked && !userLocation) {
+  const handleToggleLocationSort = () => {
+    const next = !sortByDistance;
+    setSortByDistance(next);
+    if (next && !userLocation) {
       if (navigator.geolocation) {
         navigator.geolocation.getCurrentPosition(
           (position) => {
@@ -186,6 +186,23 @@ export default function PageContent({
         setSortByDistance(false);
       }
     }
+  };
+
+  const hasActiveFilters =
+    Boolean(searchQuery) ||
+    Boolean(selectedRegion) ||
+    Boolean(selectedType) ||
+    Boolean(selectedPrefecture) ||
+    sortByDistance;
+
+  const resetAllFilters = () => {
+    setSearchQuery("");
+    setSelectedRegion("");
+    setSelectedType("");
+    setSelectedPrefecture("");
+    setSortByDistance(false);
+    setLocationError("");
+    window.history.replaceState({}, "", window.location.pathname);
   };
 
   const filteredAndSortedFacilities = useMemo(() => {
@@ -558,15 +575,49 @@ export default function PageContent({
 
         {/* ── 2. 遺跡一覧 ── */}
         <section className={`${styles.section} container`}>
-          {/* 地方タイルナビゲーション */}
-          <div className={styles.regionTilesGrid}>
-            <div className={styles.regionTilesInner}>
+          {/* スマホ最適化 統合検索・絞り込みパネル */}
+          <div className={styles.filterPanel}>
+            {/* 1段目: 検索ボックス + 近い順トグル */}
+            <div className={styles.filterSearchRow}>
+              <div className={styles.filterSearchBox}>
+                <span className={styles.filterSearchIcon} aria-hidden="true">🔍</span>
+                <input
+                  type="text"
+                  placeholder="遺跡名・都道府県・キーワードで検索..."
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  className={styles.filterSearchInput}
+                />
+                {searchQuery && (
+                  <button
+                    type="button"
+                    onClick={() => setSearchQuery("")}
+                    className={styles.filterClearBtn}
+                    aria-label="検索をクリア"
+                  >
+                    ×
+                  </button>
+                )}
+              </div>
               <button
-                className={`${styles.regionTile} ${selectedRegion === "" ? styles.regionTileActive : ""}`}
+                type="button"
+                onClick={handleToggleLocationSort}
+                className={`${styles.nearToggleBtn} ${sortByDistance ? styles.nearToggleBtnActive : ""}`}
+                aria-pressed={sortByDistance}
+              >
+                📍 近い順
+              </button>
+            </div>
+
+            {/* 2段目: エリア絞り込み（4×2グリッド・件数なし・NEWなし） */}
+            <div className={styles.regionGridCompact}>
+              <button
+                type="button"
+                className={`${styles.regionChipBtn} ${selectedRegion === "" ? styles.regionChipBtnActive : ""}`}
                 style={
                   selectedRegion === ""
-                    ? { backgroundColor: "#1C150A", borderColor: "#1C150A" }
-                    : { borderColor: "#1C150A", color: "#1C150A" }
+                    ? { backgroundColor: "#1C150A", borderColor: "#1C150A", color: "#fff" }
+                    : undefined
                 }
                 onClick={() => {
                   setSelectedRegion("");
@@ -576,20 +627,19 @@ export default function PageContent({
                   window.history.replaceState({}, "", newUrl);
                 }}
               >
-                <span className={styles.regionTileIcon}>🔴</span>
-                <span className={styles.regionTileLabel}>全国</span>
-                <span className={styles.regionTileCount}>{facilitiesData.length}</span>
+                全国
               </button>
 
               {Object.entries(REGION_LABELS).map(([key, label]) =>
                 regionCounts[key] ? (
                   <button
+                    type="button"
                     key={key}
-                    className={`${styles.regionTile} ${selectedRegion === key ? styles.regionTileActive : ""}`}
+                    className={`${styles.regionChipBtn} ${selectedRegion === key ? styles.regionChipBtnActive : ""}`}
                     style={
                       selectedRegion === key
-                        ? { backgroundColor: REGION_COLORS[key], borderColor: REGION_COLORS[key], position: "relative" }
-                        : { borderColor: REGION_COLORS[key], color: REGION_COLORS[key], position: "relative" }
+                        ? { backgroundColor: REGION_COLORS[key], borderColor: REGION_COLORS[key], color: "#fff" }
+                        : { borderColor: `${REGION_COLORS[key]}55`, color: REGION_COLORS[key] }
                     }
                     onClick={() => {
                       const next = selectedRegion === key ? "" : key;
@@ -601,49 +651,27 @@ export default function PageContent({
                       window.history.replaceState({}, "", newUrl);
                     }}
                   >
-                    <span className={styles.regionTileIcon}>{REGION_ICONS[key]}</span>
-                    <span className={styles.regionTileLabel}>{label}</span>
-                    <span className={styles.regionTileCount}>{regionCounts[key]}</span>
-                    {newestRegion === key && (
-                      <span
-                        style={{
-                          position: "absolute",
-                          top: "-10px",
-                          left: "0.35rem",
-                          backgroundColor: "#FF4444",
-                          color: "white",
-                          fontSize: "0.6rem",
-                          fontWeight: "800",
-                          padding: "2px 5px",
-                          borderRadius: "8px",
-                          animation: "pulse 2s ease-in-out infinite",
-                          whiteSpace: "nowrap",
-                          zIndex: 10,
-                        }}
-                      >
-                        NEW
-                      </span>
-                    )}
+                    {label}
                   </button>
                 ) : null
               )}
             </div>
-          </div>
 
-          {/* タグ・検索・フィルターUI */}
-          <div className={styles.tagChipsWrapper}>
-            <div className={styles.tagChips}>
+            {/* 3段目: 特徴タグ（1行コンパクト横スクロール） */}
+            <div className={styles.tagRowCompact}>
               <button
-                className={`${styles.tagChip} ${selectedType === "" ? styles.tagChipActive : ""}`}
+                type="button"
+                className={`${styles.tagPill} ${selectedType === "" ? styles.tagPillActive : ""}`}
                 onClick={() => setSelectedType("")}
               >
                 すべて
               </button>
               {allTags.map((tag) => (
                 <button
+                  type="button"
                   key={tag}
-                  className={`${styles.tagChip} ${PRIORITY_TAGS.has(tag) ? styles.tagChipPriority : ""} ${
-                    selectedType === tag ? styles.tagChipActive : ""
+                  className={`${styles.tagPill} ${PRIORITY_TAGS.has(tag) ? styles.tagPillPriority : ""} ${
+                    selectedType === tag ? styles.tagPillActive : ""
                   }`}
                   onClick={() => setSelectedType((prev) => (prev === tag ? "" : tag))}
                 >
@@ -651,40 +679,21 @@ export default function PageContent({
                 </button>
               ))}
             </div>
-          </div>
-          <div className={styles.searchBar}>
-            <input
-              type="text"
-              placeholder="名称・説明・都道府県で検索..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className={styles.searchInput}
-            />
-            <label className={styles.locationLabel}>
-              <input type="checkbox" checked={sortByDistance} onChange={handleLocationSort} />
-              現在地から近い順
-            </label>
+
+            {/* 絞り込み中ステータス */}
+            {hasActiveFilters && (
+              <div className={styles.filterStatusRow}>
+                <span>
+                  {selectedPrefecture ? `${selectedPrefecture} / ` : ""}
+                  該当 <strong>{displayedFacilities.length}</strong> 件
+                </span>
+                <button type="button" onClick={resetAllFilters} className={styles.filterResetBtn}>
+                  条件をリセット
+                </button>
+              </div>
+            )}
           </div>
           {locationError && <p className={styles.errorText}>{locationError}</p>}
-
-          {selectedPrefecture && (
-            <div className={styles.prefFilterChip}>
-              <span>{selectedPrefecture}で絞り込み中</span>
-              <button
-                className={styles.prefFilterClear}
-                onClick={() => {
-                  setSelectedPrefecture("");
-                  const params = new URLSearchParams(window.location.search);
-                  params.delete("pref");
-                  const newUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
-                  window.history.replaceState({}, "", newUrl);
-                }}
-                aria-label="都道府県フィルターを解除"
-              >
-                ×
-              </button>
-            </div>
-          )}
 
           <div className={styles.grid}>
             {displayedFacilities.map((facility, index) => {
@@ -734,7 +743,6 @@ export default function PageContent({
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         className={styles.cardImage}
                       />
-                      {facility.id === newestFacilityId && <span className={styles.newBadge}>NEW</span>}
                     </div>
                     <div className={styles.cardContent}>
                       <div className={styles.cardMeta}>
