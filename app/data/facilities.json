@@ -1543,7 +1543,7 @@
     "address": "長野県南佐久郡北相木村2744",
     "description": "国指定史跡・栃原岩陰遺跡の出土品を展示。縄文時代早期の成人・子供あわせて12体の人骨が出土した日本最古級の埋葬跡として知られます。博物館では、草創期の土器や石器に加え、人骨のレプリカなどを通じ、高冷地での人類の歩みを具体的に学べます。",
     "url": "http://www.vill.kitaaiki.nagano.jp/museum/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1782,7 +1782,7 @@
     "address": "滋賀県東近江市山路町2225",
     "description": "東近江市内の発掘調査・資料収蔵・展示を担う中核施設。縄文草創期（約13,000年前）の大型竪穴建物跡や国内最古級の土偶が出土した「相谷熊原（あいだにくまはら）遺跡」をはじめ、近江の縄文黎明期を物語る貴重な土器・石器を展示しています。（※土日祝・年末年始休館、原則平日のみ開館）",
     "url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004258/1004262.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1929,7 +1929,7 @@
     "address": "鹿児島県指宿市十二町2290",
     "description": "国指定史跡・橋牟礼川（はしむれがわ）遺跡に隣接。1919年、日本で初めて「縄文土器が弥生土器より古い」ことが層位的に証明された日本考古学史上、極めて重要な地です。館内では火山灰に埋もれた縄文集落のジオラマや出土品を通じ、南九州のダイナミックな歴史を学べます。",
     "url": "https://www.city.ibusuki.lg.jp/cocco/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -2266,7 +2266,7 @@
       "rank": "A"
     },
     "copy": "松山平野の考古資料と瀬戸内の縄文文化",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2324,7 +2324,7 @@
       "rank": "A"
     },
     "copy": "黒潮が運んだ縄文の記憶、轟式土器の美に触れる。",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2792,7 +2792,7 @@
     "address": "鳥取県米子市福市461-20",
     "description": "山陰を代表する縄文前期（約6,000年前）の低湿地遺跡「目久美（めぐみ）遺跡」や早期の「上福万遺跡」の出土品を無料展示。縄文海進期の内湾性貝類やクジラ類の骨、大型魚漁の鹿角斧などから、照葉樹林と海辺の暮らしを学べます（※火曜・祝翌日・年末年始休館）。",
     "url": "https://www.yonagobunka.net/kouko/information/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -2852,7 +2852,7 @@
     "address": "山口県熊毛郡平生町大字平生町193-4（岩田遺跡：平生町大字佐賀）",
     "description": "山口県内では数少ない縄文時代のムラの実態を伝える重要遺跡・岩田遺跡（縄文中期〜弥生・古墳時代まで継続）の出土品を展示。瀬戸内海西部の狩猟採集生活から農耕生活への移行期を知る貴重な資料群を収蔵しています（※月曜・年末年始休館、祝日は事前確認推奨）。",
     "url": "https://www.town.hirao.lg.jp/soshiki/kyouikuiinkai/shakaikyoiku/toshokan/1526605753386.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器"
