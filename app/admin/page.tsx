@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import AnalyticsPanel from "./_components/AnalyticsPanel";
+import XPostPanel from "./_components/XPostPanel";
 
 interface Facility {
   id: string;
@@ -87,7 +88,7 @@ export default function AdminPage() {
   // 認証
   const [password, setPassword] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
-  const [activeTab, setActiveTab] = useState<"analytics" | "facilities">("analytics");
+  const [activeTab, setActiveTab] = useState<"analytics" | "xpost" | "facilities">("analytics");
 
   // 施設管理
   const [facilities, setFacilities] = useState<Facility[]>([]);
@@ -725,7 +726,7 @@ export default function AdminPage() {
       )}
 
       {/* タブ切り替え */}
-      <div style={{ display: "flex", gap: "10px", marginBottom: "24px", borderBottom: "1px solid #e5e7eb", paddingBottom: "12px" }}>
+      <div style={{ display: "flex", gap: "10px", marginBottom: "24px", borderBottom: "1px solid #e5e7eb", paddingBottom: "12px", flexWrap: "wrap" }}>
         <button
           onClick={() => setActiveTab("analytics")}
           style={{
@@ -740,6 +741,21 @@ export default function AdminPage() {
           }}
         >
           📊 アナリティクス & SEO
+        </button>
+        <button
+          onClick={() => setActiveTab("xpost")}
+          style={{
+            padding: "10px 18px",
+            backgroundColor: activeTab === "xpost" ? "#111827" : "#f3f4f6",
+            color: activeTab === "xpost" ? "#fff" : "#374151",
+            border: "none",
+            borderRadius: "8px",
+            cursor: "pointer",
+            fontSize: "14px",
+            fontWeight: 700,
+          }}
+        >
+          𝕏 1クリック投稿
         </button>
         <button
           onClick={() => setActiveTab("facilities")}
@@ -760,6 +776,9 @@ export default function AdminPage() {
 
       {/* ========== アナリティクスセクション ========== */}
       {activeTab === "analytics" && <AnalyticsPanel />}
+
+      {/* ========== X投稿アシスタントセクション ========== */}
+      {activeTab === "xpost" && <XPostPanel facilities={facilities} />}
 
       {/* ========== 施設一覧セクション ========== */}
       {activeTab === "facilities" && (

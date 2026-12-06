@@ -113,32 +113,27 @@ export default function PageContent({
     if (pref) setSelectedPrefecture(pref);
   }, []);
 
-  // イベント情報を処理
+  // イベント情報を処理（開催中・今後のイベントからランダムに最大5件選出）
   useEffect(() => {
     if (facilitiesData.length > 0) {
       const today = new Date();
       today.setHours(0, 0, 0, 0);
-      const thirtyDaysLater = new Date(today);
-      thirtyDaysLater.setDate(thirtyDaysLater.getDate() + 30);
 
       const activeAndUpcoming = eventsData.filter((e) => {
-        const startDate = new Date(e.date_start);
-        startDate.setHours(0, 0, 0, 0);
         const endDate = new Date(e.date_end || e.date_start);
         endDate.setHours(23, 59, 59, 999);
-
-        const isActive = startDate <= today && endDate >= today;
-        const isUpcoming = startDate > today && startDate <= thirtyDaysLater;
-
-        return isActive || isUpcoming;
+        return endDate >= today;
       });
 
-      activeAndUpcoming.sort((a, b) =>
-        new Date(a.date_start).getTime() - new Date(b.date_start).getTime()
-      );
+      // Fisher-Yates シャッフルでランダムに5件選出
+      const shuffled = [...activeAndUpcoming];
+      for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      }
 
       setUpcomingEventCount(activeAndUpcoming.length);
-      setUpcomingEvents(activeAndUpcoming.slice(0, 5));
+      setUpcomingEvents(shuffled.slice(0, 5));
       setCurrentEventIndex(0);
     }
   }, [facilitiesData, eventsData]);
@@ -438,7 +433,7 @@ export default function PageContent({
                     ? "linear-gradient(135deg, rgba(18, 12, 6, 0.80) 0%, rgba(55, 25, 10, 0.76) 100%), url('/images/survivor-icons/hero_1.webp') center/cover no-repeat"
                     : "linear-gradient(135deg, #3D2817 0%, #2B1F12 100%)",
                 color: "white",
-                padding: "clamp(16px, 4vw, 24px)",
+                padding: "clamp(12px, 3vw, 18px) clamp(14px, 3.5vw, 22px)",
                 borderRadius: "14px",
                 border:
                   activeSlide.kind === "survivor"
@@ -450,48 +445,47 @@ export default function PageContent({
               }}
             >
               {activeSlide.kind === "event" ? (
-                <div style={{ marginBottom: "14px" }}>
-                  <div style={{ fontSize: "13px", opacity: 0.85, marginBottom: "6px" }}>
-                    🔥 直近イベント（{(currentEventIndex % carouselSlides.length) + 1} / {carouselSlides.length}）
-                  </div>
-                  <h3 style={{ fontSize: "clamp(17px, 4.3vw, 20px)", fontWeight: "bold", margin: "6px 0", lineHeight: 1.35 }}>
-                    {activeSlide.event.title}
-                  </h3>
+                <div style={{ marginBottom: "10px" }}>
                   <div
                     style={{
-                      fontSize: "13.5px",
-                      opacity: 0.92,
-                      marginTop: "10px",
                       display: "flex",
-                      flexDirection: "column",
-                      gap: "5px",
+                      alignItems: "center",
+                      flexWrap: "wrap",
+                      gap: "6px 12px",
+                      fontSize: "12px",
+                      opacity: 0.9,
+                      marginBottom: "6px",
                     }}
                   >
-                    <div>
+                    <span style={{ fontWeight: 700, color: "#fde68a", whiteSpace: "nowrap" }}>
+                      🔥 イベント（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                    </span>
+                    <span style={{ whiteSpace: "nowrap" }}>
                       📅 <strong>{activeSlide.event.date_start}</strong>
                       {activeSlide.event.date_end &&
                         activeSlide.event.date_end !== activeSlide.event.date_start &&
-                        ` ～ ${activeSlide.event.date_end}`}
-                    </div>
-                    {activeSlide.event.time && <div>⏰ {activeSlide.event.time}</div>}
-                    <div>
+                        `〜${activeSlide.event.date_end}`}
+                    </span>
+                    <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "100%" }}>
                       📍 {activeSlide.event.prefecture}
                       {activeSlide.event.facility_name &&
                         `${activeSlide.event.prefecture ? " / " : ""}${activeSlide.event.facility_name}`}
-                      {activeSlide.event.location && ` (${activeSlide.event.location})`}
-                    </div>
+                    </span>
                   </div>
+                  <h3 style={{ fontSize: "clamp(15.5px, 4vw, 19px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
+                    {activeSlide.event.title}
+                  </h3>
                 </div>
               ) : (
-                <div style={{ marginBottom: "14px" }}>
-                  <div style={{ fontSize: "12.5px", color: "#fde68a", fontWeight: 700, marginBottom: "6px" }}>
-                    🎮 無料ブラウザゲーム・登録不要（{(currentEventIndex % carouselSlides.length) + 1} / {carouselSlides.length}）
+                <div style={{ marginBottom: "10px" }}>
+                  <div style={{ fontSize: "12px", color: "#fde68a", fontWeight: 700, marginBottom: "4px" }}>
+                    🎮 無料ブラウザゲーム・登録不要（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
                   </div>
-                  <h3 style={{ fontSize: "clamp(17px, 4.3vw, 21px)", fontWeight: 800, margin: "6px 0", lineHeight: 1.35 }}>
+                  <h3 style={{ fontSize: "clamp(16px, 4vw, 20px)", fontWeight: 800, margin: "0 0 4px", lineHeight: 1.3 }}>
                     縄文サバイバーで1万年を生き抜こう！
                   </h3>
-                  <p style={{ fontSize: "13px", opacity: 0.92, margin: "8px 0 0", lineHeight: 1.6 }}>
-                    全国の縄文遺跡を巡りながら狩猟・採集・土偶の力で生き残るサバイバルアクション。スマホでもPCでもそのまま遊べます！
+                  <p style={{ fontSize: "12.5px", opacity: 0.9, margin: 0, lineHeight: 1.45 }}>
+                    全国の縄文遺跡を巡りながら狩猟・採集・土偶の力で生き残るサバイバルアクション！
                   </p>
                 </div>
               )}

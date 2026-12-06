@@ -1,9 +1,9 @@
 name: Post Daily Jomon Event to X
 
 on:
-  schedule:
-    # 毎日 12:00 JST (= 03:00 UTC)
-    - cron: '0 3 * * *'
+  # X API 有料化に伴い /admin の1クリック投稿運用へ移行したため定期実行は停止中
+  # schedule:
+  #   - cron: '0 3 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
