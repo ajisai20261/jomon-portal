@@ -2,9 +2,33 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: '縄文サバイバー｜JOMON PORTAL',
+  title: '縄文サバイバー｜無料ブラウザゲーム',
   description:
-    '日本列島1万年の縄文時代を生き抜くサバイバルアクションゲーム「縄文サバイバー」。Jomon Portal 内でそのままプレイできます。',
+    '日本列島1万年の縄文時代を生き抜くサバイバルアクションゲーム「縄文サバイバー」。スマホでもPCでも登録不要でそのままプレイできます。',
+  alternates: {
+    canonical: '/survivor',
+  },
+  openGraph: {
+    title: '縄文サバイバー｜JOMON PORTAL',
+    description:
+      '日本列島1万年の縄文時代を生き抜く無料サバイバルアクションゲーム。全国の縄文ムラを巡り、全国ランキングに挑戦しよう！',
+    url: 'https://www.jomon-portal.jp/survivor',
+    images: [
+      {
+        url: '/images/survivor-icons/hero_1.webp',
+        width: 1200,
+        height: 630,
+        alt: '縄文サバイバー',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: '縄文サバイバー｜JOMON PORTAL',
+    description:
+      '日本列島1万年の縄文時代を生き抜く無料サバイバルアクションゲーム。スマホ・PCで登録不要！',
+    images: ['/images/survivor-icons/hero_1.webp'],
+  },
 };
 
 export default function SurvivorPage() {

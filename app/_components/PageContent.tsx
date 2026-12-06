@@ -670,7 +670,7 @@ export default function PageContent({
                 <button
                   type="button"
                   key={tag}
-                  className={`${styles.tagPill} ${PRIORITY_TAGS.has(tag) ? styles.tagPillPriority : ""} ${
+                  className={`${styles.tagPill} ${
                     selectedType === tag ? styles.tagPillActive : ""
                   }`}
                   onClick={() => setSelectedType((prev) => (prev === tag ? "" : tag))}
