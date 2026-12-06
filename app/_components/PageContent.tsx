@@ -326,10 +326,33 @@ export default function PageContent({
           }}
         >
           <div className={styles.heroContent}>
-            <p style={{ fontSize: "0.9rem", opacity: 0.9, margin: 0, letterSpacing: "0.08em" }}>
+            <h1
+              style={{
+                margin: "0 auto 8px",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+              }}
+            >
+              <img
+                src="/images/jomon_portal_logo.webp"
+                alt="Jomon Portal"
+                width={148}
+                height={148}
+                style={{
+                  width: "clamp(112px, 28vw, 152px)",
+                  height: "clamp(112px, 28vw, 152px)",
+                  borderRadius: "50%",
+                  objectFit: "cover",
+                  border: "2.5px solid rgba(253, 230, 138, 0.72)",
+                  boxShadow: "0 10px 28px rgba(0, 0, 0, 0.55), 0 0 0 4px rgba(28, 21, 10, 0.35)",
+                  display: "block",
+                }}
+              />
+            </h1>
+            <p style={{ fontSize: "0.88rem", opacity: 0.92, margin: "0 0 4px", letterSpacing: "0.08em" }}>
               全国 {facilitiesData.length} カ所の縄文遺跡・博物館を公開中
             </p>
-            <h1 className={styles.heroTitle}>Jomon Portal</h1>
             <div style={{ marginTop: "8px", display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
               <Link
                 href="/survivor"
