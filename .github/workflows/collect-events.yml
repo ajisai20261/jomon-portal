@@ -1,4 +1,4 @@
-name: Collect Jomon Events from X (Apify + Gemini)
+name: Collect Jomon Events (Official Sites + RSS)
 
 on:
   schedule:
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 jobs:
-  collect-from-x:
+  collect-events:
     runs-on: ubuntu-latest
 
     steps:
@@ -26,23 +26,14 @@ jobs:
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '20'
-          cache: 'npm'
 
-      - name: Install dependencies
-        run: npm install --legacy-peer-deps
-
-      - name: Collect events from X list
+      - name: Collect events from official sites and Google News RSS
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            node scripts/collect-events-from-x.js --dry-run
+            node scripts/collect-events-from-web.js --dry-run
           else
-            node scripts/collect-events-from-x.js
+            node scripts/collect-events-from-web.js
           fi
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          X_LIST_URL: ${{ secrets.X_LIST_URL }}
-          APIFY_ACTOR_ID: ${{ vars.APIFY_ACTOR_ID || 'apidojo~tweet-scraper' }}
-          GEMINI_API_KEY20261336: ${{ secrets.GEMINI_API_KEY20261336 }}
 
       - name: Commit and push updated events
         id: commit_events
@@ -50,9 +41,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add app/data/events.json app/data/processed-x-ids.json
+          git add app/data/events.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(events): Xリストから最新イベント情報を自動更新"
+            git commit -m "chore(events): 公式サイト・RSSから最新イベント情報を自動更新"
             git pull --rebase --autostash origin main
             git push origin main
             echo "updated=true" >> "$GITHUB_OUTPUT"
@@ -74,7 +65,8 @@ jobs:
           export NVM_DIR="$HOME/.nvm"
           [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
           cd /root/jomon-portal
-          git pull --rebase --autostash origin main
+          git fetch origin
+          git reset --hard origin/main
           pm2 restart jomon-portal
           echo "✅ ConoHa 本番のイベント情報を更新しました"
           DEPLOY_EOF
