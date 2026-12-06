@@ -45,6 +45,14 @@ const X_LIST_URL = process.env.X_LIST_URL || '';
 const APIFY_ACTOR_ID = process.env.APIFY_ACTOR_ID || 'apidojo~tweet-scraper';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY20261336 || process.env.GEMINI_API_KEY || '';
 const MAX_TWEETS = Math.max(5, Math.min(100, Number(process.env.MAX_TWEETS) || 50));
+const SEARCH_MAX_TWEETS = Math.max(5, Math.min(100, Number(process.env.SEARCH_MAX_TWEETS) || 40));
+const DEFAULT_SEARCH_TERMS = [
+  '縄文 (企画展 OR 特別展 OR 見学会 OR 講座 OR ワークショップ OR 体験) lang:ja',
+  '(土偶 OR 貝塚 OR 環状列石) (企画展 OR 特別展 OR 見学会 OR 講座 OR 体験) lang:ja',
+];
+const X_SEARCH_TERMS = process.env.X_SEARCH_TERMS
+  ? process.env.X_SEARCH_TERMS.split('||').map((s) => s.trim()).filter(Boolean)
+  : DEFAULT_SEARCH_TERMS;
 
 const VALID_REGIONS = new Set([
   'Hokkaido',
@@ -95,52 +103,26 @@ function getSampleTweets() {
       createdAt: new Date().toISOString(),
       text: 'おはようございます！本日の加曽利貝塚は快晴です。復元住居の茅葺き屋根が朝日に映えています。本日も9時より開館しております。',
     },
+    {
+      id: 'sample_tweet_003',
+      url: 'https://x.com/kouko_kanagawa/status/2128778998163673178',
+      authorName: '公益財団法人かながわ考古学財団',
+      authorHandle: 'kouko_kanagawa',
+      createdAt: '2026-12-04T09:10:00.000Z',
+      text: '【門沢橋出土品整理室見学会のお知らせ！】\n整理室の見学ツアーと映画松本貴子監督『掘る女 縄文人の落とし物』にも登場した縄文時代の大集落である稲荷木遺跡を解説する講座及び遺物紹介を実施します。\n■開催日時：2027年1月23日（土）\n■参加費 無料\n■事前申込 必要（申込締切：2027年1月5日（火）まで）',
+    },
   ];
 }
 
-/**
- * Apify の同期実行エンドポイントから X リストの最新投稿を取得
- */
-async function fetchTweetsFromApify() {
-  if (!APIFY_TOKEN) {
-    throw new Error('APIFY_TOKEN が設定されていません');
-  }
-  if (!X_LIST_URL) {
-    throw new Error('X_LIST_URL が設定されていません（例: https://x.com/i/lists/1234567890）');
-  }
-
-  const endpoint = `https://api.apify.com/v2/acts/${encodeURIComponent(APIFY_ACTOR_ID)}/run-sync-get-dataset-items?token=${encodeURIComponent(APIFY_TOKEN)}&timeout=180`;
-
-  const payload = {
-    startUrls: [X_LIST_URL],
-    maxItems: MAX_TWEETS,
-    sort: 'Latest',
-  };
-
-  console.log(`[APIFY] Fetching up to ${MAX_TWEETS} tweets from ${X_LIST_URL} via ${APIFY_ACTOR_ID}...`);
-
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
-
-  if (!res.ok) {
-    const errText = await res.text().catch(() => '');
-    throw new Error(`Apify API error (${res.status}): ${errText.slice(0, 300)}`);
-  }
-
-  const items = await res.json();
-  if (!Array.isArray(items)) {
-    console.warn('[APIFY] Unexpected response format (not an array).');
-    return [];
-  }
-
-  // Actor 間のフィールド差異を吸収して正規化
+function normalizeApifyItems(items) {
+  if (!Array.isArray(items)) return [];
   return items
     .map((item) => {
+      if (item.isRetweet || item.retweetedStatus || item.retweeted_status) return null;
       const id = String(item.id || item.id_str || item.tweetId || '').trim();
       const text = String(item.text || item.fullText || item.full_text || '').trim();
+      if (!id || !text || text.startsWith('RT @')) return null;
+
       const author = item.author || item.user || {};
       const authorHandle = String(author.userName || author.screen_name || item.authorHandle || '').trim();
       const authorName = String(author.name || item.authorName || authorHandle || '').trim();
@@ -151,10 +133,82 @@ async function fetchTweetsFromApify() {
       ).trim();
       const createdAt = String(item.createdAt || item.created_at || '').trim();
 
-      if (!id || !text) return null;
       return { id, url, authorName, authorHandle, createdAt, text };
     })
     .filter(Boolean);
+}
+
+async function callApifyActor(payload, label) {
+  const endpoint = `https://api.apify.com/v2/acts/${encodeURIComponent(APIFY_ACTOR_ID)}/run-sync-get-dataset-items?token=${encodeURIComponent(APIFY_TOKEN)}&timeout=180`;
+  console.log(`[APIFY:${label}] Calling ${APIFY_ACTOR_ID}...`);
+
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+
+  if (!res.ok) {
+    const errText = await res.text().catch(() => '');
+    throw new Error(`Apify API error (${label}, ${res.status}): ${errText.slice(0, 300)}`);
+  }
+
+  const items = await res.json();
+  const normalized = normalizeApifyItems(items);
+  console.log(`[APIFY:${label}] Retrieved ${normalized.length} non-RT tweet(s).`);
+  return normalized;
+}
+
+/**
+ * Apify 経由で X リスト + X キーワード検索の両方から最新投稿を取得してマージ
+ */
+async function fetchTweetsFromApify() {
+  if (!APIFY_TOKEN) {
+    throw new Error('APIFY_TOKEN が設定されていません');
+  }
+
+  const mergedMap = new Map();
+
+  // 1. X 公開リストから取得
+  if (X_LIST_URL) {
+    try {
+      const listTweets = await callApifyActor(
+        {
+          startUrls: [X_LIST_URL],
+          maxItems: MAX_TWEETS,
+          sort: 'Latest',
+        },
+        'LIST'
+      );
+      for (const t of listTweets) mergedMap.set(t.id, t);
+    } catch (err) {
+      console.warn('[APIFY:LIST] Failed:', err.message);
+    }
+  } else {
+    console.warn('[APIFY:LIST] X_LIST_URL が未設定のためリスト取得をスキップします。');
+  }
+
+  // 2. X キーワード検索から取得（リスト未登録アカウントや取りこぼし補完）
+  if (X_SEARCH_TERMS.length > 0) {
+    try {
+      const searchTweets = await callApifyActor(
+        {
+          searchTerms: X_SEARCH_TERMS,
+          maxItems: SEARCH_MAX_TWEETS,
+          sort: 'Latest',
+          tweetLanguage: 'ja',
+        },
+        'SEARCH'
+      );
+      for (const t of searchTweets) {
+        if (!mergedMap.has(t.id)) mergedMap.set(t.id, t);
+      }
+    } catch (err) {
+      console.warn('[APIFY:SEARCH] Failed (continuing with list results):', err.message);
+    }
+  }
+
+  return Array.from(mergedMap.values());
 }
 
 function extractJsonArray(rawText) {
@@ -176,7 +230,7 @@ function extractJsonArray(rawText) {
 /**
  * ルールベース（無料・API不要）で X 投稿からイベント情報を抽出
  */
-function parseDatesFromText(text, refDate = new Date()) {
+function extractRawDates(text, refDate = new Date()) {
   const results = [];
   const clean = String(text || '').replace(/[０-９]/g, (s) =>
     String.fromCharCode(s.charCodeAt(0) - 0xfee0)
@@ -213,6 +267,32 @@ function parseDatesFromText(text, refDate = new Date()) {
   return Array.from(new Set(results)).sort();
 }
 
+function parseDatesFromText(text, refDate = new Date()) {
+  const lines = String(text || '').split(/\r?\n/);
+
+  // 1. 「開催日時」「開催期間」「会期」「日程」など明示的な開催行を最優先
+  const eventDateLines = lines.filter((line) =>
+    /開催日|開催期間|会期|日時|日程|実施日/.test(line) && !/締切|締め切り|申込期間|応募期間/.test(line)
+  );
+  if (eventDateLines.length > 0) {
+    const primary = extractRawDates(eventDateLines.join('\n'), refDate);
+    if (primary.length > 0) return primary;
+  }
+
+  // 2. 申込締切・応募締切の記述を除去してから日付抽出
+  const withoutDeadlines = String(text || '')
+    .replace(/[（(][^）)]*(?:締切|締め切り|必着|申込|応募)[^）)]*[）)]/g, ' ')
+    .split(/\r?\n/)
+    .filter((line) => !/(?:申込締切|応募締切|締め切り|締切|必着|申込期間|応募期間)/.test(line))
+    .join('\n');
+
+  const cleanedDates = extractRawDates(withoutDeadlines, refDate);
+  if (cleanedDates.length > 0) return cleanedDates;
+
+  // 3. それでも取れない場合のみ全文から抽出
+  return extractRawDates(text, refDate);
+}
+
 function detectCategory(text) {
   if (/特別展|企画展|展覧会|テーマ展|ミニ展示/.test(text)) return '企画展';
   if (/ワークショップ|体験|づくり|作り|教室/.test(text)) return '体験イベント';
@@ -221,11 +301,64 @@ function detectCategory(text) {
   return 'イベント';
 }
 
+const HIRAGANA_PREF_MAP = {
+  'かながわ': '神奈川県',
+  'ほっかいどう': '北海道',
+  'あおもり': '青森県',
+  'いわて': '岩手県',
+  'みやぎ': '宮城県',
+  'あきた': '秋田県',
+  'やまがた': '山形県',
+  'ふくしま': '福島県',
+  'いばらき': '茨城県',
+  'とちぎ': '栃木県',
+  'ぐんま': '群馬県',
+  'さいたま': '埼玉県',
+  'ちば': '千葉県',
+  'とうきょう': '東京都',
+  'にいがた': '新潟県',
+  'とやま': '富山県',
+  'いしかわ': '石川県',
+  'ふくい': '福井県',
+  'やまなし': '山梨県',
+  'ながの': '長野県',
+  'ぎふ': '岐阜県',
+  'しずおか': '静岡県',
+  'あいち': '愛知県',
+  'みえ': '三重県',
+  'しが': '滋賀県',
+  'きょうと': '京都府',
+  'おおさか': '大阪府',
+  'ひょうご': '兵庫県',
+  'なら': '奈良県',
+  'わかやま': '和歌山県',
+  'とっとり': '鳥取県',
+  'しまね': '島根県',
+  'おかやま': '岡山県',
+  'ひろしま': '広島県',
+  'やまぐち': '山口県',
+  'とくしま': '徳島県',
+  'かがわ': '香川県',
+  'えひめ': '愛媛県',
+  'こうち': '高知県',
+  'ふくおか': '福岡県',
+  'さが': '佐賀県',
+  'ながさき': '長崎県',
+  'くまもと': '熊本県',
+  'おおいた': '大分県',
+  'みやざき': '宮崎県',
+  'かごしま': '鹿児島県',
+  'おきなわ': '沖縄県',
+};
+
 function detectPrefecture(text) {
   for (const pref of Object.keys(PREF_TO_REGION)) {
     if (text.includes(pref)) return pref;
     const short = pref.replace(/[都府県]$/, '');
     if (short.length >= 2 && text.includes(short)) return pref;
+  }
+  for (const [hira, pref] of Object.entries(HIRAGANA_PREF_MAP)) {
+    if (text.includes(hira)) return pref;
   }
   return '';
 }
@@ -236,13 +369,23 @@ function extractTitleFromTweet(text, authorName) {
     .replace(/#\S+/g, '')
     .trim();
 
-  const bracket = noUrl.match(/[「『]([^」』]{4,45})[」』]/);
-  if (bracket) return bracket[1].trim();
-
+  // 1. 冒頭の【...】が具体的なイベント名（見学会/企画展/講座等）を含む場合は最優先
   const sumi = noUrl.match(/【([^】]{4,45})】/);
-  if (sumi && !/公式|お知らせ|案内|告知|募集/.test(sumi[1])) {
-    return sumi[1].trim();
+  if (sumi) {
+    const cleanedSumi = sumi[1]
+      .replace(/(?:の)?(?:お知らせ|ご案内|開催のご案内|開催のお知らせ|参加者募集|募集)[！!]*$/g, '')
+      .replace(/[！!]+$/g, '')
+      .trim();
+    const isGeneric = /^(?:公式|お知らせ|ご案内|告知|募集|冬の特別企画展|特別企画展|企画展|イベント)$/.test(cleanedSumi);
+    if (cleanedSumi.length >= 4 && !isGeneric && !/^(?:お知らせ|ご案内|告知|募集)/.test(cleanedSumi)) {
+      return cleanedSumi;
+    }
   }
+
+  // 2. 「...」や『...』のイベント名（映画タイトル引用を避けるため「映画...『』」は除外）
+  const withoutMovieQuote = noUrl.replace(/映画[^『「\n]{0,20}[『「][^』」]+[』」]/g, '');
+  const bracket = withoutMovieQuote.match(/[「『]([^」』]{4,45})[」』]/);
+  if (bracket) return bracket[1].trim();
 
   const firstLine = noUrl.split(/\r?\n/).map((s) => s.trim()).find((s) => s.length >= 4);
   if (firstLine) return firstLine.slice(0, 55);
