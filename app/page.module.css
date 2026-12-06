@@ -1179,20 +1179,12 @@
 
 .tagRowCompact {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
-  overflow-x: auto;
-  padding-bottom: 2px;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-
-.tagRowCompact::-webkit-scrollbar {
-  display: none;
 }
 
 .tagPill {
-  flex-shrink: 0;
-  padding: 5px 11px;
+  padding: 5px 12px;
   border-radius: 999px;
   border: 1px solid rgba(139, 98, 52, 0.22);
   background: #fff;
@@ -1201,6 +1193,7 @@
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
+  text-align: center;
   font-family: var(--font-base);
   transition: all 0.15s ease;
 }
@@ -1253,7 +1246,19 @@
 
   .regionChipBtn {
     padding: 8px 2px;
-    font-size: 0.72rem;
+    font-size: 0.74rem;
+  }
+
+  .tagRowCompact {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+  }
+
+  .tagPill {
+    padding: 6px 2px;
+    font-size: 0.7rem;
+    border-radius: 8px;
   }
 
   .filterSearchBox {

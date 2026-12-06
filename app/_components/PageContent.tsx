@@ -12,8 +12,8 @@ const REGION_LABELS: Record<string, string> = {
   "Kanto":    "関東",
   "Chubu":    "中部",
   "Kinki":    "近畿",
-  "ChugokuShikoku": "中国・四国",
-  "KyushuOkinawa":  "九州・沖縄",
+  "ChugokuShikoku": "中国四国",
+  "KyushuOkinawa":  "九州沖縄",
 };
 
 const REGION_COLORS: Record<string, string> = {
