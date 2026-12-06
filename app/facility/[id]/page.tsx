@@ -455,20 +455,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     ) : (
                                         <p className={styles.accessInfoText}>{facility.access.info}</p>
                                     )}
-                                    {facility.access.rank && (
-                                        <div className={styles.rankLegend}>
-                                            <span className={styles.rankLegendTitle}>アクセス目安ランク凡例：</span>
-                                            {(["S", "A", "B", "C"] as const).map((r) => (
-                                                <span
-                                                    key={r}
-                                                    className={`${styles.rankLegendItem} ${facility.access?.rank === r ? styles.rankLegendItemActive : ""}`}
-                                                    title={ACCESS_RANK_INFO[r].desc}
-                                                >
-                                                    <strong>{r}</strong> {ACCESS_RANK_INFO[r].short}
-                                                </span>
-                                            ))}
-                                        </div>
-                                    )}
                                 </div>
                             </div>
                         ) : (
