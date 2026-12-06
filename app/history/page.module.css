@@ -1,5 +1,5 @@
 .page {
-  max-width: 1120px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 20px 16px 72px;
   color: #2b1f12;
@@ -319,19 +319,21 @@
 
 .matrixTable {
   width: 100%;
-  min-width: 960px;
+  min-width: 880px;
+  table-layout: fixed;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 12.5px;
+  font-size: 12px;
 }
 
 .matrixTable th,
 .matrixTable td {
-  padding: 10px 10px;
+  padding: 9px 8px;
   border-bottom: 1px solid rgba(139, 98, 52, 0.16);
   border-right: 1px solid rgba(139, 98, 52, 0.14);
   vertical-align: top;
   text-align: left;
+  overflow-wrap: anywhere;
 }
 
 .matrixTable tr:last-child th,
@@ -348,12 +350,11 @@
   position: sticky;
   left: 0;
   z-index: 3;
-  width: 175px;
-  min-width: 165px;
+  width: 162px;
   background: #2b1b10;
   color: #fef3c7;
   font-weight: 800;
-  font-size: 12.5px;
+  font-size: 12px;
   box-shadow: 2px 0 6px rgba(0, 0, 0, 0.12);
 }
 
@@ -361,9 +362,8 @@
   background: #3d2817;
   color: #fff;
   font-weight: 800;
-  font-size: 12.5px;
+  font-size: 12px;
   text-align: center !important;
-  min-width: 128px;
 }
 
 .regionThSub {
