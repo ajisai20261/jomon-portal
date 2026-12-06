@@ -541,7 +541,7 @@
     "region": "Chubu",
     "prefecture": "長野県",
     "address": "長野県塩尻市宗賀388-2",
-    "description": "国の史跡。縄文から平安まで続く日本有数の複合遺跡。徒歩圏内の塩尻市立平出博物館には、縄文中期の華やかな土器や、県宝の柴宮銅鐸などが展示されており、公園内の復元住居群とともに人類の定住史を体感できます",
+    "description": "国の史跡。縄文から平安まで続く日本有数の複合遺跡。徒歩圏内の塩尻市立平出博物館には、縄文中期の華やかな土器や、県宝の柴宮銅鐸などが展示されており、公園内の復元住居群とともに人類の定住史を体感できます。",
     "url": "https://tokimeguri.jp/guide/hiraideiseki/",
     "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
@@ -630,7 +630,7 @@
     "prefecture": "愛知県",
     "address": "愛知県田原市吉胡町矢崎42-4",
     "description": "国指定史跡。縄文後期〜晩期の日本を代表する貝塚です。300体を超える人骨が出土し、形質人類学の研究における聖地とされています。隣接する吉胡貝塚資料館では、人骨の埋葬状況を再現した展示や、当時の食生活を物語る豊富な貝層断面を観察することができます。",
-    "url": "https://apec.aichi-c.ed.jp/kyouka/shakai/kyouzai/2018/syakai/tousan/tou078.htm#:~:text=%E5%90%89%E8%83%A1%E8%B2%9D%E5%A1%9A%EF%BC%88%E3%82%88%E3%81%97%E3%81%94%E3%81%8B%E3%81%84%E3%81%A5%E3%81%8B%EF%BC%89&text=%E5%90%89%E8%83%A1%E8%B2%9D%E5%A1%9A%EF%BC%88%E3%82%88%E3%81%97%E3%81%94%E3%81%8B%E3%81%84%E3%81%A5%E3%81%8B%EF%BC%89%E3%81%AF%EF%BC%8C%E7%B8%84%E6%96%87%E6%99%82%E4%BB%A3,%E3%81%A7%E3%81%AF%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82",
+    "url": "https://apec.aichi-c.ed.jp/kyouka/shakai/kyouzai/2018/syakai/tousan/tou078.htm",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
       "貝塚"
@@ -667,9 +667,9 @@
     "lat": 35.5686,
     "lng": 135.9188,
     "access": {
-      "train": "JR小浜線若狭鳥浜駅からタクシーで約5分",
-      "bus": "若狭町営バス鳥浜バス停から徒歩約5分",
-      "car": "舞鶴若狭自動車道若狭三方ICから国道27号経由で約10分",
+      "train": "JR小浜線「三方駅」から徒歩約20分（車で約5分）",
+      "bus": "",
+      "car": "舞鶴若狭自動車道「三方五湖スマートIC」から約5分（または「若狭上中IC」から約15分）",
       "rank": "B"
     },
     "copy": "奇跡の縄文タイムカプセル",
@@ -726,7 +726,7 @@
     "lng": 132.9658,
     "access": {
       "train": "JR予讃線松山駅からJR四国バス・町営バス乗り継ぎで約80分",
-      "bus": "久万高原町営バス上黒岩線上黒岩バス停から徒歩約1時間（山道）",
+      "bus": "国道33号沿い「上黒岩」バス停から徒歩数分",
       "car": "松山自動車道久万高原スマートICから国道33号線・県道12号線経由で約20分",
       "rank": "C"
     },
@@ -745,7 +745,7 @@
     "region": "Tohoku",
     "prefecture": "宮城県",
     "address": "宮城県東松島市宮戸字里",
-    "description": "国内最大級の規模を誇る貝塚。奥松島の豊かな海洋資源を活用した定住生活が数千年にわたり継続しました。遺跡は「奥松島縄文村歴史資料館」と一体的に整備されており、断面観察施設や、精巧な骨角器などの出土品を通じて、縄文の海辺の暮らしをリアルに体感できます",
+    "description": "国内最大級の規模を誇る貝塚。奥松島の豊かな海洋資源を活用した定住生活が数千年にわたり継続しました。遺跡は「奥松島縄文村歴史資料館」と一体的に整備されており、断面観察施設や、精巧な骨角器などの出土品を通じて、縄文の海辺の暮らしをリアルに体感できます。",
     "url": "https://sitereports.nabunken.go.jp/ja/61777",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
@@ -842,7 +842,7 @@
     "lat": 35.7497,
     "lng": 139.9327,
     "access": {
-      "train": "JR武武蔵野線市川大野駅からバスで約10分",
+      "train": "JR武蔵野線市川大野駅からバスで約10分",
       "bus": "曽谷バス停から徒歩約5分",
       "car": "京葉道路市川ICから約15分",
       "rank": "B"
@@ -921,7 +921,7 @@
     "region": "Tohoku",
     "prefecture": "福島県",
     "address": "福島県福島市岡島字宮田78",
-    "description": "文時代中期〜晩期の重要集落である宮畑遺跡を整備した史跡公園。シンボルである「大規模掘立柱建物」や「土屋根竪穴建物」が精緻に復元されています。体験学習施設では、出土した「土面」などの貴重な資料見学や、当時の生活体験が可能で、福島の縄文文化を五感で楽しめます。",
+    "description": "縄文時代中期〜晩期の重要集落である宮畑遺跡を整備した史跡公園。シンボルである「大規模掘立柱建物」や「土屋根竪穴建物」が精緻に復元されています。体験学習施設では、出土した「土面」などの貴重な資料見学や、当時の生活体験が可能で、福島の縄文文化を五感で楽しめます。",
     "url": "http://www.f-shinkoukousha.or.jp/jyomopia/index.html",
     "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
@@ -1548,7 +1548,7 @@
     "region": "Chubu",
     "prefecture": "長野県",
     "address": "長野県南佐久郡北相木村2641-1",
-    "description": "国指定史跡・栃原岩陰遺跡の出土品を展示。縄文草創期（約1万2千年前）の成人・子供あわせて8体以上の人骨が発見された日本最古級の埋葬跡として知られます。博物館では、草創期の土器や石器に加え、人骨のレプリカなどを通じ、高冷地での人類の歩みを具体的に学べます。",
+    "description": "国指定史跡・栃原岩陰遺跡の出土品を展示。縄文時代早期の成人・子供あわせて8体以上の人骨が発見された日本最古級の埋葬跡として知られます。博物館では、草創期の土器や石器に加え、人骨のレプリカなどを通じ、高冷地での人類の歩みを具体的に学べます。",
     "url": "https://www.82bunka.or.jp/bunkashisetsu/detail.php?no=252",
     "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
@@ -1837,8 +1837,8 @@
     "name_en": "Tokushima Municipal Archaeological Museum (Yano Site)",
     "description_en": "This museum exhibits artifacts from the Yano Site, a nationally designated historic site and one of the largest Jomon period (Late Jomon, c. 3,000 years ago) settlements in western Japan. Discoveries include a circular stone arrangement believed to be for rituals, diverse pottery, stone tools, and clay figurines, offering a glimpse into the spiritual and daily lives of the people. Artifacts indicating exchange with Kyushu and Kinki regions highlight its importance as a key Jomon cultural hub in Shikoku.",
     "location_en": "",
-    "address_en": "85-1 Nishiyano, Kokufu-cho, Tokushima City, Tokushima Prefecture",
-    "access_public_en": "Approx. 25-minute walk from Fuchu Station (JR Tokushima Line), or 5-minute walk from Yano bus stop (Tokushima Bus).",
+    "address_en": "10-1 Nishiyano, Kokufu-cho, Tokushima City, Tokushima Prefecture",
+    "access_public_en": "Approx. 10 min by taxi from JR Fuchu Station, or 15 min walk from Torisaka-kita bus stop (Tokushima Bus from JR Tokushima Station).",
     "access_car_en": "Approx. 20 minutes from Aizumi IC on the Tokushima Expressway.",
     "userApproved": true
   },
@@ -1848,7 +1848,7 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道北見市常呂町字常呂371番地",
-    "description": "オホーツク海沿岸に広がる広大な複合遺跡（国指定史跡）。縄文から擦文、オホーツク文化、アイヌ文化まで数千年の居住跡が残ります。ところ埋蔵文化財センターを併設し、復元された竪穴住居群とともに、厳しい北の自然に適応し独自の文化を築いた人々の歩みを体感できます",
+    "description": "オホーツク海沿岸に広がる広大な複合遺跡（国指定史跡）。縄文から擦文、オホーツク文化、アイヌ文化まで数千年の居住跡が残ります。ところ埋蔵文化財センターを併設し、復元された竪穴住居群とともに、厳しい北の自然に適応し独自の文化を築いた人々の歩みを体感できます。",
     "url": "https://www.city.kitami.lg.jp/detail.php?content=8321",
     "thumbnail": "/images/survivor-icons/landmark_village.png",
     "tags": [
@@ -1910,14 +1910,13 @@
     "url": "https://www.city.saitama.lg.jp/004/005/006/001/005/001/001/p002183.html",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
-      "博物館",
       "貝塚"
     ],
     "lat": 35.952933,
     "lng": 139.734812,
     "access": {
-      "train": "東武アーバンパークライン岩槻駅から徒歩約23分。バスの場合は岩槻高校南バス停等から徒歩約3分",
-      "bus": "JR大宮駅東口から国際興業バス「導守循環」で「市立博物館」下車、徒歩約1分（さいたま市立博物館）。",
+      "train": "東武アーバンパークライン「岩槻駅」からタクシーで約15分（または徒歩約45分）",
+      "bus": "※現地周辺は路線バスが少ないため、岩槻駅からのタクシーまたは車利用を推奨",
       "car": "東北自動車道蓮田スマートICから約13分",
       "rank": "C"
     },
@@ -1936,7 +1935,7 @@
     "region": "KyushuOkinawa",
     "prefecture": "鹿児島県",
     "address": "鹿児島県指宿市十二町2290",
-    "description": "国指定史跡・橋牟礼川（はしむれがわ）遺跡に隣接。1924年、日本で初めて「縄文土器が弥生土器より古い」ことが層位的に証明された日本考古学史上、極めて重要な地です。館内では火山灰に埋もれた縄文集落のジオラマや出土品を通じ、南九州のダイナミックな歴史を学べます。",
+    "description": "国指定史跡・橋牟礼川（はしむれがわ）遺跡に隣接。1919年、日本で初めて「縄文土器が弥生土器より古い」ことが層位的に証明された日本考古学史上、極めて重要な地です。館内では火山灰に埋もれた縄文集落のジオラマや出土品を通じ、南九州のダイナミックな歴史を学べます。",
     "url": "https://www.city.ibusuki.lg.jp/cocco/",
     "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
@@ -1951,9 +1950,9 @@
       "car": "指宿スカイライン「谷山IC」から約50分",
       "rank": "A"
     },
-    "copy": "縄文住居跡、発見の地",
+    "copy": "縄文と弥生の先後を証明した地",
     "name_en": "Ibusuki Archaeological Museum (Cocco Hashimure)",
-    "description_en": "This museum is adjacent to the Hashimuregawa Ruins, a nationally designated historic site. The site is extremely important in Japanese archaeological history as the location where the first Jomon period pit-dwelling remains were discovered in 1924. The museum displays a wealth of materials, including dioramas recreating an Early Jomon period settlement and numerous artifacts such as pottery, stone tools, and ornaments excavated from the site. As a complex ruin with layers of human activity from the Jomon to medieval periods, it offers a unique opportunity to learn about the transitions in life and culture over time.",
+    "description_en": "This museum is adjacent to the Hashimuregawa Ruins, a nationally designated historic site. The site is extremely important in Japanese archaeological history as the location where the first Jomon period pit-dwelling remains were discovered in 1919. The museum displays a wealth of materials, including dioramas recreating an Early Jomon period settlement and numerous artifacts such as pottery, stone tools, and ornaments excavated from the site. As a complex ruin with layers of human activity from the Jomon to medieval periods, it offers a unique opportunity to learn about the transitions in life and culture over time.",
     "location_en": "Kagoshima",
     "address_en": "2290 Junicho, Ibusuki, Kagoshima",
     "access_public_en": "Approx. 15-minute walk from JR Ibusuki Station (Ibusuki Makurazaki Line).",
@@ -2064,15 +2063,14 @@
     "lat": 34.7171,
     "lng": 134.8697,
     "access": {
-      "train": "JR神戸線「土山駅」から徒歩約15分.",
-      "bus": "JR土山駅南口からバス「大中遺跡南」下車、徒歩5分.",
-      "car": "第二神明道路「明石西IC」から約3km.",
+      "train": "JR神戸線「土山駅」から徒歩約15分",
+      "bus": "JR土山駅南口からバス「大中遺跡南」下車、徒歩5分",
+      "car": "第二神明道路「明石西IC」から約3km",
       "rank": "A"
     },
     "copy": "大中遺跡に隣接！",
     "name_en": "Hyogo Prefectural Museum of Archaeology",
     "description_en": "Located next to the national historic site 'Oonaka Ruins,' this museum allows visitors to learn about the archaeology of Hyogo Prefecture through hands-on exhibits. It houses and displays a diverse collection of artifacts from the Jomon period to modern times.",
-    "needsCheck": true,
     "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
@@ -2081,7 +2079,7 @@
     "name": "伊那市創造館（神子柴遺跡）",
     "prefecture": "長野県",
     "address": "長野県伊那市荒井3520",
-    "description": "国指定史跡・神子柴（みこしば）遺跡の出土品を常設展示。縄文草創期の「最も美しい」と評される大型の磨製石器群や尖頭器などは、石器時代の夜明けを象徴する至宝です。館内では、その驚異的な製作技術や、氷河期から縄文へと移り変わる時代背景を詳しく学ぶことができます。",
+    "description": "長野県指定史跡・神子柴（みこしば）遺跡の出土品を常設展示。縄文草創期の「最も美しい」と評される大型の磨製石器群や尖頭器などは、石器時代の夜明けを象徴する至宝です。館内では、その驚異的な製作技術や、氷河期から縄文へと移り変わる時代背景を詳しく学ぶことができます。",
     "region": "Chubu",
     "url": "https://www.inacity.jp/shisetsu/library_museum/inashisozokan/index.html",
     "tags": [
@@ -2098,7 +2096,6 @@
     "copy": "石器時代の夜明け",
     "name_en": "Ina City Creation Museum",
     "description_en": "This museum permanently exhibits artifacts from the Mikoshiba site, a nationally designated historic site that represents the Incipient Jomon period. The polished stone tools, considered among the oldest and 'most beautiful' in Japan, are a must-see.",
-    "needsCheck": true,
     "thumbnail": "/images/survivor-icons/landmark_village.png",
     "userApproved": true
   },
@@ -2124,7 +2121,6 @@
     "copy": "日本海側の縄文洞窟",
     "name_en": "Ozakai Cave Dwelling Site",
     "description_en": "A nationally designated historic site, this cave complex was inhabited from the Middle Jomon period to early modern times. It holds archaeological significance as the first cave site in Japan to undergo full-scale investigation.",
-    "needsCheck": true,
     "userApproved": true,
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png"
   },
@@ -2148,7 +2144,6 @@
       "rank": "C"
     },
     "copy": "琵琶湖に眠る縄文の食卓",
-    "needsCheck": true,
     "userApproved": true,
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
   },
@@ -2167,7 +2162,7 @@
     "lng": 141.332306,
     "access": {
       "train": "JR大麻駅から徒歩約20分。新札幌駅バスターミナルからJRバス等で「くりの木公園前」下車徒歩約5分",
-      "bus": "JR札幌駅西口よりJR北海道バス「北1条西17丁目」下車すぐ",
+      "bus": "JR新札幌駅からJR北海道バス等で「くりの木公園前」下車、徒歩約5分",
       "car": "道央自動車道 江別西ICから約10分",
       "rank": "S"
     },
@@ -2274,7 +2269,7 @@
     "name": "高知県立埋蔵文化財センター",
     "prefecture": "高知県",
     "address": "高知県南国市篠原1437-1",
-    "description": "縄文前期の標式土器「轟（とどろき）式土器」や、県内の重要遺跡からの出土品を多数展示。黒潮が運んだ豊かな自然環境の中で、独自の発展を遂げた高知の縄文文化を紹介しています。早期から晩期にわたる土器の変遷を通じ、南四国における人々の暮らしの変化を体系的に学べます。",
+    "description": "高知県内でも出土する縄文前期の「轟（とどろき）式土器」や、県内の重要遺跡からの出土品を多数展示。黒潮が運んだ豊かな自然環境の中で、独自の発展を遂げた高知の縄文文化を紹介しています。早期から晩期にわたる土器の変遷を通じ、南四国における人々の暮らしの変化を体系的に学べます。",
     "region": "ChugokuShikoku",
     "url": "https://kochi-maibun.jp/",
     "tags": [
@@ -2362,8 +2357,6 @@
     },
     "copy": "多摩丘陵に甦る縄文の暮らし",
     "thumbnail": "/images/survivor-icons/landmark_village.png",
-    "access_public": "京王相模原線・小田急多摩線・多摩モノレール「多摩センター駅」より徒歩約5分。なし",
-    "access_car": "中央自動車道「国立府中IC」より約20分（近隣の有料駐車場を利用）",
     "userApproved": true
   },
   {
@@ -2387,7 +2380,8 @@
       "rank": "B"
     },
     "copy": "九州最大級の貝層断面は圧巻。",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "userApproved": true
   },
   {
     "id": "085",
@@ -2409,7 +2403,8 @@
       "car": "道東自動車道「釧路東IC」から約15分",
       "rank": "A"
     },
-    "copy": "「東の縄文」を知る、国内最大",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png"
+    "copy": "「東の縄文」を知る、国内最大級の貝塚",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "userApproved": true
   }
 ]
