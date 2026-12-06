@@ -166,6 +166,7 @@ window.JomonAssets = (() => {
       'story_end_frontier_south', 'story_end_frontier_pacific',
       'story_end_frontier_china', 'story_end_frontier_kamchatka',
       'landmark_sannai', 'landmark_oyu', 'landmark_kasori', 'landmark_kamegaoka', 'landmark_togariishi',
+      'landmark_goshono', 'landmark_fudodo', 'landmark_shizukawa', 'landmark_ogushi', 'landmark_isedotai', 'landmark_kozushima',
       'landmark_kaizuka', 'landmark_wood_circle', 'landmark_earth_ring',
       'landmark_rock_shelter', 'landmark_shrine', 'landmark_rice_paddy',
       'landmark_kaen_doki', 'landmark_obsidian_mine', 'landmark_stone_circle',

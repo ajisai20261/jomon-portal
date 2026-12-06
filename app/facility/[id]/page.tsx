@@ -8,6 +8,7 @@ import path from "path";
 import styles from "./page.module.css";
 import newsData from "../../data/news.json";
 import SurvivorBanner from "../../components/SurvivorBanner";
+import FacilityPager from "./_components/FacilityPager";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -190,11 +191,16 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     const _requestId = Math.random().toString(36).substring(2);
     const { id } = await params;
     const facilitiesData = loadFacilities();
-    const facility = facilitiesData.find((f) => f.id === id) as Facility | undefined;
+    const facilityIndex = facilitiesData.findIndex((f) => f.id === id);
+    const facility = facilityIndex >= 0 ? (facilitiesData[facilityIndex] as Facility) : undefined;
 
     if (!facility) {
         notFound();
     }
+
+    const totalFacilities = facilitiesData.length;
+    const prevFacility = facilitiesData[(facilityIndex - 1 + totalFacilities) % totalFacilities];
+    const nextFacility = facilitiesData[(facilityIndex + 1) % totalFacilities];
 
     const facilityNews = newsData.filter((news) => news.facilityId === id);
     const activeEvents = loadActiveEvents();
@@ -294,6 +300,14 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     </li>
                 </ol>
             </nav>
+
+            {/* 前後の遺跡ナビ（スワイプ・矢印キー・クリック対応） */}
+            <FacilityPager
+                prev={{ id: prevFacility.id, name: prevFacility.name, prefecture: prevFacility.prefecture }}
+                next={{ id: nextFacility.id, name: nextFacility.name, prefecture: nextFacility.prefecture }}
+                currentId={facility.id}
+                total={totalFacilities}
+            />
 
             <article className={styles.article}>
                 {/* Header Section */}

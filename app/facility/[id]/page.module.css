@@ -68,6 +68,152 @@
     max-width: 18ch;
 }
 
+/* ===== 前後の遺跡ナビゲーション（クリック・スワイプ・矢印キー） ===== */
+.facilityPagerBar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.pagerLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 12px;
+    background: rgba(255, 252, 246, 0.9);
+    border: 1px solid rgba(139, 98, 52, 0.2);
+    text-decoration: none;
+    color: #2b1f12;
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    min-width: 0;
+}
+
+.pagerLink:hover {
+    border-color: var(--accent-terracotta);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(184, 64, 26, 0.12);
+}
+
+.pagerLinkNext {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.pagerArrow {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--accent-terracotta);
+    flex-shrink: 0;
+}
+
+.pagerText {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.pagerSub {
+    font-size: 0.68rem;
+    color: #78716c;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.pagerName {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #2b1f12;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pagerCenter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 0.25rem;
+    flex-shrink: 0;
+}
+
+.pagerCount {
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #5c4932;
+}
+
+.pagerHint {
+    font-size: 0.64rem;
+    color: #8c7a66;
+    white-space: nowrap;
+}
+
+.floatingNavBtn {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 40;
+    width: 44px;
+    height: 64px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(255, 252, 246, 0.92);
+    border: 1px solid rgba(139, 98, 52, 0.28);
+    box-shadow: 0 6px 18px rgba(45, 28, 12, 0.14);
+    color: var(--accent-terracotta);
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.floatingNavBtn:hover {
+    background: var(--accent-terracotta);
+    color: #fff;
+    transform: translateY(-50%) scale(1.06);
+}
+
+.floatingNavPrev {
+    left: 16px;
+}
+
+.floatingNavNext {
+    right: 16px;
+}
+
+@media (min-width: 1120px) {
+    .floatingNavBtn {
+        display: inline-flex;
+    }
+}
+
+@media (max-width: 640px) {
+    .facilityPagerBar {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 0.45rem;
+    }
+    .pagerCenter {
+        grid-column: 1 / -1;
+        order: -1;
+        flex-direction: row;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    .pagerLink {
+        padding: 0.45rem 0.6rem;
+    }
+    .pagerName {
+        font-size: 0.76rem;
+    }
+}
+
 .article {
     background: var(--glass-bg);
     backdrop-filter: blur(12px);
