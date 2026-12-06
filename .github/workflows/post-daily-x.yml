@@ -1,0 +1,56 @@
+name: Post Daily Jomon Event to X
+
+on:
+  schedule:
+    # 毎日 12:00 JST (= 03:00 UTC)
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'テスト実行（true にすると投稿せず文面ログ確認のみ）'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  post-to-x:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '20'
+
+      - name: Post daily Jomon event to X
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            node scripts/post-daily-event-to-x.js --dry-run
+          else
+            node scripts/post-daily-event-to-x.js
+          fi
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+
+      - name: Commit posted history
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add app/data/posted-x-events.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(x): 毎日の自動投稿履歴を更新"
+            git pull --rebase --autostash origin main
+            git push origin main
+            echo "✅ 投稿履歴を保存しました"
+          else
+            echo "ℹ️ 投稿履歴に変更はありません"
+          fi
