@@ -141,6 +141,13 @@ export default function PageContent({
   const newestRegion = facilitiesData[facilitiesData.length - 1]?.region ?? null;
   const allTags = Array.from(new Set(facilitiesData.flatMap((f) => f.tags)));
 
+  const QUICK_TAGS = [
+    { key: "世界遺産", label: "🌍 世界遺産" },
+    { key: "国宝", label: "👑 国宝" },
+    { key: "土偶", label: "🗿 土偶" },
+    { key: "博物館", label: "🏛 博物館" },
+  ];
+
   const regionCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     facilitiesData.forEach((f) => {
@@ -148,6 +155,54 @@ export default function PageContent({
     });
     return counts;
   }, [facilitiesData]);
+
+  const prefCountsByRegion = useMemo(() => {
+    const map: Record<string, Record<string, number>> = {};
+    facilitiesData.forEach((f) => {
+      if (!map[f.region]) map[f.region] = {};
+      if (f.prefecture) {
+        map[f.region][f.prefecture] = (map[f.region][f.prefecture] || 0) + 1;
+      }
+    });
+    return map;
+  }, [facilitiesData]);
+
+  const tagCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    facilitiesData.forEach((f) => {
+      (f.tags || []).forEach((t) => {
+        counts[t] = (counts[t] || 0) + 1;
+      });
+    });
+    return counts;
+  }, [facilitiesData]);
+
+  const areaSelectValue = selectedPrefecture
+    ? `pref:${selectedPrefecture}`
+    : selectedRegion
+      ? `region:${selectedRegion}`
+      : "";
+
+  const handleAreaSelectChange = (val: string) => {
+    const params = new URLSearchParams(window.location.search);
+    if (!val) {
+      setSelectedRegion("");
+      setSelectedPrefecture("");
+      params.delete("region");
+    } else if (val.startsWith("region:")) {
+      const regionKey = val.slice("region:".length);
+      setSelectedRegion(regionKey);
+      setSelectedPrefecture("");
+      params.set("region", regionKey);
+    } else if (val.startsWith("pref:")) {
+      const prefName = val.slice("pref:".length);
+      setSelectedRegion("");
+      setSelectedPrefecture(prefName);
+      params.delete("region");
+    }
+    const newUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
+    window.history.replaceState({}, "", newUrl);
+  };
 
   const calculateDistance = (lat1: number, lon1: number, lat2: number, lon2: number) => {
     const R = 6371;
@@ -619,79 +674,81 @@ export default function PageContent({
                 className={`${styles.nearToggleBtn} ${sortByDistance ? styles.nearToggleBtnActive : ""}`}
                 aria-pressed={sortByDistance}
               >
-                📍 近い順
+                {sortByDistance ? "📍 近くの遺跡を表示中 ✓" : "📍 近くの遺跡を探す"}
               </button>
             </div>
 
-            {/* 2段目: エリア絞り込み（4×2グリッド・件数なし・NEWなし） */}
-            <div className={styles.regionGridCompact}>
-              <button
-                type="button"
-                className={`${styles.regionChipBtn} ${selectedRegion === "" ? styles.regionChipBtnActive : ""}`}
-                style={
-                  selectedRegion === ""
-                    ? { backgroundColor: "#1C150A", borderColor: "#1C150A", color: "#fff" }
-                    : undefined
-                }
-                onClick={() => {
-                  setSelectedRegion("");
-                  const params = new URLSearchParams(window.location.search);
-                  params.delete("region");
-                  const newUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
-                  window.history.replaceState({}, "", newUrl);
-                }}
-              >
-                全国
-              </button>
-
-              {Object.entries(REGION_LABELS).map(([key, label]) =>
-                regionCounts[key] ? (
-                  <button
-                    type="button"
-                    key={key}
-                    className={`${styles.regionChipBtn} ${selectedRegion === key ? styles.regionChipBtnActive : ""}`}
-                    style={
-                      selectedRegion === key
-                        ? { backgroundColor: REGION_COLORS[key], borderColor: REGION_COLORS[key], color: "#fff" }
-                        : { borderColor: `${REGION_COLORS[key]}55`, color: REGION_COLORS[key] }
-                    }
-                    onClick={() => {
-                      const next = selectedRegion === key ? "" : key;
-                      setSelectedRegion(next);
-                      const params = new URLSearchParams(window.location.search);
-                      if (next) params.set("region", next);
-                      else params.delete("region");
-                      const newUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
-                      window.history.replaceState({}, "", newUrl);
-                    }}
-                  >
-                    {label}
-                  </button>
-                ) : null
-              )}
-            </div>
-
-            {/* 3段目: 特徴タグ（1行コンパクト横スクロール） */}
-            <div className={styles.tagRowCompact}>
-              <button
-                type="button"
-                className={`${styles.tagPill} ${selectedType === "" ? styles.tagPillActive : ""}`}
-                onClick={() => setSelectedType("")}
-              >
-                すべて
-              </button>
-              {allTags.map((tag) => (
-                <button
-                  type="button"
-                  key={tag}
-                  className={`${styles.tagPill} ${
-                    selectedType === tag ? styles.tagPillActive : ""
-                  }`}
-                  onClick={() => setSelectedType((prev) => (prev === tag ? "" : tag))}
+            {/* 2段目: 地域・都道府県 ＆ 種類・特徴 セレクトボックス（将来「見たいもの」追加対応） */}
+            <div className={styles.filterSelectRow}>
+              <label className={styles.filterSelectWrap}>
+                <span className={styles.filterSelectLabel}>🗾 地域・都道府県</span>
+                <select
+                  aria-label="地域・都道府県で絞り込む"
+                  value={areaSelectValue}
+                  onChange={(e) => handleAreaSelectChange(e.target.value)}
+                  className={styles.filterSelect}
                 >
-                  {tag}
-                </button>
-              ))}
+                  <option value="">全国（{facilitiesData.length}件）</option>
+                  {Object.entries(REGION_LABELS).map(([key, label]) => {
+                    const count = regionCounts[key];
+                    if (!count) return null;
+                    const prefs = Object.entries(prefCountsByRegion[key] || {}).sort(
+                      (a, b) => b[1] - a[1]
+                    );
+                    return (
+                      <optgroup key={key} label={`${label}（${count}件）`}>
+                        <option value={`region:${key}`}>{label}すべて（{count}件）</option>
+                        {prefs.map(([pref, pCount]) => (
+                          <option key={pref} value={`pref:${pref}`}>
+                            　{pref}（{pCount}件）
+                          </option>
+                        ))}
+                      </optgroup>
+                    );
+                  })}
+                </select>
+              </label>
+
+              <label className={styles.filterSelectWrap}>
+                <span className={styles.filterSelectLabel}>🏛 種類・特徴</span>
+                <select
+                  aria-label="種類・特徴で絞り込む"
+                  value={selectedType}
+                  onChange={(e) => setSelectedType(e.target.value)}
+                  className={styles.filterSelect}
+                >
+                  <option value="">すべての種類</option>
+                  {allTags
+                    .slice()
+                    .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
+                    .map((tag) => (
+                      <option key={tag} value={tag}>
+                        {tag}（{tagCounts[tag] || 0}件）
+                      </option>
+                    ))}
+                </select>
+              </label>
+            </div>
+
+            {/* 3段目: 人気のクイック絞り込み（ワンタップ） */}
+            <div className={styles.quickTagRow}>
+              <span className={styles.quickTagHeading}>人気：</span>
+              <div className={styles.quickTagList}>
+                {QUICK_TAGS.map((item) => {
+                  const active = selectedType === item.key;
+                  return (
+                    <button
+                      type="button"
+                      key={item.key}
+                      className={`${styles.quickTagBtn} ${active ? styles.quickTagBtnActive : ""}`}
+                      onClick={() => setSelectedType((prev) => (prev === item.key ? "" : item.key))}
+                      aria-pressed={active}
+                    >
+                      {item.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             {/* 絞り込み中ステータス */}
