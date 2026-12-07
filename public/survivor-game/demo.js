@@ -178,8 +178,8 @@ window.JomonDemo = (() => {
       state.bossIndex = 2;
       const loc = findMuraCoords(['sannai', 'oyu', 'togariishi']);
       if (loc) {
-        p.x = loc.x + 80;
-        p.y = loc.y + 80;
+        p.x = loc.x + 360;
+        p.y = loc.y + 240;
       }
       p.lv = 20;
       p.nextXp = 48;
