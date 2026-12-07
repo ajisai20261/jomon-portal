@@ -76,7 +76,7 @@ const ARCHAEOLOGY_CONTEXT_RE =
   /縄文|土偶|土器|石器|貝塚|環状列石|遺跡|考古|埋蔵文化財|史跡|竪穴|火焔|黒曜石|勾玉|土鈴|耳飾り|博物館|資料館|歴史館|JOMON/i;
 
 const EXCLUDE_TITLE_RE =
-  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|まちづくり|市民活動|イルミネーション|クリスマス|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
+  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
 
 function loadJsonSafe(filePath, fallback) {
   try {
@@ -310,8 +310,11 @@ async function scrapeOfficialSource(source, todayStr) {
   if (!fetched) return [];
 
   const { html, finalUrl } = fetched;
-  const isMunicipalDomain = /\.(?:lg|pref|city|town|vill)\./i.test(new URL(finalUrl).hostname);
-  const isDedicated = (source.jomonDedicated ?? JOMON_DEDICATED_SITE_RE.test(source.name)) && !isMunicipalDomain;
+  const hostLower = new URL(finalUrl).hostname.toLowerCase();
+  const isNonDedicatedDomain =
+    /\.(?:lg|pref|city|town|vill)\./i.test(hostLower) ||
+    /(?:kanko|kankou|tabi|navi|tourism|travel|bunka\.go\.jp|nabunken\.go\.jp|go-nagano)/i.test(hostLower);
+  const isDedicated = (source.jomonDedicated ?? JOMON_DEDICATED_SITE_RE.test(source.name)) && !isNonDedicatedDomain;
   const candidates = [];
 
   // アンカーリンクを走査してイベント系リンクを抽出
