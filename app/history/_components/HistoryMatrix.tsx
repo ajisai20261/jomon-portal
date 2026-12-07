@@ -108,14 +108,14 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
       {/* モード1: 時代別で見る */}
       <div role="tabpanel" hidden={mode !== 'era'}>
         <div className={styles.subPills} aria-label="時代を選択">
-          {eras.map((era) => (
+          {eras.map((era, idx) => (
             <button
               key={era.id}
               type="button"
               className={`${styles.subPill} ${selectedEraId === era.id ? styles.subPillActive : ''}`}
               onClick={() => setSelectedEraId(era.id)}
             >
-              {era.name}
+              {idx + 1}. {era.name}
             </button>
           ))}
         </div>
@@ -124,7 +124,9 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
           <div className={styles.focusPanel}>
             <div className={styles.focusSummaryBar}>
               <div className={styles.focusTitleRow}>
-                <strong className={styles.focusTitle}>縄文{activeEra.name}</strong>
+                <strong className={styles.focusTitle}>
+                  {eras.findIndex((e) => e.id === activeEra.id) + 1}. 縄文{activeEra.name}
+                </strong>
                 <span className={styles.focusYears}>{activeEra.years}</span>
                 <span className={styles.eraGameTag}>🎮 {activeEra.gamePhase}</span>
               </div>
@@ -190,7 +192,7 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
             </div>
 
             <div className={styles.timelineGrid}>
-              {eras.map((era) => {
+              {eras.map((era, idx) => {
                 const cell = era.cells[activeRegion.key];
                 return (
                   <article
@@ -200,7 +202,7 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
                     <div className={styles.focusCardHead}>
                       <div>
                         <a href={`#era-${era.id}`} className={styles.eraNameLink}>
-                          {era.name}
+                          {idx + 1}. {era.name}
                         </a>
                         <span className={styles.timelineYears}>（{era.years}）</span>
                       </div>
@@ -243,11 +245,11 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
               </tr>
             </thead>
             <tbody>
-              {eras.map((era) => (
+              {eras.map((era, idx) => (
                 <tr key={era.id}>
                   <th scope="row" className={styles.stickyEraCell}>
                     <a href={`#era-${era.id}`} className={styles.eraNameLink}>
-                      {era.name}
+                      {idx + 1}. {era.name}
                     </a>
                     <span className={styles.eraYears}>{era.years}</span>
                     <span className={styles.eraGameTag}>🎮 {era.gamePhase}</span>

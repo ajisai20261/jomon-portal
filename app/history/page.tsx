@@ -653,96 +653,108 @@ export default function HistoryPage() {
 
         <div className={styles.basicsGrid}>
           <article className={styles.basicCard}>
-            <div className={styles.basicIconWrap}>
-              <Image
-                src="/images/survivor-icons/landmark_sannai.png"
-                alt="1万年以上続いた縄文時代の象徴"
-                width={52}
-                height={52}
-                className={styles.basicIconImg}
-              />
+            <div className={styles.basicCardHead}>
+              <div className={styles.basicIconWrap}>
+                <Image
+                  src="/images/survivor-icons/landmark_sannai.png"
+                  alt="1万年以上続いた縄文時代の象徴"
+                  width={42}
+                  height={42}
+                  className={styles.basicIconImg}
+                />
+              </div>
+              <h3 className={styles.basicTitle}>1万年以上つづいた超ロング時代</h3>
             </div>
-            <h3 className={styles.basicTitle}>1万年以上つづいた超ロング時代</h3>
             <p className={styles.basicText}>
               約1万6,000年前〜約2,400年前まで続きました。氷河期が終わって気候が暖かくなり、海面が上がって今の日本列島のかたちができた時代です。
             </p>
           </article>
 
           <article className={styles.basicCard}>
-            <div className={styles.basicIconWrap}>
-              <Image
-                src="/images/survivor-icons/landmark_village.png"
-                alt="竪穴住居と定住集落"
-                width={52}
-                height={52}
-                className={styles.basicIconImg}
-              />
+            <div className={styles.basicCardHead}>
+              <div className={styles.basicIconWrap}>
+                <Image
+                  src="/images/survivor-icons/landmark_village.png"
+                  alt="竪穴住居と定住集落"
+                  width={42}
+                  height={42}
+                  className={styles.basicIconImg}
+                />
+              </div>
+              <h3 className={styles.basicTitle}>竪穴住居と「定住」のはじまり</h3>
             </div>
-            <h3 className={styles.basicTitle}>竪穴住居と「定住」のはじまり</h3>
             <p className={styles.basicText}>
               移動生活だった旧石器時代から一転、地面を掘ってカヤぶき屋根をかけた<strong>竪穴（たてあな）住居</strong>をつくり、同じムラに長く住む「定住生活」が始まりました。
             </p>
           </article>
 
           <article className={styles.basicCard}>
-            <div className={styles.basicIconWrap}>
-              <Image
-                src="/images/survivor-icons/landmark_kaizuka.png"
-                alt="貝塚と狩猟・漁労・採集"
-                width={52}
-                height={52}
-                className={styles.basicIconImg}
-              />
+            <div className={styles.basicCardHead}>
+              <div className={styles.basicIconWrap}>
+                <Image
+                  src="/images/survivor-icons/landmark_kaizuka.png"
+                  alt="貝塚と狩猟・漁労・採集"
+                  width={42}
+                  height={42}
+                  className={styles.basicIconImg}
+                />
+              </div>
+              <h3 className={styles.basicTitle}>狩猟・漁労・採集と「貝塚」</h3>
             </div>
-            <h3 className={styles.basicTitle}>狩猟・漁労・採集と「貝塚」</h3>
             <p className={styles.basicText}>
               森で<strong>クリ・クルミ・ドングリ</strong>を集め、山で<strong>シカ・イノシシ</strong>を狩り、海や川で<strong>魚や貝</strong>をとって暮らしました。食べた貝殻や道具を積んだ跡が<strong>貝塚</strong>です。
             </p>
           </article>
 
           <article className={styles.basicCard}>
-            <div className={styles.basicIconWrap}>
-              <Image
-                src="/images/survivor-icons/landmark_kaen_doki.png"
-                alt="縄文土器（火焔型土器）"
-                width={52}
-                height={52}
-                className={styles.basicIconImg}
-              />
+            <div className={styles.basicCardHead}>
+              <div className={styles.basicIconWrap}>
+                <Image
+                  src="/images/survivor-icons/landmark_kaen_doki.png"
+                  alt="縄文土器（火焔型土器）"
+                  width={42}
+                  height={42}
+                  className={styles.basicIconImg}
+                />
+              </div>
+              <h3 className={styles.basicTitle}>縄文土器と磨製石器・弓矢</h3>
             </div>
-            <h3 className={styles.basicTitle}>縄文土器と磨製石器・弓矢</h3>
             <p className={styles.basicText}>
               粘土を焼いた<strong>縄文土器</strong>（縄目の文様が名前の由来）の発明で、ドングリのアク抜きや煮炊きが可能に！石を磨いた<strong>磨製石器</strong>や<strong>弓矢</strong>も大活躍しました。
             </p>
           </article>
 
           <article className={styles.basicCard}>
-            <div className={styles.basicIconWrap}>
-              <Image
-                src="/images/survivor-icons/unique_jomon_venus.png"
-                alt="土偶（縄文のビーナス）"
-                width={52}
-                height={52}
-                className={styles.basicIconImg}
-              />
+            <div className={styles.basicCardHead}>
+              <div className={styles.basicIconWrap}>
+                <Image
+                  src="/images/survivor-icons/unique_jomon_venus.png"
+                  alt="土偶（縄文のビーナス）"
+                  width={42}
+                  height={42}
+                  className={styles.basicIconImg}
+                />
+              </div>
+              <h3 className={styles.basicTitle}>祈りとおしゃれ（土偶・列石）</h3>
             </div>
-            <h3 className={styles.basicTitle}>祈りとおしゃれ（土偶・列石）</h3>
             <p className={styles.basicText}>
               命の誕生や無事を祈る<strong>土偶（どぐう）</strong>や、石を輪に並べた祈りの場<strong>環状列石</strong>を築きました。ヒスイのアクセサリーや漆塗りのクシなどおしゃれも豊かです。
             </p>
           </article>
 
           <article className={styles.basicCard}>
-            <div className={styles.basicIconWrap}>
-              <Image
-                src="/images/survivor-icons/unique_marukibune.png"
-                alt="丸木舟と広域ネットワーク"
-                width={52}
-                height={52}
-                className={styles.basicIconImg}
-              />
+            <div className={styles.basicCardHead}>
+              <div className={styles.basicIconWrap}>
+                <Image
+                  src="/images/survivor-icons/unique_marukibune.png"
+                  alt="丸木舟と広域ネットワーク"
+                  width={42}
+                  height={42}
+                  className={styles.basicIconImg}
+                />
+              </div>
+              <h3 className={styles.basicTitle}>丸木舟でつながる広域ネットワーク</h3>
             </div>
-            <h3 className={styles.basicTitle}>丸木舟でつながる広域ネットワーク</h3>
             <p className={styles.basicText}>
               閉じたムラだけで暮らしていたわけではありません。<strong>丸木舟</strong>で海を渡り、切れ味バツグンの<strong>黒曜石</strong>や<strong>ヒスイ</strong>を何百kmも先と交換していました。
             </p>
