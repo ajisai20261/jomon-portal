@@ -216,8 +216,6 @@ export default function PageContent({
         calculateDistance(userLocation.lat, userLocation.lng, a.lat, a.lng) -
         calculateDistance(userLocation.lat, userLocation.lng, b.lat, b.lng)
       );
-    } else {
-      result = [...result].reverse();
     }
     return result;
   }, [facilitiesData, searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance, userLocation]);
