@@ -42,6 +42,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-057fd933df64",
+    "title": "ミニ企画展「松島湾三町文化財展」",
+    "date_start": "2026-09-05",
+    "date_end": "2026-12-13",
+    "location_id": "102",
+    "facility_name": "国指定史跡 大木囲貝塚（七ヶ浜町歴史資料館）",
+    "prefecture": "宮城県",
+    "region": "Tohoku",
+    "url": "https://www.shichigahama.com/edu/info/G01-207-08.html",
+    "category": "企画展",
+    "description": "【12/13まで開催中】ミニ企画展「松島湾三町文化財展」開催のお知らせ",
+    "source": "official"
+  },
+  {
     "id": "evt-web-2c56ad160ada",
     "title": "企画展示「北海道遺跡百選18」「長沼町タンネトウL遺跡とタンネトウL」",
     "date_start": "2026-10-24",
@@ -166,6 +180,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-9efc1a49f68c",
+    "title": "2027 渥美半島菜の花まつり",
+    "date_start": "2027-01-16",
+    "date_end": "2027-03-31",
+    "location_id": "131",
+    "facility_name": "愛知県指定史跡 伊川津貝塚",
+    "prefecture": "愛知県",
+    "region": "Chubu",
+    "url": "https://www.taharakankou.gr.jp/nanohana/index_dantai.php",
+    "category": "イベント",
+    "description": "2027 渥美半島菜の花まつり",
+    "source": "official"
+  },
+  {
     "id": "evt-x-2128778998163673178",
     "title": "門沢橋出土品整理室見学会",
     "date_start": "2027-01-23",
@@ -190,5 +218,18 @@
     "category": "講演会",
     "description": "【2027年1月30日(土)開催】三都県連携事業公開セミナー『接合から探る遺跡』（公益財団法人かながわ考古学財団）",
     "source": "official"
+  },
+  {
+    "id": "evt-rss-b1ebae944b38",
+    "title": "縄文時代ヒントに生き方を考える！ 3月20日に阿賀町でワークショップ「縄文×変人」",
+    "date_start": "2027-03-20",
+    "date_end": "2027-03-20",
+    "facility_name": "新潟県内 関連施設",
+    "prefecture": "新潟県",
+    "region": "Chubu",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9URFJyYUtJNzVyU0NUMEFFY2Q5MXZRRjVjNjdBU0pkVEhEWjd3Q1BDOU9vSy1vWlBxZTVYR3pFQWtZZ3dkeWhPMUd1Y0ttMk1wcUo2bjhrVUVtVG9tYkE?oc=5",
+    "category": "体験イベント",
+    "description": "縄文時代ヒントに生き方を考える！ 3月20日に阿賀町でワークショップ「縄文×変人」 新潟日報",
+    "source": "rss"
   }
 ]
