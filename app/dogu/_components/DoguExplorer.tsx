@@ -1,0 +1,192 @@
+'use client';
+
+import { useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
+import type { DoguAreaGroup, DoguEntry } from '@/app/data/dogu';
+import styles from '../page.module.css';
+
+export interface SimpleFacility {
+  id: string;
+  name: string;
+  prefecture: string;
+  region: string;
+  description?: string;
+  thumbnail?: string;
+}
+
+type FilterKey = 'all' | 'nt' | DoguAreaGroup;
+
+const FILTERS: Array<{ key: FilterKey; label: string }> = [
+  { key: 'all', label: 'すべて（12）' },
+  { key: 'nt', label: '👑 国宝土偶（5）' },
+  { key: 'hokkaido_tohoku', label: '北海道・東北' },
+  { key: 'kanto_koshin', label: '関東・甲信' },
+  { key: 'west_tokai', label: '東海・西日本' },
+];
+
+export default function DoguExplorer({
+  entries,
+  facilitiesById,
+}: {
+  entries: DoguEntry[];
+  facilitiesById: Record<string, SimpleFacility>;
+}) {
+  const [filter, setFilter] = useState<FilterKey>('all');
+  const [selectedId, setSelectedId] = useState<string>(entries[0]?.id || '');
+  const detailRef = useRef<HTMLDivElement | null>(null);
+
+  const visibleEntries = useMemo(() => {
+    if (filter === 'all') return entries;
+    if (filter === 'nt') return entries.filter((e) => e.isNationalTreasure);
+    return entries.filter((e) => e.areaGroup === filter);
+  }, [entries, filter]);
+
+  const activeDogu = useMemo(() => {
+    return (
+      visibleEntries.find((e) => e.id === selectedId) ||
+      entries.find((e) => e.id === selectedId) ||
+      visibleEntries[0] ||
+      entries[0]
+    );
+  }, [entries, visibleEntries, selectedId]);
+
+  const linkedFacilities = useMemo(() => {
+    if (!activeDogu) return [];
+    return activeDogu.facilityIds
+      .map((id) => facilitiesById[id])
+      .filter((f): f is SimpleFacility => Boolean(f));
+  }, [activeDogu, facilitiesById]);
+
+  const handleSelectDogu = (id: string) => {
+    setSelectedId(id);
+    if (typeof window !== 'undefined' && window.innerWidth <= 768 && detailRef.current) {
+      setTimeout(() => {
+        detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 40);
+    }
+  };
+
+  return (
+    <>
+      {/* 絞り込みタブ */}
+      <div className={styles.filterBar} role="tablist" aria-label="土偶の絞り込み">
+        {FILTERS.map((f) => {
+          const active = filter === f.key;
+          return (
+            <button
+              key={f.key}
+              type="button"
+              role="tab"
+              aria-selected={active}
+              className={`${styles.filterBtn} ${active ? styles.filterBtnActive : ''}`}
+              onClick={() => {
+                setFilter(f.key);
+                const nextList =
+                  f.key === 'all'
+                    ? entries
+                    : f.key === 'nt'
+                      ? entries.filter((e) => e.isNationalTreasure)
+                      : entries.filter((e) => e.areaGroup === f.key);
+                if (nextList.length > 0 && !nextList.some((e) => e.id === selectedId)) {
+                  setSelectedId(nextList[0].id);
+                }
+              }}
+            >
+              {f.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* 土偶アイコン一覧グリッド */}
+      <div className={styles.iconGrid}>
+        {visibleEntries.map((dogu) => {
+          const isActive = activeDogu?.id === dogu.id;
+          return (
+            <button
+              key={dogu.id}
+              type="button"
+              className={`${styles.doguTile} ${isActive ? styles.doguTileActive : ''}`}
+              onClick={() => handleSelectDogu(dogu.id)}
+              aria-pressed={isActive}
+            >
+              {dogu.isNationalTreasure && <span className={styles.ntBadge}>👑国宝</span>}
+              <div className={styles.tileIconWrap}>
+                <img
+                  src={dogu.icon}
+                  alt={dogu.name}
+                  width={78}
+                  height={78}
+                  className={styles.tileIcon}
+                  loading="lazy"
+                />
+              </div>
+              <span className={styles.tileName}>{dogu.name}</span>
+              <span className={styles.tileSub}>{dogu.facilityIds.length}施設</span>
+            </button>
+          );
+        })}
+      </div>
+
+      {/* 選択中の土偶詳細 ＋ 会いに行ける遺跡・博物館カード */}
+      {activeDogu && (
+        <section ref={detailRef} className={styles.detailPanel} aria-live="polite">
+          <div className={styles.detailHeader}>
+            <div className={styles.detailIconBox}>
+              <img
+                src={activeDogu.icon}
+                alt={activeDogu.name}
+                width={124}
+                height={124}
+                className={styles.detailIcon}
+              />
+            </div>
+            <div>
+              <div className={styles.detailMetaRow}>
+                {activeDogu.isNationalTreasure && (
+                  <span className={`${styles.metaPill} ${styles.metaPillNt}`}>👑 国宝</span>
+                )}
+                <span className={styles.metaPill}>⏳ {activeDogu.era}</span>
+                <span className={styles.metaPill}>📍 {activeDogu.regionLabel}</span>
+              </div>
+              <h2 className={styles.detailTitle}>{activeDogu.name}</h2>
+              <p className={styles.detailTagline}>{activeDogu.tagline}</p>
+              <p className={styles.detailDesc}>{activeDogu.description}</p>
+              <ul className={styles.highlightList}>
+                {activeDogu.highlights.map((h) => (
+                  <li key={h}>✨ {h}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <h3 className={styles.facilityHeading}>
+            🏛 「{activeDogu.name}」に出会える・関連する遺跡・博物館（{linkedFacilities.length}件）
+          </h3>
+          <div className={styles.facilityGrid}>
+            {linkedFacilities.map((fac) => (
+              <Link key={fac.id} href={`/facility/${fac.id}`} className={styles.facilityCard}>
+                <div className={styles.facilityThumbWrap}>
+                  <img
+                    src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                    alt={fac.name}
+                    className={styles.facilityThumb}
+                    loading="lazy"
+                  />
+                </div>
+                <div className={styles.facilityBody}>
+                  <span className={styles.facilityPref}>
+                    📍 {fac.prefecture}（{fac.region}）
+                  </span>
+                  <span className={styles.facilityName}>{fac.name}</span>
+                  {fac.description && <p className={styles.facilityDesc}>{fac.description}</p>}
+                  <span className={styles.facilityMore}>施設の詳細・アクセスを見る →</span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+    </>
+  );
+}

@@ -1,0 +1,112 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import facilitiesRaw from '@/app/data/facilities.json';
+import { DOGU_ENTRIES } from '@/app/data/dogu';
+import DoguExplorer, { type SimpleFacility } from './_components/DoguExplorer';
+import styles from './page.module.css';
+
+const PAGE_URL = 'https://www.jomon-portal.jp/dogu';
+const PAGE_TITLE = '🗿 縄文土偶アイコン図鑑・会いに行ける博物館ガイド（国宝5体・遮光器・みみずく・山形土偶） | Jomon Portal';
+const PAGE_DESCRIPTION =
+  '国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ、遮光器土偶・みみずく土偶・山形土偶・ハート形土偶・釈迦堂の土偶など全12種の土偶アイコンから、実物に会える全国の縄文遺跡・博物館を探せるビジュアルガイド。';
+
+export const metadata: Metadata = {
+  title: {
+    absolute: PAGE_TITLE,
+  },
+  description: PAGE_DESCRIPTION,
+  alternates: {
+    canonical: '/dogu',
+  },
+  openGraph: {
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    url: PAGE_URL,
+    type: 'website',
+    siteName: 'JOMON PORTAL（縄文ポータル）',
+    locale: 'ja_JP',
+  },
+};
+
+const STRUCTURED_DATA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': `${PAGE_URL}#collection`,
+      name: '縄文土偶アイコン図鑑・会いに行ける博物館ガイド',
+      description: PAGE_DESCRIPTION,
+      url: PAGE_URL,
+      inLanguage: 'ja',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${PAGE_URL}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://www.jomon-portal.jp/' },
+        { '@type': 'ListItem', position: 2, name: '土偶アイコン図鑑', item: PAGE_URL },
+      ],
+    },
+  ],
+};
+
+export default function DoguPage() {
+  const facilitiesById: Record<string, SimpleFacility> = {};
+  for (const f of facilitiesRaw as SimpleFacility[]) {
+    facilitiesById[f.id] = {
+      id: f.id,
+      name: f.name,
+      prefecture: f.prefecture,
+      region: f.region,
+      description: f.description,
+      thumbnail: f.thumbnail,
+    };
+  }
+
+  return (
+    <main className={styles.page}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
+      />
+
+      <nav className={styles.breadcrumb} aria-label="パンくずリスト">
+        <Link href="/">ホーム</Link>
+        {' / '}
+        <span>土偶から遺跡を探す</span>
+      </nav>
+
+      <header className={styles.hero}>
+        <span className={styles.heroBadge}>🗿 国宝5体＋代表的な縄文土偶 全12種</span>
+        <h1 className={styles.h1}>土偶アイコンから、会いに行ける縄文遺跡・博物館を探す</h1>
+        <p className={styles.lead}>
+          気になる土偶のアイコンをタップすると、その土偶の特徴と見どころ、実物や関連展示に出会える全国の縄文遺跡・博物館が表示されます。国宝土偶5体はもちろん、遮光器土偶・みみずく土偶・山形土偶・ハート形土偶まで網羅しています。
+        </p>
+      </header>
+
+      <DoguExplorer entries={DOGU_ENTRIES} facilitiesById={facilitiesById} />
+
+      <section className={styles.bottomBox}>
+        <div>
+          <strong style={{ fontSize: '15px', display: 'block', marginBottom: '4px' }}>
+            縄文時代の背景やゲームでも土偶を楽しもう
+          </strong>
+          <span style={{ fontSize: '13px', opacity: 0.9 }}>
+            6時期の移り変わりをまとめた総合解説や、守護土偶と旅する無料ゲームも公開中！
+          </span>
+        </div>
+        <div className={styles.bottomActions}>
+          <Link href="/survivor" className={styles.ctaPrimary}>
+            🎮 縄文サバイバーを遊ぶ
+          </Link>
+          <Link href="/history" className={styles.ctaGhost}>
+            📚 縄文時代 総合解説へ
+          </Link>
+          <Link href="/" className={styles.ctaGhost}>
+            🏛 全国150遺跡一覧へ
+          </Link>
+        </div>
+      </section>
+    </main>
+  );
+}

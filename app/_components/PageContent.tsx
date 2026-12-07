@@ -730,7 +730,7 @@ export default function PageContent({
               </label>
             </div>
 
-            {/* 3段目: 人気のクイック絞り込み（ワンタップ） */}
+            {/* 3段目: 人気のクイック絞り込み（ワンタップ）＋ 土偶アイコン図鑑導線 */}
             <div className={styles.quickTagRow}>
               <span className={styles.quickTagHeading}>人気：</span>
               <div className={styles.quickTagList}>
@@ -749,6 +749,9 @@ export default function PageContent({
                   );
                 })}
               </div>
+              <Link href="/dogu" className={styles.doguGuideLink}>
+                🗿 土偶アイコン図鑑から探す →
+              </Link>
             </div>
 
             {/* 絞り込み中ステータス */}
