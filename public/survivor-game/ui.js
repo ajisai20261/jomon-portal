@@ -970,7 +970,7 @@ window.JomonUI = (() => {
     // ランキングモーダル（総合・難易度別）
     const rankingScreen = document.getElementById('rankingScreen');
     let currentRankTab = 'all';
-    const diffLabelMap = { 0: '平穏', 1: '荒ぶる大地', 2: '修羅', 3: '神話' };
+    const diffLabelMap = { '-1': '観光', 0: '平穏', 1: '荒ぶる大地', 2: '修羅', 3: '神話' };
     async function renderRankingModal(tab = currentRankTab) {
       currentRankTab = String(tab || 'all');
       const tabsEl = document.getElementById('rankingTabs');

@@ -104,7 +104,7 @@ async function redisCmd(cfg: { url: string; token: string }, args: string[]) {
 }
 
 function getBoardKey(diffParam: string) {
-  if (diffParam === '0' || diffParam === '1' || diffParam === '2' || diffParam === '3') {
+  if (diffParam === '-1' || diffParam === '0' || diffParam === '1' || diffParam === '2' || diffParam === '3') {
     return `jomon:rank:d:${diffParam}`;
   }
   return 'jomon:rank:all';
@@ -205,7 +205,7 @@ export async function POST(request: NextRequest) {
     }
 
     // 2. 難易度チェック
-    if (![0, 1, 2, 3].includes(diff)) {
+    if (![-1, 0, 1, 2, 3].includes(diff)) {
       return NextResponse.json({ ok: false, error: 'INVALID_DIFF' }, { status: 400 });
     }
 
