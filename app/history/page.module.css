@@ -141,10 +141,28 @@
   gap: 6px;
 }
 
-.basicIcon {
-  font-size: 24px;
-  line-height: 1;
-  margin-bottom: 2px;
+.basicIconWrap {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fbf6ed 0%, #f1e4cf 100%);
+  border: 1px solid rgba(139, 98, 52, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.basicIconImg {
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(45, 28, 12, 0.2));
+}
+
+.bridgeLink {
+  color: #b8401a;
+  font-weight: 800;
+  text-decoration: underline;
+  margin: 0 2px;
 }
 
 .basicTitle {
