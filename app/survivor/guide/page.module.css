@@ -263,6 +263,89 @@
   color: #3f3224;
 }
 
+/* 4-Scene Highlight Gallery */
+.sceneLead {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #4b3b2a;
+}
+
+.sceneGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sceneCard {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: #1a120b;
+  border: 1px solid rgba(217, 119, 6, 0.32);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(28, 16, 8, 0.16);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.sceneCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(28, 16, 8, 0.24);
+}
+
+.sceneThumbWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: #0c0a09;
+  overflow: hidden;
+}
+
+.sceneImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sceneBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(18, 12, 8, 0.84);
+  border: 1px solid rgba(251, 191, 36, 0.6);
+  color: #fef3c7;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+}
+
+.sceneCaption {
+  padding: 10px 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  background: linear-gradient(180deg, #24180e 0%, #1a120b 100%);
+  border-top: 1px solid rgba(251, 191, 36, 0.22);
+}
+
+.sceneTitle {
+  font-size: 13px;
+  font-weight: 800;
+  color: #fde68a;
+  line-height: 1.35;
+}
+
+.sceneDesc {
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: rgba(254, 243, 199, 0.86);
+}
+
 /* Site Links */
 .siteGrid {
   display: grid;
@@ -344,6 +427,23 @@
   .figurePair {
     grid-template-columns: 1fr;
     gap: 18px;
+  }
+
+  .sceneGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .sceneCaption {
+    padding: 8px 9px 10px;
+  }
+
+  .sceneTitle {
+    font-size: 12px;
+  }
+
+  .sceneDesc {
+    font-size: 11px;
   }
 
   .figurePair .screenshotImg {

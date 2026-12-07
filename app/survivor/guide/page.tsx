@@ -91,6 +91,10 @@ const STRUCTURED_DATA = {
       mainEntityOfPage: PAGE_URL,
       image: [
         'https://www.jomon-portal.jp/images/game/jomon-survivor-title.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-kaishin.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-akahoya.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-middle.jpg',
+        'https://www.jomon-portal.jp/images/game/jomon-survivor-boss.jpg',
         'https://www.jomon-portal.jp/images/game/jomon-survivor-play.jpg',
         'https://www.jomon-portal.jp/images/game/jomon-survivor-mura.jpg',
         'https://www.jomon-portal.jp/images/game/jomon-survivor-ending.jpg',
@@ -143,6 +147,37 @@ const STRUCTURED_DATA = {
     },
   ],
 };
+
+const HIGHLIGHT_SCENES = [
+  {
+    src: '/images/game/jomon-survivor-kaishin.jpg',
+    badge: '🌊 縄文前期・縄文海進',
+    title: '海面が迫る列島を探索',
+    desc: '温暖化で海岸線が変化。井の頭ムラや花見山ムラを巡り、丸木舟の渡し場から海へも漕ぎ出せる。',
+    alt: '縄文サバイバーの縄文海進シーン。井の頭ムラ・花見山ムラと青い海、シカの群れのサバイバル画面',
+  },
+  {
+    src: '/images/game/jomon-survivor-akahoya.jpg',
+    badge: '🌋 465秒目・大噴火',
+    title: '鬼界アカホヤ大噴火を突破',
+    desc: '約7,300年前の巨大災害が発生。噴煙上がる南九州の海を丸木舟で駆け抜け、敵対部族や海の脅威を生き延びろ。',
+    alt: '縄文サバイバーの鬼界アカホヤ大噴火シーン。噴火する火山と掃除山ムラ、丸木舟での海上移動',
+  },
+  {
+    src: '/images/game/jomon-survivor-middle.jpg',
+    badge: '🗻 縄文中期・全国100遺跡超',
+    title: '霊峰と実在ムラを巡る冒険',
+    desc: '霊峰富士山や釈迦堂ムラなど実在のランドマークが次々登場。火焔土器と守護土偶の加護で敵の大群を蹴散らす。',
+    alt: '縄文サバイバーの縄文中期シーン。霊峰富士山と守護土偶の加護、火焔土器の攻撃エフェクト',
+  },
+  {
+    src: '/images/game/jomon-survivor-boss.jpg',
+    badge: '✨ 精霊（土偶）ボス戦',
+    title: '巨大な精霊ボスとの激闘',
+    desc: '時代の節目に立ち塞がる精霊ボス「荒海を統べる潮霊」らと専用BGMで激突。守護土偶の力を解放して挑め！',
+    alt: '縄文サバイバーの精霊ボス戦シーン。荒海を統べる潮霊とのバトルと下部ボス専用HPゲージ',
+  },
+];
 
 const PORTAL_SITES = [
   { id: '001', name: '特別史跡 三内丸山遺跡', pref: '青森県', note: '世界遺産・日本最大級の縄文集落' },
@@ -201,6 +236,34 @@ export default function SurvivorGuidePage() {
             タイトル画面：ナギ・ナミの選択や旅立ちのムラ、難易度設定からすぐに1万年の旅へ出発できます。
           </figcaption>
         </figure>
+      </section>
+
+      {/* 4つの見どころシーン ギャラリー */}
+      <section className={styles.section}>
+        <h2 className={styles.h2}>📸 1,000秒で駆け抜ける4つの見どころシーン</h2>
+        <p className={styles.sceneLead}>
+          縄文前期の海進、約7,300年前の鬼界アカホヤ大噴火、霊峰や全国100以上の実在ムラ探索、そして時代ごとの精霊ボス戦まで――実際のゲームプレイ画面で旅のハイライトを紹介します。
+        </p>
+        <div className={styles.sceneGrid}>
+          {HIGHLIGHT_SCENES.map((scene) => (
+            <figure key={scene.src} className={styles.sceneCard}>
+              <div className={styles.sceneThumbWrap}>
+                <Image
+                  src={scene.src}
+                  alt={scene.alt}
+                  width={540}
+                  height={960}
+                  className={styles.sceneImg}
+                />
+                <span className={styles.sceneBadge}>{scene.badge}</span>
+              </div>
+              <figcaption className={styles.sceneCaption}>
+                <span className={styles.sceneTitle}>{scene.title}</span>
+                <span className={styles.sceneDesc}>{scene.desc}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </section>
 
       {/* 基本情報テーブル */}
