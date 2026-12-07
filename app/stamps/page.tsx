@@ -1,0 +1,60 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import facilitiesRaw from '@/app/data/facilities.json';
+import StampsClient, { type StampFacility } from './_components/StampsClient';
+import styles from './page.module.css';
+
+const PAGE_URL = 'https://www.jomon-portal.jp/stamps';
+const PAGE_TITLE = '📒 私の縄文スタンプ帳（全国150遺跡の訪問記録・制覇率チェック） | Jomon Portal';
+const PAGE_DESCRIPTION =
+  '会員登録不要・ブラウザ保存で使える全国150の縄文遺跡スタンプ帳。「行った！」「行きたい！」を記録して地方別の制覇率や称号をチェックし、Xにシェアできます。';
+
+export const metadata: Metadata = {
+  title: {
+    absolute: PAGE_TITLE,
+  },
+  description: PAGE_DESCRIPTION,
+  alternates: {
+    canonical: '/stamps',
+  },
+  openGraph: {
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    url: PAGE_URL,
+    type: 'website',
+    siteName: 'JOMON PORTAL（縄文ポータル）',
+    locale: 'ja_JP',
+  },
+};
+
+export default function StampsPage() {
+  const facilities: StampFacility[] = (facilitiesRaw as StampFacility[]).map((f) => ({
+    id: f.id,
+    name: f.name,
+    prefecture: f.prefecture,
+    region: f.region,
+    thumbnail: f.thumbnail,
+  }));
+
+  return (
+    <main className={styles.page}>
+      <div className={styles.topNav}>
+        <nav className={styles.breadcrumb} aria-label="パンくずリスト">
+          <Link href="/">ホーム</Link>
+          {' / '}
+          <span>縄文スタンプ帳</span>
+        </nav>
+        <div className={styles.navPills}>
+          <Link href="/map" className={styles.navPill}>
+            🗺 地図で探す
+          </Link>
+          <Link href="/dogu" className={styles.navPill}>
+            🗿 土偶に会う
+          </Link>
+        </div>
+      </div>
+
+      <StampsClient facilities={facilities} />
+    </main>
+  );
+}

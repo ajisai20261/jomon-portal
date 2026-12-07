@@ -756,6 +756,9 @@ export default function PageContent({
                 <Link href="/map" className={styles.mapGuideLink}>
                   🗺 地図で探す
                 </Link>
+                <Link href="/stamps" className={styles.stampGuideLink}>
+                  📒 スタンプ帳
+                </Link>
               </div>
             </div>
 

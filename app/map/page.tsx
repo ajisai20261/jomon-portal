@@ -52,6 +52,9 @@ export default function MapPage() {
           <Link href="/dogu" className={styles.navPill}>
             🗿 土偶に会う
           </Link>
+          <Link href="/stamps" className={styles.navPill}>
+            📒 スタンプ帳
+          </Link>
           <Link href="/history" className={styles.navPill}>
             📚 歴史解説
           </Link>

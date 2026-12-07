@@ -9,6 +9,7 @@ import styles from "./page.module.css";
 import newsData from "../../data/news.json";
 import SurvivorBanner from "../../components/SurvivorBanner";
 import FacilityPager from "./_components/FacilityPager";
+import StampActionBar from "../../_components/StampActionBar";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -340,6 +341,8 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         ))}
                     </div>
                 </header>
+
+                <StampActionBar facilityId={facility.id} totalFacilities={facilitiesData.length} />
 
                 {/* Thumbnail / Zukan Hero Section */}
                 <div
