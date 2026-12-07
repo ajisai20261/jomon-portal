@@ -437,7 +437,7 @@ window.JomonEntities = (() => {
           state.shake = Math.max(state.shake, 22);
           state.effects.push({ type: 'ring', x: e.x, y: e.y, r: 320, color: '#fbbf24', life: 0.9, maxLife: 0.9 });
           state.effects.push({ type: 'ring', x: e.x, y: e.y, r: 220, color: '#ef4444', life: 0.7, maxLife: 0.7 });
-          if (!(state.diffConfig && (state.diffConfig.isTourMode || state.diffConfig.isOnogoroTest))) {
+          if (!state.isDemoMode && !(state.diffConfig && (state.diffConfig.isTourMode || state.diffConfig.isOnogoroTest))) {
             saveData.onogoroDefeated = true;
             save();
           }
@@ -449,18 +449,18 @@ window.JomonEntities = (() => {
         }
         if (e.isRegionBoss) {
           if (state.defeatedRegionBosses) state.defeatedRegionBosses.add(e.regionBossId);
-          if (Array.isArray(saveData.defeatedRegionBosses) && !saveData.defeatedRegionBosses.includes(e.regionBossId)) {
+          if (!state.isDemoMode && Array.isArray(saveData.defeatedRegionBosses) && !saveData.defeatedRegionBosses.includes(e.regionBossId)) {
             saveData.defeatedRegionBosses.push(e.regionBossId);
           }
           const bonus = e.shellBonus || 40;
           p.shells += bonus;
-          saveData.shells += bonus;
+          if (!state.isDemoMode) saveData.shells += bonus;
           const rDef = REGION_BOSS_DEFS.find(r => r.id === e.regionBossId);
           let unlockMsg = '';
           if (rDef && rDef.unlockEquipId) {
             const eqId = rDef.unlockEquipId;
             const firstUnlock = !saveData.unlockedRegionEquips.includes(eqId);
-            if (firstUnlock) saveData.unlockedRegionEquips.push(eqId);
+            if (!state.isDemoMode && firstUnlock) saveData.unlockedRegionEquips.push(eqId);
             const eqPool = window.JomonData.UPGRADE_POOL.find(u => u.id === eqId);
             const eqName = eqPool ? eqPool.name : eqId;
             if ((p.weapons[eqId] || 0) === 0) {
@@ -473,7 +473,7 @@ window.JomonEntities = (() => {
             }
             unlockMsg = firstUnlock ? `＆新装備「${eqName}」解禁！` : `（「${eqName}」強化可能）`;
           }
-          save();
+          if (!state.isDemoMode) save();
           if (e.regionBossId === 'region_akahoya') {
             state.akahoyaCleared = true;
             UI.showMajorCutin('CALAMITY CLEARED', 'アカホヤの火霊 討伐', `火山灰の災厄が即座に晴れた！${unlockMsg}`, false, 3800);
@@ -495,9 +495,11 @@ window.JomonEntities = (() => {
           const prevLv = Math.min(maxLv, saveData.doguLevels[dDef.id] || 0);
           const nextLv = Math.min(maxLv, prevLv + 1);
           const isAlreadyMax = prevLv >= maxLv;
-          saveData.doguLevels[dDef.id] = nextLv;
-          if (!saveData.equippedDogu) saveData.equippedDogu = dDef.id;
-          save();
+          if (!state.isDemoMode) {
+            saveData.doguLevels[dDef.id] = nextLv;
+            if (!saveData.equippedDogu) saveData.equippedDogu = dDef.id;
+            save();
+          }
           const curEq = DOGU_DEFS.find(d => d.id === saveData.equippedDogu) || dDef;
           p.dogu = { ...curEq, lv: Math.min(maxLv, saveData.doguLevels[curEq.id] || 1), timer: 0.5 };
           UI.showMajorCutin(

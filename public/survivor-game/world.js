@@ -263,7 +263,7 @@ window.JomonWorld = (() => {
           const isTour = !!(state.diffConfig && state.diffConfig.isTourMode);
           const isNewDiscovery = !saveData.discoveredMuras.includes(m.id);
           let conqueredRegion = null;
-          if (isNewDiscovery && !isTour) {
+          if (isNewDiscovery && !isTour && !state.isDemoMode) {
             saveData.discoveredMuras.push(m.id);
             save();
             state.newMurasThisRun++;
@@ -298,7 +298,7 @@ window.JomonWorld = (() => {
       const d = Math.hypot(p.x - lm.nx * WORLD_SIZE, p.y - lm.ny * WORLD_SIZE);
       if (d < 165) {
         state.visitedLandmarksThisRun.add(lm.id);
-        if (!isTour && Array.isArray(saveData.discoveredLandmarks) && !saveData.discoveredLandmarks.includes(lm.id)) {
+        if (!isTour && !state.isDemoMode && Array.isArray(saveData.discoveredLandmarks) && !saveData.discoveredLandmarks.includes(lm.id)) {
           saveData.discoveredLandmarks.push(lm.id);
           save();
         }

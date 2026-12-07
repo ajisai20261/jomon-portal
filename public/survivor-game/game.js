@@ -415,9 +415,13 @@
       return;
     }
 
-    UI.showMajorCutin('ERA SHIFT', '縄文草創期', '氷河期の終わり・列島を巡る1万年の旅が始まる', false, 3200);
-    const diffPrefix = diffConfig.id > 0 ? `【${diffConfig.name}】` : '';
-    UI.showBanner(`${diffPrefix}${startMura.name} から旅が始まった！${UI.getGameSpeed() === 2 ? '（速度×2）' : ''}`, 3500);
+    if (window.JomonDemo && window.JomonDemo.isActive()) {
+      window.JomonDemo.applyPreset(state, { spawnEnemy, spawnSpiritBoss, spawnRegionBoss, W, H });
+    } else {
+      UI.showMajorCutin('ERA SHIFT', '縄文草創期', '氷河期の終わり・列島を巡る1万年の旅が始まる', false, 3200);
+      const diffPrefix = diffConfig.id > 0 ? `【${diffConfig.name}】` : '';
+      UI.showBanner(`${diffPrefix}${startMura.name} から旅が始まった！${UI.getGameSpeed() === 2 ? '（速度×2）' : ''}`, 3500);
+    }
 
     lastTime = performance.now();
     if (rafId) cancelAnimationFrame(rafId);
@@ -425,6 +429,9 @@
   }
 
   UI.initUI(startGame, togglePause);
+  if (window.JomonDemo && window.JomonDemo.isActive()) {
+    window.JomonDemo.autoBoot(startGame);
+  }
 
   const pointer = {
     active: false,
@@ -808,6 +815,14 @@
       vx = pointer.dx;
       vy = pointer.dy;
       analogMag = Math.min(1.0, Math.hypot(vx, vy));
+    }
+    if (vx === 0 && vy === 0 && state.isDemoMode && window.JomonDemo) {
+      const mv = window.JomonDemo.getMoveVector(state, dt);
+      vx = mv.vx;
+      vy = mv.vy;
+    }
+    if (state.isDemoMode && window.JomonDemo) {
+      window.JomonDemo.maintainSafety(state);
     }
 
     const vLen = Math.hypot(vx, vy);
@@ -2215,12 +2230,13 @@
     const p = state.player;
     const isTourMode = !!(state.diffConfig && state.diffConfig.isTourMode);
     const isOnogoroTest = !!(state.diffConfig && state.diffConfig.isOnogoroTest);
+    const isDemoMode = !!state.isDemoMode;
     const wasOnogoroBattle = !!state.isOnogoroBattle;
     const sec = Math.floor(state.elapsed);
     const bc = Math.max(1000, Math.round(11000 - sec * 10));
     const endingDef = cleared ? resolveEndingDef(forcedEndingId) : null;
     let gotFirstDefeatBonus = false;
-    if (!isTourMode && !isOnogoroTest && !wasOnogoroBattle) {
+    if (!isTourMode && !isOnogoroTest && !wasOnogoroBattle && !isDemoMode) {
       saveData.shells += p.shells; saveData.totalDeposited += p.shells;
       if (!cleared && !saveData.firstDefeatBonusGiven) {
         saveData.firstDefeatBonusGiven = true;
@@ -2278,7 +2294,7 @@
     const rankBtn = document.getElementById('submitRankBtn');
     const rankMsg = document.getElementById('rankSubmitMsg');
     if (rankBox) {
-      const canSubmitRank = !isTourMode && !isOnogoroTest && !shouldTriggerOnogoroTwist && p.shells > 0 && sec >= 10 && window.JomonRanking;
+      const canSubmitRank = !isTourMode && !isOnogoroTest && !isDemoMode && !shouldTriggerOnogoroTwist && p.shells > 0 && sec >= 10 && window.JomonRanking;
       rankBox.classList.toggle('hidden', !canSubmitRank);
       if (canSubmitRank && rankPrefixSel && rankSuffixSel && rankBtn) {
         if (rankPrefixSel.options.length === 0) {

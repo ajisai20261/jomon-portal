@@ -48,7 +48,18 @@ const SURVIVOR_JSON_LD = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'JPY' },
 };
 
-export default function SurvivorPage() {
+export default async function SurvivorPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ demo?: string; hud?: string }>;
+}) {
+  const sp = searchParams ? await searchParams : {};
+  const iframeParams = new URLSearchParams();
+  if (typeof sp.demo === 'string' && sp.demo.trim()) iframeParams.set('demo', sp.demo.trim());
+  if (typeof sp.hud === 'string' && sp.hud.trim()) iframeParams.set('hud', sp.hud.trim());
+  const qs = iframeParams.toString();
+  const iframeSrc = qs ? `/survivor-game/index.html?${qs}` : '/survivor-game/index.html';
+
   return (
     <main
       style={{
@@ -135,7 +146,7 @@ export default function SurvivorPage() {
             📖 ガイド
           </Link>
           <a
-            href="/survivor-game/index.html"
+            href={iframeSrc}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -164,7 +175,7 @@ export default function SurvivorPage() {
         }}
       >
         <iframe
-          src="/survivor-game/index.html"
+          src={iframeSrc}
           title="縄文サバイバー"
           style={{
             position: 'absolute',
