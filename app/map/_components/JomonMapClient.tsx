@@ -243,18 +243,15 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
             <span className={styles.legendDotGold} />
             世界遺産・国宝
           </span>
-          <span className={styles.legendItem}>
-            <span className={styles.legendDot} style={{ backgroundColor: '#2563eb' }} />
-            東北・北海道
-          </span>
-          <span className={styles.legendItem}>
-            <span className={styles.legendDot} style={{ backgroundColor: '#16a34a' }} />
-            関東・中部
-          </span>
-          <span className={styles.legendItem}>
-            <span className={styles.legendDot} style={{ backgroundColor: '#e11d48' }} />
-            西日本・九州沖縄
-          </span>
+          {REGIONS.map((r) => (
+            <span key={r} className={styles.legendItem}>
+              <span
+                className={styles.legendDot}
+                style={{ backgroundColor: REGION_VIEWS[r].color }}
+              />
+              {REGION_VIEWS[r].label}
+            </span>
+          ))}
         </div>
       </div>
 
