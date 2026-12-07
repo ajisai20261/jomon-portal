@@ -238,6 +238,56 @@ export default function SurvivorGuidePage() {
         </figure>
       </section>
 
+      {/* 35秒ショート紹介動画 */}
+      <section className={styles.section}>
+        <h2 className={styles.h2}>🎬 35秒でわかる！公式ショート紹介動画</h2>
+        <div className={styles.videoShowcase}>
+          <div className={styles.videoFrame}>
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster="/images/game/jomon-survivor-boss.jpg"
+              className={styles.videoPlayer}
+            >
+              <source src="/videos/jomon-survivor-short.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div className={styles.videoInfo}>
+            <p className={styles.featureBody}>
+              『縄文サバイバー』の本番ゲームプレイとゲーム内オリジナルBGMを35秒に凝縮した縦型ショートPVです。
+              海進・大噴火・全国100以上の実在ムラ探索・精霊ボス戦まで、実際のプレイ感をそのままご覧いただけます。
+            </p>
+            <ul className={styles.videoTimeline}>
+              <li>
+                <strong>0:00〜</strong> 縄文前期・縄文海進（丸木舟と海岸線の変化）
+              </li>
+              <li>
+                <strong>0:08〜</strong> 465秒目に訪れる『鬼界アカホヤ大噴火』
+              </li>
+              <li>
+                <strong>0:17〜</strong> 縄文中期・全国100以上の実在遺跡と霊峰探索
+              </li>
+              <li>
+                <strong>0:25〜</strong> 守護土偶の力で挑む『精霊（土偶）ボス戦』
+              </li>
+            </ul>
+            <div className={styles.videoActions}>
+              <Link href="/survivor" className={styles.ctaPrimary}>
+                🎮 今すぐ無料でプレイする
+              </Link>
+              <a
+                href="/videos/jomon-survivor-short.mp4"
+                download="jomon-survivor-short.mp4"
+                className={styles.ctaSecondary}
+              >
+                ⬇ 動画を保存（MP4）
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 4つの見どころシーン ギャラリー */}
       <section className={styles.section}>
         <h2 className={styles.h2}>📸 1,000秒で駆け抜ける4つの見どころシーン</h2>
