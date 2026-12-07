@@ -489,7 +489,7 @@ const STRUCTURED_DATA = {
     {
       '@type': 'Article',
       '@id': `${PAGE_URL}#article`,
-      headline: '時代 × 地域で一目でわかる「縄文時代」',
+      headline: '「時期」×「地域」でわかる縄文時代',
       name: PAGE_TITLE,
       description: PAGE_DESCRIPTION,
       url: PAGE_URL,
@@ -615,7 +615,7 @@ export default function HistoryPage() {
       {/* ファーストビュー */}
       <section className={styles.hero}>
         <span className={styles.badge}>📚 縄文時代 総合解説ハブ</span>
-        <h1 className={styles.h1}>時代 × 地域で一目でわかる「縄文時代」</h1>
+        <h1 className={styles.h1}>「時期」×「地域」でわかる縄文時代</h1>
         <p className={styles.lead}>
           一万年を超える縄文時代は、日本列島全体が一律に変化したわけではありません。
           <br />
@@ -640,7 +640,7 @@ export default function HistoryPage() {
             3. 地域差（東vs西・北と南）
           </a>
           <a href="#matrix" className={styles.tocLink}>
-            4. 時代×地域ヒートマップ
+            4. 時期×地域ヒートマップ
           </a>
           <a href="#faq" className={styles.tocLink}>
             5. Q&amp;A
@@ -650,7 +650,7 @@ export default function HistoryPage() {
 
       {/* ① まずはここから！中学生でもわかる縄文時代のきほん */}
       <section id="basics" className={styles.section}>
-        <h2 className={styles.h2}>まずはここから！3分でわかる「縄文時代のきほん」</h2>
+        <h2 className={styles.h2}>まずはここから！縄文時代のきほん</h2>
         <p className={styles.sectionLead}>
           縄文時代は、世界史でいう<strong>「新石器時代」</strong>にあたります。
           <br />
@@ -855,7 +855,7 @@ export default function HistoryPage() {
 
       {/* ③ なぜ地域差が生まれたのか？（東日本 vs 西日本 ＋ 北と南の独自ルート） */}
       <section id="east-west" className={styles.section}>
-        <h2 className={styles.h2}>なぜ地域差が生まれたのか？（東日本 vs 西日本の環境と生業）</h2>
+        <h2 className={styles.h2}>なぜ地域差が生まれたのか？</h2>
         <p className={styles.sectionLead}>
           日本列島は南北に長く、東日本と西日本では森をつくる木の種類（植生）や食料の加工・貯蔵法が大きく異なりました。この自然環境の差が、土器や集落、祭祀のかたちまで多様な地域差を生み出しています。
         </p>
@@ -908,7 +908,7 @@ export default function HistoryPage() {
         {/* 北と南の独自ルート */}
         <div id="north-south" className={styles.columnWrap}>
           <h3 className={styles.columnHeading}>
-            【重要コラム】本州の6時期だけではない「北と南の独自ルート」
+            【重要コラム】本州とは異なる「北」と「南」の独自ルート
           </h3>
           <div className={styles.columnGrid}>
             <article className={styles.columnCard}>
@@ -945,11 +945,11 @@ export default function HistoryPage() {
         </p>
       </section>
 
-      {/* ④ 時代 × 地域 列島ヒートマップ（3モード切替対応） */}
+      {/* ④ 時期 × 地域 列島ヒートマップ（3モード切替対応） */}
       <section id="matrix" className={styles.section}>
         <div className={styles.matrixHeadRow}>
           <h2 className={styles.h2} style={{ marginBottom: 0, borderBottom: 'none', paddingBottom: 0 }}>
-            一目でわかる「時代 × 地域」列島ヒートマップ
+            一目でわかる「時期 × 地域」列島ヒートマップ
           </h2>
           <span className={styles.legendHighlight}>★ 注目エリア（転換点・繁栄の中心）</span>
         </div>
