@@ -4,6 +4,7 @@ import Link from 'next/link';
 import fs from 'fs';
 import path from 'path';
 import styles from './page.module.css';
+import HistoryMatrix, { type MatrixEraData } from './_components/HistoryMatrix';
 
 const PAGE_URL = 'https://www.jomon-portal.jp/history';
 const PAGE_TITLE =
@@ -569,6 +570,35 @@ export default function HistoryPage() {
   const facMap = loadFacilitiesMap();
   const totalFacilities = facMap.size || 150;
 
+  const matrixEras: MatrixEraData[] = ERA_DATA.map((era) => {
+    const resolvedCells = {} as MatrixEraData['cells'];
+    for (const col of REGION_COLUMNS) {
+      const cell = era.cells[col.key];
+      resolvedCells[col.key] = {
+        highlight: cell.highlight,
+        summary: cell.summary,
+        sites: (cell.sites ?? []).map((s) => {
+          const fac = facMap.get(s.id);
+          return {
+            id: s.id,
+            label: s.label,
+            fullName: fac?.name,
+            prefecture: fac?.prefecture,
+            exists: Boolean(fac),
+          };
+        }),
+      };
+    }
+    return {
+      id: era.id,
+      name: era.name,
+      years: era.years,
+      gamePhase: era.gamePhase,
+      env: era.env,
+      cells: resolvedCells,
+    };
+  });
+
   return (
     <main className={styles.page}>
       <script
@@ -582,7 +612,7 @@ export default function HistoryPage() {
         <span>縄文時代とは（時代 × 地域差）</span>
       </nav>
 
-      {/* ① ファーストビュー */}
+      {/* ファーストビュー */}
       <section className={styles.hero}>
         <span className={styles.badge}>
           📚 縄文時代 総合解説ハブ ・ 全国{totalFacilities}遺跡 ＆ ゲーム連動
@@ -597,27 +627,24 @@ export default function HistoryPage() {
 
         <div className={styles.tocRow}>
           <a href="#basics" className={styles.tocLink}>
-            縄文のきほん
-          </a>
-          <a href="#east-west" className={styles.tocLink}>
-            東日本 vs 西日本
-          </a>
-          <a href="#matrix" className={styles.tocLink}>
-            時代×地域マトリクス
-          </a>
-          <a href="#north-south" className={styles.tocLink}>
-            北海道・沖縄の独自ルート
+            1. 縄文のきほん
           </a>
           <a href="#eras" className={styles.tocLink}>
-            6時期の詳細解説
+            2. 6時期の解説
+          </a>
+          <a href="#east-west" className={styles.tocLink}>
+            3. 地域差（東vs西・北と南）
+          </a>
+          <a href="#matrix" className={styles.tocLink}>
+            4. 時代×地域ヒートマップ
           </a>
           <a href="#faq" className={styles.tocLink}>
-            よくある質問
+            5. Q&amp;A
           </a>
         </div>
       </section>
 
-      {/* ①.5 まずはここから！中学生でもわかる縄文時代のきほん */}
+      {/* ① まずはここから！中学生でもわかる縄文時代のきほん */}
       <section id="basics" className={styles.section}>
         <h2 className={styles.h2}>まずはここから！3分でわかる「縄文時代のきほん」</h2>
         <p className={styles.sectionLead}>
@@ -675,159 +702,12 @@ export default function HistoryPage() {
         </div>
 
         <p className={styles.basicsBridge}>
-          💡 <strong>ここからが面白いところ：</strong>
-          実はこの「基本の暮らし」も、<strong>東日本と西日本、そして時代によってまったく姿が違います</strong>。下のセクションで地域ごとの違いをのぞいてみましょう！
+          💡 <strong>次のステップ：</strong>
+          基本の暮らしを押さえたら、1万数千年の移り変わりを<strong>「6つの時代（草創期〜晩期）」</strong>でたどってみましょう！
         </p>
       </section>
 
-      {/* ② 東日本 vs 西日本 対比カード */}
-      <section id="east-west" className={styles.section}>
-        <h2 className={styles.h2}>なぜ地域差が生まれたのか？（東日本 vs 西日本の環境と生業）</h2>
-        <p className={styles.sectionLead}>
-          日本列島は南北に長く、東日本と西日本では森をつくる木の種類（植生）や食料の加工・貯蔵法が大きく異なりました。この自然環境の差が、土器や集落、祭祀のかたちまで多様な地域差を生み出しています。
-        </p>
-        <div className={styles.compareGrid}>
-          <article className={`${styles.compareCard} ${styles.compareEast}`}>
-            <div className={styles.compareHeader}>
-              <span className={styles.compareTagEast}>東日本</span>
-              <h3 className={styles.compareTitle}>落葉広葉樹林帯（ナラ・ブナ・クリの森）</h3>
-            </div>
-            <ul className={styles.compareList}>
-              <li>
-                <strong>木の実と高度なアク抜き：</strong>
-                クリ・クルミに加え、加熱アク抜きが必要なナラ類や、水さらし（水場遺構）や木灰など高度なアク抜き技術を要するトチノキが主力。乾燥保存に適した炉上空間（火棚）や台地型貯蔵穴が発達しました。
-              </li>
-              <li>
-                <strong>林の管理・栽培化と水産資源：</strong>
-                クリ・ウルシの林の管理に加え、中部高地〜西関東を中心に<strong>ダイズ・アズキの栽培化</strong>も進展。北海道・東北などでは沿岸漁労やサケ・マス類の利用も組み合わさり、中期の大型集落・火焔型土器・土偶・環状列石が大きく発達しました。
-              </li>
-            </ul>
-            <div className={styles.inlineSites}>
-              {renderSiteChip({ id: '001', label: '三内丸山遺跡' }, facMap)}
-              {renderSiteChip({ id: '002', label: '尖石縄文考古館' }, facMap)}
-              {renderSiteChip({ id: '047', label: '馬高縄文館' }, facMap)}
-            </div>
-          </article>
-
-          <article className={`${styles.compareCard} ${styles.compareWest}`}>
-            <div className={styles.compareHeader}>
-              <span className={styles.compareTagWest}>西日本</span>
-              <h3 className={styles.compareTitle}>照葉樹林帯（シイ・カシの森）</h3>
-            </div>
-            <ul className={styles.compareList}>
-              <li>
-                <strong>アク抜き不要の堅果と低湿地貯蔵：</strong>
-                タンニンが少なくアク抜き不要で食べられるシイ類（スダジイ等）やイチイガシが中心（一部のカシ類は水さらし）。大量保管と防虫を兼ねた<strong>低湿地型貯蔵穴</strong>（佐賀県・東名遺跡の編みかご等）が早期末〜後晩期に発達しました。
-              </li>
-              <li>
-                <strong>先進的定住・大噴火・水稲の玄関口：</strong>
-                早期には南九州でいち早く定住化が進んだが、約7,300年前の「鬼界アカホヤ大噴火」で大きな転機を迎えます。沖積低地に埋没した遺跡が多く従来は過小評価されがちでしたが、鳥浜貝塚や粟津湖底遺跡など豊かな水辺拠点が存在し、晩期には大陸からいち早く水稲耕作が伝来しました。
-              </li>
-            </ul>
-            <div className={styles.inlineSites}>
-              {renderSiteChip({ id: '052', label: '東名遺跡' }, facMap)}
-              {renderSiteChip({ id: '023', label: '鳥浜貝塚' }, facMap)}
-              {renderSiteChip({ id: '073', label: '粟津湖底遺跡' }, facMap)}
-            </div>
-          </article>
-        </div>
-      </section>
-
-      {/* ③ メイン企画：時代 × 地域 列島ヒートマップ */}
-      <section id="matrix" className={styles.section}>
-        <div className={styles.matrixHeadRow}>
-          <h2 className={styles.h2} style={{ marginBottom: 0, borderBottom: 'none', paddingBottom: 0 }}>
-            一目でわかる「時代 × 地域」列島ヒートマップ
-          </h2>
-          <span className={styles.legendHighlight}>★ 注目エリア（転換点・繁栄の中心）</span>
-        </div>
-        <p className={styles.matrixHint}>
-          ※横スクロールで北海道から九州・沖縄まで7エリアを比較できます。各遺跡名をクリックすると Jomon Portal の詳細ページへ移動します。
-        </p>
-
-        <div className={styles.matrixScroll}>
-          <table className={styles.matrixTable}>
-            <thead>
-              <tr>
-                <th scope="col" className={styles.stickyEraCol}>
-                  時代区分・環境
-                </th>
-                {REGION_COLUMNS.map((col) => (
-                  <th key={col.key} scope="col" className={styles.regionTh}>
-                    <span>{col.label}</span>
-                    {col.sub && <span className={styles.regionThSub}>{col.sub}</span>}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {ERA_DATA.map((era) => (
-                <tr key={era.id}>
-                  <th scope="row" className={styles.stickyEraCell}>
-                    <a href={`#era-${era.id}`} className={styles.eraNameLink}>
-                      {era.name}
-                    </a>
-                    <span className={styles.eraYears}>{era.years}</span>
-                    <span className={styles.eraGameTag}>🎮 {era.gamePhase}</span>
-                    <p className={styles.eraEnv}>{era.env}</p>
-                  </th>
-                  {REGION_COLUMNS.map((col) => {
-                    const cell = era.cells[col.key];
-                    return (
-                      <td
-                        key={col.key}
-                        className={cell.highlight ? styles.cellHighlight : styles.cellNormal}
-                      >
-                        {cell.highlight && <span className={styles.cellBadge}>★ 注目</span>}
-                        <p className={styles.cellText}>{cell.summary}</p>
-                        {cell.sites && cell.sites.length > 0 && (
-                          <div className={styles.cellSites}>
-                            {cell.sites.map((s) => renderSiteChip(s, facMap))}
-                          </div>
-                        )}
-                      </td>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-
-        {/* ④ 重要コラム：北と南の独自ルート */}
-        <div id="north-south" className={styles.columnWrap}>
-          <h3 className={styles.columnHeading}>
-            【重要コラム】本州の6時期だけではない「北と南の独自ルート」
-          </h3>
-          <div className={styles.columnGrid}>
-            <article className={styles.columnCard}>
-              <h4 className={styles.columnTitle}>❄ 北海道：続縄文時代（紀元前3世紀頃〜紀元後7世紀頃）</h4>
-              <p className={styles.columnBody}>
-                本州以南に水田稲作（弥生文化）が広がった後も、寒冷な北海道では稲作を受容せず、狩猟・漁労・採集を基盤とした縄文の伝統を受け継ぐ<strong>「続縄文文化」</strong>が紀元後7世紀頃まで続きました。本州との鉄器や貝輪の交易を行いながら、独自の土器・墓制を発展させています。
-              </p>
-              <div className={styles.inlineSites}>
-                {renderSiteChip({ id: '059', label: 'キウス周堤墓群' }, facMap)}
-                {renderSiteChip({ id: '063', label: 'ところ遺跡の森' }, facMap)}
-                {renderSiteChip({ id: '084', label: '東釧路貝塚' }, facMap)}
-              </div>
-            </article>
-
-            <article className={styles.columnCard}>
-              <h4 className={styles.columnTitle}>🌺 沖縄：沖縄貝塚時代／弥生〜平安並行時代</h4>
-              <p className={styles.columnBody}>
-                サンゴ礁やジュゴンなど亜熱帯の海洋環境に適応した独自文化が発達しました。本土の縄文後期頃に<strong>荻堂式・伊波式土器</strong>が成立し、その後も水田稲作をすぐには受容せず、九州との貝輪交易などを展開しながら<strong>「弥生〜平安並行時代（貝塚時代後期）」</strong>という独自の編年を歩みました。
-              </p>
-              <div className={styles.inlineSites}>
-                {renderSiteChip({ id: '048', label: '荻堂貝塚' }, facMap)}
-                {renderSiteChip({ id: '148', label: '伊波貝塚' }, facMap)}
-                {renderSiteChip({ id: '150', label: '下田原貝塚' }, facMap)}
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      {/* ⑤ 6時期の詳細解説 ＆ サイト内循環リンク */}
+      {/* ② 6時期の詳細解説 ＆ サイト内循環リンク */}
       <section id="eras" className={styles.section}>
         <h2 className={styles.h2}>縄文6時期の詳細解説 ＆ 実在遺跡・ゲーム連携</h2>
         <p className={styles.sectionLead}>
@@ -896,7 +776,103 @@ export default function HistoryPage() {
         </div>
       </section>
 
-      {/* ⑥ よくある質問（FAQ） */}
+      {/* ③ なぜ地域差が生まれたのか？（東日本 vs 西日本 ＋ 北と南の独自ルート） */}
+      <section id="east-west" className={styles.section}>
+        <h2 className={styles.h2}>なぜ地域差が生まれたのか？（東日本 vs 西日本の環境と生業）</h2>
+        <p className={styles.sectionLead}>
+          日本列島は南北に長く、東日本と西日本では森をつくる木の種類（植生）や食料の加工・貯蔵法が大きく異なりました。この自然環境の差が、土器や集落、祭祀のかたちまで多様な地域差を生み出しています。
+        </p>
+        <div className={styles.compareGrid}>
+          <article className={`${styles.compareCard} ${styles.compareEast}`}>
+            <div className={styles.compareHeader}>
+              <span className={styles.compareTagEast}>東日本</span>
+              <h3 className={styles.compareTitle}>落葉広葉樹林帯（ナラ・ブナ・クリの森）</h3>
+            </div>
+            <ul className={styles.compareList}>
+              <li>
+                <strong>木の実と高度なアク抜き：</strong>
+                クリ・クルミに加え、加熱アク抜きが必要なナラ類や、水さらし（水場遺構）や木灰など高度なアク抜き技術を要するトチノキが主力。乾燥保存に適した炉上空間（火棚）や台地型貯蔵穴が発達しました。
+              </li>
+              <li>
+                <strong>林の管理・栽培化と水産資源：</strong>
+                クリ・ウルシの林の管理に加え、中部高地〜西関東を中心に<strong>ダイズ・アズキの栽培化</strong>も進展。北海道・東北などでは沿岸漁労やサケ・マス類の利用も組み合わさり、中期の大型集落・火焔型土器・土偶・環状列石が大きく発達しました。
+              </li>
+            </ul>
+            <div className={styles.inlineSites}>
+              {renderSiteChip({ id: '001', label: '三内丸山遺跡' }, facMap)}
+              {renderSiteChip({ id: '002', label: '尖石縄文考古館' }, facMap)}
+              {renderSiteChip({ id: '047', label: '馬高縄文館' }, facMap)}
+            </div>
+          </article>
+
+          <article className={`${styles.compareCard} ${styles.compareWest}`}>
+            <div className={styles.compareHeader}>
+              <span className={styles.compareTagWest}>西日本</span>
+              <h3 className={styles.compareTitle}>照葉樹林帯（シイ・カシの森）</h3>
+            </div>
+            <ul className={styles.compareList}>
+              <li>
+                <strong>アク抜き不要の堅果と低湿地貯蔵：</strong>
+                タンニンが少なくアク抜き不要で食べられるシイ類（スダジイ等）やイチイガシが中心（一部のカシ類は水さらし）。大量保管と防虫を兼ねた<strong>低湿地型貯蔵穴</strong>（佐賀県・東名遺跡の編みかご等）が早期末〜後晩期に発達しました。
+              </li>
+              <li>
+                <strong>先進的定住・大噴火・水稲の玄関口：</strong>
+                早期には南九州でいち早く定住化が進んだが、約7,300年前の「鬼界アカホヤ大噴火」で大きな転機を迎えます。沖積低地に埋没した遺跡が多く従来は過小評価されがちでしたが、鳥浜貝塚や粟津湖底遺跡など豊かな水辺拠点が存在し、晩期には大陸からいち早く水稲耕作が伝来しました。
+              </li>
+            </ul>
+            <div className={styles.inlineSites}>
+              {renderSiteChip({ id: '052', label: '東名遺跡' }, facMap)}
+              {renderSiteChip({ id: '023', label: '鳥浜貝塚' }, facMap)}
+              {renderSiteChip({ id: '073', label: '粟津湖底遺跡' }, facMap)}
+            </div>
+          </article>
+        </div>
+
+        {/* 北と南の独自ルート */}
+        <div id="north-south" className={styles.columnWrap}>
+          <h3 className={styles.columnHeading}>
+            【重要コラム】本州の6時期だけではない「北と南の独自ルート」
+          </h3>
+          <div className={styles.columnGrid}>
+            <article className={styles.columnCard}>
+              <h4 className={styles.columnTitle}>❄ 北海道：続縄文時代（紀元前3世紀頃〜紀元後7世紀頃）</h4>
+              <p className={styles.columnBody}>
+                本州以南に水田稲作（弥生文化）が広がった後も、寒冷な北海道では稲作を受容せず、狩猟・漁労・採集を基盤とした縄文の伝統を受け継ぐ<strong>「続縄文文化」</strong>が紀元後7世紀頃まで続きました。本州との鉄器や貝輪の交易を行いながら、独自の土器・墓制を発展させています。
+              </p>
+              <div className={styles.inlineSites}>
+                {renderSiteChip({ id: '059', label: 'キウス周堤墓群' }, facMap)}
+                {renderSiteChip({ id: '063', label: 'ところ遺跡の森' }, facMap)}
+                {renderSiteChip({ id: '084', label: '東釧路貝塚' }, facMap)}
+              </div>
+            </article>
+
+            <article className={styles.columnCard}>
+              <h4 className={styles.columnTitle}>🌺 沖縄：沖縄貝塚時代／弥生〜平安並行時代</h4>
+              <p className={styles.columnBody}>
+                サンゴ礁やジュゴンなど亜熱帯の海洋環境に適応した独自文化が発達しました。本土の縄文後期頃に<strong>荻堂式・伊波式土器</strong>が成立し、その後も水田稲作をすぐには受容せず、九州との貝輪交易などを展開しながら<strong>「弥生〜平安並行時代（貝塚時代後期）」</strong>という独自の編年を歩みました。
+              </p>
+              <div className={styles.inlineSites}>
+                {renderSiteChip({ id: '048', label: '荻堂貝塚' }, facMap)}
+                {renderSiteChip({ id: '148', label: '伊波貝塚' }, facMap)}
+                {renderSiteChip({ id: '150', label: '下田原貝塚' }, facMap)}
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* ④ 時代 × 地域 列島ヒートマップ（3モード切替対応） */}
+      <section id="matrix" className={styles.section}>
+        <div className={styles.matrixHeadRow}>
+          <h2 className={styles.h2} style={{ marginBottom: 0, borderBottom: 'none', paddingBottom: 0 }}>
+            一目でわかる「時代 × 地域」列島ヒートマップ
+          </h2>
+          <span className={styles.legendHighlight}>★ 注目エリア（転換点・繁栄の中心）</span>
+        </div>
+        <HistoryMatrix eras={matrixEras} regions={REGION_COLUMNS} />
+      </section>
+
+      {/* ⑤ よくある質問（FAQ） */}
       <section id="faq" className={styles.section}>
         <h2 className={styles.h2}>よくある質問（FAQ）</h2>
         <div className={styles.faqList}>
