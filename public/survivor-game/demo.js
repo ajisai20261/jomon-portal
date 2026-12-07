@@ -210,13 +210,15 @@ window.JomonDemo = (() => {
       }
     }
 
-    // bossプリセットでは精霊（土偶）ボスを視界内右上に即配置
+    // bossプリセットでは精霊（土偶）ボスを縦型画面でも見栄えする中央上部へ即配置＆録画用にタフ化
     if (preset === 'boss' && helpers && typeof helpers.spawnSpiritBoss === 'function' && doguDefs.length > 0) {
       const bDef = doguDefs[Math.min(2, doguDefs.length - 1)];
       helpers.spawnSpiritBoss(state, bDef);
       if (state.activeBoss) {
-        state.activeBoss.x = p.x + 210;
-        state.activeBoss.y = p.y - 90;
+        state.activeBoss.x = p.x + 24;
+        state.activeBoss.y = p.y - 165;
+        state.activeBoss.maxHp = Math.round((state.activeBoss.maxHp || 1800) * 4.5);
+        state.activeBoss.hp = state.activeBoss.maxHp;
       }
     }
 
@@ -235,6 +237,10 @@ window.JomonDemo = (() => {
       p.hp = p.maxHp;
       p.poisonTimer = 0;
       p.poisonDps = 0;
+    }
+    // bossプリセット録画中にボスが撃破されて画面から消えないようHPを維持
+    if (CFG.preset === 'boss' && state.activeBoss && state.activeBoss.hp < state.activeBoss.maxHp * 0.25) {
+      state.activeBoss.hp = Math.round(state.activeBoss.maxHp * 0.85);
     }
   }
 
@@ -255,28 +261,31 @@ window.JomonDemo = (() => {
         const dx = p.x - e.x;
         const dy = p.y - e.y;
         const d = Math.hypot(dx, dy);
-        const dangerR = e.isBoss ? 240 : 180;
+        const dangerR = e.isBoss ? (CFG.preset === 'boss' ? 140 : 240) : 165;
         if (d > 1 && d < dangerR) {
-          const weight = ((dangerR - d) / dangerR) * (e.isBoss ? 3.2 : (d < 95 ? 2.8 : 1.35));
+          const weight = ((dangerR - d) / dangerR) * (e.isBoss ? 2.4 : (d < 85 ? 2.4 : 1.15));
           fx += (dx / d) * weight;
           fy += (dy / d) * weight;
         }
       }
     }
 
-    // 2. ボス戦モードではボスの周囲を適度な距離で旋回して画面内に収める
+    // 2. ボス戦モードでは縦型画面でもボスが常に中央付近に映るよう距離145〜205pxで旋回
     if (CFG.preset === 'boss' && state.activeBoss) {
       const b = state.activeBoss;
       const dx = b.x - p.x;
       const dy = b.y - p.y;
       const d = Math.hypot(dx, dy) || 1;
-      if (d > 300) {
-        fx += (dx / d) * 1.4;
-        fy += (dy / d) * 1.4;
+      if (d > 205) {
+        fx += (dx / d) * 2.6;
+        fy += (dy / d) * 2.6;
+      } else if (d < 130) {
+        fx -= (dx / d) * 1.4;
+        fy -= (dy / d) * 1.4;
       } else {
         // 接線方向に緩く旋回
-        fx += (-dy / d) * 0.9;
-        fy += (dx / d) * 0.9;
+        fx += (-dy / d) * 1.1;
+        fy += (dx / d) * 1.1;
       }
     } else {
       // 3. 近くのXP・貝殻ピックアップへ自然に引き寄せる
