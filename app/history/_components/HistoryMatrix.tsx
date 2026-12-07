@@ -83,7 +83,7 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
           className={`${styles.modeTabBtn} ${mode === 'era' ? styles.modeTabActive : ''}`}
           onClick={() => setMode('era')}
         >
-          ⏳ 時代別で見る
+          ⏳ 時期別で見る
         </button>
         <button
           type="button"
@@ -234,7 +234,7 @@ export default function HistoryMatrix({ eras, regions }: HistoryMatrixProps) {
             <thead>
               <tr>
                 <th scope="col" className={styles.stickyEraCol}>
-                  時代区分・環境
+                  時期区分・環境
                 </th>
                 {regions.map((col) => (
                   <th key={col.key} scope="col" className={styles.regionTh}>

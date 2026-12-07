@@ -939,9 +939,9 @@ export default function HistoryPage() {
 
         <p className={styles.basicsBridge}>
           💡 <strong>次のステップ：</strong>
-          「時代」と「地域差」の2つの視点がそろいました！下の
-          <a href="#matrix" className={styles.bridgeLink}>「時代 × 地域ヒートマップ」</a>
-          で、気になる時代や地元エリアを切り替えて見比べてみましょう！
+          「時期」と「地域差」の2つの視点がそろいました！下の
+          <a href="#matrix" className={styles.bridgeLink}>「時期 × 地域ヒートマップ」</a>
+          で、気になる時期や地元エリアを切り替えて見比べてみましょう！
         </p>
       </section>
 
