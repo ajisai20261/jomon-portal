@@ -614,14 +614,16 @@ export default function HistoryPage() {
 
       {/* ファーストビュー */}
       <section className={styles.hero}>
-        <span className={styles.badge}>
-          📚 縄文時代 総合解説ハブ ・ 全国{totalFacilities}遺跡 ＆ ゲーム連動
-        </span>
+        <span className={styles.badge}>📚 縄文時代 総合解説ハブ</span>
         <h1 className={styles.h1}>時代 × 地域で一目でわかる「縄文時代」</h1>
         <p className={styles.lead}>
-          一万年を超える縄文時代は、日本列島全体が一律に変化したわけではありません。気候変動や火山噴火、森の植生の違いによって時代ごとに主役となる地域や文化が大きく移り変わりました。
+          一万年を超える縄文時代は、日本列島全体が一律に変化したわけではありません。
           <br />
-          本ページでは、縄文6時期と地域ごとの違いを最新の考古学知見に基づいて俯瞰しながら、縄文ポータル登録の全国の遺跡やゲーム『縄文サバイバー』の内容とあわせて立体的に解説します。
+          気候変動や火山噴火、森の植生の違いによって時代ごとに主役となる地域や文化が大きく移り変わりました。
+          <br />
+          本ページでは、縄文6時期と地域ごとの違いを最新の考古学知見に基づいて俯瞰しながら
+          <br />
+          縄文ポータル登録の全国の遺跡やゲーム『縄文サバイバー』の内容とあわせて立体的に解説します。
         </p>
         <p className={styles.noteBadge}>
           ※本ページの年代はAMS放射性炭素年代測定に基づく暦年較正年代の目安です（『縄文サバイバー』ではゲーム体験として1万年＝1,000秒に凝縮・アレンジしています）。
@@ -650,7 +652,11 @@ export default function HistoryPage() {
       <section id="basics" className={styles.section}>
         <h2 className={styles.h2}>まずはここから！3分でわかる「縄文時代のきほん」</h2>
         <p className={styles.sectionLead}>
-          縄文時代は、世界史でいう<strong>「新石器時代」</strong>にあたります。本格的なお米づくり（弥生時代）が始まる前、人々が自然の恵みと工夫だけで<strong>1万年以上</strong>も平和に暮らし続けた時代です。まずは生活の基本を6つのポイントでおさえておきましょう。
+          縄文時代は、世界史でいう<strong>「新石器時代」</strong>にあたります。
+          <br />
+          人々が自然の恵みと工夫だけで<strong>1万年以上</strong>も持続的な暮らしが続けられた時代です。
+          <br />
+          まずは縄文の暮らしの基本を6つのポイントでおさえておきましょう。
         </p>
 
         <div className={styles.basicsGrid}>
@@ -773,7 +779,7 @@ export default function HistoryPage() {
 
       {/* ② 6時期の詳細解説 ＆ サイト内循環リンク */}
       <section id="eras" className={styles.section}>
-        <h2 className={styles.h2}>縄文6時期の詳細解説 ＆ 実在遺跡・ゲーム連携</h2>
+        <h2 className={styles.h2}>縄文6時期の詳細解説</h2>
         <p className={styles.sectionLead}>
           各時代の特徴と環境イベント、ポータル掲載の代表遺跡（全国{totalFacilities}施設から厳選）、そして『縄文サバイバー』内での体験ポイントをまとめました。
         </p>
