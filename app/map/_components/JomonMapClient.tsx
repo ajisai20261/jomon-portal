@@ -18,18 +18,18 @@ export interface MapFacility {
   thumbnail?: string;
 }
 
-const REGION_VIEWS: Record<string, { center: [number, number]; zoom: number; color: string }> = {
-  '': { center: [37.8, 137.8], zoom: 5, color: '#b8401a' },
-  北海道: { center: [42.8, 142.3], zoom: 7, color: '#0284c7' },
-  東北: { center: [39.6, 140.7], zoom: 7, color: '#2563eb' },
-  関東: { center: [35.9, 139.8], zoom: 8, color: '#16a34a' },
-  中部: { center: [36.4, 137.7], zoom: 7, color: '#ca8a04' },
-  近畿: { center: [34.8, 135.6], zoom: 8, color: '#9333ea' },
-  '中国・四国': { center: [34.2, 133.4], zoom: 7, color: '#ea580c' },
-  '九州・沖縄': { center: [31.0, 130.0], zoom: 6, color: '#e11d48' },
+const REGION_VIEWS: Record<string, { label: string; center: [number, number]; zoom: number; color: string }> = {
+  '': { label: '全国', center: [37.8, 137.8], zoom: 5, color: '#b8401a' },
+  Hokkaido: { label: '北海道', center: [42.8, 142.3], zoom: 7, color: '#0284c7' },
+  Tohoku: { label: '東北', center: [39.6, 140.7], zoom: 7, color: '#2563eb' },
+  Kanto: { label: '関東', center: [35.9, 139.8], zoom: 8, color: '#16a34a' },
+  Chubu: { label: '中部', center: [36.4, 137.7], zoom: 7, color: '#ca8a04' },
+  Kinki: { label: '近畿', center: [34.8, 135.6], zoom: 8, color: '#9333ea' },
+  ChugokuShikoku: { label: '中国・四国', center: [34.2, 133.4], zoom: 7, color: '#ea580c' },
+  KyushuOkinawa: { label: '九州・沖縄', center: [31.0, 130.0], zoom: 6, color: '#e11d48' },
 };
 
-const REGIONS = ['北海道', '東北', '関東', '中部', '近畿', '中国・四国', '九州・沖縄'];
+const REGIONS = ['Hokkaido', 'Tohoku', 'Kanto', 'Chubu', 'Kinki', 'ChugokuShikoku', 'KyushuOkinawa'];
 
 export default function JomonMapClient({ facilities }: { facilities: MapFacility[] }) {
   const [selectedRegion, setSelectedRegion] = useState('');
@@ -200,7 +200,7 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
           <option value="">🗾 全国エリア</option>
           {REGIONS.map((r) => (
             <option key={r} value={r}>
-              {r}
+              {REGION_VIEWS[r].label}
             </option>
           ))}
         </select>
@@ -280,7 +280,7 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
             </div>
             <div className={styles.previewBody}>
               <div className={styles.previewMeta}>
-                📍 {selectedFacility.prefecture}（{selectedFacility.region}）
+                📍 {selectedFacility.prefecture}（{REGION_VIEWS[selectedFacility.region]?.label || selectedFacility.region}）
                 {selectedFacility.tags?.length > 0 && ` ／ ${selectedFacility.tags.slice(0, 3).join('・')}`}
               </div>
               <h2 className={styles.previewTitle}>{selectedFacility.name}</h2>

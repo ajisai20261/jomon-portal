@@ -79,9 +79,6 @@ export default function DoguPage() {
       <header className={styles.hero}>
         <span className={styles.heroBadge}>🗿 国宝土偶＋全国を代表する縄文土偶・ヴィーナス 全11種</span>
         <h1 className={styles.h1}>土偶アイコンから、会いに行ける縄文遺跡・博物館を探す</h1>
-        <p className={styles.lead}>
-          気になる土偶のアイコンをタップすると、その土偶の特徴と見どころ、実物や関連展示に出会える全国の縄文遺跡・博物館が表示されます。国宝土偶はもちろん、遮光器土偶・ハート形土偶・釈迦堂の土偶・西日本最古級の線刻礫ヴィーナスまで網羅しています。
-        </p>
       </header>
 
       <DoguExplorer entries={DOGU_ENTRIES} facilitiesById={facilitiesById} />

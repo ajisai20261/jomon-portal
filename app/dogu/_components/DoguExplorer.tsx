@@ -16,6 +16,16 @@ export interface SimpleFacility {
 
 type FilterKey = 'all' | 'nt' | DoguAreaGroup;
 
+const REGION_JA: Record<string, string> = {
+  Hokkaido: '北海道',
+  Tohoku: '東北',
+  Kanto: '関東',
+  Chubu: '中部',
+  Kinki: '近畿',
+  ChugokuShikoku: '中国・四国',
+  KyushuOkinawa: '九州・沖縄',
+};
+
 const FILTERS: Array<{ key: FilterKey; label: string }> = [
   { key: 'all', label: 'すべて（11）' },
   { key: 'nt', label: '👑 国宝土偶（4）' },
@@ -176,7 +186,7 @@ export default function DoguExplorer({
                 </div>
                 <div className={styles.facilityBody}>
                   <span className={styles.facilityPref}>
-                    📍 {fac.prefecture}（{fac.region}）
+                    📍 {fac.prefecture}（{REGION_JA[fac.region] || fac.region}）
                   </span>
                   <span className={styles.facilityName}>{fac.name}</span>
                   {fac.description && <p className={styles.facilityDesc}>{fac.description}</p>}
