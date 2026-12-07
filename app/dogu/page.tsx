@@ -99,6 +99,9 @@ export default function DoguPage() {
           <Link href="/survivor" className={styles.ctaPrimary}>
             🎮 縄文サバイバーを遊ぶ
           </Link>
+          <Link href="/map" className={styles.ctaGhost}>
+            🗺 日本地図で探す
+          </Link>
           <Link href="/history" className={styles.ctaGhost}>
             📚 縄文時代 総合解説へ
           </Link>

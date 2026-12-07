@@ -749,9 +749,14 @@ export default function PageContent({
                   );
                 })}
               </div>
-              <Link href="/dogu" className={styles.doguGuideLink}>
-                🗿 土偶アイコン図鑑から探す →
-              </Link>
+              <div className={styles.specialNavLinks}>
+                <Link href="/dogu" className={styles.doguGuideLink}>
+                  🗿 土偶に会う
+                </Link>
+                <Link href="/map" className={styles.mapGuideLink}>
+                  🗺 地図で探す
+                </Link>
+              </div>
             </div>
 
             {/* 絞り込み中ステータス */}

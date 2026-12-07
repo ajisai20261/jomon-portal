@@ -1,0 +1,309 @@
+'use client';
+
+import { useEffect, useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
+import 'leaflet/dist/leaflet.css';
+import type LType from 'leaflet';
+import styles from '../page.module.css';
+
+export interface MapFacility {
+  id: string;
+  name: string;
+  prefecture: string;
+  region: string;
+  lat: number;
+  lng: number;
+  tags: string[];
+  description?: string;
+  thumbnail?: string;
+}
+
+const REGION_VIEWS: Record<string, { center: [number, number]; zoom: number; color: string }> = {
+  '': { center: [37.8, 137.8], zoom: 5, color: '#b8401a' },
+  北海道: { center: [42.8, 142.3], zoom: 7, color: '#0284c7' },
+  東北: { center: [39.6, 140.7], zoom: 7, color: '#2563eb' },
+  関東: { center: [35.9, 139.8], zoom: 8, color: '#16a34a' },
+  中部: { center: [36.4, 137.7], zoom: 7, color: '#ca8a04' },
+  近畿: { center: [34.8, 135.6], zoom: 8, color: '#9333ea' },
+  '中国・四国': { center: [34.2, 133.4], zoom: 7, color: '#ea580c' },
+  '九州・沖縄': { center: [31.0, 130.0], zoom: 6, color: '#e11d48' },
+};
+
+const REGIONS = ['北海道', '東北', '関東', '中部', '近畿', '中国・四国', '九州・沖縄'];
+
+export default function JomonMapClient({ facilities }: { facilities: MapFacility[] }) {
+  const [selectedRegion, setSelectedRegion] = useState('');
+  const [selectedTag, setSelectedTag] = useState('');
+  const [query, setQuery] = useState('');
+  const [selectedFacility, setSelectedFacility] = useState<MapFacility | null>(null);
+  const [locError, setLocError] = useState('');
+  const [mapReady, setMapReady] = useState(false);
+
+  const mapContainerRef = useRef<HTMLDivElement | null>(null);
+  const mapRef = useRef<LType.Map | null>(null);
+  const leafletRef = useRef<typeof LType | null>(null);
+  const markersLayerRef = useRef<LType.LayerGroup | null>(null);
+  const userMarkerRef = useRef<LType.CircleMarker | null>(null);
+
+  const allTags = useMemo(() => {
+    const counts: Record<string, number> = {};
+    facilities.forEach((f) => {
+      (f.tags || []).forEach((t) => {
+        counts[t] = (counts[t] || 0) + 1;
+      });
+    });
+    return Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  }, [facilities]);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return facilities.filter((f) => {
+      if (!Number.isFinite(f.lat) || !Number.isFinite(f.lng)) return false;
+      if (selectedRegion && f.region !== selectedRegion) return false;
+      if (selectedTag && !(f.tags || []).includes(selectedTag)) return false;
+      if (q) {
+        const hay = `${f.name} ${f.prefecture} ${f.description || ''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }, [facilities, selectedRegion, selectedTag, query]);
+
+  // Leaflet 初期化
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      if (!mapContainerRef.current || mapRef.current) return;
+      const L = (await import('leaflet')).default;
+      if (cancelled || !mapContainerRef.current) return;
+
+      leafletRef.current = L;
+      const map = L.map(mapContainerRef.current, {
+        center: [37.8, 137.8],
+        zoom: 5,
+        minZoom: 4,
+        maxZoom: 17,
+        zoomControl: true,
+      });
+
+      L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png', {
+        attribution:
+          '&copy; <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">国土地理院</a>',
+        maxZoom: 18,
+      }).addTo(map);
+
+      markersLayerRef.current = L.layerGroup().addTo(map);
+      mapRef.current = map;
+      setMapReady(true);
+    })();
+
+    return () => {
+      cancelled = true;
+      if (mapRef.current) {
+        mapRef.current.remove();
+        mapRef.current = null;
+      }
+    };
+  }, []);
+
+  // ピン描画
+  useEffect(() => {
+    if (!mapReady || !leafletRef.current || !markersLayerRef.current) return;
+    const L = leafletRef.current;
+    const layer = markersLayerRef.current;
+    layer.clearLayers();
+
+    filtered.forEach((f) => {
+      const isSelected = selectedFacility?.id === f.id;
+      const isSpecial = (f.tags || []).includes('世界遺産') || (f.tags || []).includes('国宝');
+      const regionColor = REGION_VIEWS[f.region]?.color || '#b8401a';
+
+      const marker = L.circleMarker([f.lat, f.lng], {
+        radius: isSelected ? 11 : isSpecial ? 8.5 : 6.5,
+        fillColor: isSelected ? '#b8401a' : isSpecial ? '#d97706' : regionColor,
+        color: isSelected ? '#ffffff' : isSpecial ? '#fef08a' : '#ffffff',
+        weight: isSelected ? 3 : isSpecial ? 2.5 : 1.8,
+        opacity: 1,
+        fillOpacity: isSelected ? 1 : 0.9,
+      });
+
+      marker.bindTooltip(`${f.name}（${f.prefecture}）`, {
+        direction: 'top',
+        offset: [0, -6],
+      });
+
+      marker.on('click', () => {
+        setSelectedFacility(f);
+        if (mapRef.current) {
+          const currentZoom = mapRef.current.getZoom();
+          mapRef.current.panTo([f.lat, f.lng], { animate: true });
+          if (currentZoom < 8) {
+            mapRef.current.setZoom(8, { animate: true });
+          }
+        }
+      });
+
+      marker.addTo(layer);
+    });
+  }, [filtered, mapReady, selectedFacility]);
+
+  const handleRegionChange = (region: string) => {
+    setSelectedRegion(region);
+    const view = REGION_VIEWS[region] || REGION_VIEWS[''];
+    if (mapRef.current) {
+      mapRef.current.flyTo(view.center, view.zoom, { duration: 0.7 });
+    }
+  };
+
+  const handleLocateMe = () => {
+    setLocError('');
+    if (!navigator.geolocation) {
+      setLocError('お使いのブラウザは位置情報に対応していません。');
+      return;
+    }
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const { latitude, longitude } = pos.coords;
+        const map = mapRef.current;
+        const L = leafletRef.current;
+        if (map && L) {
+          if (userMarkerRef.current) {
+            userMarkerRef.current.remove();
+          }
+          userMarkerRef.current = L.circleMarker([latitude, longitude], {
+            radius: 9,
+            fillColor: '#2563eb',
+            color: '#ffffff',
+            weight: 3,
+            fillOpacity: 0.95,
+          })
+            .bindTooltip('現在地')
+            .addTo(map);
+          map.flyTo([latitude, longitude], 10, { duration: 0.9 });
+        }
+      },
+      () => {
+        setLocError('現在地を取得できませんでした。ブラウザの位置情報設定をご確認ください。');
+      }
+    );
+  };
+
+  return (
+    <>
+      <div className={styles.controls}>
+        <select
+          aria-label="地域で絞り込む"
+          value={selectedRegion}
+          onChange={(e) => handleRegionChange(e.target.value)}
+          className={styles.select}
+        >
+          <option value="">🗾 全国エリア</option>
+          {REGIONS.map((r) => (
+            <option key={r} value={r}>
+              {r}
+            </option>
+          ))}
+        </select>
+
+        <select
+          aria-label="種類・特徴で絞り込む"
+          value={selectedTag}
+          onChange={(e) => setSelectedTag(e.target.value)}
+          className={styles.select}
+        >
+          <option value="">🏛 すべての種類</option>
+          {allTags.map(([tag, cnt]) => (
+            <option key={tag} value={tag}>
+              {tag}（{cnt}件）
+            </option>
+          ))}
+        </select>
+
+        <input
+          type="text"
+          placeholder="🔍 遺跡名・都道府県で絞り込み..."
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          className={styles.searchInput}
+        />
+
+        <button type="button" onClick={handleLocateMe} className={styles.locBtn}>
+          📍 現在地へ移動
+        </button>
+      </div>
+
+      {locError && <p className={styles.errorMsg}>{locError}</p>}
+
+      <div className={styles.statusBar}>
+        <span>
+          表示中：<strong>{filtered.length}</strong> / {facilities.length} 遺跡（ピンをタップすると詳細カードが開きます）
+        </span>
+        <div className={styles.legend}>
+          <span className={styles.legendItem}>
+            <span className={styles.legendDotGold} />
+            世界遺産・国宝
+          </span>
+          <span className={styles.legendItem}>
+            <span className={styles.legendDot} style={{ backgroundColor: '#2563eb' }} />
+            東北・北海道
+          </span>
+          <span className={styles.legendItem}>
+            <span className={styles.legendDot} style={{ backgroundColor: '#16a34a' }} />
+            関東・中部
+          </span>
+          <span className={styles.legendItem}>
+            <span className={styles.legendDot} style={{ backgroundColor: '#e11d48' }} />
+            西日本・九州沖縄
+          </span>
+        </div>
+      </div>
+
+      <div className={styles.mapWrap}>
+        <div ref={mapContainerRef} className={styles.mapCanvas} />
+
+        {selectedFacility && (
+          <div className={styles.previewCard} role="region" aria-label="選択中の遺跡">
+            <button
+              type="button"
+              className={styles.previewClose}
+              onClick={() => setSelectedFacility(null)}
+              aria-label="閉じる"
+            >
+              ×
+            </button>
+            <div className={styles.previewThumbWrap}>
+              <img
+                src={selectedFacility.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                alt={selectedFacility.name}
+                className={styles.previewThumb}
+              />
+            </div>
+            <div className={styles.previewBody}>
+              <div className={styles.previewMeta}>
+                📍 {selectedFacility.prefecture}（{selectedFacility.region}）
+                {selectedFacility.tags?.length > 0 && ` ／ ${selectedFacility.tags.slice(0, 3).join('・')}`}
+              </div>
+              <h2 className={styles.previewTitle}>{selectedFacility.name}</h2>
+              {selectedFacility.description && (
+                <p className={styles.previewDesc}>{selectedFacility.description}</p>
+              )}
+              <div className={styles.previewActions}>
+                <Link href={`/facility/${selectedFacility.id}`} className={styles.btnPrimary}>
+                  施設の詳細を見る →
+                </Link>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${selectedFacility.lat},${selectedFacility.lng}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.btnSub}
+                >
+                  🗺 Googleマップ ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+    </>
+  );
+}

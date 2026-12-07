@@ -1247,16 +1247,20 @@
   color: #fff;
 }
 
-.doguGuideLink {
+.specialNavLinks {
+  flex-shrink: 0;
+  display: flex;
+  gap: 6px;
+}
+
+.doguGuideLink,
+.mapGuideLink {
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 6px 13px;
   border-radius: 999px;
-  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
-  border: 1.5px solid rgba(180, 83, 9, 0.42);
-  color: #78350f;
   font-size: 0.78rem;
   font-weight: 800;
   text-decoration: none;
@@ -1264,9 +1268,22 @@
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.doguGuideLink:hover {
+.doguGuideLink {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border: 1.5px solid rgba(180, 83, 9, 0.42);
+  color: #78350f;
+}
+
+.mapGuideLink {
+  background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  border: 1.5px solid rgba(3, 105, 161, 0.38);
+  color: #0c4a6e;
+}
+
+.doguGuideLink:hover,
+.mapGuideLink:hover {
   transform: translateY(-1px);
-  box-shadow: 0 3px 10px rgba(180, 83, 9, 0.2);
+  box-shadow: 0 3px 10px rgba(45, 28, 12, 0.16);
 }
 
 .regionGridCompact {
@@ -1434,9 +1451,17 @@
     text-align: center;
   }
 
-  .doguGuideLink {
+  .specialNavLinks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
     width: 100%;
-    padding: 8px 12px;
+  }
+
+  .doguGuideLink,
+  .mapGuideLink {
+    width: 100%;
+    padding: 8px 10px;
     border-radius: 9px;
     font-size: 0.78rem;
   }
