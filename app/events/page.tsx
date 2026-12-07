@@ -24,17 +24,36 @@ export const metadata: Metadata = {
   },
 };
 
-function resolveEventsPath(): string {
-  const prodPath = '/root/jomon-portal/app/data/events.json';
+function resolveDataPath(filename: string): string {
+  const prodPath = `/root/jomon-portal/app/data/${filename}`;
   if (fs.existsSync(prodPath)) return prodPath;
-  return path.join(process.cwd(), 'app', 'data', 'events.json');
+  return path.join(process.cwd(), 'app', 'data', filename);
+}
+
+interface FacilityBrief {
+  id: string;
+  name: string;
+  address?: string;
+  thumbnail?: string;
+  url?: string;
+}
+
+function loadFacilitiesMapSync(): Map<string, FacilityBrief> {
+  try {
+    const filePath = resolveDataPath('facilities.json');
+    const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+    if (!Array.isArray(parsed)) return new Map();
+    return new Map((parsed as FacilityBrief[]).map((f) => [f.id, f]));
+  } catch {
+    return new Map();
+  }
 }
 
 function loadEventsSync(): JomonEvent[] {
   headers();
   noStore();
   try {
-    const filePath = resolveEventsPath();
+    const filePath = resolveDataPath('events.json');
     const raw = fs.readFileSync(filePath, 'utf-8');
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? (parsed as JomonEvent[]) : [];
@@ -46,29 +65,65 @@ function loadEventsSync(): JomonEvent[] {
 
 export default async function EventsPage() {
   const events = loadEventsSync();
+  const facilitiesMap = loadFacilitiesMapSync();
+  const BASE_URL = 'https://www.jomon-portal.jp';
+  const DEFAULT_EVENT_IMAGE = `${BASE_URL}/images/ogp_jomon_portal.jpg`;
+
   const eventListJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: '全国の縄文イベント・企画展一覧',
-    itemListElement: events.slice(0, 20).map((ev, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      item: {
-        '@type': 'Event',
-        name: ev.title,
-        startDate: ev.date_start,
-        endDate: ev.date_end || ev.date_start,
-        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-        eventStatus: 'https://schema.org/EventScheduled',
-        location: {
-          '@type': 'Place',
-          name: ev.facility_name || ev.prefecture || '縄文関連施設',
-          address: ev.prefecture || '日本',
+    itemListElement: events.slice(0, 20).map((ev, index) => {
+      const fac = ev.location_id ? facilitiesMap.get(ev.location_id) : undefined;
+      const orgName = ev.facility_name || fac?.name || ev.prefecture || '縄文関連施設';
+      const eventUrl = ev.url || `${BASE_URL}/events`;
+      const eventImages = fac?.thumbnail
+        ? [`${BASE_URL}${fac.thumbnail}`, DEFAULT_EVENT_IMAGE]
+        : [DEFAULT_EVENT_IMAGE];
+
+      return {
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Event',
+          name: ev.title,
+          startDate: ev.date_start,
+          endDate: ev.date_end || ev.date_start,
+          eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+          eventStatus: 'https://schema.org/EventScheduled',
+          image: eventImages,
+          location: {
+            '@type': 'Place',
+            name: orgName,
+            address: {
+              '@type': 'PostalAddress',
+              addressRegion: ev.prefecture || '日本',
+              streetAddress: fac?.address || ev.prefecture || '日本',
+              addressCountry: 'JP',
+            },
+          },
+          organizer: {
+            '@type': 'Organization',
+            name: orgName,
+            url: fac?.url || eventUrl,
+          },
+          performer: {
+            '@type': 'Organization',
+            name: orgName,
+          },
+          offers: {
+            '@type': 'Offer',
+            url: eventUrl,
+            price: '0',
+            priceCurrency: 'JPY',
+            availability: 'https://schema.org/InStock',
+            validFrom: ev.date_start,
+          },
+          description: ev.description || ev.title,
+          url: eventUrl,
         },
-        description: ev.description || ev.title,
-        url: ev.url || 'https://www.jomon-portal.jp/events',
-      },
-    })),
+      };
+    }),
   };
 
   return (
