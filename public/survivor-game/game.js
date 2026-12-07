@@ -501,15 +501,23 @@
   window.addEventListener('pointercancel', endPointerIfMatch);
 
   function loop(now) {
-    const rawDt = Math.min(0.05, (now - lastTime) / 1000);
+    const rawDt = Math.min(0.05, Math.max(0, (now - lastTime) / 1000));
     lastTime = now;
-    if (state) {
-      if (!state.paused) {
-        update(rawDt * UI.getGameSpeed(), rawDt);
-      }
+    try {
       if (state) {
-        Render.renderFrame(ctx, state, W, H, getPortableCanoeMaxFuel, pointer);
+        // モーダルが全て閉じているのにポーズだけ残る不整合を自動復旧
+        if (state.paused && !isUserPaused && !isAnyModalOpen()) {
+          state.paused = false;
+        }
+        if (!state.paused) {
+          update(rawDt * UI.getGameSpeed(), rawDt);
+        }
+        if (state) {
+          Render.renderFrame(ctx, state, W, H, getPortableCanoeMaxFuel, pointer);
+        }
       }
+    } catch (err) {
+      console.error('[JomonSurvivor loop error]', err);
     }
     if (state) rafId = requestAnimationFrame(loop);
   }
@@ -772,7 +780,7 @@
       onMuraEvent: triggerMuraRandomEvent,
       onLandmarkEvent: openLandmarkDiscoveryModal
     });
-    if (worldRes.aborted) return;
+    if (worldRes.aborted || state.paused || isAnyModalOpen()) return;
 
     if (!isTourMode && isAkahoya && !state.akahoyaCleared && !worldRes.nearShelter) {
       p.hp -= 5.5 * dt;
@@ -840,8 +848,7 @@
       for (const fz of FRONTIER_ZONES) {
         if (fz.inTrigger(nxNow, nyNow)) {
           if ((state.frontierDeclinedCooldown[fz.endingId] || 0) <= 0) {
-            openFrontierConfirmModal(fz);
-            return;
+            if (openFrontierConfirmModal(fz)) return;
           }
         } else if (fz.inWarn(nxNow, nyNow)) {
           if (!state.frontierWarned.has(fz.endingId)) {
@@ -1976,7 +1983,7 @@
   }
 
   function openFrontierConfirmModal(fz) {
-    if (!state || isAnyModalOpen()) return;
+    if (!state || isAnyModalOpen()) return false;
     state.paused = true;
     UI.clearMoveKeys();
     resetPointerStick();
@@ -2004,12 +2011,12 @@
 
     const backBtn = document.createElement('div');
     backBtn.className = 'choice-item';
-    backBtn.innerHTML = `<div style="font-size:14px;font-weight:bold;color:#fde68a;">↩ まだ列島に留まる</div><div style="font-size:11.5px;color:#e7e5e4;margin-top:2px;">縄文列島へ引き返し、探索を続けます</div>`;
+    backBtn.innerHTML = `<div style="font-size:14px;font-weight:bold;color:#fde68a;">↩ まだ列島に留まる</div><div style="font-size:11.5px;color:#e7e5e4;margin-top:2px;">このまま探索を続けます（30秒間は再確認しません）</div>`;
     backBtn.onclick = () => {
       modal.classList.add('hidden');
       UI.clearKbChoices();
       if (!state) return;
-      state.frontierDeclinedCooldown[fz.endingId] = 10.0;
+      state.frontierDeclinedCooldown[fz.endingId] = 30.0;
       state.paused = false;
       lastTime = performance.now();
     };
@@ -2018,6 +2025,7 @@
     list.appendChild(backBtn);
     modal.classList.remove('hidden');
     UI.registerKbChoices([goBtn, backBtn]);
+    return true;
   }
 
   function resolveEndingDef(forcedEndingId = null) {
