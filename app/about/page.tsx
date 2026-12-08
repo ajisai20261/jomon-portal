@@ -24,6 +24,25 @@ export default function AboutPage() {
             <p>
               日本列島に1万年以上続いた「縄文文化」。その豊かな足跡を現代に掘り起こし、全国の縄文遺跡や博物館・資料館を横断的に探せるポータルサイトです。
             </p>
+            <p style={{ marginTop: "12px" }}>
+              <Link
+                href="/guide"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "6px",
+                  padding: "8px 16px",
+                  borderRadius: "999px",
+                  background: "#b8401a",
+                  color: "#fff",
+                  fontWeight: 700,
+                  fontSize: "13.5px",
+                  textDecoration: "none",
+                }}
+              >
+                🧭 Jomon Portal の楽しみ方・全7機能ガイドを見る →
+              </Link>
+            </p>
           </section>
 
           <section className={styles.section}>
