@@ -249,12 +249,14 @@
 }
 
 .itemThumb {
-  width: 52px;
-  height: 52px;
-  border-radius: 9px;
-  object-fit: cover;
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+  object-fit: contain;
+  padding: 3px;
   flex-shrink: 0;
-  background: #f3ead8;
+  background: radial-gradient(circle, #fcf7eb 0%, #efe2ca 100%);
+  border: 1px solid rgba(139, 98, 52, 0.16);
 }
 
 .itemInfo {
