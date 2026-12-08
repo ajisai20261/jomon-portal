@@ -2,7 +2,7 @@
 
 import { useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import type { DoguAreaGroup, DoguEntry } from '@/app/data/dogu';
+import type { DoguAreaGroup, DoguEntry, FacilityDisplayStatus } from '@/app/data/dogu';
 import styles from '../page.module.css';
 
 export interface SimpleFacility {
@@ -24,6 +24,13 @@ const REGION_JA: Record<string, string> = {
   Kinki: '近畿',
   ChugokuShikoku: '中国・四国',
   KyushuOkinawa: '九州・沖縄',
+};
+
+const STATUS_META: Record<FacilityDisplayStatus, { label: string; className: string }> = {
+  original: { label: '✨ 実物展示', className: 'statusOriginal' },
+  replica: { label: '🏺 レプリカ・関連展示', className: 'statusReplica' },
+  site_only: { label: '📍 史跡現地のみ', className: 'statusSiteOnly' },
+  related: { label: '🏛 関連文化圏', className: 'statusRelated' },
 };
 
 const FILTERS: Array<{ key: FilterKey; label: string }> = [
@@ -62,9 +69,13 @@ export default function DoguExplorer({
 
   const linkedFacilities = useMemo(() => {
     if (!activeDogu) return [];
-    return activeDogu.facilityIds
-      .map((id) => facilitiesById[id])
-      .filter((f): f is SimpleFacility => Boolean(f));
+    return activeDogu.facilities
+      .map((link) => {
+        const fac = facilitiesById[link.id];
+        if (!fac) return null;
+        return { ...fac, status: link.status, note: link.note };
+      })
+      .filter((x): x is SimpleFacility & { status: FacilityDisplayStatus; note: string | undefined } => x !== null);
   }, [activeDogu, facilitiesById]);
 
   const handleSelectDogu = (id: string) => {
@@ -132,7 +143,7 @@ export default function DoguExplorer({
                 />
               </div>
               <span className={styles.tileName}>{dogu.name}</span>
-              <span className={styles.tileSub}>{dogu.facilityIds.length}施設</span>
+              <span className={styles.tileSub}>{dogu.facilities.length}施設</span>
             </button>
           );
         })}
@@ -162,6 +173,10 @@ export default function DoguExplorer({
               <h2 className={styles.detailTitle}>{activeDogu.name}</h2>
               <p className={styles.detailTagline}>{activeDogu.tagline}</p>
               <p className={styles.detailDesc}>{activeDogu.description}</p>
+              <div className={styles.whereBox}>
+                <strong>👀 実物の所蔵・展示先：</strong>
+                <span>{activeDogu.whereToSeeReal}</span>
+              </div>
               <ul className={styles.highlightList}>
                 {activeDogu.highlights.map((h) => (
                   <li key={h}>✨ {h}</li>
@@ -171,29 +186,35 @@ export default function DoguExplorer({
           </div>
 
           <h3 className={styles.facilityHeading}>
-            🏛 「{activeDogu.name}」に出会える・関連する遺跡・博物館（{linkedFacilities.length}件）
+            🏛 ポータル登録の関連遺跡・博物館（{linkedFacilities.length}件）
           </h3>
           <div className={styles.facilityGrid}>
-            {linkedFacilities.map((fac) => (
-              <Link key={fac.id} href={`/facility/${fac.id}`} className={styles.facilityCard}>
-                <div className={styles.facilityThumbWrap}>
-                  <img
-                    src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
-                    alt={fac.name}
-                    className={styles.facilityThumb}
-                    loading="lazy"
-                  />
-                </div>
-                <div className={styles.facilityBody}>
-                  <span className={styles.facilityPref}>
-                    📍 {fac.prefecture}（{REGION_JA[fac.region] || fac.region}）
-                  </span>
-                  <span className={styles.facilityName}>{fac.name}</span>
-                  {fac.description && <p className={styles.facilityDesc}>{fac.description}</p>}
-                  <span className={styles.facilityMore}>施設の詳細・アクセスを見る →</span>
-                </div>
-              </Link>
-            ))}
+            {linkedFacilities.map((fac) => {
+              const st = STATUS_META[fac.status];
+              return (
+                <Link key={fac.id} href={`/facility/${fac.id}`} className={styles.facilityCard}>
+                  <div className={styles.facilityThumbWrap}>
+                    <img
+                      src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                      alt={fac.name}
+                      className={styles.facilityThumb}
+                      loading="lazy"
+                    />
+                    <span className={`${styles.statusBadge} ${styles[st.className]}`}>
+                      {st.label}
+                    </span>
+                  </div>
+                  <div className={styles.facilityBody}>
+                    <span className={styles.facilityPref}>
+                      📍 {fac.prefecture}（{REGION_JA[fac.region] || fac.region}）
+                    </span>
+                    <span className={styles.facilityName}>{fac.name}</span>
+                    {fac.note && <p className={styles.facilityNote}>{fac.note}</p>}
+                    <span className={styles.facilityMore}>施設の詳細・アクセスを見る →</span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </section>
       )}
