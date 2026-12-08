@@ -35,10 +35,74 @@ const EXTRA_OFFICIAL_SOURCES = [
   },
   {
     id: null,
+    name: '北海道博物館',
+    prefecture: '北海道',
+    region: 'Hokkaido',
+    url: 'https://www.hm.pref.hokkaido.lg.jp/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '岩手県立博物館',
+    prefecture: '岩手県',
+    region: 'Tohoku',
+    url: 'https://iwapmus.jp/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '福島県文化財センター白河館 まほろん',
+    prefecture: '福島県',
+    region: 'Tohoku',
+    url: 'https://www.fcp.or.jp/mahoron/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '山形県立博物館',
+    prefecture: '山形県',
+    region: 'Tohoku',
+    url: 'https://www.yamagata-museum.jp/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '東京都埋蔵文化財センター',
+    prefecture: '東京都',
+    region: 'Kanto',
+    url: 'https://www.tef.or.jp/maibun/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
     name: '公益財団法人かながわ考古学財団',
     prefecture: '神奈川県',
     region: 'Kanto',
     url: 'https://www.koukogakuzaidan.or.jp/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '新潟県立歴史博物館',
+    prefecture: '新潟県',
+    region: 'Chubu',
+    url: 'https://nbz.or.jp/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '長野県立歴史館',
+    prefecture: '長野県',
+    region: 'Chubu',
+    url: 'https://www.npmh.net/',
+    jomonDedicated: false,
+  },
+  {
+    id: null,
+    name: '石川県埋蔵文化財センター',
+    prefecture: '石川県',
+    region: 'Chubu',
+    url: 'https://www.ishikawa-maibun.jp/',
     jomonDedicated: false,
   },
 ];
@@ -47,6 +111,9 @@ const GOOGLE_NEWS_QUERIES = [
   '縄文 (企画展 OR 特別展 OR 展覧会)',
   '縄文 (ワークショップ OR 体験 OR 見学会 OR 講座)',
   '(土偶 OR 火焔型土器 OR 環状列石) (企画展 OR 特別展 OR 展覧会)',
+  '埋蔵文化財センター 縄文 (企画展 OR 特別展 OR 速報展)',
+  '("発掘された日本列島" OR "縄文カード" OR "縄文まつり" OR "縄文ツアー")',
+  '(博物館 OR 遺跡) ("土器づくり" OR "火おこし" OR "現地説明会") 縄文',
 ];
 
 const PREF_TO_REGION = {
@@ -205,7 +272,8 @@ function parseEventDates(text, refDate = new Date()) {
 }
 
 function detectCategory(text) {
-  if (/特別展|企画展|展覧会|テーマ展|ミニ展|速報展/.test(text)) return '企画展';
+  if (/特別展|企画展|展覧会|テーマ展|ミニ展|速報展|発掘された日本列島/.test(text)) return '企画展';
+  if (/スタンプラリー|縄文カード|ラリー|まつり|祭り|フェスタ|ナイトツアー|ツアー/.test(text)) return 'ラリー・ツアー';
   if (/ワークショップ|体験|づくり|作り|教室/.test(text)) return '体験イベント';
   if (/講演|講座|シンポジウム|セミナー|トーク|解説会/.test(text)) return '講演会';
   if (/現地説明会|見学会|発掘/.test(text)) return '現地説明会';

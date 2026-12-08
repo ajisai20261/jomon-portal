@@ -1,8 +1,14 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import SurvivorBanner from '../../components/SurvivorBanner';
+import {
+  loadStamps,
+  STAMPS_EVENT,
+  toggleWant,
+  type StampState,
+} from '@/app/lib/stamps';
 
 export interface JomonEvent {
   id: string;
@@ -25,11 +31,11 @@ const REGION_MAP: Record<string, string> = {
   Kanto: '関東',
   Chubu: '中部',
   Kinki: '近畿',
-  ChugokuShikoku: '中国四国',
-  KyushuOkinawa: '九州沖縄',
+  ChugokuShikoku: '中国・四国',
+  KyushuOkinawa: '九州・沖縄',
 };
 
-const REGION_TABS = ['all', 'Hokkaido', 'Tohoku', 'Kanto', 'Chubu', 'Kinki', 'ChugokuShikoku', 'KyushuOkinawa'] as const;
+const REGION_KEYS = ['all', 'Hokkaido', 'Tohoku', 'Kanto', 'Chubu', 'Kinki', 'ChugokuShikoku', 'KyushuOkinawa'] as const;
 
 const REGION_COLORS: Record<string, string> = {
   all: '#1C150A',
@@ -42,35 +48,57 @@ const REGION_COLORS: Record<string, string> = {
   KyushuOkinawa: '#9B2B2B',
 };
 
-const REGION_ICONS: Record<string, string> = {
-  all: '🔴',
-  Hokkaido: '❄️',
-  Tohoku: '🌲',
-  Kanto: '🏺',
-  Chubu: '⛰️',
-  Kinki: '🌿',
-  ChugokuShikoku: '🌊',
-  KyushuOkinawa: '🌋',
-};
+type CategoryGroup = 'all' | 'exhibition' | 'experience' | 'lecture' | 'rally';
+type TimeFilter = 'all' | 'ongoing' | 'soon';
+
+const CATEGORY_TABS: Array<{ key: CategoryGroup; label: string }> = [
+  { key: 'all', label: 'すべて' },
+  { key: 'exhibition', label: '🎨 企画展・特別展' },
+  { key: 'experience', label: '✍️ 体験・WS' },
+  { key: 'lecture', label: '🎓 講演・説明会' },
+  { key: 'rally', label: '🎫 ラリー・ツアー' },
+];
 
 const CATEGORY_ICONS: Record<string, string> = {
-  '企画展': '🎨',
-  '特別展': '🎨',
-  '体験': '✍️',
-  '体験イベント': '✍️',
-  'ワークショップ': '✍️',
-  '講座': '🎓',
-  '講演会': '🎓',
-  '現地説明会': '🧭',
-  '特別公開': '✨',
-  'イベント': '📅',
-  'その他': '📋',
+  企画展: '🎨',
+  特別展: '🎨',
+  体験: '✍️',
+  体験イベント: '✍️',
+  ワークショップ: '✍️',
+  講座: '🎓',
+  講演会: '🎓',
+  現地説明会: '🧭',
+  'ラリー・ツアー': '🎫',
+  特別公開: '✨',
+  イベント: '📅',
+  その他: '📋',
 };
+
+function mapCategoryGroup(cat: string): CategoryGroup {
+  if (/企画展|特別展|展覧会|特別公開/.test(cat)) return 'exhibition';
+  if (/体験|ワークショップ/.test(cat)) return 'experience';
+  if (/講演|講座|現地説明会/.test(cat)) return 'lecture';
+  if (/ラリー|ツアー/.test(cat)) return 'rally';
+  return 'exhibition';
+}
 
 export default function EventsClient({ initialEvents }: { initialEvents: JomonEvent[] }) {
   const [selectedRegion, setSelectedRegion] = useState<string>('all');
-  const events = initialEvents;
-  const loading = false;
+  const [selectedCategory, setSelectedCategory] = useState<CategoryGroup>('all');
+  const [timeFilter, setTimeFilter] = useState<TimeFilter>('all');
+  const [query, setQuery] = useState<string>('');
+  const [stamps, setStamps] = useState<StampState>({ visited: [], want: [], updatedAt: '' });
+
+  useEffect(() => {
+    setStamps(loadStamps());
+    const onChange = () => setStamps(loadStamps());
+    window.addEventListener(STAMPS_EVENT, onChange);
+    window.addEventListener('storage', onChange);
+    return () => {
+      window.removeEventListener(STAMPS_EVENT, onChange);
+      window.removeEventListener('storage', onChange);
+    };
+  }, []);
 
   const parseLocalDate = (dateStr: string): Date => {
     const m = String(dateStr || '').match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
@@ -78,329 +106,496 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
     return new Date(dateStr);
   };
 
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
+  const today = useMemo(() => {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }, []);
 
   const { upcomingEvents, pastEvents } = useMemo(() => {
     const upcoming: JomonEvent[] = [];
     const past: JomonEvent[] = [];
 
-    events.forEach((event) => {
+    initialEvents.forEach((event) => {
       const endDate = parseLocalDate(event.date_end || event.date_start);
       endDate.setHours(23, 59, 59, 999);
-
-      if (endDate < today) {
-        past.push(event);
-      } else {
-        upcoming.push(event);
-      }
+      if (endDate < today) past.push(event);
+      else upcoming.push(event);
     });
 
-    // Sort by date_start ascending
     upcoming.sort((a, b) => parseLocalDate(a.date_start).getTime() - parseLocalDate(b.date_start).getTime());
     past.sort((a, b) => parseLocalDate(b.date_end || b.date_start).getTime() - parseLocalDate(a.date_end || a.date_start).getTime());
 
     return { upcomingEvents: upcoming, pastEvents: past };
-  }, [events]);
+  }, [initialEvents, today]);
 
-  const filteredUpcoming = useMemo(() => {
-    if (selectedRegion === 'all') return upcomingEvents;
-    return upcomingEvents.filter((e) => e.region === selectedRegion);
-  }, [upcomingEvents, selectedRegion]);
-
-  const filteredPast = useMemo(() => {
-    if (selectedRegion === 'all') return pastEvents;
-    return pastEvents.filter((e) => e.region === selectedRegion);
-  }, [pastEvents, selectedRegion]);
-
-  const isWithinSevenDays = (dateStr: string): boolean => {
-    const eventDate = parseLocalDate(dateStr);
-    eventDate.setHours(0, 0, 0, 0);
-    const diffTime = eventDate.getTime() - today.getTime();
-    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-    return diffDays >= 0 && diffDays <= 7;
+  const isOngoing = (ev: JomonEvent): boolean => {
+    const s = parseLocalDate(ev.date_start);
+    const e = parseLocalDate(ev.date_end || ev.date_start);
+    s.setHours(0, 0, 0, 0);
+    e.setHours(23, 59, 59, 999);
+    return s <= today && today <= e;
   };
+
+  const isStartingSoon = (ev: JomonEvent): boolean => {
+    const s = parseLocalDate(ev.date_start);
+    s.setHours(0, 0, 0, 0);
+    const diffDays = Math.ceil((s.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
+    return diffDays > 0 && diffDays <= 14;
+  };
+
+  const matchesFilters = (ev: JomonEvent, applyTime: boolean): boolean => {
+    if (selectedRegion !== 'all' && ev.region !== selectedRegion) return false;
+    if (selectedCategory !== 'all' && mapCategoryGroup(ev.category) !== selectedCategory) return false;
+    if (applyTime) {
+      if (timeFilter === 'ongoing' && !isOngoing(ev)) return false;
+      if (timeFilter === 'soon' && isOngoing(ev)) return false;
+    }
+    const q = query.trim().toLowerCase();
+    if (q) {
+      const hay = `${ev.title} ${ev.facility_name} ${ev.prefecture} ${ev.description || ''}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  };
+
+  const filteredUpcoming = useMemo(
+    () => upcomingEvents.filter((e) => matchesFilters(e, true)),
+    [upcomingEvents, selectedRegion, selectedCategory, timeFilter, query]
+  );
+
+  const filteredPast = useMemo(
+    () => pastEvents.filter((e) => matchesFilters(e, false)),
+    [pastEvents, selectedRegion, selectedCategory, query]
+  );
+
+  const ongoingCount = useMemo(
+    () => upcomingEvents.filter((e) => isOngoing(e)).length,
+    [upcomingEvents]
+  );
+
+  const futureCount = upcomingEvents.length - ongoingCount;
 
   const EventCard = ({ event, isPast }: { event: JomonEvent; isPast: boolean }) => {
     const regionColor = REGION_COLORS[event.region] || '#666';
-    const isNew = !isPast && isWithinSevenDays(event.date_start);
+    const ongoing = !isPast && isOngoing(event);
+    const soon = !isPast && !ongoing && isStartingSoon(event);
     const startDate = parseLocalDate(event.date_start);
     const endDate = event.date_end ? parseLocalDate(event.date_end) : startDate;
-    const startStr = `${startDate.getMonth() + 1}/${startDate.getDate()}(${['日', '月', '火', '水', '木', '金', '土'][startDate.getDay()]})`;
-    const endStr = event.date_end && event.date_end !== event.date_start
-      ? `${endDate.getMonth() + 1}/${endDate.getDate()}(${['日', '月', '火', '水', '木', '金', '土'][endDate.getDay()]})`
-      : null;
+    const dow = ['日', '月', '火', '水', '木', '金', '土'];
+    const startStr = `${startDate.getFullYear()}/${startDate.getMonth() + 1}/${startDate.getDate()}(${dow[startDate.getDay()]})`;
+    const endStr =
+      event.date_end && event.date_end !== event.date_start
+        ? `${endDate.getMonth() + 1}/${endDate.getDate()}(${dow[endDate.getDay()]})`
+        : null;
+    const isWant = Boolean(event.location_id && stamps.want.includes(event.location_id));
 
     return (
       <div
         style={{
           backgroundColor: 'var(--bg-card)',
-          border: '1px solid var(--glass-border)',
+          border: ongoing ? '1.5px solid rgba(21, 128, 61, 0.45)' : '1px solid var(--glass-border)',
           borderRadius: '14px',
-          padding: '14px',
+          padding: '14px 16px',
           marginBottom: '12px',
-          transition: 'all 0.2s ease',
-          cursor: 'pointer',
-          opacity: isPast ? 0.45 : 1,
-          filter: isPast ? 'grayscale(0.5)' : 'none',
-          transform: isPast ? 'none' : 'translateY(0)',
+          transition: 'transform 0.18s ease, box-shadow 0.18s ease',
+          opacity: isPast ? 0.5 : 1,
+          filter: isPast ? 'grayscale(0.45)' : 'none',
         }}
-        onMouseEnter={(e) => !isPast && (e.currentTarget.style.transform = 'translateY(-2px)')}
-        onMouseLeave={(e) => !isPast && (e.currentTarget.style.transform = 'translateY(0)')}
       >
-        <div style={{ display: 'flex', gap: '8px', marginBottom: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
-          {isNew && (
-            <span style={{
-              backgroundColor: '#B8401A',
-              color: 'white',
-              fontSize: '11px',
-              fontWeight: 'bold',
-              padding: '2px 6px',
-              borderRadius: '4px',
-            }}>
-              🔥 NEW
+        <div style={{ display: 'flex', gap: '6px', marginBottom: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
+          {ongoing && (
+            <span
+              style={{
+                backgroundColor: '#15803d',
+                color: '#fff',
+                fontSize: '11px',
+                fontWeight: 800,
+                padding: '2px 8px',
+                borderRadius: '999px',
+              }}
+            >
+              🟢 開催中
+            </span>
+          )}
+          {soon && (
+            <span
+              style={{
+                backgroundColor: '#b8401a',
+                color: '#fff',
+                fontSize: '11px',
+                fontWeight: 800,
+                padding: '2px 8px',
+                borderRadius: '999px',
+              }}
+            >
+              🔥 まもなく開催
             </span>
           )}
           {isPast && (
-            <span style={{
-              backgroundColor: '#999',
-              color: 'white',
-              fontSize: '11px',
-              fontWeight: 'bold',
-              padding: '2px 6px',
-              borderRadius: '4px',
-            }}>
+            <span
+              style={{
+                backgroundColor: '#888',
+                color: '#fff',
+                fontSize: '11px',
+                fontWeight: 700,
+                padding: '2px 8px',
+                borderRadius: '999px',
+              }}
+            >
               終了
             </span>
           )}
-          <span style={{
-            backgroundColor: '#F5F5F5',
-            color: '#333',
-            fontSize: '11px',
-            padding: '2px 8px',
-            borderRadius: '4px',
-          }}>
-            {CATEGORY_ICONS[event.category]} {event.category}
+          <span
+            style={{
+              backgroundColor: '#f5efe4',
+              color: '#4a3520',
+              fontSize: '11px',
+              fontWeight: 700,
+              padding: '2px 8px',
+              borderRadius: '6px',
+            }}
+          >
+            {CATEGORY_ICONS[event.category] || '📅'} {event.category}
           </span>
-          <span style={{
-            backgroundColor: regionColor,
-            color: 'white',
-            fontSize: '11px',
-            padding: '2px 8px',
-            borderRadius: '4px',
-          }}>
-            {event.prefecture}
+          <span
+            style={{
+              backgroundColor: regionColor,
+              color: '#fff',
+              fontSize: '11px',
+              fontWeight: 700,
+              padding: '2px 8px',
+              borderRadius: '6px',
+            }}
+          >
+            {event.prefecture || REGION_MAP[event.region] || '全国'}
           </span>
         </div>
 
-        <h3 style={{
-          margin: '0 0 6px 0',
-          fontSize: '14px',
-          fontWeight: '600',
-          color: 'var(--text-primary)',
-          lineHeight: '1.4',
-        }}>
+        <h3
+          style={{
+            margin: '0 0 6px 0',
+            fontSize: '15px',
+            fontWeight: 800,
+            color: 'var(--text-primary)',
+            lineHeight: 1.4,
+          }}
+        >
           {event.title}
         </h3>
 
-        <p style={{
-          margin: '4px 0 8px 0',
-          fontSize: '12px',
-          color: 'var(--text-secondary)',
-        }}>
+        <p
+          style={{
+            margin: '0 0 6px 0',
+            fontSize: '12.5px',
+            fontWeight: 700,
+            color: '#7a5c1e',
+          }}
+        >
           📅 {startStr}
           {endStr && ` 〜 ${endStr}`}
         </p>
 
-        <p style={{
-          margin: '4px 0 10px 0',
-          fontSize: '12px',
-          color: 'var(--text-secondary)',
-          lineHeight: '1.4',
-        }}>
-          {event.description}
-        </p>
+        {event.description && event.description !== event.title && (
+          <p
+            style={{
+              margin: '0 0 10px 0',
+              fontSize: '12.5px',
+              color: 'var(--text-secondary)',
+              lineHeight: 1.55,
+            }}
+          >
+            {event.description}
+          </p>
+        )}
 
-        <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-          {event.location_id && (
-            <Link
-              href={`/facility/${event.location_id}`}
+        <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
+          {event.location_id ? (
+            <>
+              <Link
+                href={`/facility/${event.location_id}`}
+                style={{
+                  fontSize: '12px',
+                  fontWeight: 700,
+                  padding: '5px 10px',
+                  backgroundColor: 'var(--accent-forest)',
+                  color: '#fff',
+                  borderRadius: '8px',
+                  textDecoration: 'none',
+                }}
+              >
+                🏛 {event.facility_name} →
+              </Link>
+              <button
+                type="button"
+                onClick={() => setStamps(toggleWant(event.location_id!))}
+                aria-pressed={isWant}
+                style={{
+                  fontSize: '12px',
+                  fontWeight: 700,
+                  padding: '5px 10px',
+                  borderRadius: '8px',
+                  border: isWant ? '1px solid #d97706' : '1px solid rgba(139, 98, 52, 0.35)',
+                  backgroundColor: isWant ? '#d97706' : '#fff',
+                  color: isWant ? '#fff' : '#78350f',
+                  cursor: 'pointer',
+                }}
+              >
+                {isWant ? '⭐ 行きたい済' : '⭐ 行きたい！'}
+              </button>
+            </>
+          ) : (
+            <span
               style={{
                 fontSize: '12px',
-                padding: '4px 8px',
-                backgroundColor: 'var(--accent-forest)',
-                color: 'white',
-                borderRadius: '4px',
-                textDecoration: 'none',
-                transition: 'opacity 0.2s',
+                padding: '5px 10px',
+                backgroundColor: '#eee8dc',
+                color: '#5c4932',
+                borderRadius: '8px',
+                fontWeight: 600,
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.opacity = '0.9')}
-              onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
             >
-              🏛 {event.facility_name} →
-            </Link>
-          )}
-          {!event.location_id && (
-            <span style={{
-              fontSize: '12px',
-              padding: '4px 8px',
-              backgroundColor: '#DDD',
-              color: '#666',
-              borderRadius: '4px',
-            }}>
               🏛 {event.facility_name}
             </span>
           )}
+
           <a
             href={event.url}
             target="_blank"
             rel="noopener noreferrer"
             style={{
+              marginLeft: 'auto',
               fontSize: '12px',
-              padding: '4px 8px',
+              fontWeight: 800,
+              padding: '5px 12px',
               backgroundColor: 'var(--accent-terracotta)',
-              color: 'white',
-              borderRadius: '4px',
+              color: '#fff',
+              borderRadius: '8px',
               textDecoration: 'none',
-              transition: 'opacity 0.2s',
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.opacity = '0.9')}
-            onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
           >
-            詳細を見る →
+            公式詳細 ↗
           </a>
         </div>
       </div>
     );
   };
 
-  const currentMonth = new Date();
-  const monthYearStr = `${currentMonth.getFullYear()}年${currentMonth.getMonth() + 1}月`;
+  const now = new Date();
+  const monthYearStr = `${now.getFullYear()}年${now.getMonth() + 1}月`;
 
   return (
-    <div style={{ padding: '15px', maxWidth: '900px', margin: '0 auto' }}>
-      <header style={{ marginBottom: '20px', borderBottom: '1px solid #ccc', paddingBottom: '10px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
+    <div style={{ padding: '16px', maxWidth: '940px', margin: '0 auto' }}>
+      <header style={{ marginBottom: '18px', borderBottom: '1px solid rgba(139,98,52,0.2)', paddingBottom: '12px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px', marginBottom: '8px' }}>
           <Link
             href="/"
-            style={{ color: 'var(--accent-terracotta)', textDecoration: 'none', fontSize: '14px' }}
+            style={{ color: 'var(--accent-terracotta)', textDecoration: 'none', fontSize: '13.5px', fontWeight: 700 }}
           >
             ← トップへ
           </Link>
-        </div>
-        <h1 style={{ margin: '0 0 6px 0', fontSize: 'clamp(20px, 5vw, 28px)', color: '#1C150A' }}>
-          🏺 縄文イベント情報
-        </h1>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', flexWrap: 'wrap' }}>
-          <p style={{ margin: 0, fontSize: '13px', color: '#666' }}>
-            {monthYearStr} ・ 全国の遺跡・博物館公式サイトおよびニュースから毎日自動更新
-          </p>
-          <a
-            href="https://x.com/Jomon_Portal"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '5px',
-              backgroundColor: '#1C150A',
-              color: '#fff',
-              fontSize: '12px',
-              fontWeight: 'bold',
-              padding: '5px 12px',
-              borderRadius: '999px',
-              textDecoration: 'none',
-            }}
-          >
-            𝕏 @Jomon_Portal をフォロー
-          </a>
-        </div>
-      </header>
-
-      {/* Region Tabs */}
-      <div style={{ display: 'flex', gap: '8px', marginBottom: '20px', flexWrap: 'wrap', alignItems: 'center' }}>
-        {REGION_TABS.map((region) => {
-          let tabCount = 0;
-          if (region === 'all') {
-            tabCount = upcomingEvents.length + pastEvents.length;
-          } else {
-            const allRegionEvents = [...upcomingEvents, ...pastEvents].filter(e => e.region === region);
-            tabCount = allRegionEvents.length;
-          }
-
-          const isActive = selectedRegion === region;
-          const regionColor = REGION_COLORS[region] || '#666';
-
-          return (
-            <button
-              key={region}
-              onClick={() => setSelectedRegion(region)}
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+            <Link
+              href="/map"
               style={{
-                padding: region === 'all' ? '10px 16px' : '8px 12px',
-                border: 'none',
-                borderRadius: '6px',
-                fontSize: region === 'all' ? '14px' : '13px',
-                fontWeight: isActive ? '700' : region === 'all' ? '600' : '400',
-                cursor: 'pointer',
-                backgroundColor: isActive ? regionColor : region === 'all' ? '#F5E6D3' : '#EEE',
-                color: isActive ? 'white' : region === 'all' ? regionColor : '#333',
-                borderBottom: isActive ? `2px solid ${regionColor}` : 'none',
-                transition: 'all 0.2s ease',
-                boxShadow: region === 'all' && !isActive ? `inset 0 0 0 1px ${regionColor}` : 'none',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '4px',
+                fontSize: '12px',
+                fontWeight: 700,
+                padding: '4px 10px',
+                borderRadius: '999px',
+                background: '#e0f2fe',
+                color: '#0c4a6e',
+                textDecoration: 'none',
               }}
             >
-              <span>{REGION_ICONS[region]}</span>
-              <span>{REGION_MAP[region]} ({tabCount})</span>
-            </button>
-          );
-        })}
+              🗺 地図で探す
+            </Link>
+            <Link
+              href="/stamps"
+              style={{
+                fontSize: '12px',
+                fontWeight: 700,
+                padding: '4px 10px',
+                borderRadius: '999px',
+                background: '#dcfce7',
+                color: '#14532d',
+                textDecoration: 'none',
+              }}
+            >
+              📒 スタンプ帳（⭐{stamps.want.length}）
+            </Link>
+          </div>
+        </div>
+
+        <h1 style={{ margin: '0 0 6px 0', fontSize: 'clamp(20px, 5vw, 27px)', color: '#1C150A' }}>
+          📅 縄文イベント・企画展タイムライン
+        </h1>
+        <p style={{ margin: 0, fontSize: '13px', color: '#666' }}>
+          {monthYearStr} ・ 全国150遺跡・埋蔵文化財センター・博物館の公式情報から毎日自動更新
+        </p>
+      </header>
+
+      {/* 統合フィルタパネル（時系列・カテゴリ・エリア・検索） */}
+      <div
+        style={{
+          background: 'rgba(255, 252, 246, 0.95)',
+          border: '1px solid rgba(139, 98, 52, 0.22)',
+          borderRadius: '14px',
+          padding: '12px',
+          marginBottom: '18px',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '10px',
+        }}
+      >
+        {/* 1段目: 時系列タブ（いま開催中 / これから開催） */}
+        <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+          {(
+            [
+              { key: 'all', label: `すべて（${upcomingEvents.length}）` },
+              { key: 'ongoing', label: `🟢 いま開催中（${ongoingCount}）` },
+              { key: 'soon', label: `📅 これから開催（${futureCount}）` },
+            ] as const
+          ).map((t) => {
+            const active = timeFilter === t.key;
+            return (
+              <button
+                key={t.key}
+                type="button"
+                onClick={() => setTimeFilter(t.key)}
+                style={{
+                  padding: '6px 13px',
+                  borderRadius: '999px',
+                  border: active ? '1.5px solid #b8401a' : '1px solid rgba(139,98,52,0.28)',
+                  backgroundColor: active ? '#b8401a' : '#fff',
+                  color: active ? '#fff' : '#4a3520',
+                  fontSize: '12.5px',
+                  fontWeight: 800,
+                  cursor: 'pointer',
+                }}
+              >
+                {t.label}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* 2段目: カテゴリ切替 */}
+        <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+          {CATEGORY_TABS.map((cat) => {
+            const active = selectedCategory === cat.key;
+            return (
+              <button
+                key={cat.key}
+                type="button"
+                onClick={() => setSelectedCategory(cat.key)}
+                style={{
+                  padding: '5px 11px',
+                  borderRadius: '8px',
+                  border: active ? '1.5px solid #3d2817' : '1px solid rgba(139,98,52,0.24)',
+                  backgroundColor: active ? '#3d2817' : '#fff',
+                  color: active ? '#fef3c7' : '#4a3520',
+                  fontSize: '12px',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                {cat.label}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* 3段目: エリアセレクト + キーワード */}
+        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(130px, 180px) minmax(0, 1fr)', gap: '8px' }}>
+          <select
+            aria-label="エリアで絞り込む"
+            value={selectedRegion}
+            onChange={(e) => setSelectedRegion(e.target.value)}
+            style={{
+              height: '36px',
+              padding: '0 8px',
+              borderRadius: '8px',
+              border: '1.5px solid rgba(139,98,52,0.28)',
+              background: '#fff',
+              fontSize: '12.5px',
+              fontWeight: 700,
+              color: '#2b1f12',
+            }}
+          >
+            {REGION_KEYS.map((r) => (
+              <option key={r} value={r}>
+                🗾 {REGION_MAP[r]}
+              </option>
+            ))}
+          </select>
+          <input
+            type="text"
+            placeholder="🔍 企画展名・施設名・都道府県で絞り込み..."
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            style={{
+              height: '36px',
+              padding: '0 10px',
+              borderRadius: '8px',
+              border: '1.5px solid rgba(139,98,52,0.28)',
+              background: '#fff',
+              fontSize: '12.5px',
+              color: '#2b1f12',
+            }}
+          />
+        </div>
       </div>
 
-      {/* Loading State */}
-      {loading && (
-        <div style={{ textAlign: 'center', padding: '40px 20px', color: '#666' }}>
-          <p style={{ fontSize: '14px' }}>イベント情報を読み込み中...</p>
-        </div>
-      )}
-
-      {/* Upcoming Events */}
-      {!loading && filteredUpcoming.length > 0 && (
-        <div style={{ marginBottom: '30px' }}>
-          <h2 style={{ margin: '0 0 12px 0', fontSize: 'clamp(16px, 4vw, 18px)', color: 'var(--accent-terracotta)', borderBottom: '2px solid var(--accent-terracotta)', paddingBottom: '8px' }}>
-            🔥 開催中・直近のイベント
+      {/* 開催中・今後のイベント */}
+      {filteredUpcoming.length > 0 ? (
+        <div style={{ marginBottom: '28px' }}>
+          <h2
+            style={{
+              margin: '0 0 12px 0',
+              fontSize: 'clamp(16px, 4vw, 18px)',
+              color: 'var(--accent-terracotta)',
+              borderBottom: '2px solid var(--accent-terracotta)',
+              paddingBottom: '6px',
+            }}
+          >
+            🔥 該当イベント（{filteredUpcoming.length}件）
           </h2>
           {filteredUpcoming.map((event) => (
             <EventCard key={event.id} event={event} isPast={false} />
           ))}
         </div>
-      )}
-
-      {/* Empty State for Upcoming */}
-      {!loading && filteredUpcoming.length === 0 && (
-        <div style={{
-          backgroundColor: 'var(--bg-card)',
-          border: '2px dashed var(--glass-border)',
-          borderRadius: '14px',
-          padding: '40px 20px',
-          marginBottom: '30px',
-          textAlign: 'center',
-          color: 'var(--text-secondary)',
-        }}>
-          <p style={{ fontSize: '18px', margin: '0 0 8px 0' }}>🏺</p>
-          <p style={{ fontSize: '14px', margin: '0', fontWeight: '500' }}>
-            現在、この地方のイベント情報はありません。<br />発掘調査中...
+      ) : (
+        <div
+          style={{
+            backgroundColor: 'var(--bg-card)',
+            border: '2px dashed var(--glass-border)',
+            borderRadius: '14px',
+            padding: '34px 20px',
+            marginBottom: '28px',
+            textAlign: 'center',
+            color: 'var(--text-secondary)',
+          }}
+        >
+          <p style={{ fontSize: '18px', margin: '0 0 6px 0' }}>🏺</p>
+          <p style={{ fontSize: '13.5px', margin: 0 }}>
+            選択中の条件に一致する開催中・予定イベントはありません。条件を緩めてご覧ください。
           </p>
         </div>
       )}
 
-      {/* Past Events */}
-      {!loading && filteredPast.length > 0 && (
-        <div style={{ marginBottom: '32px' }}>
-          <h2 style={{ margin: '0 0 12px 0', fontSize: 'clamp(16px, 4vw, 18px)', color: '#999', borderBottom: '2px solid #DDD', paddingBottom: '8px' }}>
-            📜 終了したイベント
+      {/* 終了したイベント */}
+      {filteredPast.length > 0 && (
+        <div style={{ marginBottom: '30px' }}>
+          <h2
+            style={{
+              margin: '0 0 12px 0',
+              fontSize: 'clamp(15px, 3.8vw, 17px)',
+              color: '#888',
+              borderBottom: '1px solid #ddd',
+              paddingBottom: '6px',
+            }}
+          >
+            📜 終了したイベント（{filteredPast.length}件）
           </h2>
           {filteredPast.map((event) => (
             <EventCard key={event.id} event={event} isPast={true} />
@@ -408,8 +603,7 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
         </div>
       )}
 
-      {/* 縄文サバイバー宣伝バナー */}
-      <SurvivorBanner marginTop="36px" marginBottom="20px" />
+      <SurvivorBanner marginTop="32px" marginBottom="20px" />
     </div>
   );
 }
