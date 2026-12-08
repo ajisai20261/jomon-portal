@@ -27,8 +27,8 @@ const REGION_JA: Record<string, string> = {
 };
 
 const FILTERS: Array<{ key: FilterKey; label: string }> = [
-  { key: 'all', label: 'すべて（11）' },
-  { key: 'nt', label: '👑 国宝土偶（4）' },
+  { key: 'all', label: 'すべて（14）' },
+  { key: 'nt', label: '👑 国宝土偶（5）' },
   { key: 'hokkaido_tohoku', label: '北海道・東北' },
   { key: 'kanto_koshin', label: '関東・甲信' },
   { key: 'west_tokai', label: '東海・西日本' },
