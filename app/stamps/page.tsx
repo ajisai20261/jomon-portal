@@ -49,7 +49,14 @@ export default function StampsPage() {
             🗺 地図で探す
           </Link>
           <Link href="/dogu" className={styles.navPill}>
-            🗿 土偶に会う
+            <img
+              src="/images/survivor-icons/dogu_shakoki.png"
+              alt=""
+              width={15}
+              height={15}
+              style={{ width: 15, height: 15, objectFit: 'contain', verticalAlign: '-3px', marginRight: 4 }}
+            />
+            土偶に会う
           </Link>
         </div>
       </div>

@@ -77,7 +77,7 @@ export function getJomonRank(visitedCount: number): { title: string; badge: stri
   if (visitedCount >= 150) return { title: '完全制覇・縄文神', badge: '👑' };
   if (visitedCount >= 100) return { title: '縄文の賢者', badge: '🌟' };
   if (visitedCount >= 60) return { title: '大集落の長', badge: '🔥' };
-  if (visitedCount >= 30) return { title: '土偶マスター', badge: '🗿' };
+  if (visitedCount >= 30) return { title: '土偶マスター', badge: '🏺' };
   if (visitedCount >= 15) return { title: '列島探検家', badge: '🛶' };
   if (visitedCount >= 5) return { title: '貝塚ハンター', badge: '🐚' };
   if (visitedCount >= 1) return { title: '旅立ちの縄文人', badge: '🌿' };

@@ -6,7 +6,7 @@ import DoguExplorer, { type SimpleFacility } from './_components/DoguExplorer';
 import styles from './page.module.css';
 
 const PAGE_URL = 'https://www.jomon-portal.jp/dogu';
-const PAGE_TITLE = '🗿 縄文土偶アイコン図鑑・会いに行ける博物館ガイド（国宝土偶・遮光器・ハート形・釈迦堂など全11種） | Jomon Portal';
+const PAGE_TITLE = '🏺 縄文土偶アイコン図鑑・会いに行ける博物館ガイド（国宝土偶・遮光器・ハート形・釈迦堂など全11種） | Jomon Portal';
 const PAGE_DESCRIPTION =
   '国宝土偶（縄文のビーナス・合掌土偶・中空土偶・縄文の女神）をはじめ、遮光器土偶・ハート形土偶・釈迦堂の土偶・板状土偶・上黒岩の線刻礫ヴィーナスなど全11種の土偶アイコンから、実物に会える全国の縄文遺跡・博物館を探せるビジュアルガイド。';
 
@@ -77,7 +77,16 @@ export default function DoguPage() {
       </nav>
 
       <header className={styles.hero}>
-        <span className={styles.heroBadge}>🗿 国宝土偶＋全国を代表する縄文土偶・ヴィーナス 全11種</span>
+        <span className={styles.heroBadge}>
+          <img
+            src="/images/survivor-icons/dogu_shakoki.png"
+            alt=""
+            width={16}
+            height={16}
+            style={{ width: 16, height: 16, objectFit: 'contain', verticalAlign: '-3px', marginRight: 5 }}
+          />
+          国宝土偶＋全国を代表する縄文土偶・ヴィーナス 全11種
+        </span>
         <h1 className={styles.h1}>土偶アイコンから、会いに行ける縄文遺跡・博物館を探す</h1>
       </header>
 

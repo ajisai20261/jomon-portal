@@ -141,10 +141,10 @@ export default function PageContent({
   const newestRegion = facilitiesData[facilitiesData.length - 1]?.region ?? null;
   const allTags = Array.from(new Set(facilitiesData.flatMap((f) => f.tags)));
 
-  const QUICK_TAGS = [
+  const QUICK_TAGS: Array<{ key: string; label: string; iconSrc?: string }> = [
     { key: "世界遺産", label: "🌍 世界遺産" },
     { key: "国宝", label: "👑 国宝" },
-    { key: "土偶", label: "🗿 土偶" },
+    { key: "土偶", label: "土偶", iconSrc: "/images/survivor-icons/dogu_shakoki.png" },
     { key: "博物館", label: "🏛 博物館" },
   ];
 
@@ -744,6 +744,15 @@ export default function PageContent({
                       onClick={() => setSelectedType((prev) => (prev === item.key ? "" : item.key))}
                       aria-pressed={active}
                     >
+                      {item.iconSrc && (
+                        <img
+                          src={item.iconSrc}
+                          alt=""
+                          width={16}
+                          height={16}
+                          style={{ width: 16, height: 16, objectFit: "contain", verticalAlign: "-3px", marginRight: 4 }}
+                        />
+                      )}
                       {item.label}
                     </button>
                   );
@@ -751,7 +760,14 @@ export default function PageContent({
               </div>
               <div className={styles.specialNavLinks}>
                 <Link href="/dogu" className={styles.doguGuideLink}>
-                  🗿 土偶に会う
+                  <img
+                    src="/images/survivor-icons/dogu_shakoki.png"
+                    alt=""
+                    width={17}
+                    height={17}
+                    style={{ width: 17, height: 17, objectFit: "contain", marginRight: 4 }}
+                  />
+                  土偶に会う
                 </Link>
                 <Link href="/map" className={styles.mapGuideLink}>
                   🗺 地図で探す
