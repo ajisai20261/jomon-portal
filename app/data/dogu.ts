@@ -22,7 +22,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '長野県・八ヶ岳山麓',
     areaGroup: 'kanto_koshin',
     isNationalTreasure: true,
-    icon: '/images/survivor-icons/unique_jomon_venus.png',
+    icon: '/images/survivor-icons/unique_jomon_venus.png?v=2',
     tagline: '雲母がきらめく、日本初の国宝土偶',
     description:
       '長野県茅野市の棚畑遺跡からほぼ完全な形で出土した妊婦姿の土偶。胎土に雲母（うんも）が混ぜられており、光に当たるとほのかに輝きます。豊かな生命力と均整のとれた造形は縄文中期文化の象徴です。',
@@ -50,7 +50,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '青森県・八戸',
     areaGroup: 'hokkaido_tohoku',
     isNationalTreasure: true,
-    icon: '/images/survivor-icons/unique_gassho_dogu.png',
+    icon: '/images/survivor-icons/unique_gassho_dogu.png?v=2',
     tagline: '膝を立てて手を合わせる、祈りの国宝土偶',
     description:
       '青森県八戸市の風張1遺跡から出土。体育座りのように膝を立て、胸の前で両手を合わせる姿は極めて珍しく、縄文人の深い祈りや出産・再生への願いが込められていると考えられています。',
@@ -64,7 +64,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '北海道・函館',
     areaGroup: 'hokkaido_tohoku',
     isNationalTreasure: true,
-    icon: '/images/survivor-icons/unique_chuku_dogu.png',
+    icon: '/images/survivor-icons/unique_chuku_dogu.png?v=2',
     tagline: '国内最大級の中空構造を誇る北海道唯一の国宝',
     description:
       '北海道函館市の著保内野（ちょぼないの）遺跡から出土した高さ41.5cmの中空土偶。内部が空洞で薄く精巧に作られており、繊細な縄文と眉・鼻・口の優美な造形は高度な焼成技術の結晶です。',
@@ -78,7 +78,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '山形県・舟形町',
     areaGroup: 'hokkaido_tohoku',
     isNationalTreasure: true,
-    icon: '/images/survivor-icons/unique_jomon_megami.png',
+    icon: '/images/survivor-icons/unique_jomon_megami.png?v=2',
     tagline: '高さ45cm・日本最大の立像国宝土偶',
     description:
       '山形県舟形町の西ノ前遺跡から出土した高さ45cmの日本最大級の土偶。8頭身に近いすらりとしたプロポーションとデフォルメされた美しい曲線は、現代アートのような洗練さを感じさせます。',
