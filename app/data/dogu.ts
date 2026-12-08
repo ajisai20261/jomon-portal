@@ -130,7 +130,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期（約3,500年前）',
     regionLabel: '群馬県・関東甲信',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/dogu_heart.png',
+    icon: '/images/survivor-icons/dogu_heart_v2.png',
     tagline: 'ハート型の顔に癒やされる群馬発のユニークな土偶',
     description:
       '顔を正面から見ると愛らしいハート型に見えることから名付けられた縄文後期の土偶。群馬県東吾妻町の郷原遺跡出土品が特に有名で、関東甲信〜東北南部にかけて広く分布しました。',
