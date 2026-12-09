@@ -4463,7 +4463,7 @@
     "address": "北海道礼文郡礼文町香深村字ワウシ958-4（町民活動総合センター「ピスカ21」1階）",
     "description": "礼文島の久種湖と海岸の間にできた高さ10mの砂丘上に広がる縄文時代中期〜後期の集落遺跡。出土品は国の重要文化財「北海道船泊遺跡出土品」に指定されています。香深港フェリーターミナル近くの町民活動総合センター「ピスカ21」1階にある礼文町郷土資料館（公開8:30〜17:00）にて、太古のジオラマや出土品が展示されています。",
     "url": "https://rebun-museum.org/access.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_funadomari_harpoon.png",
     "tags": [
       "博物館",
       "土器"
@@ -4584,7 +4584,7 @@
     "address": "東京都北区上中里2-19（関連展示：北区飛鳥山博物館 東京都北区王子1-1-3）",
     "description": "カキやハマグリの水産加工場としての機能を備えていたことで知られる東京都北区の貝塚遺跡。飛鳥山公園内の北区飛鳥山博物館にて、中里貝塚の標本をはじめ北区周辺の考古資料を見学できます（※博物館は10:00〜17:00・発券16:30まで。月曜［祝日の場合翌平日］・年末年始［12/28〜1/4］休館。常設展示室一般300円・65歳以上150円・小中高100円）。",
     "url": "https://www.city.kita.lg.jp/museum/visit/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_nakazato_oyster.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -4614,7 +4614,7 @@
     "address": "東京都東村山市多摩湖町四丁目3番地（八国山たいけんの里）",
     "description": "縄文時代の高度な漆工技術が明らかになったことで知られる重要遺跡。出土遺物は近隣の体験・展示施設「八国山たいけんの里」で展示されており、文化財ウィークには下宅部遺跡漆工関連出土品（東京都指定文化財）が特別公開されます（※9:30〜17:00・入館16:30まで。月・火曜［祝日の場合開館し翌日以降休館］・年末年始休館）。",
     "url": "https://www.city.higashimurayama.tokyo.jp/shisetsu/koen/taikennosato/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_shimoyakebe_lacquer.png",
     "tags": [
       "博物館",
       "土器"
@@ -4852,11 +4852,12 @@
     "region": "Kinki",
     "prefecture": "三重県",
     "address": "三重県松阪市外五曲町1番地（松阪市文化財センター はにわ館／遺跡現地：松阪市国道368号線下）",
-    "description": "国道368号線沿い（国道下、専用駐車場あり）に所在する遺跡。松阪市内の文化財展示・整理拠点である「松阪市文化財センター はにわ館」（9:00〜17:00・月曜［祝日の場合翌日］・祝日翌日・年末年始休館、大人110円・18歳以下無料）とあわせて地域の考古歴史を学べます。",
+    "description": "約1万1,000年前（縄文時代草創期）の「日本最古級の土偶」が出土したことで知られる重要遺跡。国道368号線沿い（国道下、専用駐車場あり）に所在します。松阪市内の文化財展示・整理拠点である「松阪市文化財センター はにわ館」（9:00〜17:00・月曜［祝日の場合翌日］・祝日翌日・年末年始休館、大人110円・18歳以下無料）とあわせて地域の考古歴史を学べます。",
     "url": "https://www.city.matsusaka.mie.jp/site/bunkazai-center/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_kayumi_ijiri_dogu.png",
     "tags": [
       "博物館",
+      "土偶",
       "土器"
     ],
     "lat": 34.578011,
@@ -4867,7 +4868,7 @@
       "car": "はにわ館は伊勢自動車道「松阪IC」から約7〜10分（図書館裏等の無料駐車場利用）。遺跡現地は松阪ICから約30分",
       "rank": "B"
     },
-    "copy": "櫛田川流域の遺跡と松阪の考古拠点",
+    "copy": "日本最古級の土偶が出土した縄文草創期の遺跡",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -4884,7 +4885,7 @@
     "address": "島根県大田市三瓶町多根ロ58-2",
     "description": "島根県大田市にある縄文時代の森（三瓶小豆原埋没林）を見学できる施設で、日本遺産「石見の火山が伝える悠久の歴史」構成文化財に認定されています（※9:00〜17:00・最終入場16:30。火曜［祝日の場合翌平日］・3月と12月第1月〜金曜・年末年始［12/28〜1/1］休館。有料・無料駐車場あり）。",
     "url": "https://www.nature-sanbe.jp/azukihara/",
-    "thumbnail": "/images/survivor-icons/landmark_wood_circle.png",
+    "thumbnail": "/images/survivor-icons/unique_sanbe_buried_forest.png",
     "tags": [
       "博物館"
     ],
@@ -4975,7 +4976,7 @@
     "address": "鹿児島県南さつま市加世田村原5丁目（関連資料館：加世田郷土資料館 南さつま市川畑2650番地1）",
     "description": "縄文時代草創期（約1万2,000年前）の移動生活から定住生活への発展過程をよく示す国指定史跡。舟形配石炉や煙道付炉穴などの重要な遺構が確認されています。地域の歴史資料を扱う加世田郷土資料館（入館無料・9:00〜17:00・火曜［祝日の場合翌日］・祝日・年末年始休館）とあわせて見学できます。",
     "url": "https://kanko-minamisatsuma.jp/spot/10777/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_kakoinohara_hearth.png",
     "tags": [
       "博物館",
       "土器"
