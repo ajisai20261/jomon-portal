@@ -45,7 +45,7 @@ function getStationWalkableSpots(): StationSpot[] {
 const SITE_URL = 'https://www.jomon-portal.jp';
 const PAGE_TITLE = '縄文遺跡めぐりモデルコース＆駅チカ特集（日帰り・1泊2日・車なしOK）｜JOMON PORTAL';
 const PAGE_DESC =
-  '青森・世界遺産1泊2日、八ヶ岳・国宝土偶めぐり、東京・千葉の車なし電車日帰り、函館・中空土偶、南九州・縄文草創期の5大モデルコースと、全国の最寄り駅から徒歩15分以内で行ける「駅チカ縄文スポット」を一覧で紹介。';
+  '青森・世界遺産1泊2日、八ヶ岳・国宝土偶めぐり、千葉・市川〜加曽利貝塚の車なし日帰り、函館・中空土偶、南九州・縄文草創期の5大モデルコースと、首都圏をはじめ全国の最寄り駅から徒歩15分以内で行ける「駅チカ縄文スポット」を一覧で紹介。';
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -73,23 +73,28 @@ export const metadata: Metadata = {
   },
 };
 
+const METRO_PREFS = new Set(['東京都', '神奈川県', '千葉県', '埼玉県']);
+
 export default function CoursesPage() {
   const stationSpots = getStationWalkableSpots();
+  const metroSpots = stationSpots.filter((s) => METRO_PREFS.has(s.facility.prefecture));
+  const otherSpots = stationSpots.filter((s) => !METRO_PREFS.has(s.facility.prefecture));
+
   const stationGroups = [
     {
-      key: '5min',
-      title: '🚶‍♂️ 最寄り駅から徒歩5分以内（超駅チカ！）',
-      items: stationSpots.filter((s) => s.walkMins <= 5),
+      key: 'metro',
+      title: '🏙 首都圏（東京・千葉など）の駅チカ縄文スポット',
+      items: metroSpots,
     },
     {
-      key: '10min',
-      title: '🚶‍♂️ 最寄り駅から徒歩6〜10分',
-      items: stationSpots.filter((s) => s.walkMins >= 6 && s.walkMins <= 10),
+      key: 'nationwide-5min',
+      title: '🚃 全国の超駅チカ縄文スポット（最寄り駅から徒歩5分以内）',
+      items: otherSpots.filter((s) => s.walkMins <= 5),
     },
     {
-      key: '15min',
-      title: '🚶‍♂️ 最寄り駅から徒歩11〜15分',
-      items: stationSpots.filter((s) => s.walkMins >= 11 && s.walkMins <= 15),
+      key: 'nationwide-15min',
+      title: '🚶‍♂️ 全国の駅チカ縄文スポット（最寄り駅から徒歩6〜15分）',
+      items: otherSpots.filter((s) => s.walkMins >= 6 && s.walkMins <= 15),
     },
   ].filter((g) => g.items.length > 0);
 
