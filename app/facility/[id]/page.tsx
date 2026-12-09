@@ -159,18 +159,25 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     const facility = facilitiesData.find((f) => f.id === id) as Facility | undefined;
     if (!facility) return { title: '施設が見つかりません' };
 
-    const descBase = facility.description ? (facility.description as string).substring(0, 120) : '';
-    const metaDesc = `${descBase}（${facility.prefecture}）`;
+    const descBase = facility.description ? (facility.description as string).replace(/\s+/g, ' ').trim() : '';
+    const shortDesc = descBase.length > 78 ? `${descBase.substring(0, 78)}…` : descBase;
+    const accessSnippet = facility.access?.train
+        ? `アクセス：${facility.access.train.substring(0, 32)}。`
+        : facility.access?.car
+            ? `車アクセス：${facility.access.car.substring(0, 32)}。`
+            : '';
+    const metaDesc = `${facility.prefecture}「${facility.name}」の見どころ・アクセス・開催中イベント情報。${shortDesc}${accessSnippet ? ` ${accessSnippet}` : ''}周辺の縄文遺跡もあわせてチェックできます。`;
+    const fullTitle = `【${facility.prefecture}】${facility.name}の見どころ・アクセス・イベント情報｜JOMON PORTAL`;
     const ogImageUrl = `https://www.jomon-portal.jp/api/og/facility/${facility.id}/`;
     return {
-        title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
+        title: { absolute: fullTitle },
         description: metaDesc,
-        keywords: [facility.name, facility.prefecture, ...facility.tags, '縄文', '遺跡', '博物館', '縄文時代', 'JOMON PORTAL'],
+        keywords: [facility.name, facility.prefecture, ...facility.tags, '縄文', '遺跡', '博物館', '縄文時代', 'アクセス', 'イベント', 'JOMON PORTAL'],
         alternates: {
             canonical: `https://www.jomon-portal.jp/facility/${facility.id}`,
         },
         openGraph: {
-            title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
+            title: fullTitle,
             description: metaDesc,
             url: `https://www.jomon-portal.jp/facility/${facility.id}`,
             siteName: 'JOMON PORTAL',
@@ -180,7 +187,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
         },
         twitter: {
             card: 'summary_large_image',
-            title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
+            title: fullTitle,
             description: metaDesc,
             images: [ogImageUrl],
         },
@@ -238,10 +245,52 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
 
     const BASE_URL = "https://www.jomon-portal.jp";
     const regionLabel = REGION_LABELS[facility.region] ?? facility.region;
+    const prefInfo = getPrefByName(facility.prefecture);
+    const prefHref = prefInfo ? `/pref/${prefInfo.slug}` : `/?pref=${encodeURIComponent(facility.prefecture)}`;
+    const prefFullUrl = `${BASE_URL}${prefHref}`;
+
+    // 同じ特徴の縄文遺跡（テーマ横串リンク：距離順と重複しない3件）
+    const FEATURE_PRIORITY = ["世界遺産", "国宝", "土偶", "環状列石", "貝塚", "土器", "博物館"];
+    const primaryFeatureTag =
+        FEATURE_PRIORITY.find((t) => facility.tags.includes(t)) ?? facility.tags[0] ?? null;
+    const nearbyIds = new Set(relatedFacilities.map((r) => r.id));
+    const sameFeatureFacilities = primaryFeatureTag
+        ? facilitiesData
+            .filter((f) => f.id !== facility.id && !nearbyIds.has(f.id) && f.tags.includes(primaryFeatureTag))
+            .sort((a, b) => {
+                const aSamePref = a.prefecture === facility.prefecture ? 2 : a.region === facility.region ? 1 : 0;
+                const bSamePref = b.prefecture === facility.prefecture ? 2 : b.region === facility.region ? 1 : 0;
+                if (bSamePref !== aSamePref) return bSamePref - aSamePref;
+                return a.id.localeCompare(b.id);
+            })
+            .slice(0, 3)
+        : [];
 
     const schemaType = facility.tags.some(t => ["博物館", "資料館"].includes(t))
         ? "Museum"
         : "LandmarksOrHistoricalBuildings";
+
+    const eventJsonLd = directEvents.slice(0, 4).map((ev) => ({
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": ev.title,
+        "startDate": ev.date_start,
+        "endDate": ev.date_end || ev.date_start,
+        "url": ev.url || `${BASE_URL}/facility/${facility.id}`,
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+            "@type": "Place",
+            "name": facility.name,
+            "address": {
+                "@type": "PostalAddress",
+                "addressRegion": facility.prefecture,
+                "streetAddress": facility.address,
+                "addressCountry": "JP",
+            },
+        },
+        ...(ev.description ? { "description": ev.description } : {}),
+    }));
 
     const jsonLd = [
         {
@@ -249,11 +298,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             "@type": [schemaType, "TouristAttraction"],
             "name": facility.name,
             "description": facility.description,
-            "url": facility.url || `${BASE_URL}/facility/${facility.id}/`,
+            "url": `${BASE_URL}/facility/${facility.id}`,
+            ...(facility.url ? { "sameAs": facility.url } : {}),
+            "publicAccess": true,
             "image": facility.thumbnail ? `${BASE_URL}${facility.thumbnail}` : undefined,
             "address": {
                 "@type": "PostalAddress",
-                "addressLocality": facility.prefecture,
+                "addressRegion": facility.prefecture,
                 "streetAddress": facility.address,
                 "addressCountry": "JP"
             },
@@ -270,10 +321,11 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             "itemListElement": [
                 { "@type": "ListItem", "position": 1, "name": "ホーム", "item": BASE_URL },
                 { "@type": "ListItem", "position": 2, "name": `${regionLabel}の縄文遺跡`, "item": `${BASE_URL}/?region=${facility.region}` },
-                { "@type": "ListItem", "position": 3, "name": facility.prefecture, "item": `${BASE_URL}/?pref=${encodeURIComponent(facility.prefecture)}` },
-                { "@type": "ListItem", "position": 4, "name": facility.name, "item": `${BASE_URL}/facility/${facility.id}/` },
+                { "@type": "ListItem", "position": 3, "name": `${facility.prefecture}の縄文遺跡`, "item": prefFullUrl },
+                { "@type": "ListItem", "position": 4, "name": facility.name, "item": `${BASE_URL}/facility/${facility.id}` },
             ],
         },
+        ...eventJsonLd,
     ];
 
     return (
@@ -295,7 +347,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         </Link>
                     </li>
                     <li className={styles.breadcrumbItem}>
-                        <Link href={`/?pref=${encodeURIComponent(facility.prefecture)}`} className={styles.breadcrumbLink}>
+                        <Link href={prefHref} className={styles.breadcrumbLink}>
                             {facility.prefecture}
                         </Link>
                     </li>
@@ -448,12 +500,12 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 {/* Main Content */}
                 <div className={hasSidebarContent ? styles.contentGrid : styles.contentGridSingle}>
                     <section className={styles.mainInfo}>
-                        <h2 className={styles.sectionTitle}>施設概要</h2>
+                        <h2 className={styles.sectionTitle}>{facility.name}の見どころ・施設概要</h2>
                         <p className={styles.description}>{facility.description}</p>
 
                         {facility.access ? (
                             <div className={styles.accessSection}>
-                                <h2 className={styles.sectionTitle}>アクセス情報</h2>
+                                <h2 className={styles.sectionTitle}>アクセス情報（電車・バス・車・地図）</h2>
                                 <div className={styles.accessBox}>
                                     {facility.access.train ? (
                                         <div className={styles.accessSections}>
@@ -546,10 +598,10 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 </div>
             </article>
 
-            {/* 関連遺跡セクション */}
+            {/* 関連遺跡セクション（距離順） */}
             {relatedFacilities.length > 0 && (
                 <section className={styles.relatedSection}>
-                    <h2 className={styles.relatedTitle}>近くの縄文遺跡</h2>
+                    <h2 className={styles.relatedTitle}>あわせて巡りたい近くの縄文遺跡・博物館</h2>
                     <div className={styles.relatedGrid}>
                         {relatedFacilities.map(rel => (
                             <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
@@ -576,6 +628,99 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     </div>
                 </section>
             )}
+
+            {/* 同じ特徴の縄文遺跡（テーマ横串リンク） */}
+            {sameFeatureFacilities.length > 0 && primaryFeatureTag && (
+                <section className={styles.relatedSection}>
+                    <h2 className={styles.relatedTitle}>同じ特徴の縄文遺跡・博物館（{primaryFeatureTag}）</h2>
+                    <div className={styles.relatedGrid}>
+                        {sameFeatureFacilities.map(rel => (
+                            <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
+                                <div className={styles.relatedImageWrapper}>
+                                    <Image
+                                        src={rel.thumbnail || ''}
+                                        alt={rel.name}
+                                        fill
+                                        sizes="(max-width: 768px) 100vw, 320px"
+                                        className={styles.relatedImage}
+                                    />
+                                </div>
+                                <div className={styles.relatedCardBody}>
+                                    <p className={styles.relatedName}>{rel.name}</p>
+                                    <div className={styles.relatedMeta}>
+                                        <span className={styles.relatedPref}>{rel.prefecture}</span>
+                                        {rel.tags.slice(0, 2).map(tag => (
+                                            <span key={tag} className={styles.relatedTag}>{tag}</span>
+                                        ))}
+                                    </div>
+                                </div>
+                            </Link>
+                        ))}
+                    </div>
+                </section>
+            )}
+
+            {/* 関連ガイド・都道府県一覧への文脈リンク */}
+            <nav
+                aria-label="関連ガイド"
+                style={{
+                    display: "flex",
+                    flexWrap: "wrap",
+                    gap: "10px",
+                    marginTop: "20px",
+                    justifyContent: "center",
+                }}
+            >
+                {prefInfo && (
+                    <Link
+                        href={`/pref/${prefInfo.slug}`}
+                        style={{
+                            padding: "8px 14px",
+                            borderRadius: "999px",
+                            border: "1px solid rgba(139, 98, 52, 0.3)",
+                            background: "#fcf8f0",
+                            color: "#5c3d1e",
+                            fontSize: "0.86rem",
+                            fontWeight: 600,
+                            textDecoration: "none",
+                        }}
+                    >
+                        🗾 {facility.prefecture}の縄文遺跡をすべて見る →
+                    </Link>
+                )}
+                {(facility.tags.includes("土偶") || facility.tags.includes("国宝")) && (
+                    <Link
+                        href="/dogu"
+                        style={{
+                            padding: "8px 14px",
+                            borderRadius: "999px",
+                            border: "1px solid rgba(139, 98, 52, 0.3)",
+                            background: "#fcf8f0",
+                            color: "#5c3d1e",
+                            fontSize: "0.86rem",
+                            fontWeight: 600,
+                            textDecoration: "none",
+                        }}
+                    >
+                        🏺 国宝・重要文化財の土偶図鑑を見る →
+                    </Link>
+                )}
+                <Link
+                    href="/history"
+                    style={{
+                        padding: "8px 14px",
+                        borderRadius: "999px",
+                        border: "1px solid rgba(139, 98, 52, 0.3)",
+                        background: "#fcf8f0",
+                        color: "#5c3d1e",
+                        fontSize: "0.86rem",
+                        fontWeight: 600,
+                        textDecoration: "none",
+                    }}
+                >
+                    📚 縄文時代とは（6時期・地域差解説） →
+                </Link>
+            </nav>
             {/* 縄文サバイバー宣伝バナー */}
             <SurvivorBanner marginTop="24px" marginBottom="16px" />
 

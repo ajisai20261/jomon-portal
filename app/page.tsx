@@ -82,5 +82,35 @@ function loadDataSync() {
 
 export default async function Home() {
   const { facilities, events } = loadDataSync();
-  return <PageContent facilitiesData={facilities} eventsData={events} />;
+  const SITE_URL = "https://www.jomon-portal.jp";
+  const collectionJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${SITE_URL}/#collection`,
+    url: SITE_URL,
+    name: `全国${facilities.length}カ所の縄文遺跡・博物館一覧｜JOMON PORTAL`,
+    description: `全国${facilities.length}カ所の縄文遺跡・考古博物館を都道府県や世界遺産・国宝・土偶・貝塚などの特徴から検索できる総合データベース。`,
+    inLanguage: "ja",
+    mainEntity: {
+      "@type": "ItemList",
+      name: "全国の主な縄文遺跡・博物館",
+      numberOfItems: facilities.length,
+      itemListElement: facilities.slice(0, 30).map((f, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: f.name,
+        url: `${SITE_URL}/facility/${f.id}`,
+      })),
+    },
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
+      />
+      <PageContent facilitiesData={facilities} eventsData={events} />
+    </>
+  );
 }

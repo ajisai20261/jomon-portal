@@ -103,13 +103,15 @@ export default function PageContent({
   const observerRef = useRef<IntersectionObserver | null>(null);
   const visibleIndicesRef = useRef(new Set<number>());
 
-  // URLパラメータ（?region= / ?pref=）からフィルター初期化
+  // URLパラメータ（?region= / ?pref= / ?q=）からフィルター初期化
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const region = params.get("region");
     const pref = params.get("pref");
+    const q = params.get("q");
     if (region && Object.keys(REGION_LABELS).includes(region)) setSelectedRegion(region);
     if (pref) setSelectedPrefecture(pref);
+    if (q) setSearchQuery(q);
   }, []);
 
   // イベント情報を処理（開催中・今後のイベントからランダムに最大5件選出）
@@ -365,7 +367,7 @@ export default function PageContent({
             >
               <img
                 src="/images/jomon_portal_logo.webp"
-                alt="Jomon Portal"
+                alt={`全国${facilitiesData.length}カ所の縄文遺跡・博物館を探せる縄文ポータル｜JOMON PORTAL`}
                 width={148}
                 height={148}
                 style={{
@@ -498,7 +500,10 @@ export default function PageContent({
 
         {/* ── 1.5 直近イベント＆縄文サバイバー ローテーションバナー ── */}
         {activeSlide && (
-          <div style={{ padding: "0 14px", maxWidth: "928px", margin: "20px auto 4px" }}>
+          <section aria-label="開催中・予定の縄文イベント・企画展" style={{ padding: "0 14px", maxWidth: "928px", margin: "20px auto 4px" }}>
+            <h2 style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", clip: "rect(0, 0, 0, 0)", whiteSpace: "nowrap", border: 0 }}>
+              開催中・予定の縄文イベント・企画展
+            </h2>
             <div
               role="link"
               tabIndex={0}
@@ -660,11 +665,14 @@ export default function PageContent({
                 )}
               </div>
             </div>
-          </div>
+          </section>
         )}
 
         {/* ── 2. 遺跡一覧 ── */}
         <section className={`${styles.section} container`}>
+          <h2 style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", clip: "rect(0, 0, 0, 0)", whiteSpace: "nowrap", border: 0 }}>
+            全国の縄文遺跡・博物館一覧（全{facilitiesData.length}件）
+          </h2>
           {/* スマホ最適化 統合検索・絞り込みパネル */}
           <div className={styles.filterPanel}>
             {/* 1段目: 検索ボックス + 近い順トグル */}
@@ -792,6 +800,9 @@ export default function PageContent({
                 </Link>
                 <Link href="/map" className={styles.mapGuideLink}>
                   🗺 地図で探す
+                </Link>
+                <Link href="/pref" className={styles.mapGuideLink}>
+                  🗾 都道府県別
                 </Link>
                 <Link href="/stamps" className={styles.stampGuideLink}>
                   📒 スタンプ帳

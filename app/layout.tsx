@@ -5,6 +5,7 @@ import { unstable_noStore as noStore } from "next/cache";
 // System fonts fallback used in globals.css
 import Footer from "./components/Footer";
 import PageViewTracker from "./components/PageViewTracker";
+import facilitiesRaw from "./data/facilities.json";
 import "./globals.css";
 
 export const dynamic = "force-dynamic";
@@ -18,13 +19,15 @@ export const viewport: Viewport = {
 
 const SITE_URL = "https://www.jomon-portal.jp";
 const SITE_NAME = "JOMON PORTAL（縄文ポータル）";
+const FACILITY_COUNT = facilitiesRaw.length;
+const DEFAULT_TITLE = `JOMON PORTAL｜全国${FACILITY_COUNT}カ所の縄文遺跡・博物館・土偶・イベント情報`;
 const DEFAULT_DESC =
-  "全国150カ所の縄文遺跡・博物館・資料館の見どころ・アクセス情報、最新の縄文企画展・イベント情報、無料ブラウザゲーム『縄文サバイバー』を網羅する縄文文化ポータルサイト。";
+  `全国${FACILITY_COUNT}カ所の縄文遺跡・考古博物館を都道府県や「世界遺産・国宝・土偶・貝塚・環状列石」から探せる縄文ポータル。開催中の企画展・体験イベント情報や国宝土偶図鑑、無料ブラウザゲーム『縄文サバイバー』も公開中。`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "JOMON PORTAL｜全国150カ所の縄文遺跡・博物館・イベント情報",
+    default: DEFAULT_TITLE,
     template: "%s | JOMON PORTAL",
   },
   description: DEFAULT_DESC,
@@ -34,6 +37,7 @@ export const metadata: Metadata = {
     "縄文時代",
     "博物館",
     "土偶",
+    "国宝",
     "貝塚",
     "環状列石",
     "世界遺産",
@@ -49,7 +53,7 @@ export const metadata: Metadata = {
     locale: "ja_JP",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "JOMON PORTAL｜全国150カ所の縄文遺跡・博物館・イベント情報",
+    title: DEFAULT_TITLE,
     description: DEFAULT_DESC,
     images: [
       {
@@ -64,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@Jomon_Portal",
     creator: "@Jomon_Portal",
-    title: "JOMON PORTAL｜全国150カ所の縄文遺跡・博物館・イベント情報",
+    title: DEFAULT_TITLE,
     description: DEFAULT_DESC,
     images: ["/images/ogp_jomon_portal.jpg"],
   },
@@ -92,8 +96,17 @@ const WEBSITE_JSON_LD = {
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
       name: SITE_NAME,
+      alternateName: "JOMON PORTAL",
       description: DEFAULT_DESC,
       inLanguage: "ja",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: `${SITE_URL}/?q={search_term_string}`,
+        },
+        "query-input": "required name=search_term_string",
+      },
     },
     {
       "@type": "Organization",
