@@ -430,7 +430,7 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
           📅 縄文イベント・企画展タイムライン
         </h1>
         <p style={{ margin: 0, fontSize: '13px', color: '#666' }}>
-          {monthYearStr} ・ 全国150遺跡・埋蔵文化財センター・博物館の公式情報から毎日自動更新
+          {monthYearStr} ・ 全国の登録遺跡・埋蔵文化財センター・博物館の公式情報から毎日自動更新
         </p>
       </header>
 

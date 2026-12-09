@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import facilitiesRaw from '@/app/data/facilities.json';
 import styles from './page.module.css';
 
+const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/guide';
-const PAGE_TITLE = '🧭 Jomon Portal の楽しみ方・総合ガイド（150遺跡・地図・土偶・スタンプ帳・歴史・ゲーム） | Jomon Portal';
+const PAGE_TITLE = `🧭 Jomon Portal の楽しみ方・総合ガイド（全国${TOTAL_SITES}遺跡・地図・土偶・スタンプ帳・歴史・ゲーム） | Jomon Portal`;
 const PAGE_DESCRIPTION =
-  'Jomon Portalの全機能をわかりやすく紹介する総合ガイド。全国150の縄文遺跡検索、日本列島マップ、土偶に会う図鑑、登録不要の縄文スタンプ帳、最新イベント情報、縄文時代6時期の総合解説、無料ゲーム『縄文サバイバー』の楽しみ方をまとめました。';
+  `Jomon Portalの全機能をわかりやすく紹介する総合ガイド。全国${TOTAL_SITES}の縄文遺跡検索、日本列島マップ、土偶に会う図鑑、登録不要の縄文スタンプ帳、最新イベント情報、縄文時代6時期の総合解説、無料ゲーム『縄文サバイバー』の楽しみ方をまとめました。`;
 
 export const metadata: Metadata = {
   title: {
@@ -36,7 +38,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'イベント情報はどのくらいの頻度で更新されますか？',
-    a: '全国150の登録遺跡・博物館に加え、全国の主要な埋蔵文化財センターや県立博物館の公式サイト・ニュースから毎朝自動で収集・更新しています。お出かけ前には必ずリンク先の公式サイトで最新の開館情報をご確認ください。',
+    a: `全国${TOTAL_SITES}の登録遺跡・博物館に加え、全国の主要な埋蔵文化財センターや県立博物館の公式サイト・ニュースから毎朝自動で収集・更新しています。お出かけ前には必ずリンク先の公式サイトで最新の開館情報をご確認ください。`,
   },
 ];
 
@@ -53,7 +55,7 @@ export default function SiteGuidePage() {
         <span className={styles.heroBadge}>🧭 はじめての方へ・完全無料・登録不要</span>
         <h1 className={styles.h1}>Jomon Portal の楽しみ方・総合ガイド</h1>
         <p className={styles.lead}>
-          全国150の実在する縄文遺跡・博物館の検索から、日本地図での旅づくり、国宝5体を含む土偶図鑑、登録不要のスタンプ帳、6時期の総合解説、無料ブラウザゲーム『縄文サバイバー』まで――Jomon Portal を120%楽しむための機能ガイドです。
+          全国{TOTAL_SITES}の実在する縄文遺跡・博物館の検索から、日本地図での旅づくり、国宝5体を含む土偶図鑑、登録不要のスタンプ帳、6時期の総合解説、無料ブラウザゲーム『縄文サバイバー』まで――Jomon Portal を120%楽しむための機能ガイドです。
         </p>
       </header>
 
@@ -121,11 +123,11 @@ export default function SiteGuidePage() {
               <div className={styles.featureIconBox}>🏛</div>
               <div>
                 <div className={styles.featureSub}>まずはここから</div>
-                <h3 className={styles.featureTitle}>全国150の縄文遺跡データベース</h3>
+                <h3 className={styles.featureTitle}>全国{TOTAL_SITES}の縄文遺跡データベース</h3>
               </div>
             </div>
             <p className={styles.featureDesc}>
-              北海道から沖縄まで全国150の実在遺跡・博物館を横断検索。都道府県・種類（世界遺産・国宝・土偶・貝塚など）・現在地からの距離でサクッと絞り込めます。
+              北海道から沖縄まで全国{TOTAL_SITES}の実在遺跡・博物館を横断検索。都道府県・種類（世界遺産・国宝・土偶・貝塚など）・現在地からの距離でサクッと絞り込めます。
             </p>
             <ul className={styles.tipList}>
               <li>各施設ページに公式サイト直リンク・電車/車のアクセスランクを掲載</li>
@@ -148,7 +150,7 @@ export default function SiteGuidePage() {
               </div>
             </div>
             <p className={styles.featureDesc}>
-              全国150施設を国土地理院の日本地図上にピン表示。世界遺産・国宝はゴールド枠で目立ち、7地方ごとに色分けされています。
+              全国{TOTAL_SITES}施設を国土地理院の日本地図上にピン表示。世界遺産・国宝はゴールド枠で目立ち、7地方ごとに色分けされています。
             </p>
             <ul className={styles.tipList}>
               <li>「📍 現在地へ移動」で今いる場所の周辺遺跡をすぐ発見</li>
@@ -200,7 +202,7 @@ export default function SiteGuidePage() {
               </div>
             </div>
             <p className={styles.featureDesc}>
-              全国150遺跡の「✅ 行った！」「⭐ 行きたい！」を記録できる自分だけのスタンプ帳。7地方別の制覇バーや8段階の縄文ランク称号が楽しめます。
+              全国{TOTAL_SITES}遺跡の「✅ 行った！」「⭐ 行きたい！」を記録できる自分だけのスタンプ帳。7地方別の制覇バーや8段階の縄文ランク称号が楽しめます。
             </p>
             <ul className={styles.tipList}>
               <li>各施設ページの上部バー、またはスタンプ帳の一覧からワンタップ登録</li>

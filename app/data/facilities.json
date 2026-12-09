@@ -4424,5 +4424,577 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true
+  },
+  {
+    "id": "151",
+    "name": "中ッ原遺跡（縄文公園）",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県茅野市湖東6407-1他",
+    "description": "国宝土偶『仮面の女神』が出土したことで知られる縄文遺跡。現在は現地が「縄文公園」として整備されています。出土した『仮面の女神』の実物や周辺出土品は、近隣の茅野市尖石縄文考古館（ID:002）で収蔵・展示されており、遺跡現地と考古館をあわせて巡ることができます。",
+    "url": "https://navi.chinotabi.jp/spot/3122/",
+    "thumbnail": "/images/survivor-icons/unique_kamen_megami.png",
+    "tags": [
+      "国宝",
+      "土偶"
+    ],
+    "lat": 36.025398,
+    "lng": 138.20433,
+    "access": {
+      "train": "JR中央本線「茅野駅」からアルピコ交通バス（白樺湖〜八島湿原線）で約20分",
+      "bus": "「花蒔入口」バス停下車、徒歩約3分",
+      "car": "中央自動車道「諏訪IC」から約10km・約20分（縄文公園駐車場・大型バス駐車場あり）",
+      "rank": "B"
+    },
+    "copy": "国宝『仮面の女神』が出土した縄文公園",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "152",
+    "name": "船泊遺跡（礼文町郷土資料館）",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道礼文郡礼文町香深村字ワウシ958-4（町民活動総合センター「ピスカ21」1階）",
+    "description": "礼文島の久種湖と海岸の間にできた高さ10mの砂丘上に広がる縄文時代中期〜後期の集落遺跡。出土品は国の重要文化財「北海道船泊遺跡出土品」に指定されています。香深港フェリーターミナル近くの町民活動総合センター「ピスカ21」1階にある礼文町郷土資料館（公開8:30〜17:00）にて、太古のジオラマや出土品が展示されています。",
+    "url": "https://rebun-museum.org/access.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 45.334026,
+    "lng": 141.031708,
+    "access": {
+      "train": "稚内港からフェリー（香深港行き）で約1時間55分",
+      "bus": "礼文町郷土資料館は香深港フェリーターミナルから徒歩約2〜3分",
+      "car": "稚内港からフェリーで礼文島（香深港）へ渡航",
+      "rank": "C"
+    },
+    "copy": "北の離島・礼文島の国重文縄文遺跡",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "153",
+    "name": "湯舟沢環状列石（滝沢市埋蔵文化財センター）",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県滝沢市湯舟沢327-13",
+    "description": "縄文時代後期前葉に築かれた環状列石で、列石の一部に墓の跡が確認され、足形付土版などの遺物が出土しています。滝沢市埋蔵文化財センターの裏側が史跡公園「湯舟沢環状列石」として整備され自由に見学できるほか、センター展示室（9:00〜16:30・月曜［祝日等を除く］・年末年始［12/29〜1/3］休館、一般200円・高校生以下無料）で市内出土遺物を時代別に展示しています。",
+    "url": "https://www.city.takizawa.iwate.jp/kurashi/manabu-atsumaru/shisetsukoen/maizobunkazai-center",
+    "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
+    "tags": [
+      "環状列石",
+      "博物館"
+    ],
+    "lat": 39.779541,
+    "lng": 141.09581,
+    "access": {
+      "train": "JR「盛岡駅」経由、盛岡バスセンター発「あすみ野」行バスを利用",
+      "bus": "「あすみ野中央」下車徒歩約5分（または終点「あすみ野団地中央口」下車徒歩約10分）",
+      "car": "東北自動車道「滝沢IC」から約10〜15分（駐車場約15台）",
+      "rank": "B"
+    },
+    "copy": "墓と足形付土版を伝える滝沢の環状列石",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "154",
+    "name": "崎山貝塚（宮古市崎山貝塚縄文の森ミュージアム）",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "address": "岩手県宮古市崎山第1地割16番地1",
+    "description": "崎山貝塚縄文の森公園複合施設内に整備された史跡公園と「宮古市崎山貝塚縄文の森ミュージアム」。貝塚から出土した貴重な縄文土器や骨角器などの展示に加え、縄文時代の動物や人々の暮らしを映像化した大型プロジェクションマッピングを見学できます（※9:00〜17:00・最終入館16:30。月曜［祝日の場合翌平日］・毎月末日［12月は28日］・年末年始休館。大人200円・学生150円・高校生以下無料）。",
+    "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/spo_bunka/1/1/1153/index.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館",
+      "土器"
+    ],
+    "lat": 39.674201,
+    "lng": 141.959772,
+    "access": {
+      "train": "JR・三陸鉄道「宮古駅」から車で約13分、または路線バス利用",
+      "bus": "岩手県北バス（小本・崎山方面行）「崎山貝塚前」下車、徒歩約5分",
+      "car": "三陸沿岸復興道路「宮古北IC」からアクセス（無料駐車場40台）",
+      "rank": "B"
+    },
+    "copy": "三陸の暮らしを映す史跡公園とミュージアム",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "155",
+    "name": "国指定史跡 矢瀬遺跡（月夜野郷土歴史資料館）",
+    "region": "Kanto",
+    "prefecture": "群馬県",
+    "address": "群馬県利根郡みなかみ町月夜野2936（月夜野郷土歴史資料館：月夜野1814-1）",
+    "description": "縄文時代後・晩期の祭祀色の濃い集落跡として知られる国指定史跡。住居などの遺構が保存されているほか、近隣の月夜野郷土歴史資料館では矢瀬遺跡出土の木柱根やミニチュア土器・香炉形土器などを展示しています（※資料館は土日祝日のみ開館［9:00〜16:00］、年末年始休館。大人250円・小人150円）。",
+    "url": "https://www.town.minakami.gunma.jp/politics/13sisetu/bunkashisetsu/2017-0605-1010-71.html",
+    "thumbnail": "/images/survivor-icons/landmark_wood_circle.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 36.697472,
+    "lng": 138.981308,
+    "access": {
+      "train": "JR上越新幹線「上毛高原駅」から徒歩約3〜10分、またはJR上越線「後閑駅」から関越バス約10分",
+      "bus": "JR後閑駅から関越バスで約10分",
+      "car": "関越自動車道「月夜野IC」から車で約10分（駐車場約10台）",
+      "rank": "A"
+    },
+    "copy": "上毛高原駅近く、木柱根が残る祭祀色の集落",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "156",
+    "name": "中里貝塚（北区飛鳥山博物館）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都北区上中里2-19（関連展示：北区飛鳥山博物館 東京都北区王子1-1-3）",
+    "description": "カキやハマグリの水産加工場としての機能を備えていたことで知られる東京都北区の貝塚遺跡。飛鳥山公園内の北区飛鳥山博物館にて、中里貝塚の標本をはじめ北区周辺の考古資料を見学できます（※博物館は10:00〜17:00・発券16:30まで。月曜［祝日の場合翌平日］・年末年始［12/28〜1/4］休館。常設展示室一般300円・65歳以上150円・小中高100円）。",
+    "url": "https://www.city.kita.lg.jp/museum/visit/index.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館"
+    ],
+    "lat": 35.749578,
+    "lng": 139.738919,
+    "access": {
+      "train": "中里貝塚へはJR「尾久駅」徒歩約5分。北区飛鳥山博物館へはJR京浜東北線「王子駅」南口徒歩約5分、東京メトロ南北線「西ケ原駅」徒歩約7分、都電荒川線「飛鳥山」停留場徒歩約4分",
+      "bus": "都バス（草64・王40・王55）「飛鳥山」徒歩約5分、または北区コミュニティバス「飛鳥山公園」徒歩約3分",
+      "car": "飛鳥山公園に隣接して有料駐車場あり",
+      "rank": "S"
+    },
+    "copy": "都心に眠るカキ・ハマグリの水産加工場",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "157",
+    "name": "下宅部遺跡（八国山たいけんの里）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東村山市多摩湖町四丁目3番地（八国山たいけんの里）",
+    "description": "縄文時代の高度な漆工技術が明らかになったことで知られる重要遺跡。出土遺物は近隣の体験・展示施設「八国山たいけんの里」で展示されており、文化財ウィークには下宅部遺跡漆工関連出土品（東京都指定文化財）が特別公開されます（※9:30〜17:00・入館16:30まで。月・火曜［祝日の場合開館し翌日以降休館］・年末年始休館）。",
+    "url": "https://www.city.higashimurayama.tokyo.jp/shisetsu/koen/taikennosato/index.html",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 35.766376,
+    "lng": 139.450851,
+    "access": {
+      "train": "西武西武園線「西武園駅」から徒歩約5分",
+      "bus": "なし（西武園駅から徒歩圏）",
+      "car": "東村山市多摩湖町エリア（八国山緑地周辺）",
+      "rank": "A"
+    },
+    "copy": "都指定文化財の漆工技術が息づく東村山の遺跡",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "158",
+    "name": "国史跡 下野谷遺跡（下野谷遺跡公園・西東京市郷土資料室）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都西東京市東伏見6丁目4番（西東京市郷土資料室：西東京市西原町4-5-6 西原総合教育施設2階）",
+    "description": "武蔵野台地に営まれた東西約750m・南北約300m（13万平方メートル以上）に及ぶ南関東最大級の縄文時代中期の大集落跡（国指定史跡）。東伏見駅近くの「下野谷遺跡公園」として一部が整備されているほか、西東京市郷土資料室（無料・水〜日10:00〜17:00・年末年始休室）で出土品を見学できます。",
+    "url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/sitanoyaisekikouen.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 35.725327,
+    "lng": 139.561722,
+    "access": {
+      "train": "下野谷遺跡公園は西武新宿線「東伏見駅」南口から徒歩約7分。西東京市郷土資料室は田無駅・ひばりヶ丘駅・JR武蔵境駅から西武バス利用",
+      "bus": "西東京市郷土資料室へは西武バス（田44・境07系統等）「西原グリーンハイツ」下車、徒歩約3分",
+      "car": "駐車場案内がないため公共交通機関の利用を推奨",
+      "rank": "A"
+    },
+    "copy": "南関東最大級・武蔵野台地の縄文中期大集落",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "159",
+    "name": "国史跡 取掛西貝塚",
+    "region": "Kanto",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市飯山満町1丁目1337番2他・米ケ崎町",
+    "description": "東京湾東岸部で最古の貝塚として知られる船橋市初の国指定史跡。現地には説明看板が設置され（天気の良い日は富士山も遠望可能）、発掘された貝塚の一部や関連展示は近隣の飛ノ台史跡公園博物館（ID:034）で見学することができます。",
+    "url": "https://online.bunka.go.jp/heritages/detail/598709",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館"
+    ],
+    "lat": 35.712769,
+    "lng": 140.010864,
+    "access": {
+      "train": "東葉高速鉄道「飯山満駅」から徒歩約15〜20分（出土品展示の飛ノ台史跡公園博物館は東武アーバンパークライン「新船橋駅」徒歩約8分）",
+      "bus": "なし（飯山満駅から徒歩圏）",
+      "car": "船橋市飯山満町1丁目・米ケ崎町エリア",
+      "rank": "B"
+    },
+    "copy": "東京湾東岸部最古・船橋市初の国指定史跡",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "160",
+    "name": "貝の花貝塚（松戸市立博物館）",
+    "region": "Kanto",
+    "prefecture": "千葉県",
+    "address": "千葉県松戸市小金原8丁目（関連展示：松戸市立博物館 千葉県松戸市千駄堀671）",
+    "description": "縄文時代中期から後期・晩期にかけて形成され、ハマグリやサルボウなどの貝類が出土した貝塚遺跡。貝塚から徒歩約20分の位置にある松戸市立博物館（9:30〜17:00・月曜［祝休日の場合翌日］・館内整理日・年末年始休館、常設展一般300〜310円・高大150円・中学生以下無料）にて、松戸の縄文文化に関する展示を見学できます。",
+    "url": "https://www.city.matsudo.chiba.jp/m_muse/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館"
+    ],
+    "lat": 35.813927,
+    "lng": 139.941833,
+    "access": {
+      "train": "貝の花貝塚は京成線「常盤平駅」から徒歩約25分（車移動推奨）。松戸市立博物館は「新八柱駅」「八柱駅」から徒歩約15分",
+      "bus": "松戸市立博物館へは新松戸駅・八柱駅・北小金駅から京成バス千葉ウエスト（松戸新京成バス）「公園中央口」下車すぐ",
+      "car": "松戸市立博物館は隣接する「21世紀の森と広場」の有料駐車場を利用",
+      "rank": "B"
+    },
+    "copy": "松戸市立博物館と巡る下総台地の貝塚",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "161",
+    "name": "国史跡 山野貝塚（袖ケ浦市郷土博物館）",
+    "region": "Kanto",
+    "prefecture": "千葉県",
+    "address": "千葉県袖ケ浦市飯富3545-5ほか（関連展示：袖ケ浦市郷土博物館 袖ケ浦市下新田1133）",
+    "description": "千葉県袖ケ浦市に位置する国指定史跡の縄文貝塚。袖ケ浦公園内に所在する袖ケ浦市郷土博物館（入館無料［特別展有料］、9:00〜17:00・月曜［祝日の場合開館］・祝日翌日・年末年始休館）では、古代から近代までの地域の歴史や文化を模型や写真を用いて解説しています。",
+    "url": "https://www.city.sodegaura.lg.jp/soshiki/hakubutsukan/kyoudohakubutsukanriyou.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館"
+    ],
+    "lat": 35.429661,
+    "lng": 139.993057,
+    "access": {
+      "train": "博物館へはJR内房線「袖ケ浦駅」南口2番乗場から日東交通バスで約12〜15分",
+      "bus": "「袖ケ浦公園前」停留所下車、徒歩約5分（約600m）",
+      "car": "東関東自動車道館山線「姉崎袖ケ浦IC」から約20分、アクアライン連絡道「袖ケ浦IC」から約15分（無料駐車場70台）",
+      "rank": "B"
+    },
+    "copy": "袖ケ浦の縄文を伝える国指定史跡の貝塚",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "162",
+    "name": "国指定史跡 三殿台遺跡（横浜市三殿台考古館）",
+    "region": "Kanto",
+    "prefecture": "神奈川県",
+    "address": "神奈川県横浜市磯子区岡村4-11-22",
+    "description": "小高い丘の上に縄文・弥生・古墳の三時代にまたがって残る集落遺跡（1966年国指定史跡）。敷地内にはかや葺きの竪穴住居が復元されて中に入ることができるほか、1967年開館の横浜市三殿台考古館（入館無料・4〜9月 9:00〜17:00／10〜3月 9:00〜16:00・月曜［祝日の場合翌日］・12/28〜1/4休館）で出土品を展示しています。",
+    "url": "https://santonodai.yokohama-history.org/visit/info/",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 35.421165,
+    "lng": 139.61058,
+    "access": {
+      "train": "横浜市営地下鉄「蒔田駅」南口から徒歩約20〜25分、または「弘明寺駅」からバス利用",
+      "bus": "横浜市営バス219系統「三殿台入口」下車徒歩約5分（または「三殿台公園」徒歩約3分）。JR保土ヶ谷駅・磯子駅・京急井土ヶ谷駅から9・78系統「天神前」徒歩約10分",
+      "car": "駐車場は乗用車5台のみ（大型バス進入不可）",
+      "rank": "B"
+    },
+    "copy": "縄文〜古墳の三時代が重なる横浜の丘の史跡",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "163",
+    "name": "国指定史跡 御経塚遺跡（野々市市ふるさと歴史館）",
+    "region": "Chubu",
+    "prefecture": "石川県",
+    "address": "石川県野々市市御経塚1丁目182番地",
+    "description": "国指定史跡に指定された縄文時代の大集落跡。出土遺物は2009年（平成21年）に国指定重要文化財となっており、隣接する野々市市ふるさと歴史館（入館無料・10:00〜16:00・月曜［祝日の場合翌日］・祝日翌日［土日除く］・年末年始休館）にてその一部が公開展示されています。",
+    "url": "https://www.city.nonoichi.lg.jp/soshiki/9/2613.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 36.545792,
+    "lng": 136.599655,
+    "access": {
+      "train": "IRいしかわ鉄道「野々市駅」から徒歩約7〜10分",
+      "bus": "北鉄バス上荒屋住宅線「御経塚中」下車、徒歩約3分",
+      "car": "北陸自動車道「金沢西IC」から車で約5〜10分（隣接駐車場あり）",
+      "rank": "A"
+    },
+    "copy": "国重文の出土品を伝える北陸の縄文大集落",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "164",
+    "name": "滝沢遺跡（浅間縄文ミュージアム）",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県北佐久郡御代田町大字馬瀬口1901-1（エコールみよた内）",
+    "description": "浅間南麓の縄文文化を紹介する「浅間縄文ミュージアム」の館内に、滝沢遺跡の敷石住居跡が展示されています。浅間山の自然史とあわせて地域の縄文文化を学べます（※9:30〜17:00・最終入館16:30。月曜［祝日の場合翌日］・祝日の翌日・毎月最終木曜・年末年始休館［8月無休］。大人500円・子供300円）。",
+    "url": "https://www.aj-museum.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 36.321503,
+    "lng": 138.506195,
+    "access": {
+      "train": "「御代田駅」から約600m（徒歩約8分）",
+      "bus": "なし（御代田駅から徒歩圏）",
+      "car": "上信越自動車道「佐久IC」から約13分、軽井沢ICから約30分（駐車場あり）",
+      "rank": "A"
+    },
+    "copy": "浅間南麓・館内に敷石住居跡を展示",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "165",
+    "name": "粥見井尻遺跡（松阪市文化財センター はにわ館）",
+    "region": "Kinki",
+    "prefecture": "三重県",
+    "address": "三重県松阪市外五曲町1番地（松阪市文化財センター はにわ館／遺跡現地：松阪市国道368号線下）",
+    "description": "国道368号線沿い（国道下、専用駐車場あり）に所在する遺跡。松阪市内の文化財展示・整理拠点である「松阪市文化財センター はにわ館」（9:00〜17:00・月曜［祝日の場合翌日］・祝日翌日・年末年始休館、大人110円・18歳以下無料）とあわせて地域の考古歴史を学べます。",
+    "url": "https://www.city.matsusaka.mie.jp/site/bunkazai-center/",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 34.578011,
+    "lng": 136.520874,
+    "access": {
+      "train": "はにわ館へはJR・近鉄「松阪駅」からバス利用（遺跡現地へは国道166号方面バスで約40分「粥見神社」下車）",
+      "bus": "鈴の音バス「クラギ文化ホール（市民文化会館）」下車すぐ、または三重交通バス「文化会館（前）」徒歩約1〜5分",
+      "car": "はにわ館は伊勢自動車道「松阪IC」から約7〜10分（図書館裏等の無料駐車場利用）。遺跡現地は松阪ICから約30分",
+      "rank": "B"
+    },
+    "copy": "櫛田川流域の遺跡と松阪の考古拠点",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "166",
+    "name": "さんべ縄文の森ミュージアム（三瓶小豆原埋没林公園）",
+    "region": "ChugokuShikoku",
+    "prefecture": "島根県",
+    "address": "島根県大田市三瓶町多根ロ58-2",
+    "description": "島根県大田市にある縄文時代の森（三瓶小豆原埋没林）を見学できる施設で、日本遺産「石見の火山が伝える悠久の歴史」構成文化財に認定されています（※9:00〜17:00・最終入場16:30。火曜［祝日の場合翌平日］・3月と12月第1月〜金曜・年末年始［12/28〜1/1］休館。有料・無料駐車場あり）。",
+    "url": "https://www.nature-sanbe.jp/azukihara/",
+    "thumbnail": "/images/survivor-icons/landmark_wood_circle.png",
+    "tags": [
+      "博物館"
+    ],
+    "lat": 35.17268,
+    "lng": 132.60466,
+    "access": {
+      "train": "JR山陰本線「大田市駅」から車で約20分（出雲市駅から車で約70分）",
+      "bus": "最寄りバス停「稚児橋」から徒歩約20分",
+      "car": "山陰自動車道「大田中央三瓶山IC」から約20分、「仁摩石見銀山IC」から約35分（無料駐車場：普通車15台・大型バス2台）",
+      "rank": "C"
+    },
+    "copy": "地中に眠る縄文時代の森を体感",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "167",
+    "name": "佐賀貝塚（峰町歴史民俗資料館）",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県対馬市峰町佐賀（関連展示：峰町歴史民俗資料館 対馬市峰町三根451）",
+    "description": "長崎県対馬市の東海岸に位置する貝塚遺跡で、出土品は国の重要文化財に指定されています。現在、遺跡現地自体の見どころはほぼありませんが、近隣の峰町歴史民俗資料館（無料・9:00〜17:00・年末年始休館）にて佐賀貝塚出土の土器などが展示されており、当時の暮らしを知ることができます。",
+    "url": "https://nagasaki-bunkanet.jp/institution/%E5%B3%B0%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館",
+      "土器"
+    ],
+    "lat": 34.460838,
+    "lng": 129.369232,
+    "access": {
+      "train": "対馬やまねこ空港からバス（仁位線）で約50〜60分、または車で約40分",
+      "bus": "「三根」バス停下車（厳原港からバス約65分）",
+      "car": "対馬やまねこ空港から約40分、厳原港から約1時間（資料館に無料駐車場あり）",
+      "rank": "C"
+    },
+    "copy": "国重文の出土品を伝える対馬東海岸の貝塚",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "168",
+    "name": "志多留貝塚",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県対馬市上県町志多留（関連展示：対馬博物館 対馬市厳原町今屋敷668-2）",
+    "description": "長崎県対馬市北西部・上県町志多留に所在する史跡貝塚。出土した土器などは厳原町の対馬博物館で展示されており、遺跡からは離れているものの、あわせて見学することで海峡に暮らした縄文時代の人々の生活を具体的に知ることができます。",
+    "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/42/R7youran.pdf",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "博物館",
+      "土器"
+    ],
+    "lat": 34.575684,
+    "lng": 129.310471,
+    "access": {
+      "train": "対馬へ渡航後、対馬やまねこ空港等から車・バスでアクセス（島内移動はレンタカー推奨）",
+      "bus": "島内路線バスまたはレンタカー利用",
+      "car": "対馬市上県町志多留エリア（関連展示の対馬博物館は厳原町今屋敷）",
+      "rank": "C"
+    },
+    "copy": "対馬博物館と巡る海峡の縄文貝塚",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
+  },
+  {
+    "id": "169",
+    "name": "国指定史跡 栫ノ原遺跡（加世田郷土資料館）",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県南さつま市加世田村原5丁目（関連資料館：加世田郷土資料館 南さつま市川畑2650番地1）",
+    "description": "縄文時代草創期（約1万2,000年前）の移動生活から定住生活への発展過程をよく示す国指定史跡。舟形配石炉や煙道付炉穴などの重要な遺構が確認されています。地域の歴史資料を扱う加世田郷土資料館（入館無料・9:00〜17:00・火曜［祝日の場合翌日］・祝日・年末年始休館）とあわせて見学できます。",
+    "url": "https://kanko-minamisatsuma.jp/spot/10777/",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "lat": 31.421646,
+    "lng": 130.330822,
+    "access": {
+      "train": "鹿児島中央駅または鹿児島空港から路線バス・空港連絡バス利用",
+      "bus": "鹿児島空港から空港連絡バス（枕崎行き）で約75分「加世田」下車",
+      "car": "九州自動車道〜指宿スカイライン「谷山IC」から県道20号・国道270号経由で約35分",
+      "rank": "C"
+    },
+    "copy": "舟形配石炉が語る南九州草創期の定住",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true
   }
 ]

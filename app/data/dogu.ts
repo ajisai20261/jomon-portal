@@ -59,6 +59,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     highlights: ['高さ34cm・内部が空洞の大型中空構造', '象徴的な逆三角形の仮面と緻密な文様', '尖石縄文考古館でビーナスと国宝2体を同時鑑賞可能'],
     facilities: [
       { id: '002', status: 'original', note: '国宝「仮面の女神」実物と附の土器8点を常設展示' },
+      { id: '151', status: 'site_only', note: '国宝「仮面の女神」の出土地・発掘現場を再現した縄文公園' },
     ],
   },
   {

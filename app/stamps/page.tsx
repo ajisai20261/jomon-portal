@@ -4,10 +4,11 @@ import facilitiesRaw from '@/app/data/facilities.json';
 import StampsClient, { type StampFacility } from './_components/StampsClient';
 import styles from './page.module.css';
 
+const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/stamps';
-const PAGE_TITLE = '📒 私の縄文スタンプ帳（全国150遺跡の訪問記録・制覇率チェック） | Jomon Portal';
+const PAGE_TITLE = `📒 私の縄文スタンプ帳（全国${TOTAL_SITES}遺跡の訪問記録・制覇率チェック） | Jomon Portal`;
 const PAGE_DESCRIPTION =
-  '会員登録不要・ブラウザ保存で使える全国150の縄文遺跡スタンプ帳。「行った！」「行きたい！」を記録して地方別の制覇率や称号をチェックし、Xにシェアできます。';
+  `会員登録不要・ブラウザ保存で使える全国${TOTAL_SITES}の縄文遺跡スタンプ帳。「行った！」「行きたい！」を記録して地方別の制覇率や称号をチェックし、Xにシェアできます。`;
 
 export const metadata: Metadata = {
   title: {

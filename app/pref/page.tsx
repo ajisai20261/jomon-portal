@@ -4,10 +4,11 @@ import facilitiesRaw from '@/app/data/facilities.json';
 import { PREFECTURES, REGION_GROUPS } from '@/app/data/prefectures';
 import styles from './page.module.css';
 
+const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/pref';
 const PAGE_TITLE = '🗾 都道府県別・全国47都道府県の縄文遺跡・博物館一覧 | Jomon Portal';
 const PAGE_DESCRIPTION =
-  '北海道から沖縄まで全47都道府県の縄文遺跡・博物館・貝塚・環状列石（全150施設）を都道府県別に探せる一覧ページ。';
+  `北海道から沖縄まで全47都道府県の縄文遺跡・博物館・貝塚・環状列石（全${TOTAL_SITES}施設）を都道府県別に探せる一覧ページ。`;
 
 export const metadata: Metadata = {
   title: {
