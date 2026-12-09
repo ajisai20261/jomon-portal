@@ -266,6 +266,145 @@
   color: #8b3010;
 }
 
+.jumpChipAccent {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #2e6b35;
+  border: 1px solid #235329;
+  color: #fff;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.jumpChipAccent:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.stationSection {
+  margin-top: 38px;
+  padding-top: 28px;
+  border-top: 2px dashed rgba(139, 98, 52, 0.28);
+  scroll-margin-top: 20px;
+}
+
+.stationHeader {
+  margin-bottom: 18px;
+}
+
+.stationH2 {
+  font-size: clamp(1.25rem, 3.6vw, 1.55rem);
+  font-weight: 800;
+  color: #2b1f12;
+  margin: 0 0 6px;
+}
+
+.stationLead {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #5c4936;
+  margin: 0;
+}
+
+.stationGroup {
+  margin-bottom: 22px;
+}
+
+.stationGroupTitle {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #215a32;
+  background: #eef6f0;
+  border-left: 4px solid #2e6b35;
+  padding: 7px 12px;
+  border-radius: 0 8px 8px 0;
+  margin: 0 0 12px;
+}
+
+.stationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.stationCard {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 11px 12px;
+  border-radius: 13px;
+  background: #fff;
+  border: 1px solid rgba(139, 98, 52, 0.22);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.stationCard:hover {
+  border-color: #2e6b35;
+  box-shadow: 0 4px 14px rgba(46, 107, 53, 0.12);
+  transform: translateY(-1px);
+}
+
+.stationThumbBox {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  border-radius: 10px;
+  background: radial-gradient(circle at 50% 42%, #fcf9f0 0%, #efe2c4 100%);
+  border: 1px solid rgba(139, 98, 52, 0.16);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.stationMetaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  margin-bottom: 3px;
+  font-size: 0.74rem;
+}
+
+.stationMinsBadge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #2e6b35;
+  color: #fff;
+  font-weight: 800;
+}
+
+.stationPref {
+  color: #7c5832;
+  font-weight: 700;
+}
+
+.stationName {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #2b1f12;
+  margin: 0 0 3px;
+  line-height: 1.3;
+}
+
+.stationAccess {
+  font-size: 0.78rem;
+  color: #5c4936;
+  margin: 0;
+  line-height: 1.42;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
 .bottomCta {
   margin-top: 32px;
   background: linear-gradient(135deg, #3d2817 0%, #5a381d 100%);

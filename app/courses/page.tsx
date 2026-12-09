@@ -10,28 +10,54 @@ interface FacilityBrief {
   name: string;
   prefecture: string;
   thumbnail?: string;
-  access?: { rank?: string };
+  tags?: string[];
+  access?: { rank?: string; train?: string };
 }
 
+const allFacilities = facilitiesRaw as FacilityBrief[];
 const facilitiesMap = new Map<string, FacilityBrief>(
-  (facilitiesRaw as FacilityBrief[]).map((f) => [f.id, f])
+  allFacilities.map((f) => [f.id, f])
 );
 
+interface StationSpot {
+  facility: FacilityBrief;
+  walkMins: number;
+  trainText: string;
+}
+
+function getStationWalkableSpots(): StationSpot[] {
+  const list: StationSpot[] = [];
+  for (const f of allFacilities) {
+    if (f.access?.rank === 'C') continue;
+    const t = f.access?.train;
+    if (!t) continue;
+    const m = t.match(/(?:駅|停留場)[^。]{0,24}?徒歩[約]*(\d+)/);
+    if (!m) continue;
+    if (/バス|タクシー|車|船|PA/.test(m[0])) continue;
+    const mins = parseInt(m[1], 10);
+    if (mins <= 15) {
+      list.push({ facility: f, walkMins: mins, trainText: t });
+    }
+  }
+  return list.sort((a, b) => a.walkMins - b.walkMins || a.facility.id.localeCompare(b.facility.id));
+}
+
 const SITE_URL = 'https://www.jomon-portal.jp';
-const PAGE_TITLE = '縄文遺跡めぐりモデルコース特集（日帰り・1泊2日・車なしOK）｜JOMON PORTAL';
+const PAGE_TITLE = '縄文遺跡めぐりモデルコース＆駅チカ特集（日帰り・1泊2日・車なしOK）｜JOMON PORTAL';
 const PAGE_DESC =
-  '青森・世界遺産1泊2日、八ヶ岳・国宝土偶めぐり、東京・千葉の車なし電車日帰り、函館・中空土偶、南九州・縄文草創期など、滞在目安や移動手段までわかる実践的な縄文旅モデルコース特集。';
+  '青森・世界遺産1泊2日、八ヶ岳・国宝土偶めぐり、東京・千葉の車なし電車日帰り、函館・中空土偶、南九州・縄文草創期の5大モデルコースと、全国の最寄り駅から徒歩15分以内で行ける「駅チカ縄文スポット」を一覧で紹介。';
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
   description: PAGE_DESC,
   keywords: [
     '縄文遺跡 モデルコース',
+    '駅チカ 縄文遺跡',
+    '車なし 縄文遺跡',
     '青森 縄文 観光',
     '八ヶ岳 土偶 めぐり',
     '東京 縄文遺跡 電車',
     '函館 縄文 モデルコース',
-    '鹿児島 上野原縄文の森',
     'JOMON PORTAL',
   ],
   alternates: {
@@ -48,6 +74,25 @@ export const metadata: Metadata = {
 };
 
 export default function CoursesPage() {
+  const stationSpots = getStationWalkableSpots();
+  const stationGroups = [
+    {
+      key: '5min',
+      title: '🚶‍♂️ 最寄り駅から徒歩5分以内（超駅チカ！）',
+      items: stationSpots.filter((s) => s.walkMins <= 5),
+    },
+    {
+      key: '10min',
+      title: '🚶‍♂️ 最寄り駅から徒歩6〜10分',
+      items: stationSpots.filter((s) => s.walkMins >= 6 && s.walkMins <= 10),
+    },
+    {
+      key: '15min',
+      title: '🚶‍♂️ 最寄り駅から徒歩11〜15分',
+      items: stationSpots.filter((s) => s.walkMins >= 11 && s.walkMins <= 15),
+    },
+  ].filter((g) => g.items.length > 0);
+
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -99,6 +144,9 @@ export default function CoursesPage() {
             <span>{course.areaBadge.split('｜')[0]}</span>
           </a>
         ))}
+        <a href="#ekichika" className={styles.jumpChipAccent}>
+          🚃 駅チカ特集（{stationSpots.length}件）
+        </a>
       </nav>
 
       <div className={styles.courseList}>
@@ -162,6 +210,53 @@ export default function CoursesPage() {
           </section>
         ))}
       </div>
+
+      {/* 車なしOK！全国「駅チカ」縄文スポット特集 */}
+      <section id="ekichika" className={styles.stationSection}>
+        <div className={styles.stationHeader}>
+          <h2 className={styles.stationH2}>
+            🚃 車なしOK！全国「駅チカ」縄文スポット特集（全{stationSpots.length}件）
+          </h2>
+          <p className={styles.stationLead}>
+            「車がないけれど週末にふらっと縄文遺跡へ行ってみたい！」という方向けに、最寄り駅・停留場から<strong>徒歩15分以内</strong>で歩いて行ける全国の縄文遺跡・博物館を距離別にまとめました。
+          </p>
+        </div>
+
+        {stationGroups.map((group) => (
+          <div key={group.key} className={styles.stationGroup}>
+            <h3 className={styles.stationGroupTitle}>
+              {group.title}（{group.items.length}件）
+            </h3>
+            <div className={styles.stationGrid}>
+              {group.items.map(({ facility, walkMins, trainText }) => (
+                <Link
+                  key={facility.id}
+                  href={`/facility/${facility.id}`}
+                  className={styles.stationCard}
+                >
+                  <div className={styles.stationThumbBox}>
+                    <Image
+                      src={facility.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                      alt={facility.name}
+                      fill
+                      sizes="64px"
+                      className={styles.stopThumb}
+                    />
+                  </div>
+                  <div>
+                    <div className={styles.stationMetaRow}>
+                      <span className={styles.stationMinsBadge}>駅徒歩{walkMins}分〜</span>
+                      <span className={styles.stationPref}>{facility.prefecture}</span>
+                    </div>
+                    <p className={styles.stationName}>{facility.name}</p>
+                    <p className={styles.stationAccess}>{trainText}</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
 
       <section className={styles.bottomCta}>
         <div>
