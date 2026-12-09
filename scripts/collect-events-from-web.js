@@ -575,14 +575,31 @@ async function runPool(items, concurrency, worker) {
 }
 
 function pruneExpiredEvents(events) {
+  // 終了した企画展・イベントも1年間（365日）はアーカイブとして保持し、検索の受け皿にする
+  const todayStr = new Date().toISOString().slice(0, 10);
   const cutoff = new Date();
-  cutoff.setDate(cutoff.getDate() - 7);
+  cutoff.setDate(cutoff.getDate() - 365);
   const cutoffStr = cutoff.toISOString().slice(0, 10);
-  return events.filter((e) => {
+
+  const upcoming = [];
+  const archived = [];
+
+  for (const e of events) {
     const end = e.date_end || e.date_start;
-    if (!end || !/^\d{4}-\d{2}-\d{2}$/.test(end)) return true;
-    return end >= cutoffStr;
-  });
+    if (!end || !/^\d{4}-\d{2}-\d{2}$/.test(end)) {
+      upcoming.push(e);
+      continue;
+    }
+    if (end >= todayStr) {
+      upcoming.push(e);
+    } else if (end >= cutoffStr) {
+      archived.push(e);
+    }
+  }
+
+  // アーカイブは終了日の新しい順に最大200件まで保持
+  archived.sort((a, b) => String(b.date_end || b.date_start).localeCompare(String(a.date_end || a.date_start)));
+  return [...upcoming, ...archived.slice(0, 200)];
 }
 
 async function main() {

@@ -583,24 +583,27 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
         </div>
       )}
 
-      {/* 終了したイベント */}
+      {/* 終了したイベントアーカイブ */}
       {filteredPast.length > 0 && (
-        <div style={{ marginBottom: '30px' }}>
+        <section aria-label="終了した企画展・イベントアーカイブ" style={{ marginBottom: '30px' }}>
           <h2
             style={{
-              margin: '0 0 12px 0',
+              margin: '0 0 6px 0',
               fontSize: 'clamp(15px, 3.8vw, 17px)',
-              color: '#888',
+              color: '#6b5a48',
               borderBottom: '1px solid #ddd',
               paddingBottom: '6px',
             }}
           >
-            📜 終了したイベント（{filteredPast.length}件）
+            📜 終了した企画展・イベントアーカイブ（{filteredPast.length}件）
           </h2>
+          <p style={{ margin: '0 0 12px 0', fontSize: '12px', color: '#7a6a58', lineHeight: 1.5 }}>
+            過去1年間に開催された縄文関連の企画展・体験イベントの記録です。巡回展や関連遺跡・博物館探しの参考にしてください。
+          </p>
           {filteredPast.map((event) => (
             <EventCard key={event.id} event={event} isPast={true} />
           ))}
-        </div>
+        </section>
       )}
 
       <SurvivorBanner marginTop="32px" marginBottom="20px" />

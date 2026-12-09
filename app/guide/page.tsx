@@ -27,6 +27,70 @@ export const metadata: Metadata = {
   },
 };
 
+const BEGINNER_JOMON_FAQ = [
+  {
+    q: 'そもそも縄文時代っていつからいつまで？',
+    a: '約1万6,000年前〜約2,400年前まで、実に1万年以上も続いた時代です。土器を使い始め、竪穴住居で定住しながら、森の木の実・海の魚介・狩猟の恵みを活かして持続可能な暮らしを営みました。くわしくは「縄文時代 総合解説ハブ（/history）」で6時期に分けて解説しています。',
+  },
+  {
+    q: '土偶（どぐう）と埴輪（はにわ）は何が違うの？',
+    a: '時代も役割もまったく別ものです！土偶は「縄文時代」に祈りや安産・再生の願いを込めて作られた小型の土人形（多くは高さ10〜30cm前後）で、女性がモチーフのものが中心です。一方、埴輪はずっと後の「古墳時代（約1,700〜1,400年前）」に王の墓（古墳）の周囲に並べられた素焼きの造形物です。',
+  },
+  {
+    q: 'なぜ土偶の多くは手足が壊れた状態で見つかるの？',
+    a: '偶然割れただけでなく、病気やケガ、災いを土偶に身代わりとして移し、わざと割って土に埋める「おまじない（祭祀）」に使われたという説が有力です。そのため、完全な形で残る国宝土偶5体は極めて貴重な奇跡の発見と言えます。',
+  },
+  {
+    q: '子どもや縄文初心者でも楽しめるおすすめの場所は？',
+    a: '復元された竪穴住居の中に入れたり、火起こし・勾玉づくり・土器づくり体験ができる公園一体型の施設がおすすめです。青森「三内丸山遺跡」、千葉「加曽利貝塚」、東京「東京都埋蔵文化財センター（縄文の村）」、長野「尖石縄文考古館」、岩手「御所野遺跡」、鹿児島「上野原縄文の森」などは家族連れにも大人気です。',
+  },
+];
+
+const BEGINNER_SPOTS = [
+  {
+    id: '001',
+    name: '特別史跡 三内丸山遺跡',
+    pref: '青森県',
+    badge: '世界遺産・体験充実',
+    point: '巨大掘立柱建物や竪穴住居の復元が圧巻。ミニ土偶づくりなどの体験工房も人気！',
+  },
+  {
+    id: '003',
+    name: '特別史跡 加曽利貝塚',
+    pref: '千葉県',
+    badge: '電車OK・入館無料',
+    point: '日本最大級の貝塚。貝層の断面観察や土器・火起こし体験など首都圏から気軽に行けます。',
+  },
+  {
+    id: '082',
+    name: '東京都埋蔵文化財センター（縄文の村）',
+    pref: '東京都',
+    badge: '駅徒歩5分・無料',
+    point: '多摩センター駅から徒歩約5分！屋外の復元竪穴住居とわかりやすい展示で初見に最適。',
+  },
+  {
+    id: '002',
+    name: '茅野市尖石縄文考古館',
+    pref: '長野県',
+    badge: '国宝土偶2体',
+    point: '「縄文のビーナス」「仮面の女神」の2体の国宝土偶に一度に会える聖地。公園も併設。',
+  },
+  {
+    id: '018',
+    name: '御所野遺跡',
+    pref: '岩手県',
+    badge: '世界遺産・土屋根住居',
+    point: 'めずらしい土屋根の復元住居が並ぶ美しい縄文公園。プロジェクション展示も迫力満点。',
+  },
+  {
+    id: '008',
+    name: '上野原縄文の森',
+    pref: '鹿児島県',
+    badge: '南九州・体験充実',
+    point: '約9,500年前の定住集落を体感できる大型公園。火起こし・勾玉づくり体験が充実。',
+  },
+];
+
 const FAQ_ITEMS = [
   {
     q: '利用するのに会員登録や料金は必要ですか？',
@@ -42,9 +106,26 @@ const FAQ_ITEMS = [
   },
 ];
 
+const FAQ_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [...BEGINNER_JOMON_FAQ, ...FAQ_ITEMS].map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
+
 export default function SiteGuidePage() {
   return (
     <main className={styles.page}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }}
+      />
       <nav className={styles.breadcrumb} aria-label="パンくずリスト">
         <Link href="/">ホーム</Link>
         {' / '}
@@ -261,8 +342,31 @@ export default function SiteGuidePage() {
             </div>
           </article>
 
-          {/* 7. 縄文サバイバー */}
-          <article className={styles.featureCard} style={{ gridColumn: '1 / -1' }}>
+          {/* 7. モデルコース特集 */}
+          <article className={styles.featureCard}>
+            <div className={styles.featureHead}>
+              <div className={styles.featureIconBox}>🚃</div>
+              <div>
+                <div className={styles.featureSub}>週末のお出かけ・旅行計画に</div>
+                <h3 className={styles.featureTitle}>縄文遺跡めぐり モデルコース</h3>
+              </div>
+            </div>
+            <p className={styles.featureDesc}>
+              「青森・世界遺産1泊2日」「八ヶ岳・国宝土偶めぐり」「首都圏・電車で行ける日帰りコース」など、所要時間や車なしでの回り方までまとめた実用ルート集です。
+            </p>
+            <ul className={styles.tipList}>
+              <li>滞在目安・移動手段（電車／車）とセットで巡りたい遺跡を整理</li>
+              <li>そのまま各施設詳細やGoogleマップへ移動して旅の計画が完了</li>
+            </ul>
+            <div className={styles.featureActions}>
+              <Link href="/courses" className={styles.btnPrimary}>
+                モデルコースを見る →
+              </Link>
+            </div>
+          </article>
+
+          {/* 8. 縄文サバイバー */}
+          <article className={styles.featureCard}>
             <div className={styles.featureHead}>
               <div className={styles.featureIconBox}>🎮</div>
               <div>
@@ -271,23 +375,59 @@ export default function SiteGuidePage() {
               </div>
             </div>
             <p className={styles.featureDesc}>
-              1,000秒で日本列島1万年を生き延びる2DサバイバルアクションRPG。縄文海進や鬼界アカホヤ大噴火を乗り越え、全国100以上の実在ムラを巡り、守護土偶の力で精霊ボスや地域ボスに挑みます。スマホでも気軽に遊べるやさしい「観光」モードや全11種のマルチエンディングを搭載！
+              1,000秒で日本列島1万年を生き延びる2DサバイバルアクションRPG。全国100以上の実在ムラを巡り、守護土偶の力で精霊ボスに挑みます。やさしい「観光」モードも搭載！
             </p>
             <div className={styles.featureActions}>
               <Link href="/survivor" className={styles.btnPrimary}>
                 🎮 今すぐ無料でプレイ →
               </Link>
               <Link href="/survivor/guide" className={styles.btnSub}>
-                🎬 35秒紹介動画・くわしい遊び方を見る
+                🎬 紹介動画・遊び方
               </Link>
             </div>
           </article>
         </div>
       </section>
 
-      {/* FAQ */}
+      {/* はじめての縄文Q&A（ライト層・初見向け） */}
+      <section className={styles.section} id="beginner-qa">
+        <h2 className={styles.h2}>🌱 まずはここから！はじめての縄文Q&A</h2>
+        <div className={styles.faqList}>
+          {BEGINNER_JOMON_FAQ.map((item) => (
+            <div key={item.q} className={styles.faqItem}>
+              <h3 className={styles.faqQ}>Q. {item.q}</h3>
+              <p className={styles.faqA}>A. {item.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 初心者・ファミリーにおすすめの体験・見学スポット */}
+      <section className={styles.section} id="beginner-spots">
+        <h2 className={styles.h2}>👨‍👩‍👧‍👦 初心者・子連れにもおすすめ！はじめの1歩スポット6選</h2>
+        <div className={styles.featureGrid}>
+          {BEGINNER_SPOTS.map((spot) => (
+            <article key={spot.id} className={styles.featureCard}>
+              <div className={styles.featureSub}>
+                📍 {spot.pref}｜{spot.badge}
+              </div>
+              <h3 className={styles.featureTitle} style={{ marginTop: '4px', marginBottom: '6px' }}>
+                {spot.name}
+              </h3>
+              <p className={styles.featureDesc}>{spot.point}</p>
+              <div className={styles.featureActions}>
+                <Link href={`/facility/${spot.id}`} className={styles.btnPrimary}>
+                  見どころ・アクセスを見る →
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* サイト機能のFAQ */}
       <section className={styles.section}>
-        <h2 className={styles.h2}>❓ よくある質問</h2>
+        <h2 className={styles.h2}>❓ サイト利用のよくある質問</h2>
         <div className={styles.faqList}>
           {FAQ_ITEMS.map((item) => (
             <div key={item.q} className={styles.faqItem}>

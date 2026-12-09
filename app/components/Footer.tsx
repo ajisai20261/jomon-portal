@@ -18,6 +18,10 @@ export default function Footer() {
             縄文遺跡マップ
           </Link>
           <span className={styles.sep}>|</span>
+          <Link href="/courses" className={styles.linkBtn}>
+            縄文モデルコース特集
+          </Link>
+          <span className={styles.sep}>|</span>
           <Link href="/stamps" className={styles.linkBtn}>
             縄文スタンプ帳
           </Link>

@@ -69,11 +69,15 @@ export default async function EventsPage() {
   const BASE_URL = 'https://www.jomon-portal.jp';
   const DEFAULT_EVENT_IMAGE = `${BASE_URL}/images/ogp_jomon_portal.jpg`;
 
+  const jstNow = new Date(Date.now() + 9 * 60 * 60 * 1000);
+  const todayJst = jstNow.toISOString().slice(0, 10);
+  const activeEventsForJsonLd = events.filter((ev) => (ev.date_end || ev.date_start) >= todayJst);
+
   const eventListJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: '全国の縄文イベント・企画展一覧',
-    itemListElement: events.slice(0, 20).map((ev, index) => {
+    itemListElement: activeEventsForJsonLd.slice(0, 20).map((ev, index) => {
       const fac = ev.location_id ? facilitiesMap.get(ev.location_id) : undefined;
       const orgName = ev.facility_name || fac?.name || ev.prefecture || '縄文関連施設';
       const eventUrl = ev.url || `${BASE_URL}/events`;

@@ -804,6 +804,9 @@ export default function PageContent({
                 <Link href="/pref" className={styles.mapGuideLink}>
                   🗾 都道府県別
                 </Link>
+                <Link href="/courses" className={styles.mapGuideLink}>
+                  🚃 モデルコース
+                </Link>
                 <Link href="/stamps" className={styles.stampGuideLink}>
                   📒 スタンプ帳
                 </Link>
