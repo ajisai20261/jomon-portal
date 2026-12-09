@@ -10,6 +10,7 @@ import newsData from "../../data/news.json";
 import SurvivorBanner from "../../components/SurvivorBanner";
 import FacilityPager from "./_components/FacilityPager";
 import StampActionBar from "../../_components/StampActionBar";
+import { getPrefByName } from "../../data/prefectures";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -160,6 +161,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
     const descBase = facility.description ? (facility.description as string).substring(0, 120) : '';
     const metaDesc = `${descBase}（${facility.prefecture}）`;
+    const ogImageUrl = `https://www.jomon-portal.jp/api/og/facility/${facility.id}/`;
     return {
         title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
         description: metaDesc,
@@ -172,7 +174,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
             description: metaDesc,
             url: `https://www.jomon-portal.jp/facility/${facility.id}`,
             siteName: 'JOMON PORTAL',
-            images: facility.thumbnail ? [{ url: `https://www.jomon-portal.jp${facility.thumbnail}`, alt: facility.name }] : [],
+            images: [{ url: ogImageUrl, width: 1200, height: 630, alt: facility.name }],
             locale: 'ja_JP',
             type: 'article',
         },
@@ -180,6 +182,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
             card: 'summary_large_image',
             title: `${facility.name}の見どころ・アクセス情報｜JOMON PORTAL`,
             description: metaDesc,
+            images: [ogImageUrl],
         },
     };
 }
@@ -335,7 +338,21 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         >
                             {REGION_LABELS[facility.region]}
                         </span>
-                        <span className={styles.prefLabel}>{facility.prefecture}</span>
+                        {(() => {
+                            const prefInfo = getPrefByName(facility.prefecture);
+                            return prefInfo ? (
+                                <Link
+                                    href={`/pref/${prefInfo.slug}`}
+                                    className={styles.prefLabel}
+                                    style={{ textDecoration: "underline", color: "inherit" }}
+                                    title={`${facility.prefecture}の縄文遺跡一覧を見る`}
+                                >
+                                    {facility.prefecture}
+                                </Link>
+                            ) : (
+                                <span className={styles.prefLabel}>{facility.prefecture}</span>
+                            );
+                        })()}
                         {facility.tags.map(tag => (
                             <span key={tag} className={styles.tag}>{tag}</span>
                         ))}

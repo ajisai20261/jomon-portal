@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import fs from "fs";
 import path from "path";
+import { PREFECTURES } from "./data/prefectures";
 
 export const dynamic = "force-dynamic";
 
@@ -73,6 +74,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${BASE_URL}/pref`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${BASE_URL}/about`,
       lastModified: now,
       changeFrequency: "monthly",
@@ -86,6 +93,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const prefPages: MetadataRoute.Sitemap = PREFECTURES.map((p) => ({
+    url: `${BASE_URL}/pref/${p.slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.85,
+  }));
+
   try {
     const facilitiesData = loadFacilities();
     const facilityPages: MetadataRoute.Sitemap = facilitiesData.map((f) => ({
@@ -94,9 +108,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     }));
-    return [...staticPages, ...facilityPages];
+    return [...staticPages, ...prefPages, ...facilityPages];
   } catch (error) {
     console.error("[sitemap] Error reading facilities:", error);
-    return staticPages;
+    return [...staticPages, ...prefPages];
   }
 }
