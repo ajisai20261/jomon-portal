@@ -151,7 +151,7 @@ const ARCHAEOLOGY_CONTEXT_RE =
   /縄文|土偶|土器|石器|貝塚|環状列石|遺跡|考古|埋蔵文化財|史跡|竪穴|火焔|黒曜石|勾玉|土鈴|耳飾り|博物館|資料館|歴史館|JOMON/i;
 
 const EXCLUDE_TITLE_RE =
-  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
+  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
 
 function loadJsonSafe(filePath, fallback) {
   try {
@@ -272,7 +272,7 @@ function parseEventDates(text, refDate = new Date()) {
     .split(/\r?\n/)
     .filter(
       (line) =>
-        !/(?:申込締切|応募締切|締め切り|締切|必着|更新日|公開日|掲載日|最終更新|休館|休業|年末年始|元日|元旦|12月2[89]日|12月3[01]日)/.test(
+        !/(?:申込締切|応募締切|締め切り|締切|必着|更新日|公開日|掲載日|最終更新|休館|休業|年末年始|元日|元旦|12月2[89]日|12月3[01]日|12\/2[89]|12\/3[01]|1月1日|1\/1)/.test(
           line
         )
     )
@@ -482,7 +482,10 @@ async function scrapeOfficialSource(source, todayStr) {
   for (const cand of candidates) {
     if (events.length >= 5) break;
     if (EXCLUDE_TITLE_RE.test(cand.title) || cand.title.length < 6) continue;
-    let dates = parseEventDates(cand.rawText);
+    if (/\/list\d+[^/]*\.html?$/i.test(cand.url)) continue;
+    // リンク先頭の「YYYY.MM.DD」は記事公開日のことが多いため、開催日判定からは除外して詳細ページを確認する
+    const textWithoutLeadingPubDate = cand.rawText.replace(/^\s*202\d[.\/\-]\d{1,2}[.\/\-]\d{1,2}\s*/, '');
+    let dates = parseEventDates(textWithoutLeadingPubDate);
     let description = cand.rawText;
 
     // リンク文字列に日付がない場合、同一ドメインの詳細ページを確認
@@ -535,6 +538,8 @@ async function scrapeOfficialSource(source, todayStr) {
     if (dates.length === 0) continue;
     const dateStart = dates[0];
     const dateEnd = dates[dates.length - 1];
+    // 年末年始の休館日（12/30〜1/1等）を誤抽出したケースを除外
+    if (dateEnd.endsWith('-01-01') && (dateStart.endsWith('-12-29') || dateStart.endsWith('-12-30') || dateStart.endsWith('-12-31'))) continue;
     if (dateEnd < todayStr) continue;
     // 異常に遠い未来（2年以上先）や10ヶ月超の常設・通年ページは除外
     const startMs = new Date(dateStart).getTime();

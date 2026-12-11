@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-web-b4aa85585387",
-    "title": "令和８年度「さんまる縄文体験」",
-    "date_start": "2026-05-30",
-    "date_end": "2027-01-01",
-    "location_id": "001",
-    "facility_name": "特別史跡 三内丸山遺跡",
-    "prefecture": "青森県",
-    "region": "Tohoku",
-    "url": "https://sannaimaruyama.pref.aomori.jp/news/news-9287/",
-    "category": "体験イベント",
-    "description": "令和８年度「さんまる縄文体験」のご案内 | 特別史跡「三内丸山遺跡」",
-    "source": "official"
-  },
-  {
     "id": "evt-web-1cfb7bbeb8dd",
     "title": "館長講座第3回「山梨県における縄文時代の歴史と文化」",
     "date_start": "2026-08-30",
@@ -58,8 +44,8 @@
   {
     "id": "evt-web-2c56ad160ada",
     "title": "企画展示「北海道遺跡百選18」「長沼町タンネトウL遺跡とタンネトウL」",
-    "date_start": "2026-10-24",
-    "date_end": "2027-01-09",
+    "date_start": "2026-12-05",
+    "date_end": "2027-02-21",
     "location_id": "074",
     "facility_name": "北海道立埋蔵文化財センター",
     "prefecture": "北海道",
@@ -81,20 +67,6 @@
     "url": "https://www.korekawa-jomon.jp/events/event/%e7%b8%84%e6%96%87%e5%9c%9f%e5%99%a8%e4%bd%9c%e3%82%8a%e8%ac%9b%e5%ba%a7-4/",
     "category": "体験イベント",
     "description": "是川縄文館 > イベント > 縄文土器作り講座",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-7b898f8e67fb",
-    "title": "チャレンジ博物館第9回「縄文と干支の土鈴づくり」",
-    "date_start": "2026-11-06",
-    "date_end": "2026-12-29",
-    "location_id": "009",
-    "facility_name": "山梨県立考古博物館",
-    "prefecture": "山梨県",
-    "region": "Chubu",
-    "url": "https://www.pref.yamanashi.jp/kouko-hak/crafts/cha/2026/09.html",
-    "category": "体験イベント",
-    "description": "山梨県／チャレンジ博物館第9回「縄文と干支の土鈴づくり」",
     "source": "official"
   },
   {
@@ -136,20 +108,6 @@
     "category": "講演会",
     "description": "12月6日(日)開催 学芸員ミニ講座「南山城地域の石器ー旧石器から縄文時代までー」（京都府城陽市）",
     "source": "rss"
-  },
-  {
-    "id": "evt-web-9b01581ddcae",
-    "title": "2026.12.11 南の縄文調査室から 栫城跡現地説明会",
-    "date_start": "2026-12-11",
-    "date_end": "2026-12-11",
-    "location_id": "008",
-    "facility_name": "上野原縄文の森",
-    "prefecture": "鹿児島県",
-    "region": "KyushuOkinawa",
-    "url": "https://www.jomon-no-mori.jp/20261211/",
-    "category": "現地説明会",
-    "description": "2026.12.11 南の縄文調査室から 栫城跡現地説明会",
-    "source": "official"
   },
   {
     "id": "evt-web-1a39cfff4b41",
@@ -207,20 +165,6 @@
     "source": "official"
   },
   {
-    "id": "evt-web-49fbf183c89c",
-    "title": "令和８年度企画展「三内丸山遺跡周辺の遺跡」開催",
-    "date_start": "2026-12-30",
-    "date_end": "2027-01-01",
-    "location_id": "001",
-    "facility_name": "特別史跡 三内丸山遺跡",
-    "prefecture": "青森県",
-    "region": "Tohoku",
-    "url": "https://sannaimaruyama.pref.aomori.jp/news/news-11101/",
-    "category": "企画展",
-    "description": "令和８年度企画展「三内丸山遺跡周辺の遺跡」開催 | 特別史跡「三内丸山遺跡」",
-    "source": "official"
-  },
-  {
     "id": "evt-x-2128778998163673178",
     "title": "門沢橋出土品整理室見学会",
     "date_start": "2027-01-23",
@@ -257,20 +201,6 @@
     "url": "https://koukogakuzaidan.or.jp/?p=6720&post_type=seminar",
     "category": "講演会",
     "description": "【2027年1月30日(土)開催】三都県連携事業公開セミナー『接合から探る遺跡』（公益財団法人かながわ考古学財団）",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-a0c2b0e11bdf",
-    "title": "縄文まつり・縄文文化月間",
-    "date_start": "2027-02-01",
-    "date_end": "2027-02-21",
-    "location_id": "002",
-    "facility_name": "茅野市尖石縄文考古館",
-    "prefecture": "長野県",
-    "region": "Chubu",
-    "url": "https://www.city.chino.lg.jp/site/togariishi/list32-57.html",
-    "category": "ラリー・ツアー",
-    "description": "茅野市尖石縄文考古館 ちのし　とがりいしじょうもんこうこかん",
     "source": "official"
   },
   {
