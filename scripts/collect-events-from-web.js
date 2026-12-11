@@ -30,7 +30,15 @@ const EXTRA_OFFICIAL_SOURCES = [
     name: '北海道・北東北の縄文遺跡群（世界遺産公式）',
     prefecture: '青森県',
     region: 'Tohoku',
-    url: 'https://jomon-japan.jp/',
+    url: 'https://jomon-japan.jp/event/',
+    jomonDedicated: true,
+  },
+  {
+    id: null,
+    name: '北海道・北東北の縄文遺跡群（世界遺産公式ニュース）',
+    prefecture: '青森県',
+    region: 'Tohoku',
+    url: 'https://jomon-japan.jp/news/',
     jomonDedicated: true,
   },
   {
@@ -134,7 +142,7 @@ const JOMON_DEDICATED_SITE_RE =
   /縄文|貝塚|環状列石|三内丸山|尖石|井戸尻|是川|亀ヶ岡|加曽利|大湯|御所野|小牧野|伊勢堂岱|真脇|なじょもん|じょーもぴあ|釈迦堂|平出|入江|高砂|二ツ森|桜町|寺野東|勝坂|上高津|飛ノ台|福井洞窟|JOMON/i;
 
 const NON_JOMON_ERA_RE =
-  /弥生時代|古墳時代|古墳|埴輪|はにわ|飛鳥時代|奈良時代|平安時代|鎌倉時代|室町時代|戦国|織田信長|豊臣秀吉|徳川家康|江戸時代|浮世絵|幕末|明治|大正|昭和|平成|現代アート|刀剣|日本刀|甲冑|鎧兜|仏像|仏教美術|茶道具|書道展|写真展|鉄道|恐竜|昆虫|植物園|プラネタリウム|確定申告|議会|選挙|水道|ごみ|子育て|予防接種|ふるさと納税/;
+  /弥生|古墳時代|古墳|埴輪|はにわ|飛鳥時代|奈良時代|平安時代|鎌倉時代|室町時代|戦国|織田信長|豊臣秀吉|徳川家康|江戸時代|浮世絵|幕末|明治|大正|昭和|平成|現代アート|刀剣|日本刀|甲冑|鎧兜|仏像|仏教美術|茶道具|書道展|写真展|鉄道|恐竜|昆虫|植物園|プラネタリウム|確定申告|議会|選挙|水道|ごみ|子育て|予防接種|ふるさと納税/;
 
 const EVENT_KEYWORD_RE =
   /企画展|特別展|展覧会|テーマ展|ミニ展|速報展|ワークショップ|体験|づくり|作り|教室|講演|講座|シンポジウム|セミナー|ギャラリートーク|トーク|解説会|現地説明会|見学会|イベント|まつり|祭り|フェスタ|ナイトミュージアム/;
@@ -370,29 +378,43 @@ function extractMainContentHtml(html) {
   return html;
 }
 
+const HUB_PATH_RE = /\/(?:event|events|exhibition|exhibitions|tenji|kikaku|special|schedule|lecture|workshop|news|topics)(?:\/|$|\.)/i;
+const HUB_TEXT_RE = /^(?:企画展|特別展|展覧会|展示案内|展示のご案内|イベント|イベント情報|イベント案内|催し物|講座|体験|お知らせ|新着情報)/;
+
 /**
- * 1つの公式サイトURLからイベント候補を抽出
+ * HTMLからイベント候補リンクと、下層のイベント/展示一覧ハブURLを抽出
  */
-async function scrapeOfficialSource(source, todayStr) {
-  const fetched = await fetchTextSmart(source.url);
-  if (!fetched) return [];
-
-  const { html, finalUrl } = fetched;
-  const hostLower = new URL(finalUrl).hostname.toLowerCase();
-  const isNonDedicatedDomain =
-    /\.(?:lg|pref|city|town|vill)\./i.test(hostLower) ||
-    /(?:kanko|kankou|tabi|navi|tourism|travel|bunka\.go\.jp|nabunken\.go\.jp|go-nagano)/i.test(hostLower);
-  const isDedicated = (source.jomonDedicated ?? JOMON_DEDICATED_SITE_RE.test(source.name)) && !isNonDedicatedDomain;
+function extractLinksFromHtml(html, pageUrl, baseHost, isDedicated, seenHref) {
   const candidates = [];
-
-  // アンカーリンクを走査してイベント系リンクを抽出
+  const hubUrls = [];
+  const seenHub = new Set();
   const linkRe = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  const seenHref = new Set();
   let match;
+
   while ((match = linkRe.exec(html)) !== null) {
-    const absUrl = resolveUrl(finalUrl, decodeHtmlEntities(match[1]));
-    if (!absUrl || seenHref.has(absUrl) || /\.pdf($|\?)/i.test(absUrl)) continue;
+    const absUrl = resolveUrl(pageUrl, decodeHtmlEntities(match[1]));
+    if (!absUrl || /\.pdf($|\?)/i.test(absUrl)) continue;
     const rawText = stripTags(match[2]).replace(/\s+/g, ' ').trim();
+    if (!rawText) continue;
+
+    // 同一ドメインの下層「展示・イベント一覧」ページを最大2つ候補として拾う
+    try {
+      const u = new URL(absUrl);
+      if (
+        u.hostname === baseHost &&
+        absUrl !== pageUrl &&
+        !seenHub.has(absUrl) &&
+        !/過去|アーカイブ|終了|休館|利用案内|アクセス/.test(rawText) &&
+        (HUB_PATH_RE.test(u.pathname) || (rawText.length <= 24 && HUB_TEXT_RE.test(rawText)))
+      ) {
+        seenHub.add(absUrl);
+        hubUrls.push(absUrl);
+      }
+    } catch {
+      // ignore
+    }
+
+    if (seenHref.has(absUrl)) continue;
     if (rawText.length < 8 || rawText.length > 140) continue;
     if (!EVENT_KEYWORD_RE.test(rawText)) continue;
     if (EXCLUDE_TITLE_RE.test(rawText)) continue;
@@ -406,13 +428,51 @@ async function scrapeOfficialSource(source, todayStr) {
     candidates.push({ title: cleanEventTitle(rawText), rawText, url: absUrl });
   }
 
-  // 最大3件まで詳細ページを追って正確な開催期間・説明を取得
-  const events = [];
+  return { candidates, hubUrls };
+}
+
+/**
+ * 1つの公式サイトURLからイベント候補を抽出（下層の展示・イベント一覧も最大2ページまで自動巡回）
+ */
+async function scrapeOfficialSource(source, todayStr) {
+  const fetched = await fetchTextSmart(source.url);
+  if (!fetched) return [];
+
+  const { html, finalUrl } = fetched;
   const baseHost = new URL(finalUrl).hostname;
+  const hostLower = baseHost.toLowerCase();
+  const isNonDedicatedDomain =
+    /\.(?:lg|pref|city|town|vill)\./i.test(hostLower) ||
+    /(?:kanko|kankou|tabi|navi|tourism|travel|bunka\.go\.jp|nabunken\.go\.jp|go-nagano|iwaki-museum\.com|yokohama-history\.org)/i.test(hostLower);
+  const isGeneralMuseumName = /(?:博物館|考古資料館|歴史資料館|郷土資料館|歴史民俗資料館|埋蔵文化財センター)/.test(source.name) && !/縄文|加曽利|尖石|井戸尻|是川|釈迦堂/.test(source.name);
+  const isDedicated = (source.jomonDedicated ?? JOMON_DEDICATED_SITE_RE.test(source.name)) && !isNonDedicatedDomain && !isGeneralMuseumName;
+
+  const seenHref = new Set();
+  const firstPass = extractLinksFromHtml(html, finalUrl, baseHost, isDedicated, seenHref);
+  const candidates = [...firstPass.candidates];
+
+  // 候補が少ない場合（またはトップページのみの場合）、下層のイベント・展示一覧ページを最大2つ辿る
+  if (candidates.length < 4 && firstPass.hubUrls.length > 0) {
+    // 自治体汎用ドメインは広すぎるので、イベント/展示パスが明確なハブのみ最大1件に絞る
+    const maxHubs = isNonDedicatedDomain ? 1 : 2;
+    const targetHubs = firstPass.hubUrls
+      .filter((u) => !isNonDedicatedDomain || /exhibition|event|tenji|kikaku/i.test(u))
+      .slice(0, maxHubs);
+
+    for (const hubUrl of targetHubs) {
+      const hubFetched = await fetchTextSmart(hubUrl);
+      if (!hubFetched) continue;
+      const subPass = extractLinksFromHtml(hubFetched.html, hubFetched.finalUrl, baseHost, isDedicated, seenHref);
+      candidates.push(...subPass.candidates);
+    }
+  }
+
+  // 最大5件まで詳細ページを追って正確な開催期間・説明を取得
+  const events = [];
   let detailFetches = 0;
 
   for (const cand of candidates) {
-    if (events.length >= 3) break;
+    if (events.length >= 5) break;
     if (EXCLUDE_TITLE_RE.test(cand.title) || cand.title.length < 6) continue;
     let dates = parseEventDates(cand.rawText);
     let description = cand.rawText;
@@ -420,7 +480,7 @@ async function scrapeOfficialSource(source, todayStr) {
     // リンク文字列に日付がない場合、同一ドメインの詳細ページを確認
     try {
       const candHost = new URL(cand.url).hostname;
-      if (dates.length === 0 && candHost === baseHost && detailFetches < 3) {
+      if (dates.length === 0 && candHost === baseHost && detailFetches < 5) {
         detailFetches++;
         const detail = await fetchTextSmart(cand.url);
         if (detail) {
@@ -437,7 +497,8 @@ async function scrapeOfficialSource(source, todayStr) {
               (l) =>
                 l.length >= 18 &&
                 !EXCLUDE_TITLE_RE.test(l) &&
-                !/ナビゲーション|学校見学について|撮影・収蔵資料/.test(l)
+                !/^【終了】|ナビゲーション|学校見学について|撮影・収蔵資料/.test(l) &&
+                (l.match(/企画展「|特別展「/g) || []).length <= 1
             );
           // タイトルのキーワード付近の行を優先し、別イベントの見出し混入を防ぐ
           const titleAnchor = cand.title.replace(/[「」『』【】（）()\s]/g, '').slice(0, 8);
@@ -484,7 +545,7 @@ async function scrapeOfficialSource(source, todayStr) {
       prefecture: source.prefecture || detectPrefecture(`${source.name} ${description}`),
       region: source.region || PREF_TO_REGION[source.prefecture] || detectRegionFallback(`${source.name} ${description}`),
       url: cand.url,
-      category: detectCategory(`${cand.title} ${description}`),
+      category: detectCategory(cand.title) !== 'イベント' ? detectCategory(cand.title) : detectCategory(`${cand.title} ${description}`),
       description: description.slice(0, 180),
       source: 'official',
     });
@@ -512,27 +573,59 @@ async function collectFromGoogleNewsRss(facilities, todayStr) {
       const titleMatch = block.match(/<title><!\[CDATA\[([\s\S]*?)\]\]><\/title>|<title>([\s\S]*?)<\/title>/i);
       const linkMatch = block.match(/<link>([\s\S]*?)<\/link>/i);
       const descMatch = block.match(/<description><!\[CDATA\[([\s\S]*?)\]\]><\/description>|<description>([\s\S]*?)<\/description>/i);
+      const pubDateMatch = block.match(/<pubDate>([\s\S]*?)<\/pubDate>/i);
 
       const rawTitle = decodeHtmlEntities((titleMatch?.[1] || titleMatch?.[2] || '').trim());
       const link = decodeHtmlEntities((linkMatch?.[1] || '').trim());
       const desc = stripTags(decodeHtmlEntities(descMatch?.[1] || descMatch?.[2] || '')).replace(/\s+/g, ' ').trim();
+      const pubDateRaw = (pubDateMatch?.[1] || '').trim();
       if (!rawTitle || !link) continue;
 
-      const cleanTitle = cleanEventTitle(rawTitle);
-      if (seenTitles.has(cleanTitle)) continue;
+      const cleanTitle = cleanEventTitle(rawTitle)
+        .replace(/\s*[（(][^）)]*(?:新聞|テレビ|放送|通信|経済|ナビ|東京|情報)[^）)]*[）)]\s*$/g, '')
+        .trim();
+      const normTitleKey = cleanTitle.replace(/[\s「」『』【】・\-ー―／/()（）]/g, '').slice(0, 12);
+      if (seenTitles.has(cleanTitle) || (normTitleKey.length >= 8 && seenTitles.has(normTitleKey))) continue;
       if (!JOMON_TEXT_RE.test(`${rawTitle} ${desc}`)) continue;
       if (!EVENT_KEYWORD_RE.test(`${rawTitle} ${desc}`)) continue;
       if (EXCLUDE_TITLE_RE.test(rawTitle)) continue;
+      if (NON_JOMON_ERA_RE.test(rawTitle) && !JOMON_TEXT_RE.test(rawTitle)) continue;
 
       const dates = parseEventDates(`${rawTitle}\n${desc}`);
-      if (dates.length === 0) continue;
-      const dateStart = dates[0];
-      const dateEnd = dates[dates.length - 1];
-      if (dateEnd < todayStr) continue;
+      let dateStart = '';
+      let dateEnd = '';
+      let isEstimatedDate = false;
+
+      if (dates.length > 0) {
+        dateStart = dates[0];
+        dateEnd = dates[dates.length - 1];
+        if (dateEnd < todayStr) continue;
+      } else if (pubDateRaw) {
+        // RSS見出しに日付がない場合でも、直近21日以内の明確な縄文企画展・開催告知ニュースなら公開日を基準に救済
+        const pubMs = Date.parse(pubDateRaw);
+        const nowMs = Date.now();
+        const ageDays = Number.isNaN(pubMs) ? 999 : (nowMs - pubMs) / (1000 * 60 * 60 * 24);
+        const isPastReport = /終了|閉幕|盛況|振り返|行われた|開催された|開かれた|幕を閉じ|に[0-9０-９一二三四五六七八九十百千万]+人|を体験$|挑戦/.test(rawTitle);
+        const isStrongEventTitle =
+          JOMON_TEXT_RE.test(rawTitle) &&
+          /(?:企画展|特別展|展覧会|テーマ展|速報展|開催へ|開催決定|開幕|始まる|参加者募集|申込受付|スタンプラリー)/.test(rawTitle);
+        if (ageDays < -1 || ageDays > 21 || isPastReport || !isStrongEventTitle) continue;
+
+        const startD = new Date(pubMs);
+        const isExhibition = /企画展|特別展|展覧会|テーマ展|速報展/.test(rawTitle);
+        const endD = new Date(pubMs + (isExhibition ? 30 : 14) * 24 * 60 * 60 * 1000);
+        dateStart = startD.toISOString().slice(0, 10);
+        dateEnd = endD.toISOString().slice(0, 10);
+        if (dateEnd < todayStr) continue;
+        isEstimatedDate = true;
+      } else {
+        continue;
+      }
 
       seenTitles.add(cleanTitle);
+      if (normTitleKey.length >= 8) seenTitles.add(normTitleKey);
 
-      const combined = `${rawTitle} ${desc}`;
+      const combined = `${cleanTitle} ${desc.replace(/レッツエンジョイ東京|毎日新聞|朝日新聞|読売新聞|産経新聞|日経|Yahoo!ニュース/g, '')}`;
       const matched = facilities.find((f) => {
         const bare = f.name.replace(/^特別史跡[\s　]*|^国指定史跡[\s　]*|^国史跡[\s　]*|^史跡[\s　]*/, '');
         return combined.includes(f.name) || (bare.length >= 3 && combined.includes(bare));
@@ -540,6 +633,9 @@ async function collectFromGoogleNewsRss(facilities, todayStr) {
       const pref = matched?.prefecture || detectPrefecture(combined);
 
       const rssHash = crypto.createHash('sha256').update(cleanTitle).digest('hex').slice(0, 12);
+      const finalDesc = isEstimatedDate
+        ? `${cleanTitle}（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）`
+        : (desc.slice(0, 180) || cleanTitle);
       events.push({
         id: `evt-rss-${rssHash}`,
         title: cleanTitle,
@@ -551,7 +647,7 @@ async function collectFromGoogleNewsRss(facilities, todayStr) {
         region: matched?.region || PREF_TO_REGION[pref] || detectRegionFallback(combined),
         url: link,
         category: detectCategory(combined),
-        description: desc.slice(0, 180) || cleanTitle,
+        description: finalDesc,
         source: 'rss',
       });
     }
