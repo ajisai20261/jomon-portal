@@ -193,9 +193,11 @@ function normalizeDigitsAndEra(text) {
   let clean = String(text || '').replace(/[０-９]/g, (s) =>
     String.fromCharCode(s.charCodeAt(0) - 0xfee0)
   );
-  // 和暦（令和 / R）を西暦に変換（令和1年 = 2019年 → 2018 + n）
+  // 和暦（令和 / 平成 / 昭和）を西暦に変換（平成・昭和の過去日付が翌年扱いされるバグを防止）
   clean = clean.replace(/(?:令和|R)\s*(\d{1,2})\s*年/g, (_, n) => `${2018 + Number(n)}年`);
   clean = clean.replace(/(?:令和|R)\s*(\d{1,2})\s*[.\/\-]\s*(\d{1,2})\s*[.\/\-]\s*(\d{1,2})/g, (_, n, mo, d) => `${2018 + Number(n)}年${mo}月${d}日`);
+  clean = clean.replace(/(?:平成|H)\s*(\d{1,2})\s*年/g, (_, n) => `${1988 + Number(n)}年`);
+  clean = clean.replace(/(?:昭和|S)\s*(\d{1,2})\s*年/g, (_, n) => `${1925 + Number(n)}年`);
   return clean;
 }
 
@@ -375,8 +377,14 @@ function extractMainContentHtml(html) {
   if (mainMatch && mainMatch[1].length > 200) return mainMatch[1];
   const articleMatch = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i);
   if (articleMatch && articleMatch[1].length > 200) return articleMatch[1];
-  return html;
+  return String(html || '')
+    .replace(/<header\b[^>]*>[\s\S]*?<\/header>/gi, ' ')
+    .replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/gi, ' ')
+    .replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, ' ');
 }
+
+const ENDED_PAGE_RE =
+  /(?:本(?:イベント|シンポジウム|企画展|特別展|展示|講座|事業|見学会)|開催|展示|会期|イベント|シンポジウム)は終了(?:しました|いたしました)|終了しました[。！!]|終了いたしました[。！!]|閉幕しました/;
 
 const HUB_PATH_RE = /\/(?:event|events|exhibition|exhibitions|tenji|kikaku|special|schedule|lecture|workshop|news|topics)(?:\/|$|\.)/i;
 const HUB_TEXT_RE = /^(?:企画展|特別展|展覧会|展示案内|展示のご案内|イベント|イベント情報|イベント案内|催し物|講座|体験|お知らせ|新着情報)/;
@@ -486,6 +494,7 @@ async function scrapeOfficialSource(source, todayStr) {
         if (detail) {
           const mainHtml = extractMainContentHtml(detail.html);
           const bodyText = stripTags(mainHtml);
+          if (ENDED_PAGE_RE.test(bodyText)) continue;
           if (!isDedicated && !JOMON_TEXT_RE.test(bodyText) && !ARCHAEOLOGY_CONTEXT_RE.test(cand.title)) continue;
           if (NON_JOMON_ERA_RE.test(cand.title) && !JOMON_TEXT_RE.test(cand.title)) continue;
 

@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-web-26f7f27e9a6a",
-    "title": "【事前申込制】令和８年度さんまる縄文学講座",
-    "date_start": "2026-05-21",
-    "date_end": "2027-01-01",
-    "location_id": "001",
-    "facility_name": "特別史跡 三内丸山遺跡",
-    "prefecture": "青森県",
-    "region": "Tohoku",
-    "url": "https://sannaimaruyama.pref.aomori.jp/news/news-9305/",
-    "category": "講演会",
-    "description": "【事前申込制】令和８年度さんまる縄文学講座のご案内 | 特別史跡「三内丸山遺跡」",
-    "source": "official"
-  },
-  {
     "id": "evt-web-b4aa85585387",
     "title": "令和８年度「さんまる縄文体験」",
     "date_start": "2026-05-30",
@@ -112,20 +98,6 @@
     "source": "official"
   },
   {
-    "id": "evt-web-6b4a81c14595",
-    "title": "講座「縄文時代を学ぶ」の開催について",
-    "date_start": "2026-11-14",
-    "date_end": "2027-02-13",
-    "location_id": "003",
-    "facility_name": "特別史跡 加曽利貝塚",
-    "prefecture": "千葉県",
-    "region": "Kanto",
-    "url": "https://www.city.chiba.jp/kasori/news/2025_kouza_manabu.html",
-    "category": "講演会",
-    "description": "千葉市：講座「縄文時代を学ぶ」の開催について",
-    "source": "official"
-  },
-  {
     "id": "evt-rss-419afd8050d8",
     "title": "イノシシの生命力あやかる 笛吹・釈迦堂遺跡博物館で特別展 縄文人の暮らし支える重要な存在 ／山梨",
     "date_start": "2026-11-22",
@@ -138,20 +110,6 @@
     "category": "企画展",
     "description": "イノシシの生命力あやかる 笛吹・釈迦堂遺跡博物館で特別展 縄文人の暮らし支える重要な存在 ／山梨（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
     "source": "rss"
-  },
-  {
-    "id": "evt-web-e0e97d81b44d",
-    "title": "「ストーンヘンジと縄文」シンポジウム",
-    "date_start": "2026-12-03",
-    "date_end": "2027-04-23",
-    "location_id": "012",
-    "facility_name": "伊勢堂岱遺跡",
-    "prefecture": "秋田県",
-    "region": "Tohoku",
-    "url": "https://www.city.kitaakita.akita.jp/isedotai/information/stonehengeandjomon",
-    "category": "講演会",
-    "description": "「ストーンヘンジと縄文」シンポジウム開催のお知らせ",
-    "source": "official"
   },
   {
     "id": "evt-rss-e8f23f0888ca",
