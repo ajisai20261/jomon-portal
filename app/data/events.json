@@ -28,6 +28,20 @@
     "source": "official"
   },
   {
+    "id": "evt-rss-419afd8050d8",
+    "title": "特別展「縄文人はイノシシとともに - “恵み”と“おそれ”の1万年 - 」",
+    "date_start": "2026-09-16",
+    "date_end": "2026-12-21",
+    "location_id": "037",
+    "facility_name": "釈迦堂遺跡博物館",
+    "prefecture": "山梨県",
+    "region": "Chubu",
+    "url": "https://www.eps4.comlink.ne.jp/~shakado/exhibition.html",
+    "category": "企画展",
+    "description": "縄文時代における人間とイノシシとの1万年の関係を紹介する特別展。八ヶ岳を中心とする中部高地で出土したイノシシ表現の土器・土製品などを展示。",
+    "source": "official"
+  },
+  {
     "id": "evt-web-fd4b58d255f0",
     "title": "令和8年度企画展「加曽利B式展（県南部編）－加曽利の名を持つもうひとつの土器－」",
     "date_start": "2026-10-20",
@@ -39,20 +53,6 @@
     "url": "https://www.city.chiba.jp/kasori/news/2026_kikaku_bshiki.html",
     "category": "企画展",
     "description": "令和8年度企画展「加曽利B式展（県南部編）－加曽利の名を持つもうひとつの土器－」",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-2c56ad160ada",
-    "title": "企画展示「北海道遺跡百選18」「長沼町タンネトウL遺跡とタンネトウL」",
-    "date_start": "2026-12-05",
-    "date_end": "2027-02-21",
-    "location_id": "074",
-    "facility_name": "北海道立埋蔵文化財センター",
-    "prefecture": "北海道",
-    "region": "Hokkaido",
-    "url": "https://www.domaibun.or.jp/pages/486?detail=1&b_id=1421&block1421_limit=10&p1421=1#block1421-2104",
-    "category": "企画展",
-    "description": "まいぶん遺跡探検隊第3次『火おこしに関する体験』",
     "source": "official"
   },
   {
@@ -70,18 +70,17 @@
     "source": "official"
   },
   {
-    "id": "evt-rss-419afd8050d8",
-    "title": "特別展「縄文人はイノシシとともに - “恵み”と“おそれ”の1万年 - 」",
-    "date_start": "2026-09-16",
-    "date_end": "2026-12-21",
-    "location_id": "037",
-    "facility_name": "釈迦堂遺跡博物館",
+    "id": "evt-rss-3393895e3f9d",
+    "title": "イノシシの生命力にあやかる 縄文人の生活紹介する特別展 山梨",
+    "date_start": "2026-11-23",
+    "date_end": "2026-12-23",
+    "facility_name": "山梨県内 関連施設",
     "prefecture": "山梨県",
     "region": "Chubu",
-    "url": "https://www.eps4.comlink.ne.jp/~shakado/exhibition.html",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nVmFGTFB4M0wyRGl3VTBhX1d4TEJSM1F6M0VrSm9JMTk3QnRJR0JvV3Y0enRDOTVENV9mNEtpUkREVUk2YXlGMWlma0lyejRnZmtuMndOZmROcXR2VVhqRVVST3pnTC1N?oc=5",
     "category": "企画展",
-    "description": "縄文時代における人間とイノシシとの1万年の関係を紹介する特別展。八ヶ岳を中心とする中部高地で出土したイノシシ表現の土器・土製品などを展示。",
-    "source": "official"
+    "description": "イノシシの生命力にあやかる 縄文人の生活紹介する特別展 山梨（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
+    "source": "rss"
   },
   {
     "id": "evt-rss-e8f23f0888ca",
@@ -94,6 +93,33 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTkxXQjRrall1WjVBakpqWTRtTWVZb3h3a1ZFMFRicWplVk9GSjRCTXU3ZGJYdkVWMjhfbFlhTXZBRE9Gc0JXaXRTWHE2UXk3WERodTVUcGJuMGs?oc=5",
     "category": "企画展",
     "description": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」(福島県)の情報（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
+    "source": "rss"
+  },
+  {
+    "id": "evt-web-2c56ad160ada",
+    "title": "企画展示「北海道遺跡百選18」「長沼町タンネトウL遺跡とタンネトウL」",
+    "date_start": "2026-12-05",
+    "date_end": "2027-02-21",
+    "location_id": "074",
+    "facility_name": "北海道立埋蔵文化財センター",
+    "prefecture": "北海道",
+    "region": "Hokkaido",
+    "url": "https://www.domaibun.or.jp/pages/486?detail=1&b_id=1421&block1421_limit=10&p1421=1#block1421-2104",
+    "category": "企画展",
+    "description": "まいぶん遺跡探検隊第3次『火おこしに関する体験』",
+    "source": "official"
+  },
+  {
+    "id": "evt-rss-0c873dbf3150",
+    "title": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」｜レッツエンジョイ東京",
+    "date_start": "2026-12-05",
+    "date_end": "2027-01-04",
+    "facility_name": "東京都内 関連施設",
+    "prefecture": "東京都",
+    "region": "Kanto",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zWHJieFpULU1jdF82NWNqNFNlQVdoRU96dkdvejlDUG5nRTNTajJXZFRCODZyTy1XTzFTcVdpZGluU3daVTBNTFR2S0NLd3JrY0E?oc=5",
+    "category": "企画展",
+    "description": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」｜レッツエンジョイ東京（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
     "source": "rss"
   },
   {
@@ -165,6 +191,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-bfc1a6ec97db",
+    "title": "2026.12.09 企画展 冬季企画展『御代田に３つの小学校があった頃』",
+    "date_start": "2027-01-09",
+    "date_end": "2027-02-14",
+    "location_id": "164",
+    "facility_name": "滝沢遺跡（浅間縄文ミュージアム）",
+    "prefecture": "長野県",
+    "region": "Chubu",
+    "url": "https://www.aj-museum.jp/news/308",
+    "category": "企画展",
+    "description": "2026.12.09 企画展 冬季企画展『御代田に３つの小学校があった頃』開催のお知らせ",
+    "source": "official"
+  },
+  {
     "id": "evt-x-2128778998163673178",
     "title": "門沢橋出土品整理室見学会",
     "date_start": "2027-01-23",
@@ -191,6 +231,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-95446ac1910d",
+    "title": "2026.12.09 お知らせ 縄文時代の住居に関するイベント募集中！",
+    "date_start": "2027-01-23",
+    "date_end": "2027-01-23",
+    "location_id": "008",
+    "facility_name": "上野原縄文の森",
+    "prefecture": "鹿児島県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e4%bd%8f%e5%b1%85%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
+    "category": "イベント",
+    "description": "縄文時代の住居に関するイベント募集中！",
+    "source": "official"
+  },
+  {
     "id": "evt-web-132fe474c717",
     "title": "三都県連携事業公開セミナー『接合から探る遺跡』",
     "date_start": "2027-01-30",
@@ -201,6 +255,48 @@
     "url": "https://koukogakuzaidan.or.jp/?p=6720&post_type=seminar",
     "category": "講演会",
     "description": "【2027年1月30日(土)開催】三都県連携事業公開セミナー『接合から探る遺跡』（公益財団法人かながわ考古学財団）",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-96e9d55b67a2",
+    "title": "2026.12.09 イベント 冬季講演会『新たな視点から見えてきた旧石器時代の人びと』",
+    "date_start": "2027-01-30",
+    "date_end": "2027-01-30",
+    "location_id": "164",
+    "facility_name": "滝沢遺跡（浅間縄文ミュージアム）",
+    "prefecture": "長野県",
+    "region": "Chubu",
+    "url": "https://www.aj-museum.jp/news/323",
+    "category": "講演会",
+    "description": "2026.12.09 イベント 冬季講演会『新たな視点から見えてきた旧石器時代の人びと』",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-dc76a62a9080",
+    "title": "2026.11.10 企画展 21(土)～企画展開催！",
+    "date_start": "2027-02-06",
+    "date_end": "2027-02-06",
+    "location_id": "008",
+    "facility_name": "上野原縄文の森",
+    "prefecture": "鹿児島県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.jomon-no-mori.jp/21%e5%9c%9f%ef%bd%9e%e4%bc%81%e7%94%bb%e5%b1%95%e9%96%8b%e5%82%ac%ef%bc%81/",
+    "category": "企画展",
+    "description": "2026.11.10 企画展 21(土)～企画展開催！",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-394c62b09da5",
+    "title": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
+    "date_start": "2027-02-27",
+    "date_end": "2027-02-27",
+    "location_id": "008",
+    "facility_name": "上野原縄文の森",
+    "prefecture": "鹿児島県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%96%99%e7%90%86%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8f%82%e5%8a%a0%e8%80%85%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
+    "category": "イベント",
+    "description": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
     "source": "official"
   },
   {
