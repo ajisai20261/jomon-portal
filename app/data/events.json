@@ -150,6 +150,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-81f72ce1c4c6",
+    "title": "ミュージアム企画展「世界文化遺産 北黄金貝塚」",
+    "date_start": "2026-12-12",
+    "date_end": "2027-03-22",
+    "location_id": "076",
+    "facility_name": "伊達市噴火湾文化研究所",
+    "prefecture": "北海道",
+    "region": "Hokkaido",
+    "url": "https://www.city.date.hokkaido.jp/funkawan/detail/00009059.html",
+    "category": "企画展",
+    "description": "だて歴史文化ミュージアムで企画展「世界文化遺産 北黄金貝塚」を開催します。",
+    "source": "official"
+  },
+  {
     "id": "evt-x-2128777831014375811",
     "title": "亀ヶ岡文化の造形",
     "date_start": "2026-12-15",
