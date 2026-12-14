@@ -168,7 +168,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
             : '';
     const metaDesc = `${facility.prefecture}「${facility.name}」の見どころ・アクセス・開催中イベント情報。${shortDesc}${accessSnippet ? ` ${accessSnippet}` : ''}周辺の縄文遺跡もあわせてチェックできます。`;
     const fullTitle = `【${facility.prefecture}】${facility.name}の見どころ・アクセス・イベント情報｜JOMON PORTAL`;
-    const ogImageUrl = `https://www.jomon-portal.jp/api/og/facility/${facility.id}/`;
+    const ogImageUrl = `https://www.jomon-portal.jp/api/og/facility/${facility.id}`;
     return {
         title: { absolute: fullTitle },
         description: metaDesc,
