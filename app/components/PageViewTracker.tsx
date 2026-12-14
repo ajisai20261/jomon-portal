@@ -9,6 +9,13 @@ export default function PageViewTracker() {
 
   useEffect(() => {
     if (!pathname || pathname.startsWith("/admin") || pathname.startsWith("/api")) return;
+    try {
+      if (typeof window !== "undefined" && window.localStorage.getItem("jomon_exclude_tracking") === "1") {
+        return;
+      }
+    } catch {
+      // ignore storage errors
+    }
     if (lastTrackedRef.current === pathname) return;
     lastTrackedRef.current = pathname;
 

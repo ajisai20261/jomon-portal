@@ -49,6 +49,32 @@ export default function AnalyticsPanel() {
   const [stats, setStats] = useState<StatsResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [excludeSelf, setExcludeSelf] = useState(true);
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem("jomon_exclude_tracking");
+      if (saved === "0") {
+        setExcludeSelf(false);
+      } else {
+        // 管理画面を開いたブラウザは自動で集計から除外する
+        window.localStorage.setItem("jomon_exclude_tracking", "1");
+        setExcludeSelf(true);
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const toggleExcludeSelf = () => {
+    const next = !excludeSelf;
+    setExcludeSelf(next);
+    try {
+      window.localStorage.setItem("jomon_exclude_tracking", next ? "1" : "0");
+    } catch {
+      // ignore storage errors
+    }
+  };
 
   const fetchStats = useCallback(async () => {
     setLoading(true);
@@ -133,22 +159,41 @@ export default function AnalyticsPanel() {
             {stats.updatedAt ? new Date(stats.updatedAt).toLocaleString("ja-JP") : "-"}
           </p>
         </div>
-        <button
-          onClick={fetchStats}
-          disabled={loading}
-          style={{
-            padding: "8px 14px",
-            backgroundColor: loading ? "#9ca3af" : "#2563eb",
-            color: "#fff",
-            border: "none",
-            borderRadius: "6px",
-            cursor: loading ? "not-allowed" : "pointer",
-            fontSize: "13px",
-            fontWeight: 700,
-          }}
-        >
-          {loading ? "更新中..." : "🔄 最新データを取得"}
-        </button>
+        <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+          <button
+            type="button"
+            onClick={toggleExcludeSelf}
+            title="このブラウザからの公開ページ閲覧をPV・UU集計から除外します（PC・スマホそれぞれ管理画面を開くと自動ON）"
+            style={{
+              padding: "8px 12px",
+              backgroundColor: excludeSelf ? "#059669" : "#f3f4f6",
+              color: excludeSelf ? "#fff" : "#374151",
+              border: excludeSelf ? "1px solid #047857" : "1px solid #d1d5db",
+              borderRadius: "6px",
+              cursor: "pointer",
+              fontSize: "12.5px",
+              fontWeight: 700,
+            }}
+          >
+            {excludeSelf ? "🙈 自分のアクセスを除外中" : "👁 自分のアクセスも集計中"}
+          </button>
+          <button
+            onClick={fetchStats}
+            disabled={loading}
+            style={{
+              padding: "8px 14px",
+              backgroundColor: loading ? "#9ca3af" : "#2563eb",
+              color: "#fff",
+              border: "none",
+              borderRadius: "6px",
+              cursor: loading ? "not-allowed" : "pointer",
+              fontSize: "13px",
+              fontWeight: 700,
+            }}
+          >
+            {loading ? "更新中..." : "🔄 最新データを取得"}
+          </button>
+        </div>
       </div>
 
       {/* KPI カード 4枚 */}
