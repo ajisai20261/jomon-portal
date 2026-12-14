@@ -1,6 +1,8 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import { JOMON_COURSES, type JomonCourse } from "@/app/data/courses";
+import { DOGU_ENTRIES, type DoguEntry } from "@/app/data/dogu";
 
 interface EventItem {
   id: string;
@@ -70,13 +72,167 @@ function buildFacilityPostText(f: FacilityItem): string {
     .trim();
 }
 
+interface CoursePostPreset {
+  key: string;
+  label: string;
+  text: string;
+}
+
+function buildCoursePostPresets(): CoursePostPreset[] {
+  const coursePresets: CoursePostPreset[] = JOMON_COURSES.map((c: JomonCourse, idx: number) => ({
+    key: `course-${c.slug}`,
+    label: `0${idx + 1} [${c.areaBadge.split("｜")[0]}] ${c.title}`,
+    text: [
+      `🚃 週末おすすめ縄文モデルコース【${c.areaBadge}】`,
+      "",
+      c.title,
+      `⏱ ${c.duration}／${c.transportLabel}`,
+      "",
+      "滞在目安・回り方のコツはこちら👇",
+      `https://www.jomon-portal.jp/courses#${c.slug}`,
+      "#縄文 #縄文遺跡 #モデルコース #週末お出かけ",
+    ].join("\n"),
+  }));
+
+  coursePresets.push({
+    key: "course-ekichika",
+    label: "🚃 番外編：車なしOK！首都圏＆全国『駅チカ』縄文スポット特集",
+    text: [
+      "🚃 車なしOK！全国『駅チカ』縄文スポット特集",
+      "",
+      "最寄り駅から徒歩15分以内でふらっと行ける全国の縄文遺跡・博物館をまとめました！",
+      "首都圏（多摩センター・王子・大森・加曽利など）から全国の世界遺産まで網羅👇",
+      "https://www.jomon-portal.jp/courses#ekichika",
+      "#縄文 #縄文遺跡 #駅チカ #週末お出かけ",
+    ].join("\n"),
+  });
+
+  return coursePresets;
+}
+
+interface FeaturePostPreset {
+  key: string;
+  label: string;
+  icon?: string;
+  text: string;
+}
+
+function buildFeaturePostPresets(facilityCount: number): FeaturePostPreset[] {
+  const baseFeatures: FeaturePostPreset[] = [
+    {
+      key: "feat-dogu-hub",
+      label: "🏺 国宝5体完全収録！「土偶に会う」アイコン図鑑",
+      icon: "/images/survivor-icons/unique_jomon_venus_v2.png",
+      text: [
+        "🏺 気になる土偶から遺跡を探せる「土偶に会う」図鑑！",
+        "",
+        "国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ全14種を収録。",
+        "「実物展示／レプリカ」の区別もひと目でわかります👇",
+        "https://www.jomon-portal.jp/dogu",
+        "#縄文 #土偶 #国宝 #博物館巡り",
+      ].join("\n"),
+    },
+    {
+      key: "feat-map",
+      label: `🗺 全国${facilityCount}遺跡を俯瞰「日本列島 縄文遺跡マップ」`,
+      text: [
+        `🗺 全国${facilityCount}カ所の縄文遺跡・博物館を日本地図で一望！`,
+        "",
+        "世界遺産・国宝はゴールド枠で目立ち、現在地から近くの遺跡やGoogleマップ経路案内もワンタップ👇",
+        "https://www.jomon-portal.jp/map",
+        "#縄文 #縄文遺跡 #遺跡巡り #日本地図",
+      ].join("\n"),
+    },
+    {
+      key: "feat-stamps",
+      label: "📒 登録不要「私の縄文スタンプ帳」",
+      text: [
+        `📒 会員登録不要・完全無料の「私の縄文スタンプ帳」`,
+        "",
+        `全国${facilityCount}遺跡の「行った！」「行きたい！」を記録して、7地方別の制覇率＆8段階の縄文ランク称号を集めよう！`,
+        "https://www.jomon-portal.jp/stamps",
+        "#縄文 #縄文遺跡 #スタンプ帳 #博物館巡り",
+      ].join("\n"),
+    },
+    {
+      key: "feat-history",
+      label: "📚 縄文時代「6時期 × 地域差」総合解説ハブ",
+      text: [
+        "📚 1万年以上続いた縄文時代を「6時期 × 地域差」で立体解説！",
+        "",
+        "草創期〜晩期の変遷や、東日本vs西日本・北と南の独自ルートがひと目でわかる列島ヒートマップ付き👇",
+        "https://www.jomon-portal.jp/history",
+        "#縄文 #縄文時代 #考古学 #日本史",
+      ].join("\n"),
+    },
+    {
+      key: "feat-survivor",
+      label: "🎮 無料ブラウザゲーム『縄文サバイバー』",
+      text: [
+        "🎮 1,000秒で日本列島1万年を生き延びろ！無料ブラウザゲーム『縄文サバイバー』",
+        "",
+        "縄文海進や鬼界アカホヤ大噴火を乗り越え、全国100以上の実在ムラを巡るサバイバルRPG。スマホ向けのやさしい「観光」モードも搭載👇",
+        "https://www.jomon-portal.jp/survivor",
+        "#縄文 #縄文サバイバー #ブラウザゲーム #インディーゲーム",
+      ].join("\n"),
+    },
+    {
+      key: "feat-pref",
+      label: "🗾 47都道府県別 縄文遺跡・博物館まとめ",
+      text: [
+        `🗾 あなたの地元の縄文遺跡はいくつ？47都道府県別まとめ`,
+        "",
+        `全国${facilityCount}カ所の縄文遺跡・考古博物館を都道府県ごとに探せます。週末のお出かけ先探しにどうぞ👇`,
+        "https://www.jomon-portal.jp/pref",
+        "#縄文 #縄文遺跡 #博物館 #週末お出かけ",
+      ].join("\n"),
+    },
+    {
+      key: "feat-guide",
+      label: "🧭 はじめての縄文Q&A＆初心者おすすめスポット6選",
+      text: [
+        "🧭 「土偶と埴輪の違いは？」「なぜ土偶は壊れているの？」",
+        "",
+        "縄文がはじめての方でも楽しめる入門Q&A＆子連れ・初心者におすすめの体験スポット6選をまとめました👇",
+        "https://www.jomon-portal.jp/guide#beginner-qa",
+        "#縄文 #土偶 #縄文時代 #自由研究",
+      ].join("\n"),
+    },
+  ];
+
+  const doguPresets: FeaturePostPreset[] = DOGU_ENTRIES.map((d: DoguEntry) => ({
+    key: `dogu-${d.id}`,
+    label: `🏺 土偶図鑑：${d.isNationalTreasure ? "【国宝】" : ""}${d.name}（${d.regionLabel}）`,
+    icon: d.icon,
+    text: [
+      `🏺 今日の土偶ピックアップ｜${d.isNationalTreasure ? "【国宝】" : ""}${d.name}`,
+      "",
+      `✨ ${d.tagline}`,
+      `🕰 ${d.era}／📍 ${d.regionLabel}`,
+      "",
+      "実物や関連展示に出会える遺跡・博物館はこちら👇",
+      "https://www.jomon-portal.jp/dogu",
+      `#縄文 #土偶 ${d.isNationalTreasure ? "#国宝 " : ""}#${d.name.replace(/[（）()・\s]/g, "")}`,
+    ].join("\n"),
+  }));
+
+  return [...baseFeatures, ...doguPresets];
+}
+
 export default function XPostPanel({ facilities }: { facilities: FacilityItem[] }) {
+  const coursePresets = buildCoursePostPresets();
+  const featurePresets = buildFeaturePostPresets(facilities.length);
+
   const [events, setEvents] = useState<EventItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [selectedEventIdx, setSelectedEventIdx] = useState(0);
   const [selectedFacilityIdx, setSelectedFacilityIdx] = useState(0);
+  const [selectedCourseIdx, setSelectedCourseIdx] = useState(0);
+  const [selectedFeatureIdx, setSelectedFeatureIdx] = useState(0);
   const [customEventText, setCustomEventText] = useState("");
   const [customFacilityText, setCustomFacilityText] = useState("");
+  const [customCourseText, setCustomCourseText] = useState(coursePresets[0]?.text || "");
+  const [customFeatureText, setCustomFeatureText] = useState(featurePresets[0]?.text || "");
   const [copiedKey, setCopiedKey] = useState<string>("");
 
   const loadEvents = useCallback(async () => {
@@ -129,6 +285,20 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
     const next = Math.floor(Math.random() * facilities.length);
     setSelectedFacilityIdx(next);
     setCustomFacilityText(buildFacilityPostText(facilities[next]));
+  };
+
+  const handleShuffleCourse = () => {
+    if (coursePresets.length === 0) return;
+    const next = Math.floor(Math.random() * coursePresets.length);
+    setSelectedCourseIdx(next);
+    setCustomCourseText(coursePresets[next].text);
+  };
+
+  const handleShuffleFeature = () => {
+    if (featurePresets.length === 0) return;
+    const next = Math.floor(Math.random() * featurePresets.length);
+    setSelectedFeatureIdx(next);
+    setCustomFeatureText(featurePresets[next].text);
   };
 
   const handleCopy = async (text: string, key: string) => {
@@ -245,6 +415,19 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
                 ))}
               </select>
 
+              {facilities[selectedFacilityIdx] && (
+                <div style={ogPreviewBoxStyle}>
+                  <img
+                    src={`/api/og/facility/${facilities[selectedFacilityIdx].id}`}
+                    alt={`${facilities[selectedFacilityIdx].name} X投稿カードプレビュー`}
+                    style={ogPreviewImgStyle}
+                  />
+                  <div style={ogPreviewCaptionStyle}>
+                    𝕏 カードプレビュー（1200×630・地方カラー壁紙＋アイコン）
+                  </div>
+                </div>
+              )}
+
               <textarea
                 value={customFacilityText}
                 onChange={(e) => setCustomFacilityText(e.target.value)}
@@ -270,6 +453,129 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
               </div>
             </>
           )}
+        </div>
+
+        {/* カード3: モデルコース＆駅チカ特集投稿 */}
+        <div style={boxStyle}>
+          <div style={headerRowStyle}>
+            <h3 style={titleStyle}>🚃 モデルコース・駅チカ特集（{coursePresets.length}本）</h3>
+            <button type="button" onClick={handleShuffleCourse} style={subBtnStyle}>
+              🎲 ランダム選出
+            </button>
+          </div>
+
+          <select
+            value={selectedCourseIdx}
+            onChange={(e) => {
+              const idx = Number(e.target.value);
+              setSelectedCourseIdx(idx);
+              if (coursePresets[idx]) setCustomCourseText(coursePresets[idx].text);
+            }}
+            style={selectStyle}
+          >
+            {coursePresets.map((c, i) => (
+              <option key={c.key} value={i}>
+                {c.label}
+              </option>
+            ))}
+          </select>
+
+          <textarea
+            value={customCourseText}
+            onChange={(e) => setCustomCourseText(e.target.value)}
+            rows={9}
+            style={textareaStyle}
+          />
+
+          <div style={actionRowStyle}>
+            <button
+              type="button"
+              onClick={() => openXIntent(customCourseText)}
+              style={xBtnStyle}
+            >
+              𝕏 で投稿する →
+            </button>
+            <button
+              type="button"
+              onClick={() => handleCopy(customCourseText, "course")}
+              style={copyBtnStyle}
+            >
+              {copiedKey === "course" ? "✅ コピー済み" : "📋 文面コピー"}
+            </button>
+          </div>
+        </div>
+
+        {/* カード4: 土偶図鑑・サイト機能・ゲーム紹介投稿 */}
+        <div style={boxStyle}>
+          <div style={headerRowStyle}>
+            <h3 style={titleStyle}>✨ 土偶図鑑・機能・ゲーム紹介（{featurePresets.length}種）</h3>
+            <button type="button" onClick={handleShuffleFeature} style={subBtnStyle}>
+              🎲 ランダム選出
+            </button>
+          </div>
+
+          <select
+            value={selectedFeatureIdx}
+            onChange={(e) => {
+              const idx = Number(e.target.value);
+              setSelectedFeatureIdx(idx);
+              if (featurePresets[idx]) setCustomFeatureText(featurePresets[idx].text);
+            }}
+            style={selectStyle}
+          >
+            {featurePresets.map((feat, i) => (
+              <option key={feat.key} value={i}>
+                {feat.label}
+              </option>
+            ))}
+          </select>
+
+          {featurePresets[selectedFeatureIdx]?.icon && (
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "12px",
+                padding: "8px 12px",
+                borderRadius: "10px",
+                background: "radial-gradient(circle at 20% 50%, #fcf9f0 0%, #f1e4ca 100%)",
+                border: "1px solid #e5d5b5",
+              }}
+            >
+              <img
+                src={featurePresets[selectedFeatureIdx].icon}
+                alt=""
+                style={{ width: "52px", height: "52px", objectFit: "contain" }}
+              />
+              <span style={{ fontSize: "12px", color: "#5c4326", lineHeight: 1.45 }}>
+                画像を添付してポストしたいときは、この土偶アイコンを右クリック保存して使えます！
+              </span>
+            </div>
+          )}
+
+          <textarea
+            value={customFeatureText}
+            onChange={(e) => setCustomFeatureText(e.target.value)}
+            rows={9}
+            style={textareaStyle}
+          />
+
+          <div style={actionRowStyle}>
+            <button
+              type="button"
+              onClick={() => openXIntent(customFeatureText)}
+              style={xBtnStyle}
+            >
+              𝕏 で投稿する →
+            </button>
+            <button
+              type="button"
+              onClick={() => handleCopy(customFeatureText, "feature")}
+              style={copyBtnStyle}
+            >
+              {copiedKey === "feature" ? "✅ コピー済み" : "📋 文面コピー"}
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -362,4 +668,26 @@ const subBtnStyle: React.CSSProperties = {
   fontWeight: 700,
   fontSize: "12px",
   cursor: "pointer",
+};
+
+const ogPreviewBoxStyle: React.CSSProperties = {
+  borderRadius: "10px",
+  overflow: "hidden",
+  border: "1px solid #e5e7eb",
+  background: "#f9fafb",
+};
+
+const ogPreviewImgStyle: React.CSSProperties = {
+  display: "block",
+  width: "100%",
+  aspectRatio: "1200 / 630",
+  objectFit: "cover",
+};
+
+const ogPreviewCaptionStyle: React.CSSProperties = {
+  padding: "6px 10px",
+  fontSize: "11.5px",
+  color: "#6b7280",
+  borderTop: "1px solid #e5e7eb",
+  background: "#fff",
 };
