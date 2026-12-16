@@ -60,7 +60,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "003",
@@ -153,7 +153,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "006",
@@ -944,7 +944,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "032",
@@ -1035,7 +1035,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "035",
@@ -1187,7 +1187,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "040",
@@ -2014,7 +2014,7 @@
     "access_public_en": "Approx. 10-minute walk from JR Ibusuki Station (Ibusuki Makurazaki Line).",
     "access_car_en": "Approx. 50 minutes from the Taniyama IC on the Ibusuki Skyline.",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "067",
@@ -3114,7 +3114,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "103",
@@ -3176,7 +3176,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "105",
@@ -4729,7 +4729,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "156",
@@ -4977,7 +4977,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "museum"
+    "facilityType": "both"
   },
   {
     "id": "164",
