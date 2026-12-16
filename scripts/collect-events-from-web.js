@@ -142,7 +142,7 @@ const JOMON_DEDICATED_SITE_RE =
   /縄文|貝塚|環状列石|三内丸山|尖石|井戸尻|是川|亀ヶ岡|加曽利|大湯|御所野|小牧野|伊勢堂岱|真脇|なじょもん|じょーもぴあ|釈迦堂|平出|入江|高砂|二ツ森|桜町|寺野東|勝坂|上高津|飛ノ台|福井洞窟|JOMON/i;
 
 const NON_JOMON_ERA_RE =
-  /弥生|古墳時代|古墳|埴輪|はにわ|飛鳥時代|奈良時代|平安時代|鎌倉時代|室町時代|戦国|織田信長|豊臣秀吉|徳川家康|江戸時代|浮世絵|幕末|明治|大正|昭和|平成|現代アート|刀剣|日本刀|甲冑|鎧兜|仏像|仏教美術|茶道具|書道展|写真展|鉄道|恐竜|昆虫|植物園|プラネタリウム|確定申告|議会|選挙|水道|ごみ|子育て|予防接種|ふるさと納税/;
+  /弥生|古墳時代|古墳|埴輪|はにわ|飛鳥時代|奈良時代|平安時代|鎌倉時代|室町時代|戦国|織田信長|豊臣秀吉|徳川家康|江戸時代|浮世絵|幕末|明治|大正|昭和|平成|現代アート|刀剣|日本刀|甲冑|鎧兜|仏像|仏教美術|茶道具|書道展|写真展|小学校|中学校|高校|鉄道|恐竜|昆虫|植物園|プラネタリウム|確定申告|議会|選挙|水道|ごみ|子育て|予防接種|ふるさと納税/;
 
 const EVENT_KEYWORD_RE =
   /企画展|特別展|展覧会|テーマ展|ミニ展|速報展|ワークショップ|体験|づくり|作り|教室|講演|講座|シンポジウム|セミナー|ギャラリートーク|トーク|解説会|現地説明会|見学会|イベント|まつり|祭り|フェスタ|ナイトミュージアム/;
@@ -483,8 +483,11 @@ async function scrapeOfficialSource(source, todayStr) {
     if (events.length >= 5) break;
     if (EXCLUDE_TITLE_RE.test(cand.title) || cand.title.length < 6) continue;
     if (/\/list\d+[^/]*\.html?$/i.test(cand.url)) continue;
-    // リンク先頭の「YYYY.MM.DD」は記事公開日のことが多いため、開催日判定からは除外して詳細ページを確認する
-    const textWithoutLeadingPubDate = cand.rawText.replace(/^\s*202\d[.\/\-]\d{1,2}[.\/\-]\d{1,2}\s*/, '');
+    // リンク先頭の「YYYY.MM.DD」や「YYYY年M月D日」は記事公開日のことが多いため、開催日判定からは除外して詳細ページを確認する
+    const textWithoutLeadingPubDate = cand.rawText.replace(
+      /^\s*202\d(?:\s*年\s*|[.\/\-])\d{1,2}(?:\s*月\s*|[.\/\-])\d{1,2}\s*日?\s*/,
+      ''
+    );
     let dates = parseEventDates(textWithoutLeadingPubDate);
     let description = cand.rawText;
 
@@ -742,18 +745,44 @@ async function main() {
   const rssEvents = await collectFromGoogleNewsRss(facilities, todayStr);
   console.log(`[WEB-EVENTS] Google News RSS found: ${rssEvents.length} event(s).`);
 
-  // 3. マージ＆重複排除
+  // 3. マージ＆重複排除（ID・URL・完全一致に加え、引用タイトル「...」・先頭12文字のファジー重複も排除）
+  const normalizeForDedup = (str) =>
+    String(str || '')
+      .replace(/^\s*202\d(?:\s*年\s*|[.\/\-])\d{1,2}(?:\s*月\s*|[.\/\-])\d{1,2}\s*日?\s*/, '')
+      .replace(/^(?:イベント|お知らせ|企画展|特別展|講演会|ニュース)\s*/, '')
+      .replace(/[「」『』【】（）()・\-ー―～〜\s／/：:!！?？]/g, '')
+      .toLowerCase();
+
+  const extractQuotedTitleKey = (str) => {
+    const m = String(str || '').match(/[「『]([^」』]{6,})[」』]/);
+    return m ? normalizeForDedup(m[1]).slice(0, 14) : '';
+  };
+
   const existingIds = new Set(existingEvents.map((e) => e.id));
   const existingUrls = new Set(existingEvents.map((e) => e.url).filter(Boolean));
   const existingKeys = new Set(existingEvents.map((e) => `${e.facility_name}|${e.date_start}|${e.title}`));
+  const existingFuzzyKeys = new Set();
+  for (const e of existingEvents) {
+    const norm = normalizeForDedup(e.title).slice(0, 14);
+    if (norm.length >= 8) existingFuzzyKeys.add(norm);
+    const qk = extractQuotedTitleKey(e.title);
+    if (qk.length >= 6) existingFuzzyKeys.add(`q:${qk}`);
+  }
 
   const added = [];
   for (const ev of [...officialEvents, ...rssEvents]) {
     const key = `${ev.facility_name}|${ev.date_start}|${ev.title}`;
-    if (existingIds.has(ev.id) || existingUrls.has(ev.url) || existingKeys.has(key)) continue;
+    const norm = normalizeForDedup(ev.title).slice(0, 14);
+    const qk = extractQuotedTitleKey(ev.title);
+    const isFuzzyDup =
+      (norm.length >= 8 && existingFuzzyKeys.has(norm)) ||
+      (qk.length >= 6 && existingFuzzyKeys.has(`q:${qk}`));
+    if (existingIds.has(ev.id) || existingUrls.has(ev.url) || existingKeys.has(key) || isFuzzyDup) continue;
     existingIds.add(ev.id);
     existingUrls.add(ev.url);
     existingKeys.add(key);
+    if (norm.length >= 8) existingFuzzyKeys.add(norm);
+    if (qk.length >= 6) existingFuzzyKeys.add(`q:${qk}`);
     added.push(ev);
   }
 

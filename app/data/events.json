@@ -70,29 +70,16 @@
     "source": "official"
   },
   {
-    "id": "evt-rss-3393895e3f9d",
-    "title": "イノシシの生命力にあやかる 縄文人の生活紹介する特別展 山梨",
-    "date_start": "2026-11-23",
-    "date_end": "2026-12-23",
-    "facility_name": "山梨県内 関連施設",
-    "prefecture": "山梨県",
-    "region": "Chubu",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nVmFGTFB4M0wyRGl3VTBhX1d4TEJSM1F6M0VrSm9JMTk3QnRJR0JvV3Y0enRDOTVENV9mNEtpUkREVUk2YXlGMWlma0lyejRnZmtuMndOZmROcXR2VVhqRVVST3pnTC1N?oc=5",
-    "category": "企画展",
-    "description": "イノシシの生命力にあやかる 縄文人の生活紹介する特別展 山梨（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
-    "source": "rss"
-  },
-  {
     "id": "evt-rss-e8f23f0888ca",
-    "title": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」(福島県)の情報",
+    "title": "まほろん開館25周年記念企画展「まほろんベストセレクション―旧石器～縄文～弥生Ⅰ―」",
     "date_start": "2026-12-03",
-    "date_end": "2027-01-02",
-    "facility_name": "福島県内 関連施設",
+    "date_end": "2027-03-22",
+    "facility_name": "福島県文化財センター白河館 まほろん",
     "prefecture": "福島県",
     "region": "Tohoku",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTkxXQjRrall1WjVBakpqWTRtTWVZb3h3a1ZFMFRicWplVk9GSjRCTXU3ZGJYdkVWMjhfbFlhTXZBRE9Gc0JXaXRTWHE2UXk3WERodTVUcGJuMGs?oc=5",
     "category": "企画展",
-    "description": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」(福島県)の情報（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
+    "description": "福島県文化財センター白河館（まほろん）開館25周年記念企画展。旧石器・縄文・弥生時代の名品を一挙公開。",
     "source": "rss"
   },
   {
@@ -108,19 +95,6 @@
     "category": "企画展",
     "description": "まいぶん遺跡探検隊第3次『火おこしに関する体験』",
     "source": "official"
-  },
-  {
-    "id": "evt-rss-0c873dbf3150",
-    "title": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」｜レッツエンジョイ東京",
-    "date_start": "2026-12-05",
-    "date_end": "2027-01-04",
-    "facility_name": "東京都内 関連施設",
-    "prefecture": "東京都",
-    "region": "Kanto",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zWHJieFpULU1jdF82NWNqNFNlQVdoRU96dkdvejlDUG5nRTNTajJXZFRCODZyTy1XTzFTcVdpZGluU3daVTBNTFR2S0NLd3JrY0E?oc=5",
-    "category": "企画展",
-    "description": "まほろん開館25周年記念企画展「まほろんベストセレクションー旧石器～縄文～弥生1－」｜レッツエンジョイ東京（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
-    "source": "rss"
   },
   {
     "id": "evt-rss-e23b601b49f2",
@@ -191,19 +165,6 @@
     "source": "x"
   },
   {
-    "id": "evt-web-18c47418e8d9",
-    "title": "2026年12月16日 イベント じょもじょもにてトーク＆ワークショップ「縄文のはじまり １万５千年前の暮らしを知ろう！」を開催します！",
-    "date_start": "2026-12-16",
-    "date_end": "2026-12-16",
-    "facility_name": "北海道・北東北の縄文遺跡群（世界遺産公式ニュース）",
-    "prefecture": "青森県",
-    "region": "Tohoku",
-    "url": "https://jomon-japan.jp/news/23806",
-    "category": "体験イベント",
-    "description": "2026年12月16日 イベント じょもじょもにてトーク＆ワークショップ「縄文のはじまり １万５千年前の暮らしを知ろう！」を開催します！",
-    "source": "official"
-  },
-  {
     "id": "evt-web-92d4314d5efc",
     "title": "原始古代の技に学ぶ第8回「縄文土器作り」",
     "date_start": "2026-12-19",
@@ -229,20 +190,6 @@
     "url": "https://sannaimaruyama.pref.aomori.jp/news/news-11159/",
     "category": "体験イベント",
     "description": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり　１万５千年前の暮らしを知ろう！」を開催します！ | 特別史跡「三内丸山遺跡」",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-bfc1a6ec97db",
-    "title": "2026.12.09 企画展 冬季企画展『御代田に３つの小学校があった頃』",
-    "date_start": "2027-01-09",
-    "date_end": "2027-02-14",
-    "location_id": "164",
-    "facility_name": "滝沢遺跡（浅間縄文ミュージアム）",
-    "prefecture": "長野県",
-    "region": "Chubu",
-    "url": "https://www.aj-museum.jp/news/308",
-    "category": "企画展",
-    "description": "2026.12.09 企画展 冬季企画展『御代田に３つの小学校があった頃』開催のお知らせ",
     "source": "official"
   },
   {
