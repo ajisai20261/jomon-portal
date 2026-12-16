@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useMemo, useEffect, useRef } from "react";
+import { FACILITY_TYPE_META, FACILITY_TYPE_ORDER, getFacilityTypeMeta, type FacilityType } from "@/app/data/facilityTypes";
 import styles from "../page.module.css";
 
 const REGION_LABELS: Record<string, string> = {
@@ -56,6 +57,7 @@ interface Facility {
   lat: number;
   lng: number;
   tags: string[];
+  facilityType?: FacilityType;
   thumbnail?: string;
   description?: string;
   copy?: string;
@@ -179,6 +181,15 @@ export default function PageContent({
     return counts;
   }, [facilitiesData]);
 
+  const facilityTypeCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    facilitiesData.forEach((f) => {
+      const k = f.facilityType || "marker";
+      counts[k] = (counts[k] || 0) + 1;
+    });
+    return counts;
+  }, [facilitiesData]);
+
   const areaSelectValue = selectedPrefecture
     ? `pref:${selectedPrefecture}`
     : selectedRegion
@@ -262,7 +273,12 @@ export default function PageContent({
         facility.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
         (facility.description?.toLowerCase().includes(searchQuery.toLowerCase()) ?? false) ||
         facility.prefecture.includes(searchQuery);
-      const matchType = selectedType === "" || facility.tags.includes(selectedType);
+      const matchType =
+        selectedType === ""
+          ? true
+          : selectedType.startsWith("ftype:")
+            ? (facility.facilityType || "marker") === selectedType.slice("ftype:".length)
+            : facility.tags.includes(selectedType);
       const matchRegion = selectedRegion === "" || facility.region === selectedRegion;
       const matchPref = selectedPrefecture === "" || facility.prefecture === selectedPrefecture;
       return matchQuery && matchType && matchRegion && matchPref;
@@ -747,14 +763,28 @@ export default function PageContent({
                   className={styles.filterSelect}
                 >
                   <option value="">すべての種類</option>
-                  {allTags
-                    .slice()
-                    .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
-                    .map((tag) => (
-                      <option key={tag} value={tag}>
-                        {tag}（{tagCounts[tag] || 0}件）
-                      </option>
-                    ))}
+                  <optgroup label="施設タイプ（遺跡／博物館）">
+                    {FACILITY_TYPE_ORDER.map((ft) => {
+                      const meta = FACILITY_TYPE_META[ft];
+                      const cnt = facilityTypeCounts[ft] || 0;
+                      if (!cnt) return null;
+                      return (
+                        <option key={`ftype:${ft}`} value={`ftype:${ft}`}>
+                          {meta.icon} {meta.shortLabel}（{cnt}件）
+                        </option>
+                      );
+                    })}
+                  </optgroup>
+                  <optgroup label="特徴・テーマ">
+                    {allTags
+                      .slice()
+                      .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
+                      .map((tag) => (
+                        <option key={tag} value={tag}>
+                          {tag}（{tagCounts[tag] || 0}件）
+                        </option>
+                      ))}
+                  </optgroup>
                 </select>
               </label>
             </div>
@@ -862,6 +892,21 @@ export default function PageContent({
                         {REGION_LABELS[mapRegionToDisplay(facility.region)] ?? "縄文"}
                       </span>
                       <span className={styles.cardIndexNo}>No.{facility.id}</span>
+                      {(() => {
+                        const ftMeta = getFacilityTypeMeta(facility.facilityType);
+                        return (
+                          <span
+                            className={styles.cardTypeBadge}
+                            style={{
+                              backgroundColor: ftMeta.bg,
+                              color: ftMeta.color,
+                              borderColor: ftMeta.border,
+                            }}
+                          >
+                            {ftMeta.icon} {ftMeta.shortLabel}
+                          </span>
+                        );
+                      })()}
                       <div
                         className={styles.cardIconRing}
                         style={{

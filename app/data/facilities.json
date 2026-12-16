@@ -27,7 +27,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "002",
@@ -58,7 +59,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "003",
@@ -88,7 +90,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "004",
@@ -118,7 +121,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "maibun"
   },
   {
     "id": "005",
@@ -148,7 +152,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "006",
@@ -178,7 +183,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "007",
@@ -208,7 +214,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "008",
@@ -237,7 +244,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "009",
@@ -267,7 +275,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "010",
@@ -296,7 +305,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "011",
@@ -326,7 +336,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "012",
@@ -356,7 +367,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "013",
@@ -386,7 +398,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "014",
@@ -416,7 +429,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "015",
@@ -446,7 +460,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "016",
@@ -475,7 +490,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "017",
@@ -505,7 +521,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "018",
@@ -534,7 +551,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "019",
@@ -563,7 +581,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "020",
@@ -592,7 +611,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "021",
@@ -621,7 +641,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "022",
@@ -650,7 +671,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "023",
@@ -679,7 +701,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "024",
@@ -708,7 +731,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "025",
@@ -737,7 +761,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "026",
@@ -766,7 +791,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "027",
@@ -795,7 +821,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "028",
@@ -824,7 +851,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "029",
@@ -854,7 +882,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "030",
@@ -883,7 +912,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "031",
@@ -913,7 +943,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "032",
@@ -942,7 +973,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "033",
@@ -971,7 +1003,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "034",
@@ -1001,7 +1034,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "035",
@@ -1030,7 +1064,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "036",
@@ -1059,7 +1094,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "037",
@@ -1089,7 +1125,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "038",
@@ -1118,7 +1155,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "039",
@@ -1148,7 +1186,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "040",
@@ -1177,7 +1216,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "041",
@@ -1206,7 +1246,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "042",
@@ -1235,7 +1276,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "043",
@@ -1264,7 +1306,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "044",
@@ -1294,7 +1337,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "045",
@@ -1323,7 +1367,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "046",
@@ -1354,7 +1399,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "047",
@@ -1384,7 +1430,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "048",
@@ -1414,7 +1461,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "049",
@@ -1444,7 +1492,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "050",
@@ -1474,7 +1523,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "051",
@@ -1503,7 +1553,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "052",
@@ -1532,7 +1583,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "053",
@@ -1562,7 +1614,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "054",
@@ -1591,7 +1644,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "055",
@@ -1621,7 +1675,8 @@
     "address_en": "1716-1 Sakuramachi, Oyabe, Toyama 932-0022",
     "access_public_en": "Approx. 10 minutes by taxi (or approx. 20-minute walk) from Isurugi Station on the Ainokaze Toyama Railway Line, or a 5-minute walk from the 'Sakuramachi' bus stop on the Oyabe City Bus line.",
     "access_car_en": "Approx. 8 minutes from Fukuoka IC on the Noetsu Expressway, or approx. 18 minutes from Oyabe IC on the Hokuriku Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "056",
@@ -1652,7 +1707,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "057",
@@ -1682,7 +1738,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "058",
@@ -1712,7 +1769,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "059",
@@ -1741,7 +1799,8 @@
     "address_en": "Chuo, Chitose-shi, Hokkaido",
     "access_public_en": "No public transit available. Approx. 14-15 minutes by car or taxi from JR Chitose Station or New Chitose Airport.",
     "access_car_en": "Approx. 1 minute from Chitose-Higashi IC on the Doto Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "060",
@@ -1771,7 +1830,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "061",
@@ -1801,7 +1861,8 @@
     "address_en": "2225 Yamaji-cho, Higashiomi, Shiga",
     "access_public_en": "Approx. 15-minute walk from JR Notogawa Station (or accessible via Chokotto Bus).",
     "access_car_en": "Approx. 20-25 minutes from Yokaichi IC or Ryuo IC on the Meishin Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "maibun"
   },
   {
     "id": "062",
@@ -1831,7 +1892,8 @@
     "address_en": "10-1 Nishiyano, Kokufu-cho, Tokushima City, Tokushima Prefecture",
     "access_public_en": "Approx. 10 min by taxi from JR Fuchu Station, or 15 min walk from Torisaka-kita bus stop (Tokushima Bus from JR Tokushima Station).",
     "access_car_en": "Approx. 20 minutes from Aizumi IC on the Tokushima Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "063",
@@ -1860,7 +1922,8 @@
     "address_en": "371 Sakaeura, Tokoro-cho, Kitami-shi, Hokkaido",
     "access_public_en": "Approx. 40-min drive from JR Abashiri Station. Approx. 2-min walk from 'Saroma-ko Sakaeura' bus stop (Abashiri Bus; direct buses from Abashiri operate mainly in the early morning and evening).",
     "access_car_en": "Approx. 40 minutes by car from Memanbetsu Airport or central Abashiri.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "064",
@@ -1889,7 +1952,8 @@
     "address_en": "59-1 Wakamidori, Kizukuri, Tsugaru City, Aomori Prefecture",
     "access_public_en": "Approx. 15-minute walk from JR Kizukuri Station (Gono Line), or accessible via Konan Bus ('Yurakucho' or 'Tsugaru City Hall' stop).",
     "access_car_en": "Approximately 40 minutes from Namioka IC on the Tohoku Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "065",
@@ -1918,7 +1982,8 @@
     "address_en": "3-chome Jonan, Iwatsuki-ku, Saitama-shi, Saitama",
     "access_public_en": "Approx. 15 minutes by taxi (or approx. 45-minute walk) from Iwatsuki Station on the Tobu Urban Park Line.",
     "access_car_en": "Approx. 13 minutes from Hasuda Smart IC on the Tohoku Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "066",
@@ -1948,7 +2013,8 @@
     "address_en": "2290 Junicho, Ibusuki, Kagoshima",
     "access_public_en": "Approx. 10-minute walk from JR Ibusuki Station (Ibusuki Makurazaki Line).",
     "access_car_en": "Approx. 50 minutes from the Taniyama IC on the Ibusuki Skyline.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "067",
@@ -1977,7 +2043,8 @@
     "address_en": "1-1571 Setogoe, Sasebo-shi, Nagasaki",
     "access_public_en": "Approx. 5-minute walk from Senpukuji Station on the Matsuura Railway Nishi-Kyushu Line, or a 3-minute walk from the 'Setogoe' bus stop (Sasebo Bus).",
     "access_car_en": "Approx. 10 minutes from the Sasebo-Chuo IC on the Nishi-Kyushu Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "068",
@@ -2007,7 +2074,8 @@
     "address_en": "835 Shimofunawatou-otsu, Tsunan Town, Nakauonuma District, Niigata Prefecture",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "069",
@@ -2037,7 +2105,8 @@
     "address_en": "473 Tateishi, Yoshii-cho, Sasebo-shi, Nagasaki",
     "access_public_en": "Approx. 20-minute walk from Yoshii Station on the Matsuura Railway, or a 3-minute walk from the Fukushi Center Mae bus stop (Saihi bus).",
     "access_car_en": "Approx. 15 minutes from Sasa IC on the Nishi-Kyushu Expressway.",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "070",
@@ -2066,7 +2135,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "museum"
   },
   {
     "id": "071",
@@ -2095,7 +2165,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "museum"
   },
   {
     "id": "072",
@@ -2124,7 +2195,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "park"
   },
   {
     "id": "073",
@@ -2153,7 +2225,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "marker"
   },
   {
     "id": "074",
@@ -2182,7 +2255,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "maibun"
   },
   {
     "id": "075",
@@ -2211,7 +2285,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "maibun"
   },
   {
     "id": "076",
@@ -2241,7 +2316,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "museum"
   },
   {
     "id": "077",
@@ -2271,7 +2347,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "museum"
   },
   {
     "id": "078",
@@ -2300,7 +2377,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "museum"
   },
   {
     "id": "079",
@@ -2329,7 +2407,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "maibun"
   },
   {
     "id": "080",
@@ -2358,7 +2437,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "park"
   },
   {
     "id": "081",
@@ -2388,7 +2468,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "maibun"
   },
   {
     "id": "082",
@@ -2417,7 +2498,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "maibun"
   },
   {
     "id": "083",
@@ -2446,7 +2528,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "marker"
   },
   {
     "id": "084",
@@ -2476,7 +2559,8 @@
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
-    "access_car_en": ""
+    "access_car_en": "",
+    "facilityType": "museum"
   },
   {
     "id": "085",
@@ -2507,7 +2591,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "086",
@@ -2537,7 +2622,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "087",
@@ -2567,7 +2653,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "088",
@@ -2597,7 +2684,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "089",
@@ -2626,7 +2714,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "090",
@@ -2656,7 +2745,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "091",
@@ -2686,7 +2776,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "092",
@@ -2715,7 +2806,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "093",
@@ -2745,7 +2837,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "094",
@@ -2775,7 +2868,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "095",
@@ -2805,7 +2899,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "096",
@@ -2835,7 +2930,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "097",
@@ -2865,7 +2961,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "098",
@@ -2894,7 +2991,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "099",
@@ -2924,7 +3022,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "100",
@@ -2953,7 +3052,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "101",
@@ -2982,7 +3082,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "maibun"
   },
   {
     "id": "102",
@@ -3012,7 +3113,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "103",
@@ -3042,7 +3144,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "104",
@@ -3072,7 +3175,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "105",
@@ -3102,7 +3206,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "106",
@@ -3131,7 +3236,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "107",
@@ -3160,7 +3266,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "108",
@@ -3189,7 +3296,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "109",
@@ -3218,7 +3326,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "110",
@@ -3247,7 +3356,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "111",
@@ -3276,7 +3386,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "112",
@@ -3306,7 +3417,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "113",
@@ -3335,7 +3447,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "114",
@@ -3364,7 +3477,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "115",
@@ -3394,7 +3508,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "116",
@@ -3423,7 +3538,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "117",
@@ -3453,7 +3569,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "118",
@@ -3482,7 +3599,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "119",
@@ -3512,7 +3630,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "120",
@@ -3542,7 +3661,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "121",
@@ -3572,7 +3692,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "122",
@@ -3601,7 +3722,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "123",
@@ -3631,7 +3753,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "124",
@@ -3661,7 +3784,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "maibun"
   },
   {
     "id": "125",
@@ -3690,7 +3814,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "126",
@@ -3720,7 +3845,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "127",
@@ -3749,7 +3875,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "128",
@@ -3778,7 +3905,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "129",
@@ -3807,7 +3935,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "130",
@@ -3834,7 +3963,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "131",
@@ -3864,7 +3994,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "132",
@@ -3893,7 +4024,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "133",
@@ -3920,7 +4052,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "134",
@@ -3947,7 +4080,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "135",
@@ -3977,7 +4111,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "136",
@@ -4006,7 +4141,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "137",
@@ -4036,7 +4172,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "138",
@@ -4066,7 +4203,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "139",
@@ -4096,7 +4234,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "140",
@@ -4125,7 +4264,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "141",
@@ -4155,7 +4295,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "142",
@@ -4185,7 +4326,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "143",
@@ -4214,7 +4356,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "144",
@@ -4244,7 +4387,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "145",
@@ -4274,7 +4418,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "146",
@@ -4304,7 +4449,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "147",
@@ -4334,7 +4480,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "148",
@@ -4364,7 +4511,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "149",
@@ -4393,7 +4541,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "150",
@@ -4423,7 +4572,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "151",
@@ -4453,7 +4603,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "park"
   },
   {
     "id": "152",
@@ -4483,7 +4634,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "153",
@@ -4513,7 +4665,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "maibun"
   },
   {
     "id": "154",
@@ -4544,7 +4697,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "155",
@@ -4574,7 +4728,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "156",
@@ -4604,7 +4759,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "157",
@@ -4634,7 +4790,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "158",
@@ -4664,7 +4821,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "159",
@@ -4694,7 +4852,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "160",
@@ -4724,7 +4883,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "161",
@@ -4754,7 +4914,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "162",
@@ -4784,7 +4945,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "163",
@@ -4814,7 +4976,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "164",
@@ -4844,7 +5007,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "165",
@@ -4875,7 +5039,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "166",
@@ -4904,7 +5069,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "both"
   },
   {
     "id": "167",
@@ -4935,7 +5101,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   },
   {
     "id": "168",
@@ -4966,7 +5133,8 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "marker"
   },
   {
     "id": "169",
@@ -4996,6 +5164,7 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "userApproved": true
+    "userApproved": true,
+    "facilityType": "museum"
   }
 ]

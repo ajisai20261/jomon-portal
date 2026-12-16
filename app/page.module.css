@@ -393,6 +393,25 @@
   pointer-events: none;
 }
 
+.cardTypeBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.35;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  max-width: calc(100% - 86px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  z-index: 2;
+  pointer-events: none;
+  box-shadow: 0 1px 3px rgba(60, 42, 20, 0.08);
+}
+
 .cardIconRing {
   position: absolute;
   top: 50%;

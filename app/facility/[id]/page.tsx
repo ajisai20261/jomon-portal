@@ -11,6 +11,7 @@ import SurvivorBanner from "../../components/SurvivorBanner";
 import FacilityPager from "./_components/FacilityPager";
 import StampActionBar from "../../_components/StampActionBar";
 import { getPrefByName } from "../../data/prefectures";
+import { getFacilityTypeMeta, type FacilityType } from "../../data/facilityTypes";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -123,6 +124,7 @@ interface Facility {
     url: string;
     thumbnail: string;
     tags: string[];
+    facilityType?: FacilityType;
     lat?: number;
     lng?: number;
     twitter?: string;
@@ -405,6 +407,23 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                 <span className={styles.prefLabel}>{facility.prefecture}</span>
                             );
                         })()}
+                        {(() => {
+                            const ftMeta = getFacilityTypeMeta(facility.facilityType);
+                            return (
+                                <span
+                                    className={styles.tag}
+                                    style={{
+                                        backgroundColor: ftMeta.bg,
+                                        color: ftMeta.color,
+                                        border: `1px solid ${ftMeta.border}`,
+                                        fontWeight: 700,
+                                    }}
+                                    title={ftMeta.description}
+                                >
+                                    {ftMeta.icon} {ftMeta.label}
+                                </span>
+                            );
+                        })()}
                         {facility.tags.map(tag => (
                             <span key={tag} className={styles.tag}>{tag}</span>
                         ))}
@@ -453,6 +472,22 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         <p className={styles.heroCatchCopy}>
                             {facility.copy || `${facility.prefecture}の縄文文化を伝える史跡・施設`}
                         </p>
+                        {facility.facilityType === "marker" && (
+                            <p
+                                style={{
+                                    margin: "0 0 10px",
+                                    padding: "7px 11px",
+                                    borderRadius: "8px",
+                                    background: "rgba(255, 255, 255, 0.72)",
+                                    border: "1px solid rgba(139, 98, 52, 0.25)",
+                                    fontSize: "0.8rem",
+                                    lineHeight: 1.5,
+                                    color: "#5c4a38",
+                                }}
+                            >
+                                🪧 <strong>史跡現地スポット：</strong>現地は案内板・史跡本体が中心です。出土品の展示先は下の概要欄をご確認ください。
+                            </p>
+                        )}
                         <div className={styles.heroInfoCard}>
                             <div className={styles.heroInfoRow}>
                                 <span className={styles.heroInfoItem}>

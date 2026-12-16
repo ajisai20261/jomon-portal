@@ -37,6 +37,7 @@ export default function MapPage() {
     lat: f.lat,
     lng: f.lng,
     tags: f.tags || [],
+    facilityType: f.facilityType,
     description: f.description,
     thumbnail: f.thumbnail,
   }));

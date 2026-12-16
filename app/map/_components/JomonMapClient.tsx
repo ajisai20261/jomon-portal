@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import 'leaflet/dist/leaflet.css';
 import type LType from 'leaflet';
+import { getFacilityTypeMeta } from '@/app/data/facilityTypes';
 import styles from '../page.module.css';
 
 export interface MapFacility {
@@ -14,6 +15,7 @@ export interface MapFacility {
   lat: number;
   lng: number;
   tags: string[];
+  facilityType?: string;
   description?: string;
   thumbnail?: string;
 }
@@ -277,8 +279,29 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
             </div>
             <div className={styles.previewBody}>
               <div className={styles.previewMeta}>
+                {(() => {
+                  const ftMeta = getFacilityTypeMeta(selectedFacility.facilityType);
+                  return (
+                    <span
+                      style={{
+                        display: 'inline-block',
+                        padding: '1px 7px',
+                        borderRadius: '999px',
+                        fontSize: '0.7rem',
+                        fontWeight: 700,
+                        backgroundColor: ftMeta.bg,
+                        color: ftMeta.color,
+                        border: `1px solid ${ftMeta.border}`,
+                        marginRight: '6px',
+                        verticalAlign: 'middle',
+                      }}
+                    >
+                      {ftMeta.icon} {ftMeta.shortLabel}
+                    </span>
+                  );
+                })()}
                 📍 {selectedFacility.prefecture}（{REGION_VIEWS[selectedFacility.region]?.label || selectedFacility.region}）
-                {selectedFacility.tags?.length > 0 && ` ／ ${selectedFacility.tags.slice(0, 3).join('・')}`}
+                {selectedFacility.tags?.length > 0 && ` ／ ${selectedFacility.tags.slice(0, 2).join('・')}`}
               </div>
               <h2 className={styles.previewTitle}>{selectedFacility.name}</h2>
               {selectedFacility.description && (
