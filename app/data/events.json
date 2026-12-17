@@ -14,6 +14,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-47aa73cc4954",
+    "title": "テーマ展示室2 「骨角器の世界 重要文化財 里浜貝塚・田柄貝塚出土品」 開 始 2026年9月1日(火) 終 了 2027年1月31日(日)",
+    "date_start": "2026-09-01",
+    "date_end": "2027-01-31",
+    "location_id": "175",
+    "facility_name": "東北歴史博物館",
+    "prefecture": "宮城県",
+    "region": "Tohoku",
+    "url": "https://www.thm.pref.miyagi.jp/exhibition/17024/",
+    "category": "企画展",
+    "description": "テーマ展示室2 「骨角器の世界 重要文化財 里浜貝塚・田柄貝塚出土品」 開 始 2026年9月1日(火) 終 了 2027年1月31日(日)",
+    "source": "official"
+  },
+  {
     "id": "evt-web-057fd933df64",
     "title": "ミニ企画展「松島湾三町文化財展」",
     "date_start": "2026-09-05",
@@ -39,6 +53,20 @@
     "url": "https://www.eps4.comlink.ne.jp/~shakado/exhibition.html",
     "category": "企画展",
     "description": "縄文時代における人間とイノシシとの1万年の関係を紹介する特別展。八ヶ岳を中心とする中部高地で出土したイノシシ表現の土器・土製品などを展示。",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-a5636a0469ac",
+    "title": "2026年10月8日更新 イベント 【企画展のお知らせ】泉福寺洞窟史跡指定４０周年記念『発掘者物語ー泉福寺洞窟に集った人と研究の記録ー』",
+    "date_start": "2026-10-08",
+    "date_end": "2027-02-21",
+    "location_id": "069",
+    "facility_name": "福井洞窟ミュージアム",
+    "prefecture": "長崎県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.fukuicave.jp/events/3298884.html",
+    "category": "企画展",
+    "description": "2026年10月8日更新 イベント 【企画展のお知らせ】泉福寺洞窟史跡指定４０周年記念『発掘者物語ー泉福寺洞窟に集った人と研究の記録ー』",
     "source": "official"
   },
   {
@@ -70,6 +98,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-955b8f6deb8b",
+    "title": "展覧会 開催中 特別陳列Ⅵ「滋賀の縄文・弥生・古墳時代」 〈開催期間〉 2026年11月28日(土)～2027年1月31日(日) 詳細ページへ",
+    "date_start": "2026-11-28",
+    "date_end": "2027-01-31",
+    "location_id": "187",
+    "facility_name": "滋賀県立安土城考古博物館",
+    "prefecture": "滋賀県",
+    "region": "Kinki",
+    "url": "https://azuchi-museum.or.jp/events/exhibition/tokubetsuchinretsu2026-6/",
+    "category": "企画展",
+    "description": "展覧会 開催中 特別陳列Ⅵ「滋賀の縄文・弥生・古墳時代」 〈開催期間〉 2026年11月28日(土)～2027年1月31日(日) 詳細ページへ",
+    "source": "official"
+  },
+  {
     "id": "evt-rss-e8f23f0888ca",
     "title": "まほろん開館25周年記念企画展「まほろんベストセレクション―旧石器～縄文～弥生Ⅰ―」",
     "date_start": "2026-12-03",
@@ -81,6 +123,20 @@
     "category": "企画展",
     "description": "福島県文化財センター白河館（まほろん）開館25周年記念企画展。旧石器・縄文・弥生時代の名品を一挙公開。",
     "source": "rss"
+  },
+  {
+    "id": "evt-web-3ea5cc833252",
+    "title": "2026年12月4日更新 イベント 【お知らせ 】佐世保市文化財保存活用地域計画認定記念シンポジウム「地域の宝をまもる・いかす・つなぐ～海と歴史が織りなす九十九の物語を未",
+    "date_start": "2026-12-04",
+    "date_end": "2026-12-19",
+    "location_id": "069",
+    "facility_name": "福井洞窟ミュージアム",
+    "prefecture": "長崎県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.fukuicave.jp/events/3426816.html",
+    "category": "講演会",
+    "description": "2026年12月4日更新 イベント 【お知らせ 】佐世保市文化財保存活用地域計画認定記念シンポジウム「地域の宝をまもる・いかす・つなぐ～海と歴史が織りなす九十九の物語を未来へ～」 NEW",
+    "source": "official"
   },
   {
     "id": "evt-web-2c56ad160ada",
@@ -260,6 +316,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-69cbdf638bd1",
+    "title": "2025年4月25日更新 イベント 【満員御礼！】２月１日（土）福井洞窟特別史跡指定記念イベント「CAVEフェス—洞窟であそぶ・まなぶ—」を開催しました。",
+    "date_start": "2027-02-01",
+    "date_end": "2027-02-01",
+    "location_id": "069",
+    "facility_name": "福井洞窟ミュージアム",
+    "prefecture": "長崎県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.fukuicave.jp/blog/2880811.html",
+    "category": "イベント",
+    "description": "2025年4月25日更新 イベント 【満員御礼！】２月１日（土）福井洞窟特別史跡指定記念イベント「CAVEフェス—洞窟であそぶ・まなぶ—」を開催しました。",
+    "source": "official"
+  },
+  {
     "id": "evt-web-dc76a62a9080",
     "title": "2026.11.10 企画展 21(土)～企画展開催！",
     "date_start": "2027-02-06",
@@ -271,6 +341,48 @@
     "url": "https://www.jomon-no-mori.jp/21%e5%9c%9f%ef%bd%9e%e4%bc%81%e7%94%bb%e5%b1%95%e9%96%8b%e5%82%ac%ef%bc%81/",
     "category": "企画展",
     "description": "2026.11.10 企画展 21(土)～企画展開催！",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-4de74bedbc96",
+    "title": "2026.11.10 --> 実験考古学講座「縄文土器づくり教室」（2027年2月）",
+    "date_start": "2027-02-06",
+    "date_end": "2027-03-20",
+    "location_id": "181",
+    "facility_name": "横浜市歴史博物館",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://rekihaku.yokohama-history.org/events/%e5%ae%9f%e9%a8%93%e8%80%83%e5%8f%a4%e5%ad%a6%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e5%9c%9f%e5%99%a8%e3%81%a5%e3%81%8f%e3%82%8a%e6%95%99%e5%ae%a4%e3%80%8d/",
+    "category": "体験イベント",
+    "description": "2026.11.10 --> 実験考古学講座「縄文土器づくり教室」（2027年2月）｜ ー",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-c76d7b07144d",
+    "title": "2025年2月9日更新 わくわくワークショップ ２月８日（土）にわくわくワークショップ第４回「鉱物キャンドル」を開催しました。",
+    "date_start": "2027-02-08",
+    "date_end": "2027-02-08",
+    "location_id": "069",
+    "facility_name": "福井洞窟ミュージアム",
+    "prefecture": "長崎県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.fukuicave.jp/blog/2880799.html",
+    "category": "体験イベント",
+    "description": "2025年2月9日更新 わくわくワークショップ ２月８日（土）にわくわくワークショップ第４回「鉱物キャンドル」を開催しました。",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-62f422587f2b",
+    "title": "市川歴史セミナー公開講演会「貝輪の考古学 －貝のブレスレットから見えてくる縄文社会・交易・装身習俗」",
+    "date_start": "2027-02-13",
+    "date_end": "2027-02-13",
+    "location_id": "039",
+    "facility_name": "市川考古博物館・堀之内貝塚",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "url": "https://www.city.ichikawa.lg.jp/site/edu14/81602.html",
+    "category": "講演会",
+    "description": "市川歴史セミナー公開講演会「貝輪の考古学 －貝のブレスレットから見えてくる縄文社会・交易・装身習俗」 - 市立市川考古博物館 市立市川歴史博物館 - 市川市公式Webサイト（文化財課）",
     "source": "official"
   },
   {
@@ -299,5 +411,19 @@
     "category": "体験イベント",
     "description": "縄文時代ヒントに生き方を考える！ 3月20日に阿賀町でワークショップ「縄文×変人」 新潟日報",
     "source": "rss"
+  },
+  {
+    "id": "evt-web-aa35c09ce778",
+    "title": "2025年2月13日更新 イベント 【４月２０日(日) 開催】第１２回 五蔵周遊ウオークツアー 参加者募集",
+    "date_start": "2027-04-20",
+    "date_end": "2027-04-20",
+    "location_id": "069",
+    "facility_name": "福井洞窟ミュージアム",
+    "prefecture": "長崎県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.fukuicave.jp/events/2883835.html",
+    "category": "ラリー・ツアー",
+    "description": "2025年2月13日更新 イベント 【４月２０日(日) 開催】第１２回 五蔵周遊ウオークツアー 参加者募集のお知らせ",
+    "source": "official"
   }
 ]
