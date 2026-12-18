@@ -1,5 +1,33 @@
 [
   {
+    "id": "evt-web-4a1df48ba854",
+    "title": "体験！考古学講座",
+    "date_start": "2026-06-20",
+    "date_end": "2027-02-28",
+    "location_id": "218",
+    "facility_name": "神戸市埋蔵文化財センター",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/schedule/taikenkouza.html",
+    "category": "体験イベント",
+    "description": "埋蔵文化財センターでは、実際に見て、体験して、楽しく学んでいただける体験考古学講座を開催しています。",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-3f1575c47681",
+    "title": "「ふるさと考古学 遺跡と人のワークショップ パート20」＊募集は締め切りました",
+    "date_start": "2026-07-25",
+    "date_end": "2026-12-26",
+    "location_id": "199",
+    "facility_name": "ひたちなか市埋蔵文化財調査センター",
+    "prefecture": "茨城県",
+    "region": "Kanto",
+    "url": "https://hitachinaka-maibun.jp/event/%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e8%80%83%e5%8f%a4%e5%ad%a6-%e9%81%ba%e8%b7%a1%e3%81%a8%e4%ba%ba%e3%81%ae%e3%83%af%e3%83%bc%e3%82%af%e3%82%b7%e3%83%a7%e3%83%83%e3%83%9720/",
+    "category": "体験イベント",
+    "description": "ふるさと考古学　～ 遺跡と人のワークショップ～　パート20",
+    "source": "official"
+  },
+  {
     "id": "evt-web-1cfb7bbeb8dd",
     "title": "館長講座第3回「山梨県における縄文時代の歴史と文化」",
     "date_start": "2026-08-30",
@@ -235,6 +263,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-29d822b83fde",
+    "title": "歩く考古学講座「高崎山は城だった！！」を開催します",
+    "date_start": "2026-12-19",
+    "date_end": "2026-12-19",
+    "location_id": "228",
+    "facility_name": "大分県立埋蔵文化財センター（豊の国考古館）",
+    "prefecture": "大分県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.pref.oita.jp/site/maizobunka/takasakiyama2026.html",
+    "category": "講演会",
+    "description": "歩く考古学講座「高崎山は城だった！！」を開催します",
+    "source": "official"
+  },
+  {
     "id": "evt-web-fad55c9091b8",
     "title": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり １万５千年前の暮らしを知ろう！」を開催します！",
     "date_start": "2026-12-26",
@@ -246,6 +288,20 @@
     "url": "https://sannaimaruyama.pref.aomori.jp/news/news-11159/",
     "category": "体験イベント",
     "description": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり　１万５千年前の暮らしを知ろう！」を開催します！ | 特別史跡「三内丸山遺跡」",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-c894dd4cde2f",
+    "title": "第6回考古学講座「中世の道 ―藤沢市をはしった道を事例として―」",
+    "date_start": "2027-01-09",
+    "date_end": "2027-01-09",
+    "location_id": "204",
+    "facility_name": "神奈川県埋蔵文化財センター",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://www.pref.kanagawa.jp/docs/ar3/evt/e1030094.html",
+    "category": "講演会",
+    "description": "e-knagawa電子申請システム　令和8年度第6回考古学講座申込み",
     "source": "official"
   },
   {
@@ -286,6 +342,20 @@
     "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e4%bd%8f%e5%b1%85%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
     "category": "イベント",
     "description": "縄文時代の住居に関するイベント募集中！",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-93a2b59bb829",
+    "title": "「令和8年度かながわの遺跡展 第2回講演会」の参加者を募集中です。",
+    "date_start": "2027-01-24",
+    "date_end": "2027-01-24",
+    "location_id": "204",
+    "facility_name": "神奈川県埋蔵文化財センター",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://www.pref.kanagawa.jp/docs/ar3/evt/e2853699.html",
+    "category": "講演会",
+    "description": "e-knagawa電子申請システム　令和8年度かながわの遺跡展第2回講演会申込み",
     "source": "official"
   },
   {
@@ -358,6 +428,34 @@
     "source": "official"
   },
   {
+    "id": "evt-web-9954c7700a2a",
+    "title": "第19回公開講座「縄文時代の土偶」 令和９年２月１３日（土）～令和９年３月６日（土）",
+    "date_start": "2027-02-13",
+    "date_end": "2027-03-06",
+    "location_id": "199",
+    "facility_name": "ひたちなか市埋蔵文化財調査センター",
+    "prefecture": "茨城県",
+    "region": "Kanto",
+    "url": "https://hitachinaka-maibun.jp/event/%e7%ac%ac19%e5%9b%9e%e5%85%ac%e9%96%8b%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e5%9c%9f%e5%81%b6%e3%80%8d/",
+    "category": "講演会",
+    "description": "第19回公開講座「縄文時代の土偶」 令和９年２月１３日（土）～令和９年３月６日（土）",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-681bc14642ec",
+    "title": "第7回考古学講座「神奈川県内の中世職人の活動 ―出土遺物から探る―」",
+    "date_start": "2027-02-13",
+    "date_end": "2027-02-13",
+    "location_id": "204",
+    "facility_name": "神奈川県埋蔵文化財センター",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://www.pref.kanagawa.jp/docs/ar3/evt/e3577004.html",
+    "category": "講演会",
+    "description": "埋蔵文化財や考古学の入門的な内容の講座です。",
+    "source": "official"
+  },
+  {
     "id": "evt-web-394c62b09da5",
     "title": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
     "date_start": "2027-02-27",
@@ -369,6 +467,20 @@
     "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%96%99%e7%90%86%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8f%82%e5%8a%a0%e8%80%85%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
     "category": "イベント",
     "description": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-c90dbbd5f96c",
+    "title": "講演会第８回 「青田遺跡の調査が残したもの」",
+    "date_start": "2027-03-07",
+    "date_end": "2027-03-07",
+    "location_id": "206",
+    "facility_name": "新潟県埋蔵文化財センター",
+    "prefecture": "新潟県",
+    "region": "Chubu",
+    "url": "https://www.maibun.net/kikakutop.htm#kouenkai",
+    "category": "講演会",
+    "description": "エントランスホールに面した展示スペースは、テーマに沿った企画展示や、最新の発掘調査の成果の展示などを行っています。",
     "source": "official"
   },
   {
