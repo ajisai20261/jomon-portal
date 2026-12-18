@@ -6819,7 +6819,7 @@
     "address": "兵庫県神戸市西区糀台6-1",
     "description": "西神中央公園内に位置し、神戸市内出土の約600点を常設展示する関西屈指の埋蔵文化財拠点。生田遺跡・篠原遺跡の土偶や石棒、都賀遺跡の縄文早期・尖底押型文土器、原野・沢遺跡の後期磨消縄文深鉢など西日本の縄文文化を体系的に公開。遺物整理室（復元作業）や収蔵スペースの見学、常設の「土器のパズル」、土器・勾玉づくり講座も充実する。入館無料・予約不要。開館10:00〜17:00、月曜（祝日は開館し翌日休）・祝翌日（土日祝除く）・年末年始休館（土日祝開館）。",
     "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/",
-    "thumbnail": "/images/survivor-icons/unique_kashihara_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_kobe_oshigatamon_dogu.png",
     "tags": [
       "埋蔵文化財センター",
       "土偶",
@@ -6888,7 +6888,7 @@
     "address": "鳥取県鳥取市国府町宮下1260",
     "description": "2024年5月に常設展示をリニューアルした西日本屈指の縄文実物展示拠点。最大の圧巻は、鳥取市・青谷横木遺跡の縄文後・晩期地層からほぼ完全な形で出土した全長6m28cmのスギ製丸木舟の常設展示。さらに湖山池近辺の桂見遺跡の縄文土器、薬品で固めてはぎ取った竪穴住居跡の実物、復元土器42点も公開する。入館無料・予約不要（体験・解説は要事前申込）。開館9:00〜17:00、原則平日のみ開館（土日祝・年末年始休館、不定期で臨時土曜開館あり）。",
     "url": "https://www.pref.tottori.lg.jp/223752.htm",
-    "thumbnail": "/images/survivor-icons/unique_marukibune.png",
+    "thumbnail": "/images/survivor-icons/unique_tottori_long_canoe.png",
     "tags": [
       "埋蔵文化財センター",
       "木製品",
@@ -6923,7 +6923,7 @@
     "address": "鳥取県米子市福市281",
     "description": "旧日新小学校を活用した米子平野周辺の埋蔵文化財拠点。旧石器時代から現代までの出土品と模型を通史展示しており、縄文時代コーナーでは狩猟具の石鏃やサメの歯を用いたペンダントなど、山海の幸を活かした暮らしと装身具文化をうかがえる資料を公開している。入館無料・予約不要。開館9:30〜17:00、原則平日のみ開館（土日祝・年末年始休館）。",
     "url": "https://www.yonagobunka.net/maibun/",
-    "thumbnail": "/images/survivor-icons/unique_funadomari_harpoon.png",
+    "thumbnail": "/images/survivor-icons/unique_yonago_shark_tooth.png",
     "tags": [
       "埋蔵文化財センター",
       "石器",
@@ -7161,7 +7161,7 @@
     "address": "大分県大分市牧緑町1-61",
     "description": "JR牧駅から徒歩6分、九州屈指の見応えを誇る県立センター。常設展示棟「豊の国考古館」では、杵築市・龍頭遺跡の貯蔵穴から出土した約3,700年前（縄文後期）のツル植物製「編袋（あみぶくろ）」の実物や、縄文〜近世の土器を壁面一面に並べた大迫力の「土器ウォール」が圧巻。併設の「歴史体験学習館」では材料費のみで古代体験もできる。入館無料・予約不要。開館9:00〜17:00、月曜（祝日は翌平日）・年末年始休館（土日祝開館）。",
     "url": "https://www.pref.oita.jp/site/maizobunka/",
-    "thumbnail": "/images/survivor-icons/unique_higashimyo_basket.png",
+    "thumbnail": "/images/survivor-icons/unique_oita_doki_wall_bag.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -7229,7 +7229,7 @@
     "address": "鹿児島県鹿児島市下福元町3763-1",
     "description": "慈眼寺公園内に位置する鹿児島市の埋蔵文化財・考古展示の中核拠点。掃除山遺跡など鹿児島市内の発掘成果を映像や模型で立体的に解説しており、縄文時代の生活がわかる国内最大級のジオラマは必見。勾玉づくり・土器づくり・古代服試着などの体験メニューも充実している。入館料450円（小中学生220円・2025年10月改定）・予約不要。開館9:00〜17:00、月曜（祝日は翌平日）・年末年始休館（土日祝開館）。",
     "url": "https://www.k-kb.or.jp/koukokan/info.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/unique_kagoshima_jomon_diorama.png",
     "tags": [
       "埋蔵文化財センター",
       "博物館",
@@ -7263,7 +7263,7 @@
     "address": "沖縄県中頭郡西原町字上原193-7",
     "description": "沖縄県内2,500カ所以上の遺跡出土品を収蔵・調査する県立拠点。常設展示室では本土の縄文時代に並行する沖縄の貝塚時代を中心に、九州〜琉球間の交易ルート「貝の道」など10のテーマ展示と「2000年前の琉球のムラ」ジオラマを公開。本物の貝を観察できる「貝塚コーナー」、発掘・実測体験室、屋外の「古代の森」も備える。入館無料・予約不要。開館9:00〜17:00、月曜・年末年始休館（土日祝開館）。",
     "url": "https://www.pref.okinawa.lg.jp/bunkakoryu/bunkageijutsu/1009673/index.html",
-    "thumbnail": "/images/survivor-icons/unique_okinawa_shell_bracelet.png",
+    "thumbnail": "/images/survivor-icons/unique_okinawa_kainomichi.png",
     "tags": [
       "埋蔵文化財センター",
       "貝塚",
