@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: '20'
 
-            - name: Collect events from official sites and Google News RSS
+      - name: Collect events from official sites and Google News RSS
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             node scripts/collect-events-from-web.js --dry-run
