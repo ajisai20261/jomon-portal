@@ -34,6 +34,10 @@ export default function Footer() {
             縄文イベント・企画展情報
           </Link>
           <span className={styles.sep}>|</span>
+          <Link href="/news" className={styles.linkBtn}>
+            縄文ニュース速報
+          </Link>
+          <span className={styles.sep}>|</span>
           <Link href="/survivor" className={styles.linkBtn}>
             無料ゲーム『縄文サバイバー』
           </Link>

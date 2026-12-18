@@ -1,0 +1,506 @@
+.page {
+  min-height: 100vh;
+  background: #f8f5ef;
+  color: #231f1b;
+  padding: 1.25rem 1rem 4rem;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  color: #6b6156;
+  margin-bottom: 1rem;
+}
+
+.breadcrumb a {
+  color: #7c4a26;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* 新聞の題字風ヘッダー */
+.masthead {
+  background: #fffdf9;
+  border-top: 4px solid #2b241d;
+  border-bottom: 2px solid #2b241d;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+}
+
+.mastheadMeta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.editionBadge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #fff;
+  background: #7c4a26;
+  padding: 0.2rem 0.6rem;
+  border-radius: 3px;
+}
+
+.updatedAt {
+  font-size: 0.78rem;
+  color: #6b6156;
+  font-variant-numeric: tabular-nums;
+}
+
+.title {
+  font-size: clamp(1.55rem, 3.6vw, 2.1rem);
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #1c1713;
+  margin: 0 0 0.45rem;
+  line-height: 1.25;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #52483e;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* 1面トップヘッドライン */
+.topSection {
+  margin-bottom: 1.75rem;
+}
+
+.sectionHeading {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #2b241d;
+  margin: 0 0 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.resultCount {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #74695d;
+}
+
+.topGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+}
+
+.topCard {
+  background: #ffffff;
+  border: 1px solid #e2d8ca;
+  border-top: 3px solid #9a5528;
+  border-radius: 8px;
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  box-shadow: 0 1px 4px rgba(43, 36, 29, 0.05);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.topCardTitle {
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.45;
+  margin: 0;
+  flex: 1;
+}
+
+.topCardTitle a {
+  color: #1e1915;
+  text-decoration: none;
+}
+
+.topCardTitle a:hover {
+  color: #9a5528;
+  text-decoration: underline;
+}
+
+.cardFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  color: #6b6156;
+}
+
+.facilityLink {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #7c4a26;
+  background: #f5ede2;
+  padding: 0.28rem 0.55rem;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 0.15rem;
+}
+
+.facilityLink:hover {
+  background: #ebd9c3;
+}
+
+/* フィルタパネル */
+.filterPanel {
+  background: #ffffff;
+  border: 1px solid #e2d8ca;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.categoryTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.catTab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.38rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid #d9cebe;
+  background: #faf7f2;
+  color: #423930;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.catTab:hover {
+  border-color: #9a5528;
+  background: #f4ebe0;
+}
+
+.catTabActive {
+  background: #2b241d;
+  border-color: #2b241d;
+  color: #fff;
+}
+
+.catTabActive .tabCount {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.tabCount {
+  font-size: 0.72rem;
+  background: #e8dfd2;
+  color: #5b5045;
+  padding: 0.05rem 0.4rem;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.subFilters {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.regionSelect {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #d5c9b8;
+  border-radius: 7px;
+  background: #fffdf9;
+  color: #231f1b;
+  font-size: 0.86rem;
+  min-width: 140px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #d5c9b8;
+  border-radius: 7px;
+  background: #fffdf9;
+  color: #231f1b;
+  font-size: 0.88rem;
+}
+
+/* ニュース一覧（新聞リスト風） */
+.feedSection {
+  background: #ffffff;
+  border: 1px solid #e2d8ca;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.75rem;
+}
+
+.feedHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #2b241d;
+  padding-bottom: 0.55rem;
+  margin-bottom: 0.25rem;
+}
+
+.feedHeader .sectionHeading {
+  margin: 0;
+}
+
+.resetBtn {
+  background: none;
+  border: 1px solid #cbbba6;
+  color: #6b533e;
+  font-size: 0.76rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.newsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.newsRow {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #ece4d8;
+}
+
+.newsRow:last-child {
+  border-bottom: none;
+}
+
+.rowMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+}
+
+.dateText {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #6b6156;
+  font-variant-numeric: tabular-nums;
+}
+
+.catBadge {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.12rem 0.48rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.catExcavation {
+  background: #f9e6d8;
+  color: #9b3d12;
+}
+
+.catResearch {
+  background: #e1eef9;
+  color: #164e87;
+}
+
+.catHeritage {
+  background: #ece3f7;
+  color: #5b2c87;
+}
+
+.catTopic {
+  background: #ece8e1;
+  color: #4e453b;
+}
+
+.sourceName {
+  font-size: 0.76rem;
+  color: #665c52;
+  font-weight: 600;
+}
+
+.prefTag {
+  font-size: 0.72rem;
+  color: #6f5b47;
+  background: #f4efe7;
+  padding: 0.08rem 0.42rem;
+  border-radius: 4px;
+}
+
+.rowTitle {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.rowTitle a {
+  color: #1c1713;
+  text-decoration: none;
+}
+
+.rowTitle a:hover {
+  color: #9a5528;
+  text-decoration: underline;
+}
+
+.extIcon {
+  font-size: 0.78rem;
+  color: #9a8d7e;
+  margin-left: 0.3rem;
+}
+
+.rowSummary {
+  font-size: 0.84rem;
+  color: #594f45;
+  margin: 0.32rem 0 0;
+  line-height: 1.55;
+}
+
+.rowFacilityWrap {
+  margin-top: 0.42rem;
+}
+
+.facilityPill {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #7c4a26;
+  background: #f6eee3;
+  border: 1px solid #e4d1ba;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.facilityPill:hover {
+  background: #ecdcc8;
+}
+
+.emptyBox {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: #6b6156;
+  font-size: 0.92rem;
+}
+
+.moreWrap {
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.moreBtn {
+  background: #2b241d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.moreBtn:hover {
+  background: #463a2e;
+}
+
+/* 関連導線 */
+.relatedNav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+}
+
+.relatedCard {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #ffffff;
+  border: 1px solid #e2d8ca;
+  border-radius: 9px;
+  padding: 0.85rem 0.95rem;
+  text-decoration: none;
+  color: #231f1b;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.relatedCard:hover {
+  transform: translateY(-2px);
+  border-color: #9a5528;
+}
+
+.relatedIcon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.relatedCard strong {
+  display: block;
+  font-size: 0.88rem;
+  margin-bottom: 0.15rem;
+}
+
+.relatedCard p {
+  margin: 0;
+  font-size: 0.76rem;
+  color: #6b6156;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 0.9rem 0.75rem 3rem;
+  }
+
+  .masthead {
+    padding: 1rem;
+  }
+
+  .topGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .subFilters {
+    flex-direction: column;
+  }
+
+  .feedSection {
+    padding: 0.85rem 0.95rem;
+  }
+
+  .rowTitle {
+    font-size: 0.94rem;
+  }
+
+  .relatedNav {
+    grid-template-columns: 1fr;
+  }
+}
