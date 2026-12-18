@@ -263,20 +263,6 @@
     "source": "official"
   },
   {
-    "id": "evt-web-29d822b83fde",
-    "title": "歩く考古学講座「高崎山は城だった！！」を開催します",
-    "date_start": "2026-12-19",
-    "date_end": "2026-12-19",
-    "location_id": "228",
-    "facility_name": "大分県立埋蔵文化財センター（豊の国考古館）",
-    "prefecture": "大分県",
-    "region": "KyushuOkinawa",
-    "url": "https://www.pref.oita.jp/site/maizobunka/takasakiyama2026.html",
-    "category": "講演会",
-    "description": "歩く考古学講座「高崎山は城だった！！」を開催します",
-    "source": "official"
-  },
-  {
     "id": "evt-web-fad55c9091b8",
     "title": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり １万５千年前の暮らしを知ろう！」を開催します！",
     "date_start": "2026-12-26",
@@ -288,20 +274,6 @@
     "url": "https://sannaimaruyama.pref.aomori.jp/news/news-11159/",
     "category": "体験イベント",
     "description": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり　１万５千年前の暮らしを知ろう！」を開催します！ | 特別史跡「三内丸山遺跡」",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-c894dd4cde2f",
-    "title": "第6回考古学講座「中世の道 ―藤沢市をはしった道を事例として―」",
-    "date_start": "2027-01-09",
-    "date_end": "2027-01-09",
-    "location_id": "204",
-    "facility_name": "神奈川県埋蔵文化財センター",
-    "prefecture": "神奈川県",
-    "region": "Kanto",
-    "url": "https://www.pref.kanagawa.jp/docs/ar3/evt/e1030094.html",
-    "category": "講演会",
-    "description": "e-knagawa電子申請システム　令和8年度第6回考古学講座申込み",
     "source": "official"
   },
   {
@@ -439,20 +411,6 @@
     "url": "https://hitachinaka-maibun.jp/event/%e7%ac%ac19%e5%9b%9e%e5%85%ac%e9%96%8b%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e5%9c%9f%e5%81%b6%e3%80%8d/",
     "category": "講演会",
     "description": "第19回公開講座「縄文時代の土偶」 令和９年２月１３日（土）～令和９年３月６日（土）",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-681bc14642ec",
-    "title": "第7回考古学講座「神奈川県内の中世職人の活動 ―出土遺物から探る―」",
-    "date_start": "2027-02-13",
-    "date_end": "2027-02-13",
-    "location_id": "204",
-    "facility_name": "神奈川県埋蔵文化財センター",
-    "prefecture": "神奈川県",
-    "region": "Kanto",
-    "url": "https://www.pref.kanagawa.jp/docs/ar3/evt/e3577004.html",
-    "category": "講演会",
-    "description": "埋蔵文化財や考古学の入門的な内容の講座です。",
     "source": "official"
   },
   {

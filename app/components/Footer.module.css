@@ -1,53 +1,95 @@
 .footer {
-  background-color: rgba(28, 21, 10, 0.92);
-  border-top: 1px solid rgba(160, 120, 60, 0.25);
-  padding: 2rem 1.5rem;
+  background-color: rgba(28, 21, 10, 0.94);
+  border-top: 1px solid rgba(160, 120, 60, 0.28);
+  padding: 2.25rem 1.5rem 1.75rem;
   margin-top: 4rem;
-  text-align: center;
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 980px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.75rem;
+  gap: 1.75rem;
 }
 
-.links {
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 1.25rem;
+  text-align: left;
+}
+
+.col {
   display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-direction: column;
+  gap: 0.55rem;
 }
 
-.sep {
-  color: rgba(200, 160, 80, 0.4);
-  font-size: 0.8rem;
-  user-select: none;
+.colTitle {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: rgba(245, 215, 145, 0.95);
+  letter-spacing: 0.04em;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(200, 160, 80, 0.2);
+}
+
+.colList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
 }
 
 .linkBtn {
   background: none;
   border: none;
-  color: rgba(200, 160, 80, 0.75);
+  color: rgba(215, 185, 125, 0.8);
   text-decoration: none;
   cursor: pointer;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
   padding: 0;
   font-family: inherit;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   transition: color 0.15s ease;
 }
 
 .linkBtn:hover {
-  color: rgba(200, 160, 80, 1);
+  color: #fde68a;
+  text-decoration: underline;
 }
 
 .copyright {
-  color: rgba(160, 130, 80, 0.55);
-  font-size: 0.78rem;
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(160, 120, 60, 0.18);
+  text-align: center;
+  color: rgba(175, 145, 95, 0.65);
+  font-size: 0.76rem;
   letter-spacing: 0.04em;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.75rem 1rem 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1rem;
+  }
+
+  .colTitle {
+    font-size: 0.78rem;
+  }
+
+  .linkBtn {
+    font-size: 0.76rem;
+  }
 }
