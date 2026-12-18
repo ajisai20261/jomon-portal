@@ -62,15 +62,19 @@ function loadJsonSafe(filePath, fallback) {
 }
 
 function decodeHtmlEntities(str) {
-  return String(str || '')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)));
+  let out = String(str || '');
+  for (let i = 0; i < 2; i++) {
+    out = out
+      .replace(/&amp;/gi, '&')
+      .replace(/&nbsp;/gi, ' ')
+      .replace(/&lt;/gi, '<')
+      .replace(/&gt;/gi, '>')
+      .replace(/&quot;/gi, '"')
+      .replace(/&#39;|&apos;/gi, "'")
+      .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+      .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)));
+  }
+  return out;
 }
 
 function stripTags(html) {
@@ -261,11 +265,15 @@ async function main() {
 
       // summary からタイトルの単純反復や媒体名を整理
       let summary = descRaw;
+      const escapedSrc = sourceName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       if (summary.startsWith(cleanTitle)) {
         summary = summary.slice(cleanTitle.length).trim();
       }
-      summary = summary.replace(new RegExp(`^[-－—–\\s]*${sourceName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\s　]*`), '').trim();
-      if (summary.length < 10 || summary === sourceName) {
+      summary = summary
+        .replace(new RegExp(`[-－—–\\s]*${escapedSrc}[\\s　]*$`), '')
+        .replace(new RegExp(`^[-－—–\\s]*${escapedSrc}[\\s　]*`), '')
+        .trim();
+      if (summary.length < 15 || isSimilarTitle(summary, cleanTitle)) {
         summary = '';
       } else {
         summary = summary.slice(0, 150);
