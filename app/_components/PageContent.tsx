@@ -146,10 +146,7 @@ export default function PageContent({
   const allTags = Array.from(new Set(facilitiesData.flatMap((f) => f.tags)));
 
   const QUICK_TAGS: Array<{ key: string; label: string; iconSrc?: string }> = [
-    { key: "世界遺産", label: "🌍 世界遺産" },
-    { key: "国宝", label: "👑 国宝" },
-    { key: "土偶", label: "土偶", iconSrc: "/images/survivor-icons/dogu_shakoki.png" },
-    { key: "博物館", label: "🏛 博物館" },
+    { key: "special:world_or_kokuhou", label: "🌍👑 世界遺産・国宝" },
   ];
 
   const regionCounts = useMemo(() => {
@@ -276,9 +273,11 @@ export default function PageContent({
       const matchType =
         selectedType === ""
           ? true
-          : selectedType.startsWith("ftype:")
-            ? (facility.facilityType || "marker") === selectedType.slice("ftype:".length)
-            : facility.tags.includes(selectedType);
+          : selectedType === "special:world_or_kokuhou"
+            ? facility.tags.includes("世界遺産") || facility.tags.includes("国宝")
+            : selectedType.startsWith("ftype:")
+              ? (facility.facilityType || "marker") === selectedType.slice("ftype:".length)
+              : facility.tags.includes(selectedType);
       const matchRegion = selectedRegion === "" || facility.region === selectedRegion;
       const matchPref = selectedPrefecture === "" || facility.prefecture === selectedPrefecture;
       return matchQuery && matchType && matchRegion && matchPref;
@@ -779,7 +778,7 @@ export default function PageContent({
                 <span className={styles.filterSelectLabel}>🏛 種類・特徴</span>
                 <select
                   aria-label="種類・特徴で絞り込む"
-                  value={selectedType}
+                  value={selectedType === "special:world_or_kokuhou" ? "" : selectedType}
                   onChange={(e) => setSelectedType(e.target.value)}
                   className={styles.filterSelect}
                 >
@@ -912,7 +911,6 @@ export default function PageContent({
                       >
                         {REGION_LABELS[mapRegionToDisplay(facility.region)] ?? "縄文"}
                       </span>
-                      <span className={styles.cardIndexNo}>No.{facility.id}</span>
                       {(() => {
                         const ftMeta = getFacilityTypeMeta(facility.facilityType);
                         return (
@@ -955,11 +953,13 @@ export default function PageContent({
                           {facility.prefecture}
                           {distance !== null && ` ・ ${distance.toFixed(1)} km`}
                         </span>
-                        {facility.tags.slice(0, 2).map((tag: string) => (
-                          <span key={tag} className={styles.cardTag}>
-                            {tag}
-                          </span>
-                        ))}
+                        {facility.tags
+                          .filter((tag: string) => tag === "世界遺産" || tag === "国宝")
+                          .map((tag: string) => (
+                            <span key={tag} className={styles.cardTag}>
+                              {tag === "世界遺産" ? "🌍 世界遺産" : "👑 国宝"}
+                            </span>
+                          ))}
                       </div>
                       <h3 className={styles.cardTitle}>{facility.name}</h3>
                       {facility.copy && <p className={styles.cardText}>{facility.copy as string}</p>}
