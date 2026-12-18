@@ -316,20 +316,6 @@
     "source": "official"
   },
   {
-    "id": "evt-web-69cbdf638bd1",
-    "title": "2025年4月25日更新 イベント 【満員御礼！】２月１日（土）福井洞窟特別史跡指定記念イベント「CAVEフェス—洞窟であそぶ・まなぶ—」を開催しました。",
-    "date_start": "2027-02-01",
-    "date_end": "2027-02-01",
-    "location_id": "069",
-    "facility_name": "福井洞窟ミュージアム",
-    "prefecture": "長崎県",
-    "region": "KyushuOkinawa",
-    "url": "https://www.fukuicave.jp/blog/2880811.html",
-    "category": "イベント",
-    "description": "2025年4月25日更新 イベント 【満員御礼！】２月１日（土）福井洞窟特別史跡指定記念イベント「CAVEフェス—洞窟であそぶ・まなぶ—」を開催しました。",
-    "source": "official"
-  },
-  {
     "id": "evt-web-dc76a62a9080",
     "title": "2026.11.10 企画展 21(土)～企画展開催！",
     "date_start": "2027-02-06",
@@ -355,20 +341,6 @@
     "url": "https://rekihaku.yokohama-history.org/events/%e5%ae%9f%e9%a8%93%e8%80%83%e5%8f%a4%e5%ad%a6%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e5%9c%9f%e5%99%a8%e3%81%a5%e3%81%8f%e3%82%8a%e6%95%99%e5%ae%a4%e3%80%8d/",
     "category": "体験イベント",
     "description": "2026.11.10 --> 実験考古学講座「縄文土器づくり教室」（2027年2月）｜ ー",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-c76d7b07144d",
-    "title": "2025年2月9日更新 わくわくワークショップ ２月８日（土）にわくわくワークショップ第４回「鉱物キャンドル」を開催しました。",
-    "date_start": "2027-02-08",
-    "date_end": "2027-02-08",
-    "location_id": "069",
-    "facility_name": "福井洞窟ミュージアム",
-    "prefecture": "長崎県",
-    "region": "KyushuOkinawa",
-    "url": "https://www.fukuicave.jp/blog/2880799.html",
-    "category": "体験イベント",
-    "description": "2025年2月9日更新 わくわくワークショップ ２月８日（土）にわくわくワークショップ第４回「鉱物キャンドル」を開催しました。",
     "source": "official"
   },
   {
@@ -411,19 +383,5 @@
     "category": "体験イベント",
     "description": "縄文時代ヒントに生き方を考える！ 3月20日に阿賀町でワークショップ「縄文×変人」 新潟日報",
     "source": "rss"
-  },
-  {
-    "id": "evt-web-aa35c09ce778",
-    "title": "2025年2月13日更新 イベント 【４月２０日(日) 開催】第１２回 五蔵周遊ウオークツアー 参加者募集",
-    "date_start": "2027-04-20",
-    "date_end": "2027-04-20",
-    "location_id": "069",
-    "facility_name": "福井洞窟ミュージアム",
-    "prefecture": "長崎県",
-    "region": "KyushuOkinawa",
-    "url": "https://www.fukuicave.jp/events/2883835.html",
-    "category": "ラリー・ツアー",
-    "description": "2025年2月13日更新 イベント 【４月２０日(日) 開催】第１２回 五蔵周遊ウオークツアー 参加者募集のお知らせ",
-    "source": "official"
   }
 ]

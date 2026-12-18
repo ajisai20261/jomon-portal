@@ -151,7 +151,7 @@ const ARCHAEOLOGY_CONTEXT_RE =
   /縄文|土偶|土器|石器|貝塚|環状列石|遺跡|考古|埋蔵文化財|史跡|竪穴|火焔|黒曜石|勾玉|土鈴|耳飾り|博物館|資料館|歴史館|JOMON/i;
 
 const EXCLUDE_TITLE_RE =
-  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
+  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|開催しました|開催いたしました|行いました|実施しました|開催報告|実施報告|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
 
 function loadJsonSafe(filePath, fallback) {
   try {
@@ -483,12 +483,26 @@ async function scrapeOfficialSource(source, todayStr) {
     if (events.length >= 5) break;
     if (EXCLUDE_TITLE_RE.test(cand.title) || cand.title.length < 6) continue;
     if (/\/list\d+[^/]*\.html?$/i.test(cand.url)) continue;
-    // リンク先頭の「YYYY.MM.DD」や「YYYY年M月D日」は記事公開日のことが多いため、開催日判定からは除外して詳細ページを確認する
-    const textWithoutLeadingPubDate = cand.rawText.replace(
-      /^\s*202\d(?:\s*年\s*|[.\/\-])\d{1,2}(?:\s*月\s*|[.\/\-])\d{1,2}\s*日?\s*/,
-      ''
+    // リンク先頭の「YYYY.MM.DD」や「YYYY年M月D日更新」は記事公開日のことが多いため、古い記事を弾きつつ基準日(refDate)として保持する
+    const leadingPubMatch = cand.rawText.match(
+      /^\s*(202\d)(?:\s*年\s*|[.\/\-])(\d{1,2})(?:\s*月\s*|[.\/\-])(\d{1,2})\s*日?(?:\s*(?:更新|公開|掲載))?\s*/
     );
-    let dates = parseEventDates(textWithoutLeadingPubDate);
+    let pubRefDate = new Date();
+    if (leadingPubMatch) {
+      const py = Number(leadingPubMatch[1]);
+      const pm = Number(leadingPubMatch[2]);
+      const pd = Number(leadingPubMatch[3]);
+      const pubDateObj = new Date(py, pm - 1, pd);
+      const todayObj = new Date(todayStr);
+      const ageDays = (todayObj.getTime() - pubDateObj.getTime()) / (1000 * 60 * 60 * 24);
+      // 270日以上前に公開・更新された過去記事（前年の募集・開催報告など）はスキップ
+      if (ageDays > 270) continue;
+      pubRefDate = pubDateObj;
+    }
+    const textWithoutLeadingPubDate = leadingPubMatch
+      ? cand.rawText.slice(leadingPubMatch[0].length)
+      : cand.rawText;
+    let dates = parseEventDates(textWithoutLeadingPubDate, pubRefDate);
     let description = cand.rawText;
 
     // リンク文字列に日付がない場合、同一ドメインの詳細ページを確認
@@ -504,7 +518,7 @@ async function scrapeOfficialSource(source, todayStr) {
           if (!isDedicated && !JOMON_TEXT_RE.test(bodyText) && !ARCHAEOLOGY_CONTEXT_RE.test(cand.title)) continue;
           if (NON_JOMON_ERA_RE.test(cand.title) && !JOMON_TEXT_RE.test(cand.title)) continue;
 
-          dates = parseEventDates(bodyText);
+          dates = parseEventDates(bodyText, pubRefDate);
           const lines = bodyText
             .split('\n')
             .map((l) => l.trim())
