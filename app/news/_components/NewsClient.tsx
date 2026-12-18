@@ -245,7 +245,9 @@ export default function NewsClient({ news }: { news: JomonNewsItem[] }) {
                       <span className={styles.extIcon} aria-hidden="true">↗</span>
                     </a>
                   </h3>
-                  {item.summary && <p className={styles.rowSummary}>{item.summary}</p>}
+                  {item.summary && !/<a\b|https?:\/\//i.test(item.summary) && (
+                    <p className={styles.rowSummary}>{item.summary}</p>
+                  )}
                   {item.facility_id && item.facility_name && (
                     <div className={styles.rowFacilityWrap}>
                       <Link href={`/facility/${item.facility_id}`} className={styles.facilityPill}>

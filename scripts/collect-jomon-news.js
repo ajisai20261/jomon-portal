@@ -74,7 +74,9 @@ function decodeHtmlEntities(str) {
 }
 
 function stripTags(html) {
-  return decodeHtmlEntities(String(html || '').replace(/<[^>]+>/g, ' '))
+  return decodeHtmlEntities(String(html || ''))
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/https?:\/\/\S+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }

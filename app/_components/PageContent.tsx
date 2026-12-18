@@ -444,6 +444,27 @@ export default function PageContent({
                 📅 イベント
               </Link>
               <Link
+                href="/news"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "6px",
+                  background: "rgba(255, 255, 255, 0.14)",
+                  backdropFilter: "blur(8px)",
+                  color: "#fff",
+                  padding: "9px 15px",
+                  borderRadius: "999px",
+                  fontWeight: 600,
+                  fontSize: "0.86rem",
+                  textDecoration: "none",
+                  border: "1px solid rgba(255, 255, 255, 0.3)",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                📰 ニュース
+              </Link>
+              <Link
                 href="/guide"
                 style={{
                   display: "inline-flex",
