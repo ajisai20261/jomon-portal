@@ -796,13 +796,13 @@ export default function PageContent({
           </h2>
           {/* スマホ最適化 統合検索・絞り込みパネル */}
           <div className={styles.filterPanel}>
-            {/* 1段目: 検索ボックス + 近い順トグル */}
+            {/* 1段目: 検索ボックス ＋ 都道府県 ＆ 種類（PCは横1列・スマホは検索1行＋2プルダウン1行） */}
             <div className={styles.filterSearchRow}>
               <div className={styles.filterSearchBox}>
                 <span className={styles.filterSearchIcon} aria-hidden="true">🔍</span>
                 <input
                   type="text"
-                  placeholder="遺跡名・都道府県・キーワードで検索..."
+                  placeholder="遺跡名・キーワードで検索..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className={styles.filterSearchInput}
@@ -818,81 +818,72 @@ export default function PageContent({
                   </button>
                 )}
               </div>
-              <button
-                type="button"
-                onClick={handleToggleLocationSort}
-                className={`${styles.nearToggleBtn} ${sortByDistance ? styles.nearToggleBtnActive : ""}`}
-                aria-pressed={sortByDistance}
-              >
-                {sortByDistance ? "📍 近くの遺跡を表示中 ✓" : "📍 近くの遺跡を探す"}
-              </button>
-            </div>
 
-            {/* 2段目: 都道府県 ＆ 種類 1列コンパクトセレクト */}
-            <div className={styles.filterSelectRow}>
-              <div className={styles.filterSelectWrap}>
-                <select
-                  aria-label="都道府県で絞り込む"
-                  value={areaSelectValue}
-                  onChange={(e) => handleAreaSelectChange(e.target.value)}
-                  className={styles.filterSelect}
-                >
-                  <option value="">🗾 都道府県（全国{facilitiesData.length}）</option>
-                  {Object.entries(REGION_LABELS).map(([key, label]) => {
-                    const count = regionCounts[key];
-                    if (!count) return null;
-                    const prefs = Object.entries(prefCountsByRegion[key] || {}).sort(
-                      (a, b) => b[1] - a[1]
-                    );
-                    return (
-                      <optgroup key={key} label={`${label}（${count}件）`}>
-                        <option value={`region:${key}`}>{label}すべて（{count}件）</option>
-                        {prefs.map(([pref, pCount]) => (
-                          <option key={pref} value={`pref:${pref}`}>
-                            　{pref}（{pCount}件）
-                          </option>
-                        ))}
-                      </optgroup>
-                    );
-                  })}
-                </select>
-              </div>
-
-              <div className={styles.filterSelectWrap}>
-                <select
-                  aria-label="種類で絞り込む"
-                  value={selectedType === "special:world_or_kokuhou" ? "" : selectedType}
-                  onChange={(e) => setSelectedType(e.target.value)}
-                  className={styles.filterSelect}
-                >
-                  <option value="">🏛 種類（すべて）</option>
-                  <optgroup label="施設タイプ（遺跡／博物館）">
-                    {FACILITY_TYPE_ORDER.map((ft) => {
-                      const meta = FACILITY_TYPE_META[ft];
-                      const cnt = facilityTypeCounts[ft] || 0;
-                      if (!cnt) return null;
+              <div className={styles.filterSelectRow}>
+                <div className={styles.filterSelectWrap}>
+                  <select
+                    aria-label="都道府県で絞り込む"
+                    value={areaSelectValue}
+                    onChange={(e) => handleAreaSelectChange(e.target.value)}
+                    className={styles.filterSelect}
+                  >
+                    <option value="">🗾 都道府県（全国{facilitiesData.length}）</option>
+                    {Object.entries(REGION_LABELS).map(([key, label]) => {
+                      const count = regionCounts[key];
+                      if (!count) return null;
+                      const prefs = Object.entries(prefCountsByRegion[key] || {}).sort(
+                        (a, b) => b[1] - a[1]
+                      );
                       return (
-                        <option key={`ftype:${ft}`} value={`ftype:${ft}`}>
-                          {meta.icon} {meta.shortLabel}（{cnt}件）
-                        </option>
+                        <optgroup key={key} label={`${label}（${count}件）`}>
+                          <option value={`region:${key}`}>{label}すべて（{count}件）</option>
+                          {prefs.map(([pref, pCount]) => (
+                            <option key={pref} value={`pref:${pref}`}>
+                              　{pref}（{pCount}件）
+                            </option>
+                          ))}
+                        </optgroup>
                       );
                     })}
-                  </optgroup>
-                  <optgroup label="特徴・テーマ">
-                    {allTags
-                      .slice()
-                      .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
-                      .map((tag) => (
-                        <option key={tag} value={tag}>
-                          {tag}（{tagCounts[tag] || 0}件）
-                        </option>
-                      ))}
-                  </optgroup>
-                </select>
+                  </select>
+                </div>
+
+                <div className={styles.filterSelectWrap}>
+                  <select
+                    aria-label="種類で絞り込む"
+                    value={selectedType === "special:world_or_kokuhou" ? "" : selectedType}
+                    onChange={(e) => setSelectedType(e.target.value)}
+                    className={styles.filterSelect}
+                  >
+                    <option value="">🏛 種類（すべて）</option>
+                    <optgroup label="施設タイプ（遺跡／博物館）">
+                      {FACILITY_TYPE_ORDER.map((ft) => {
+                        const meta = FACILITY_TYPE_META[ft];
+                        const cnt = facilityTypeCounts[ft] || 0;
+                        if (!cnt) return null;
+                        return (
+                          <option key={`ftype:${ft}`} value={`ftype:${ft}`}>
+                            {meta.icon} {meta.shortLabel}（{cnt}件）
+                          </option>
+                        );
+                      })}
+                    </optgroup>
+                    <optgroup label="特徴・テーマ">
+                      {allTags
+                        .slice()
+                        .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
+                        .map((tag) => (
+                          <option key={tag} value={tag}>
+                            {tag}（{tagCounts[tag] || 0}件）
+                          </option>
+                        ))}
+                    </optgroup>
+                  </select>
+                </div>
               </div>
             </div>
 
-            {/* 3段目: ショートカット列（世界遺産・国宝＋土偶・地図・都道府県・モデルコース・スタンプ帳） */}
+            {/* 2段目: ショートカット列（自然な折り返し） */}
             <div className={styles.quickTagRow}>
               <div className={styles.specialNavLinks}>
                 {QUICK_TAGS.map((item) => {
@@ -925,6 +916,14 @@ export default function PageContent({
                 <Link href="/pref" className={styles.mapGuideLink}>
                   🗾 都道府県別
                 </Link>
+                <button
+                  type="button"
+                  onClick={handleToggleLocationSort}
+                  className={`${styles.nearPillBtn} ${sortByDistance ? styles.nearPillBtnActive : ""}`}
+                  aria-pressed={sortByDistance}
+                >
+                  {sortByDistance ? "📍 近くの遺跡 ✓" : "📍 近くの遺跡"}
+                </button>
                 <Link href="/courses" className={styles.mapGuideLink}>
                   🚃 モデルコース
                 </Link>

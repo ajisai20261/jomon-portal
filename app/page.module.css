@@ -1189,9 +1189,11 @@
 }
 
 .filterSelectRow {
+  flex: 1.15;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
+  min-width: 0;
 }
 
 .filterSelectWrap {
@@ -1287,6 +1289,36 @@
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
+}
+
+.nearPillBtn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(184, 64, 26, 0.42);
+  background: linear-gradient(135deg, #fff5ed 0%, #ffe6d5 100%);
+  color: #9a3412;
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  font-family: var(--font-base);
+  transition: all 0.15s ease;
+}
+
+.nearPillBtn:hover {
+  border-color: #b8401a;
+  background: #ffdec8;
+}
+
+.nearPillBtnActive {
+  background: linear-gradient(135deg, #b8401a 0%, #8f2d10 100%);
+  border-color: #8f2d10;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(184, 64, 26, 0.3);
 }
 
 .doguGuideLink,
@@ -1475,6 +1507,17 @@
     display: none;
   }
 
+  .filterSearchRow {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .filterSelectRow {
+    flex: none;
+    width: 100%;
+  }
+
   .filterSelect {
     height: 38px;
     font-size: 0.8rem;
@@ -1492,32 +1535,33 @@
   }
 
   .quickTagList {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 5px;
   }
 
   .quickTagBtn {
-    width: 100%;
-    padding: 8px 4px;
-    font-size: 0.72rem;
-    border-radius: 9px;
+    width: auto;
+    padding: 6px 11px;
+    font-size: 0.74rem;
+    border-radius: 999px;
     text-align: center;
   }
 
   .specialNavLinks {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
     width: 100%;
   }
 
+  .nearPillBtn,
   .doguGuideLink,
   .mapGuideLink,
   .stampGuideLink {
-    width: 100%;
-    padding: 8px 4px;
-    border-radius: 9px;
-    font-size: 0.73rem;
+    width: auto;
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 0.74rem;
   }
 }
