@@ -27,14 +27,14 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Collect events from official sites and Google News RSS
+            - name: Collect events from official sites and Google News RSS
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             node scripts/collect-events-from-web.js --dry-run
+            node scripts/collect-jomon-news.js --dry-run
           else
             node scripts/collect-events-from-web.js
-                     node scripts/collect-events-from-web.js
-         node scripts/collect-jomon-news.js
+            node scripts/collect-jomon-news.js
           fi
 
       - name: Commit and push updated events
@@ -43,8 +43,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add app/data/events.json
-                 git add app/data/events.json app/data/jomon-news.json
+          git add app/data/events.json app/data/jomon-news.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(events): 公式サイト・RSSから最新イベント情報を自動更新"
             git pull --rebase --autostash origin main
