@@ -20,9 +20,9 @@ export const viewport: Viewport = {
 const SITE_URL = "https://www.jomon-portal.jp";
 const SITE_NAME = "JOMON PORTAL（縄文ポータル）";
 const FACILITY_COUNT = facilitiesRaw.length;
-const DEFAULT_TITLE = `JOMON PORTAL｜全国${FACILITY_COUNT}カ所の縄文遺跡・博物館・土偶・イベント情報`;
+const DEFAULT_TITLE = `JOMON PORTAL｜全国${FACILITY_COUNT}カ所の縄文遺跡・博物館・埋文センター・最新ニュース`;
 const DEFAULT_DESC =
-  `全国${FACILITY_COUNT}カ所の縄文遺跡・考古博物館を都道府県や「世界遺産・国宝・土偶・貝塚・環状列石」から探せる縄文ポータル。開催中の企画展・体験イベント情報や国宝土偶図鑑、無料ブラウザゲーム『縄文サバイバー』も公開中。`;
+  `全国${FACILITY_COUNT}カ所の縄文遺跡・考古博物館・埋蔵文化財センターを都道府県や「世界遺産・国宝・土偶・貝塚」から探せる縄文ポータル。毎朝更新の発掘ニュース・企画展情報、国宝土偶図鑑、モデルコース、無料ブラウザゲーム『縄文サバイバー』も公開中。`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -36,11 +36,14 @@ export const metadata: Metadata = {
     "縄文遺跡",
     "縄文時代",
     "博物館",
+    "埋蔵文化財センター",
     "土偶",
     "国宝",
     "貝塚",
     "環状列石",
     "世界遺産",
+    "縄文ニュース",
+    "発掘調査",
     "縄文イベント",
     "縄文サバイバー",
     "JOMON PORTAL",

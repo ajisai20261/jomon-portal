@@ -414,8 +414,11 @@ export default function PageContent({
                 }}
               />
             </h1>
-            <p style={{ fontSize: "0.88rem", opacity: 0.92, margin: "0 0 4px", letterSpacing: "0.08em" }}>
-              全国 {facilitiesData.length} カ所の縄文遺跡・博物館を公開中
+            <p className={styles.heroLeadCopy}>
+              全国 {facilitiesData.length} カ所の縄文遺跡・博物館・埋文センターを網羅
+            </p>
+            <p className={styles.heroSubCopy}>
+              最新の発掘ニュース・企画展・土偶図鑑まで、縄文の「今」がわかる総合ポータル
             </p>
             <div style={{ marginTop: "8px", display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
               <Link

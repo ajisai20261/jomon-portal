@@ -5,9 +5,9 @@ import styles from './page.module.css';
 
 const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/guide';
-const PAGE_TITLE = `🧭 Jomon Portal の楽しみ方・総合ガイド（全国${TOTAL_SITES}遺跡・地図・土偶・スタンプ帳・歴史・ゲーム） | Jomon Portal`;
+const PAGE_TITLE = `🧭 Jomon Portal の楽しみ方・総合ガイド（全国${TOTAL_SITES}遺跡・埋文センター・ニュース・土偶・スタンプ帳・ゲーム） | Jomon Portal`;
 const PAGE_DESCRIPTION =
-  `Jomon Portalの全機能をわかりやすく紹介する総合ガイド。全国${TOTAL_SITES}の縄文遺跡検索、日本列島マップ、土偶に会う図鑑、登録不要の縄文スタンプ帳、最新イベント情報、縄文時代6時期の総合解説、無料ゲーム『縄文サバイバー』の楽しみ方をまとめました。`;
+  `Jomon Portalの全機能をわかりやすく紹介する総合ガイド。全国${TOTAL_SITES}の縄文遺跡・博物館・埋蔵文化財センター検索、毎朝更新の縄文ニュース速報、日本列島マップ、土偶図鑑、モデルコース、スタンプ帳、歴史解説、無料ゲーム『縄文サバイバー』の楽しみ方をまとめました。`;
 
 export const metadata: Metadata = {
   title: {
@@ -101,8 +101,8 @@ const FAQ_ITEMS = [
     a: 'お使いのブラウザ内（localStorage）に自動保存されます。機種変更やPC⇔スマホ間でデータを移したい場合は、スタンプ帳およびゲーム内の「引継ぎコード」を使って簡単に復元できます。',
   },
   {
-    q: 'イベント情報はどのくらいの頻度で更新されますか？',
-    a: `全国${TOTAL_SITES}の登録遺跡・博物館に加え、全国の主要な埋蔵文化財センターや県立博物館の公式サイト・ニュースから毎朝自動で収集・更新しています。お出かけ前には必ずリンク先の公式サイトで最新の開館情報をご確認ください。`,
+    q: 'イベント情報や縄文ニュースはどのくらいの頻度で更新されますか？',
+    a: `全国${TOTAL_SITES}の登録遺跡・博物館・埋蔵文化財センターを含む240以上の公式サイトおよびニュースソースから、毎朝7時に自動で収集・更新しています。お出かけ前には必ずリンク先の公式サイトで最新の開館情報をご確認ください。`,
   },
 ];
 
@@ -136,7 +136,7 @@ export default function SiteGuidePage() {
         <span className={styles.heroBadge}>🧭 はじめての方へ・完全無料・登録不要</span>
         <h1 className={styles.h1}>Jomon Portal の楽しみ方・総合ガイド</h1>
         <p className={styles.lead}>
-          全国{TOTAL_SITES}の実在する縄文遺跡・博物館の検索から、日本地図での旅づくり、国宝5体を含む土偶図鑑、登録不要のスタンプ帳、6時期の総合解説、無料ブラウザゲーム『縄文サバイバー』まで――Jomon Portal を120%楽しむための機能ガイドです。
+          全国{TOTAL_SITES}の実在する縄文遺跡・博物館・埋蔵文化財センターの検索から、毎朝更新の縄文ニュース速報、日本地図・モデルコースでの旅づくり、国宝5体を含む土偶図鑑、登録不要のスタンプ帳、6時期の歴史解説、無料ブラウザゲーム『縄文サバイバー』まで――Jomon Portal を120%楽しむための機能ガイドです。
         </p>
       </header>
 
@@ -149,10 +149,10 @@ export default function SiteGuidePage() {
             <h3 className={styles.purposeTitle}>今週末に行ける縄文スポットを探したい</h3>
             <ul className={styles.purposeFlow}>
               <li>
-                ① <Link href="/map">日本地図マップ</Link> やトップの「近くの遺跡を探す」で周辺をチェック
+                ① <Link href="/map">日本地図マップ</Link> や <Link href="/courses">モデルコース・駅チカ特集</Link> で行きたいエリアを決める
               </li>
               <li>
-                ② <Link href="/events">イベント情報</Link> で「いま開催中」の企画展を確認
+                ② <Link href="/events">イベント情報</Link> で「いま開催中」の企画展・体験を確認
               </li>
               <li>
                 ③ 気になる施設の「⭐ 行きたい！」を押して <Link href="/stamps">スタンプ帳</Link> に保存
@@ -161,17 +161,17 @@ export default function SiteGuidePage() {
           </div>
 
           <div className={styles.purposeCard}>
-            <span className={styles.purposeTag}>📚 知識・土偶ファン</span>
-            <h3 className={styles.purposeTitle}>縄文時代の流れや国宝土偶を知りたい</h3>
+            <span className={styles.purposeTag}>📰 最新動向・土偶ファン</span>
+            <h3 className={styles.purposeTitle}>最新の発掘ニュースや国宝土偶を知りたい</h3>
             <ul className={styles.purposeFlow}>
               <li>
-                ① <Link href="/history">縄文時代 総合解説</Link> で6時期×地域差をざっくり掴む
+                ① <Link href="/news">縄文ニュース速報</Link> で全国の発掘・新発見・研究ニュースをチェック
               </li>
               <li>
-                ② <Link href="/dogu">土偶に会う</Link> で国宝5体・遮光器・みみずく等の実物展示先を確認
+                ② <Link href="/dogu">土偶に会う</Link> や <Link href="/history">縄文時代 総合解説</Link> で背景を深掘り
               </li>
               <li>
-                ③ 施設詳細ページから公式サイト・アクセスランクをチェック
+                ③ ニュース内の「📍 関連施設を見る」からそのまま施設詳細へ移動！
               </li>
             </ul>
           </div>
@@ -194,21 +194,21 @@ export default function SiteGuidePage() {
         </div>
       </section>
 
-      {/* 全7機能ガイド */}
+      {/* 全9機能ガイド */}
       <section className={styles.section}>
-        <h2 className={styles.h2}>✨ Jomon Portal の7つのコンテンツ</h2>
+        <h2 className={styles.h2}>✨ Jomon Portal の9つのコンテンツ</h2>
         <div className={styles.featureGrid}>
-          {/* 1. 全国150遺跡検索 */}
+          {/* 1. 全国遺跡・博物館・埋文センター検索 */}
           <article className={styles.featureCard}>
             <div className={styles.featureHead}>
               <div className={styles.featureIconBox}>🏛</div>
               <div>
                 <div className={styles.featureSub}>まずはここから</div>
-                <h3 className={styles.featureTitle}>全国{TOTAL_SITES}の縄文遺跡データベース</h3>
+                <h3 className={styles.featureTitle}>全国{TOTAL_SITES}の遺跡・博物館・埋文センター検索</h3>
               </div>
             </div>
             <p className={styles.featureDesc}>
-              北海道から沖縄まで全国{TOTAL_SITES}の実在遺跡・博物館を横断検索。都道府県・種類（世界遺産・国宝・土偶・貝塚など）・現在地からの距離でサクッと絞り込めます。
+              北海道から沖縄まで全国{TOTAL_SITES}の実在遺跡・考古博物館・埋蔵文化財センターを横断検索。都道府県・種類（施設タイプや世界遺産・国宝など）・現在地からの距離でサクッと絞り込めます。
             </p>
             <ul className={styles.tipList}>
               <li>各施設ページに公式サイト直リンク・電車/車のアクセスランクを掲載</li>
@@ -296,12 +296,35 @@ export default function SiteGuidePage() {
             </div>
           </article>
 
-          {/* 5. イベント・企画展 */}
+          {/* 5. 縄文ニュース速報 */}
+          <article className={styles.featureCard}>
+            <div className={styles.featureHead}>
+              <div className={styles.featureIconBox}>📰</div>
+              <div>
+                <div className={styles.featureSub}>毎朝自動更新・縄文の「今」がわかる</div>
+                <h3 className={styles.featureTitle}>縄文ニュース速報（JOMON TIMES）</h3>
+              </div>
+            </div>
+            <p className={styles.featureDesc}>
+              全国の発掘調査・新発見・DNAや黒曜石の最新研究・国宝や史跡指定などの報道ニュースを毎朝自動で収集し、新聞の見出し風にわかりやすくまとめています。
+            </p>
+            <ul className={styles.tipList}>
+              <li>「⛏ 発掘・新発見」「🔬 研究・分析」「🏛 文化財・指定」のカテゴリ別タブ</li>
+              <li>記事内に登録施設が登場すると自動で施設詳細ページへリンク</li>
+            </ul>
+            <div className={styles.featureActions}>
+              <Link href="/news" className={styles.btnPrimary}>
+                最新ニュースを読む →
+              </Link>
+            </div>
+          </article>
+
+          {/* 6. イベント・企画展 */}
           <article className={styles.featureCard}>
             <div className={styles.featureHead}>
               <div className={styles.featureIconBox}>📅</div>
               <div>
-                <div className={styles.featureSub}>全国159公式サイトから毎日自動更新</div>
+                <div className={styles.featureSub}>全国240超の公式サイトから毎日自動更新</div>
                 <h3 className={styles.featureTitle}>縄文イベント・企画展タイムライン</h3>
               </div>
             </div>
@@ -385,6 +408,40 @@ export default function SiteGuidePage() {
                 🎬 紹介動画・遊び方
               </Link>
             </div>
+          </article>
+        </div>
+      </section>
+
+      {/* 5つの施設タイプ（バッジ）の見方 */}
+      <section className={styles.section} id="facility-types">
+        <h2 className={styles.h2}>🏷 5つの施設タイプ（バッジ）の見方</h2>
+        <p className={styles.featureDesc} style={{ marginBottom: '14px' }}>
+          トップページのカード左上や詳細ページには、その場所のスタイルが一目でわかる種別バッジを表示しています。旅の目的に合わせて使い分けてみてください。
+        </p>
+        <div className={styles.featureGrid}>
+          <article className={styles.featureCard}>
+            <h3 className={styles.featureTitle}>🏕 遺跡＋展示館</h3>
+            <p className={styles.featureDesc}>
+              復元された竪穴住居や貝塚の現地と、出土品を展示するガイダンス施設・資料館の両方を一度に楽しめる定番スポット（三内丸山遺跡・加曽利貝塚など）。
+            </p>
+          </article>
+          <article className={styles.featureCard}>
+            <h3 className={styles.featureTitle}>🏛 博物館・資料館</h3>
+            <p className={styles.featureDesc}>
+              国立・都道府県立・市立の考古博物館や郷土資料館。国宝土偶や重要文化財の「実物」をじっくり鑑賞したいときにおすすめです。
+            </p>
+          </article>
+          <article className={styles.featureCard}>
+            <h3 className={styles.featureTitle}>🔍 埋文センター</h3>
+            <p className={styles.featureDesc}>
+              発掘調査や遺物の整理・復元を行う埋蔵文化財センターの展示室。入館無料で充実した穴場が多い一方、平日のみ／特定週末のみ開館の施設もあるため事前確認がコツです。
+            </p>
+          </article>
+          <article className={styles.featureCard}>
+            <h3 className={styles.featureTitle}>⛰ 史跡公園 / 🪧 史跡現地</h3>
+            <p className={styles.featureDesc}>
+              屋外の復元公園や環状列石（史跡公園）、または解説看板や地形を楽しむ遺跡現地（史跡現地）。近くの博物館とセットで巡ると理解が深まります。
+            </p>
           </article>
         </div>
       </section>
