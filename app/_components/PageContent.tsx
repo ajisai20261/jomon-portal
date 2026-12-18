@@ -422,25 +422,25 @@ export default function PageContent({
             </p>
             <div style={{ marginTop: "8px", display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
               <Link
-                href="/survivor"
+                href="/guide"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
                   justifyContent: "center",
                   gap: "6px",
-                  background: "linear-gradient(135deg, #d96b27 0%, #b8401a 100%)",
+                  background: "rgba(255, 255, 255, 0.14)",
+                  backdropFilter: "blur(8px)",
                   color: "#fff",
                   padding: "9px 15px",
                   borderRadius: "999px",
-                  fontWeight: 700,
+                  fontWeight: 600,
                   fontSize: "0.86rem",
                   textDecoration: "none",
-                  boxShadow: "0 4px 14px rgba(184, 64, 26, 0.45)",
-                  border: "1px solid rgba(255, 255, 255, 0.25)",
+                  border: "1px solid rgba(255, 255, 255, 0.3)",
                   whiteSpace: "nowrap",
                 }}
               >
-                🎮 ゲーム
+                🧭 楽しみ方
               </Link>
               <Link
                 href="/events"
@@ -485,72 +485,26 @@ export default function PageContent({
                 📰 ニュース
               </Link>
               <Link
-                href="/guide"
+                href="/survivor"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
                   justifyContent: "center",
                   gap: "6px",
-                  background: "rgba(255, 255, 255, 0.14)",
-                  backdropFilter: "blur(8px)",
+                  background: "linear-gradient(135deg, #d96b27 0%, #b8401a 100%)",
                   color: "#fff",
                   padding: "9px 15px",
                   borderRadius: "999px",
-                  fontWeight: 600,
+                  fontWeight: 700,
                   fontSize: "0.86rem",
                   textDecoration: "none",
-                  border: "1px solid rgba(255, 255, 255, 0.3)",
+                  boxShadow: "0 4px 14px rgba(184, 64, 26, 0.45)",
+                  border: "1px solid rgba(255, 255, 255, 0.25)",
                   whiteSpace: "nowrap",
                 }}
               >
-                🧭 楽しみ方
+                🎮 ゲーム
               </Link>
-              <a
-                href="https://x.com/Jomon_Portal"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "6px",
-                  background: "rgba(15, 15, 15, 0.72)",
-                  backdropFilter: "blur(8px)",
-                  color: "#fff",
-                  padding: "9px 15px",
-                  borderRadius: "999px",
-                  fontWeight: 600,
-                  fontSize: "0.86rem",
-                  textDecoration: "none",
-                  border: "1px solid rgba(255, 255, 255, 0.3)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                𝕏 公式X
-              </a>
-              <a
-                href="https://note.com/jomon_portal/n/n906557d252df"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "6px",
-                  background: "rgba(255, 255, 255, 0.16)",
-                  backdropFilter: "blur(8px)",
-                  color: "#fff",
-                  padding: "9px 15px",
-                  borderRadius: "999px",
-                  fontWeight: 600,
-                  fontSize: "0.86rem",
-                  textDecoration: "none",
-                  border: "1px solid rgba(255, 255, 255, 0.3)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                📝 note
-              </a>
             </div>
           </div>
         </header>
@@ -886,6 +840,14 @@ export default function PageContent({
             {/* 2段目: ショートカット列（自然な折り返し） */}
             <div className={styles.quickTagRow}>
               <div className={styles.specialNavLinks}>
+                <button
+                  type="button"
+                  onClick={handleToggleLocationSort}
+                  className={`${styles.nearPillBtn} ${sortByDistance ? styles.nearPillBtnActive : ""}`}
+                  aria-pressed={sortByDistance}
+                >
+                  {sortByDistance ? "📍 近くの遺跡 ✓" : "📍 近くの遺跡"}
+                </button>
                 {QUICK_TAGS.map((item) => {
                   const active = selectedType === item.key;
                   return (
@@ -916,14 +878,6 @@ export default function PageContent({
                 <Link href="/pref" className={styles.mapGuideLink}>
                   🗾 都道府県別
                 </Link>
-                <button
-                  type="button"
-                  onClick={handleToggleLocationSort}
-                  className={`${styles.nearPillBtn} ${sortByDistance ? styles.nearPillBtnActive : ""}`}
-                  aria-pressed={sortByDistance}
-                >
-                  {sortByDistance ? "📍 近くの遺跡 ✓" : "📍 近くの遺跡"}
-                </button>
                 <Link href="/courses" className={styles.mapGuideLink}>
                   🚃 モデルコース
                 </Link>
