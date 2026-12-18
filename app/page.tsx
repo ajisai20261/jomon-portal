@@ -15,6 +15,7 @@ function resolveDataPath(filename: string): string {
 
 const DATA_FACILITIES_PATH = resolveDataPath('facilities.json');
 const DATA_EVENTS_PATH = resolveDataPath('events.json');
+const DATA_NEWS_PATH = resolveDataPath('jomon-news.json');
 
 interface Facility {
   id: string;
@@ -44,6 +45,16 @@ interface JomonEvent {
   description?: string;
 }
 
+interface JomonNews {
+  id: string;
+  title: string;
+  url: string;
+  source_name: string;
+  published_at: string;
+  category: string;
+  prefecture?: string;
+}
+
 function loadDataSync() {
   // Next.js に「このページは動的である」と強制認識させる
   headers();
@@ -61,6 +72,15 @@ function loadDataSync() {
 
     const facilities = JSON.parse(facilitiesContent) as Facility[];
     const events = JSON.parse(eventsContent) as JomonEvent[];
+    let news: JomonNews[] = [];
+    if (fs.existsSync(DATA_NEWS_PATH)) {
+      try {
+        const parsedNews = JSON.parse(fs.readFileSync(DATA_NEWS_PATH, 'utf-8'));
+        if (Array.isArray(parsedNews)) news = parsedNews as JomonNews[];
+      } catch {
+        news = [];
+      }
+    }
 
     console.log(`[Home/loadDataSync] Loaded facilities from: ${DATA_FACILITIES_PATH}`);
     console.log(`[Home/loadDataSync] First 50 chars: ${facilitiesContent.substring(0, 50)}`);
@@ -70,18 +90,20 @@ function loadDataSync() {
     return {
       facilities,
       events,
+      news,
     };
   } catch (error) {
     console.error('[Home/loadDataSync] Error reading files:', error);
     return {
       facilities: [] as Facility[],
       events: [] as JomonEvent[],
+      news: [] as JomonNews[],
     };
   }
 }
 
 export default async function Home() {
-  const { facilities, events } = loadDataSync();
+  const { facilities, events, news } = loadDataSync();
   const SITE_URL = "https://www.jomon-portal.jp";
   const collectionJsonLd = {
     "@context": "https://schema.org",
@@ -110,7 +132,7 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
       />
-      <PageContent facilitiesData={facilities} eventsData={events} />
+      <PageContent facilitiesData={facilities} eventsData={events} newsData={news} />
     </>
   );
 }

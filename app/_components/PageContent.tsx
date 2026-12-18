@@ -79,12 +79,24 @@ interface JomonEvent {
   description?: string;
 }
 
+interface JomonNews {
+  id: string;
+  title: string;
+  url: string;
+  source_name: string;
+  published_at: string;
+  category: string;
+  prefecture?: string;
+}
+
 export default function PageContent({
   facilitiesData,
   eventsData,
+  newsData = [],
 }: {
   facilitiesData: Facility[];
   eventsData: JomonEvent[];
+  newsData?: JomonNews[];
 }) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
@@ -136,7 +148,7 @@ export default function PageContent({
       }
 
       setUpcomingEventCount(activeAndUpcoming.length);
-      setUpcomingEvents(shuffled.slice(0, 5));
+      setUpcomingEvents(shuffled.slice(0, 2));
       setCurrentEventIndex(0);
     }
   }, [facilitiesData, eventsData]);
@@ -339,11 +351,17 @@ export default function PageContent({
   const mapRegionToDisplay = (rawRegion: string): string => rawRegion;
 
   const carouselSlides = useMemo(() => {
-    const slides: Array<{ kind: 'event'; event: JomonEvent } | { kind: 'survivor' }> =
-      upcomingEvents.map((ev) => ({ kind: 'event' as const, event: ev }));
+    const slides: Array<
+      { kind: 'event'; event: JomonEvent } | { kind: 'news'; news: JomonNews } | { kind: 'survivor' }
+    > = upcomingEvents.slice(0, 2).map((ev) => ({ kind: 'event' as const, event: ev }));
+
+    const priorityNews = newsData.filter((n) => n.category !== 'トピック');
+    const pickedNews = (priorityNews.length >= 2 ? priorityNews : newsData).slice(0, 2);
+    pickedNews.forEach((n) => slides.push({ kind: 'news' as const, news: n }));
+
     slides.push({ kind: 'survivor' });
     return slides;
-  }, [upcomingEvents]);
+  }, [upcomingEvents, newsData]);
 
   useEffect(() => {
     if (carouselSlides.length <= 1) return;
@@ -546,6 +564,12 @@ export default function PageContent({
               onClick={() => {
                 if (activeSlide.kind === "survivor") {
                   router.push("/survivor");
+                } else if (activeSlide.kind === "news") {
+                  if (activeSlide.news.url && /^https?:\/\//.test(activeSlide.news.url)) {
+                    window.open(activeSlide.news.url, "_blank", "noopener,noreferrer");
+                  } else {
+                    router.push("/news");
+                  }
                 } else if (activeSlide.event.url && /^https?:\/\//.test(activeSlide.event.url)) {
                   window.open(activeSlide.event.url, "_blank", "noopener,noreferrer");
                 } else {
@@ -557,6 +581,12 @@ export default function PageContent({
                   e.preventDefault();
                   if (activeSlide.kind === "survivor") {
                     router.push("/survivor");
+                  } else if (activeSlide.kind === "news") {
+                    if (activeSlide.news.url && /^https?:\/\//.test(activeSlide.news.url)) {
+                      window.open(activeSlide.news.url, "_blank", "noopener,noreferrer");
+                    } else {
+                      router.push("/news");
+                    }
                   } else if (activeSlide.event.url && /^https?:\/\//.test(activeSlide.event.url)) {
                     window.open(activeSlide.event.url, "_blank", "noopener,noreferrer");
                   } else {
@@ -568,14 +598,18 @@ export default function PageContent({
                 background:
                   activeSlide.kind === "survivor"
                     ? "linear-gradient(135deg, rgba(18, 12, 6, 0.80) 0%, rgba(55, 25, 10, 0.76) 100%), url('/images/survivor-icons/hero_1.webp') center/cover no-repeat"
-                    : "linear-gradient(135deg, #3D2817 0%, #2B1F12 100%)",
+                    : activeSlide.kind === "news"
+                      ? "linear-gradient(135deg, #1E293B 0%, #0F172A 100%)"
+                      : "linear-gradient(135deg, #3D2817 0%, #2B1F12 100%)",
                 color: "white",
                 padding: "clamp(12px, 3vw, 18px) clamp(14px, 3.5vw, 22px)",
                 borderRadius: "14px",
                 border:
                   activeSlide.kind === "survivor"
                     ? "1px solid rgba(217, 119, 6, 0.5)"
-                    : "1px solid rgba(255, 255, 255, 0.12)",
+                    : activeSlide.kind === "news"
+                      ? "1px solid rgba(148, 163, 184, 0.35)"
+                      : "1px solid rgba(255, 255, 255, 0.12)",
                 boxShadow: "0 8px 24px rgba(61, 40, 23, 0.42)",
                 transition: "all 0.3s ease",
                 cursor: "pointer",
@@ -611,6 +645,36 @@ export default function PageContent({
                   </div>
                   <h3 style={{ fontSize: "clamp(15.5px, 4vw, 19px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
                     {activeSlide.event.title}
+                  </h3>
+                </div>
+              ) : activeSlide.kind === "news" ? (
+                <div style={{ marginBottom: "10px" }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      flexWrap: "wrap",
+                      gap: "6px 12px",
+                      fontSize: "12px",
+                      opacity: 0.92,
+                      marginBottom: "6px",
+                    }}
+                  >
+                    <span style={{ fontWeight: 700, color: "#93c5fd", whiteSpace: "nowrap" }}>
+                      📰 縄文ニュース（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                    </span>
+                    <span style={{ whiteSpace: "nowrap" }}>
+                      <strong>{activeSlide.news.published_at}</strong>
+                    </span>
+                    <span style={{ whiteSpace: "nowrap", opacity: 0.9 }}>
+                      {activeSlide.news.category} ・ {activeSlide.news.source_name}
+                    </span>
+                    {activeSlide.news.prefecture && (
+                      <span style={{ whiteSpace: "nowrap" }}>📍 {activeSlide.news.prefecture}</span>
+                    )}
+                  </div>
+                  <h3 style={{ fontSize: "clamp(15.5px, 4vw, 19px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
+                    {activeSlide.news.title}
                   </h3>
                 </div>
               ) : (
@@ -679,6 +743,24 @@ export default function PageContent({
                   >
                     イベント一覧を見る →
                   </Link>
+                ) : activeSlide.kind === "news" ? (
+                  <Link
+                    href="/news"
+                    onClick={(e) => e.stopPropagation()}
+                    style={{
+                      backgroundColor: "white",
+                      color: "#1E293B",
+                      padding: "9px 18px",
+                      borderRadius: "999px",
+                      fontWeight: "bold",
+                      fontSize: "13.5px",
+                      whiteSpace: "nowrap",
+                      textDecoration: "none",
+                      display: "inline-block",
+                    }}
+                  >
+                    ニュース一覧を見る →
+                  </Link>
                 ) : (
                   <Link
                     href="/survivor"
@@ -743,17 +825,16 @@ export default function PageContent({
               </button>
             </div>
 
-            {/* 2段目: 地域・都道府県 ＆ 種類・特徴 セレクトボックス（将来「見たいもの」追加対応） */}
+            {/* 2段目: 都道府県 ＆ 種類 1列コンパクトセレクト */}
             <div className={styles.filterSelectRow}>
-              <label className={styles.filterSelectWrap}>
-                <span className={styles.filterSelectLabel}>🗾 地域・都道府県</span>
+              <div className={styles.filterSelectWrap}>
                 <select
-                  aria-label="地域・都道府県で絞り込む"
+                  aria-label="都道府県で絞り込む"
                   value={areaSelectValue}
                   onChange={(e) => handleAreaSelectChange(e.target.value)}
                   className={styles.filterSelect}
                 >
-                  <option value="">全国（{facilitiesData.length}件）</option>
+                  <option value="">🗾 都道府県（全国{facilitiesData.length}）</option>
                   {Object.entries(REGION_LABELS).map(([key, label]) => {
                     const count = regionCounts[key];
                     if (!count) return null;
@@ -772,17 +853,16 @@ export default function PageContent({
                     );
                   })}
                 </select>
-              </label>
+              </div>
 
-              <label className={styles.filterSelectWrap}>
-                <span className={styles.filterSelectLabel}>🏛 種類・特徴</span>
+              <div className={styles.filterSelectWrap}>
                 <select
-                  aria-label="種類・特徴で絞り込む"
+                  aria-label="種類で絞り込む"
                   value={selectedType === "special:world_or_kokuhou" ? "" : selectedType}
                   onChange={(e) => setSelectedType(e.target.value)}
                   className={styles.filterSelect}
                 >
-                  <option value="">すべての種類</option>
+                  <option value="">🏛 種類（すべて）</option>
                   <optgroup label="施設タイプ（遺跡／博物館）">
                     {FACILITY_TYPE_ORDER.map((ft) => {
                       const meta = FACILITY_TYPE_META[ft];
@@ -806,13 +886,12 @@ export default function PageContent({
                       ))}
                   </optgroup>
                 </select>
-              </label>
+              </div>
             </div>
 
-            {/* 3段目: 人気のクイック絞り込み（ワンタップ）＋ 土偶アイコン図鑑導線 */}
+            {/* 3段目: ショートカット列（世界遺産・国宝＋土偶・地図・都道府県・モデルコース・スタンプ帳） */}
             <div className={styles.quickTagRow}>
-              <span className={styles.quickTagHeading}>人気：</span>
-              <div className={styles.quickTagList}>
+              <div className={styles.specialNavLinks}>
                 {QUICK_TAGS.map((item) => {
                   const active = selectedType === item.key;
                   return (
@@ -823,21 +902,10 @@ export default function PageContent({
                       onClick={() => setSelectedType((prev) => (prev === item.key ? "" : item.key))}
                       aria-pressed={active}
                     >
-                      {item.iconSrc && (
-                        <img
-                          src={item.iconSrc}
-                          alt=""
-                          width={16}
-                          height={16}
-                          style={{ width: 16, height: 16, objectFit: "contain", verticalAlign: "-3px", marginRight: 4 }}
-                        />
-                      )}
-                      {item.label}
+                      {item.label}{active ? " ✓" : ""}
                     </button>
                   );
                 })}
-              </div>
-              <div className={styles.specialNavLinks}>
                 <Link href="/dogu" className={styles.doguGuideLink}>
                   <img
                     src="/images/survivor-icons/dogu_shakoki.png"
