@@ -408,10 +408,10 @@ export default function PageContent({
               />
             </h1>
             <p className={styles.heroLeadCopy}>
-              全国 {facilitiesData.length} カ所の縄文遺跡・博物館・埋文センターを網羅
+              全国 {facilitiesData.length} カ所の縄文遺跡・展示施設を紹介!
             </p>
             <p className={styles.heroSubCopy}>
-              最新の発掘ニュース・企画展・土偶図鑑まで、縄文の「今」がわかる総合ポータル
+              最新縄文ニュース/イベント・土偶図鑑まで、縄文の「今」がわかる総合サイト
             </p>
           </div>
         </header>
@@ -721,9 +721,48 @@ export default function PageContent({
               ) : (
                 "0 件"
               )}
-              {totalPages > 1 && `（${safePage} / ${totalPages} ページ）`}
             </span>
           </div>
+
+          {totalPages > 1 && (
+            <nav className={`${styles.pagination} ${styles.paginationTop}`} aria-label="ページ切り替え（上部）">
+              <button
+                type="button"
+                className={styles.pageNavBtn}
+                onClick={() => goToPage(safePage - 1)}
+                disabled={safePage <= 1}
+              >
+                ← 前へ
+              </button>
+              <div className={styles.pageNumbers}>
+                {buildPaginationItems(safePage, totalPages).map((item, idx) =>
+                  item === "ellipsis" ? (
+                    <span key={`et-${idx}`} className={styles.pageEllipsis}>
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={`t-${item}`}
+                      type="button"
+                      className={`${styles.pageNumBtn} ${item === safePage ? styles.pageNumBtnActive : ""}`}
+                      onClick={() => goToPage(item)}
+                      aria-current={item === safePage ? "page" : undefined}
+                    >
+                      {item}
+                    </button>
+                  )
+                )}
+              </div>
+              <button
+                type="button"
+                className={styles.pageNavBtn}
+                onClick={() => goToPage(safePage + 1)}
+                disabled={safePage >= totalPages}
+              >
+                次へ →
+              </button>
+            </nav>
+          )}
 
           <div className={styles.grid}>
             {pagedFacilities.map((facility) => {

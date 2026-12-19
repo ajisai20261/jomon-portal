@@ -1694,6 +1694,12 @@
   padding: 0.5rem 0;
 }
 
+.paginationTop {
+  margin-top: 0;
+  margin-bottom: 0.9rem;
+  padding: 0.25rem 0;
+}
+
 .pageNavBtn {
   padding: 8px 14px;
   border-radius: 999px;
