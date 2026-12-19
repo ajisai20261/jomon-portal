@@ -239,7 +239,7 @@
     "address": "鹿児島県霧島市国分上野原縄文の森1-1",
     "description": "約9500年前（縄文早期）の大集落跡である上野原遺跡。広大な敷地に復元された集落と展示館があり、南九州の定住文化の始まりを体感できます。早期段階での大規模かつ計画的な集落構造の発見は、日本列島の縄文文化の起源と発展過程の認識を大きく塗り替えました。",
     "url": "https://www.jomon-no-mori.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館"
     ],
@@ -1023,7 +1023,7 @@
     "address": "福島県福島市岡島字宮田78",
     "description": "縄文時代中期〜晩期の重要集落である宮畑遺跡を整備した史跡公園。シンボルである「大規模掘立柱建物」や「土屋根竪穴建物」が精緻に復元されています。体験学習施設では、出土した「土面」などの貴重な資料見学や、当時の生活体験が可能で、福島の縄文文化を五感で楽しめます。",
     "url": "https://www.f-shinkoukousha.or.jp/jyomopia/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館"
     ],
@@ -1378,7 +1378,7 @@
     "address": "滋賀県大津市御陵町2-2",
     "description": "琵琶湖の湖底に眠る日本最大級の淡水貝塚、粟津（あわづ）湖底遺跡の資料を展示。トチの実などの植物遺存体や、巨大なセタシジミの貝層が良好な状態で発見されており、水辺と共に生きた縄文人の独自の食文化と環境適応を視覚的に学ぶことができます。",
     "url": "https://www.rekihaku.otsu.shiga.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "博物館"
     ],
@@ -1842,7 +1842,7 @@
     "address": "栃木県小山市大字梁2075-4",
     "description": "栃木県小山市に位置する国指定史跡で、国内最大級の環状盛土遺構（縄文時代後期前半〜晩期中葉）や水場遺構・石敷台状遺構が発見された重要遺跡です。現在は「おやま縄文まつりの広場」として整備され、環状盛土遺構や水場遺構の復元展示を見学できます。",
     "url": "https://www.city.oyama.tochigi.jp/kankou-bunka/rekishi_bunka/terano/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -2006,7 +2006,7 @@
     "address": "徳島県徳島市国府町西矢野10-1",
     "description": "吉野川下流域の矢野遺跡に隣接する考古資料館。矢野遺跡は縄文時代後期を中心とする集落跡で、出土遺物群（縄文後期の遺物160点等）が国重要文化財に指定されています（※国重要文化財の実物は徳島県立埋蔵文化財総合センター等で保存）。",
     "url": "https://www.tokushima-kouko.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -2039,7 +2039,7 @@
     "address": "北海道北見市常呂町字栄浦371番地",
     "description": "オホーツク海沿岸に広がる広大な複合遺跡（国指定史跡）。縄文から擦文、オホーツク文化、アイヌ文化まで数千年の居住跡が残ります。併設の「ところ埋蔵文化財センター（どきどき）」や「ところ遺跡の館」で出土品や体験学習を通じて北の縄文文化を学べます。",
     "url": "https://www.city.kitami.lg.jp/detail.php?content=8321",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館"
     ],
@@ -2312,7 +2312,7 @@
     "copy": "石器時代の夜明け",
     "name_en": "Ina City Creation Museum",
     "description_en": "This museum permanently exhibits artifacts from the Mikoshiba Site (located in Minamiminowa Village), designated as an Important Cultural Property of Japan. Dating from the end of the Paleolithic to the Incipient Jomon period, the large polished stone tools and spearheads are celebrated as among the most refined in Japan.",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "userApproved": true,
     "location_en": "",
     "address_en": "",
@@ -2851,7 +2851,7 @@
     "address": "岐阜県高山市久々野町久々野2262-1（遺跡公園：2270番地）",
     "description": "飛騨地方の山間部に営まれた縄文集落跡（1980年国指定史跡）。復元された堂之上遺跡公園に隣接（徒歩約2分）する久々野歴史民俗資料館で、出土品を中心に飛騨の縄文文化を見学できます（※遺跡公園は散策自由）。",
     "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1001043.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館"
     ],
@@ -3179,7 +3179,7 @@
     "address": "宮崎県宮崎市大字跡江4200-3（本野原遺跡：宮崎市田野町甲）",
     "description": "南九州を代表する縄文後期の大規模環状集落跡（2004年国指定史跡）。100軒以上の竪穴建物跡や膨大な土器・磨り石・石皿が出土し、史跡整備・部分開放が進められています。関連資料は「宮崎市生目の杜遊古館」で展示中です。",
     "url": "https://yukokan.miyabunkyo.com/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -3376,7 +3376,7 @@
     "address": "岩手県盛岡市本宮字荒屋13-1",
     "description": "盛岡市内の発掘調査・出土品の収蔵展示を担う考古歴史ミュージアム。縄文土器など市内遺跡の出土資料を展示し、体験学習会や講座も開催。事前申込で保管展示室や資料整理室の見学も可能です。",
     "url": "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/rekishi/1009437/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館",
       "土器"
@@ -3409,7 +3409,7 @@
     "address": "栃木県宇都宮市上欠町151-1",
     "description": "縄文時代前期の大規模集落跡が発見された国指定史跡・根古谷台（ねごやだい）遺跡を保存・復元した史跡公園。竪穴住居が再現され、園内併設の資料館で貴重な出土品を見学できます。",
     "url": "https://www.city.utsunomiya.lg.jp/event/rekishi/1035012/1043832.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館"
     ],
@@ -3441,7 +3441,7 @@
     "address": "北海道恵庭市戸磯・駒場町周辺（関連展示：恵庭市郷土資料館 恵庭市南島松157-2）",
     "description": "千歳市との境を流れるユカンボシ川流域に点在する、縄文時代早期〜晩期（さらに続縄文・擦文・アイヌ期）にわたる遺跡群（ユカンボシE7・E10遺跡など）。床面に土器囲い炉を持つ住居跡やTピット（落とし穴）、土坑墓などが多数確認されています。川沿いはユカンボシ川河川緑地として整備されており、恵庭市内の縄文資料は恵庭市郷土資料館で紹介されています（※周辺緑地は冬期閉鎖）。",
     "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/kyouikuiinkaikyouikubu/kyodoshiryokan/eniwashikyodoshiryokan/3/3372.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
     ],
@@ -3505,7 +3505,7 @@
     "address": "青森県上北郡東北町字横沢（県重宝出土品展示：野辺地町立歴史民俗資料館 野辺地町字野辺地1-3）",
     "description": "旧石器時代最末期から縄文時代草創期にかけての「神子柴・長者久保文化」の標式遺跡。丸鑿（まるのみ）・局部磨製石斧・打製石斧・石槍などの精巧な石器群が出土し、縄文時代黎明期の技術革新を物語ります。遺跡本体は一般公開されておらず、青森県重宝指定の出土品28点は隣接する野辺地町の野辺地町立歴史民俗資料館で公開されています。",
     "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-bunka/juho_kouko_30.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
       "石器",
       "旧石器",
@@ -3766,7 +3766,7 @@
     "address": "群馬県みどり市笠懸町西鹿田882-1ほか",
     "description": "東日本を代表する縄文時代草創期（紀元前11,000年頃）の重要遺跡（2004年国指定史跡）。多数の草創期土器とともに竪穴遺構や貯蔵穴・土坑が確認され、移動生活から定着的なくらしへ移行する様子をうかがうことができます。史跡公園とガイダンス施設が整備され、復元模型や出土品を見学できます。",
     "url": "https://www.city.midori.gunma.jp/kosodate/1001647/1001800/1002429/1002517.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -3799,7 +3799,7 @@
     "address": "東京都三鷹市井の頭3・4・5丁目（都立井の頭恩賜公園周辺）",
     "description": "武蔵野の豊かな湧水地・井の頭池を囲む台地上に広がる、旧石器時代〜縄文時代（草創期〜後期）の大規模遺跡群（1979年東京都指定史跡）。竪穴住居跡・炉穴・集石・埋甕のほか、多数の縄文土器・石器・大珠等が出土し、水辺を拠点とした長期定住を物語ります。出土品の一部は三鷹市の歴史文化財展示室や武蔵野ふるさと歴史館等で公開されています。",
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/48249",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
     ],
@@ -3929,7 +3929,7 @@
     "address": "東京都八丈町樫立84",
     "description": "伊豆諸島南部・八丈島に位置する縄文時代前期末〜中期初頭の重要遺跡。1977年に発見され、住居跡や埋葬人骨3体、イノシシや魚の骨とともに、本州各地の縄文時代前期末〜中期初頭の縄文土器などが出土しており、黒潮を越えた本州との広域交流や縄文人の離島進出・適応を考察する上で極めて重要な拠点です。関連資料は八丈島歴史民俗資料館等で紹介されています。",
     "url": "https://www.hihfm.jp/guide_JP/4/17/48.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
     ],
@@ -4092,7 +4092,7 @@
     "address": "新潟県佐渡市小木",
     "description": "佐渡島南部・小木半島中央部の標高約175mの丘陵頂部に広がる、縄文時代前期〜後期の佐渡随一の大規模集落跡（1984年国指定史跡）。東西約100m・南北約150mの平坦地に展開し、日本海の離島における本格的な定住拠点の姿を今に伝えています。",
     "url": "https://www.city.sado.niigata.jp/site/bunkazai/5178.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
     ],
@@ -4124,7 +4124,7 @@
     "address": "長野県木曽郡木曽町開田高原西野6503-1ほか（関連展示：開田高原西野2730番地 長野県宝 山下家住宅・開田考古博物館）",
     "description": "開田高原に位置する、木曽地域最古級（約2万年前）の後期旧石器時代から縄文時代移行期にかけての重要遺跡。中部・関東地方の石器群の変遷を解明する希少な石器類が出土しました。近隣の「長野県宝 山下家住宅（開田考古博物館）」で出土資料が展示されています。",
     "url": "https://www.town-kiso.com/facility/100027/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館"
     ],
@@ -4188,7 +4188,7 @@
     "address": "静岡県沼津市宮本字元野231-12ほか（足高441付近）",
     "description": "愛鷹山中腹の標高約280mの尾根上に立地し、駿河湾と伊豆半島を望む国指定史跡（1979年指定）。旧石器時代末期の細石器文化の内容と年代を明らかにし、石囲炉や細石器が検出されたことで、旧石器から縄文時代への転換期を解明する日本考古学史上の重要遺跡となっています。",
     "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041888/1004969/1020970.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [],
     "lat": 35.1667,
     "lng": 138.8375,
@@ -4283,7 +4283,7 @@
     "address": "広島県廿日市市吉和（冠高原一帯）",
     "description": "西中国山地国定公園内の標高約800mの冠高原一帯に広がる、後期旧石器時代前半期から縄文時代前期にかけての安山岩石器原産地遺跡。石器の材料となる安山岩の原石や石器群が確認され、広島市域や山口県岩国市域など周辺地域の縄文遺跡へも広く供給されました。関連出土品は廿日市市の「吉和歴史民俗資料館」等で紹介されることがあります。",
     "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/59/143357.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
       "旧石器",
       "石器"
@@ -4316,7 +4316,7 @@
     "address": "岡山県倉敷市下津井田之浦",
     "description": "瀬戸内海を望む景勝地・鷲羽山（標高133m）に所在する、1952年の発掘調査により西日本で初めて発見された旧石器時代（約2万年前）の記念碑的遺跡。瀬戸内地域における旧石器から縄文時代へ連なる先史文化の幕開けを語る重要拠点であり、出土石器は倉敷市内の考古展示施設等で紹介されています。",
     "url": "https://www.kurashiki-tabi.jp/see/see-1272/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
       "旧石器",
       "石器"
@@ -4349,7 +4349,7 @@
     "address": "島根県松江市西川津町（海崎地区ほか朝酌川流域）",
     "description": "松江市北部の朝酌（あさくみ）川流域に広がる、旧石器時代・縄文時代から弥生・古墳・近世に至る大規模な複合低湿地遺跡。1974年以降の断続的な発掘調査で、縄文時代の杭群や土器をはじめ、弥生時代の銅鐸や隠岐産黒曜石製石器など膨大な遺物が出土し、山陰の低湿地における長期的な暮らしと交易の変遷を伝えています。",
     "url": "https://www.pref.shimane.lg.jp/life/bunka/bunkazai/shiseki/sanninshisekinwkaigi/shiseki-exploration/asakumigawaisekigun.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器",
       "黒曜石"
@@ -4414,7 +4414,7 @@
     "address": "高知県土佐市高岡町乙居徳ほか（関連展示：高知県立埋蔵文化財センター 南国市篠原1437-1）",
     "description": "仁淀川流域の土佐市高岡町乙に広がる、縄文時代晩期から弥生・古墳・中世にわたる複合遺跡群。縄文晩期の土偶をはじめ多様な遺物が出土しており、南四国における縄文時代から弥生時代への転換期の暮らしを物語ります。出土品の一部は高知県立埋蔵文化財センター等で収蔵・紹介されています。",
     "url": "https://www.kochi-maibun.jp/kochi_prefecture_historical_ruins_detail5.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土偶",
       "土器"
@@ -4447,7 +4447,7 @@
     "address": "鹿児島県鹿児島市下福元町後迫字掃除山（関連展示：鹿児島市立ふるさと考古歴史館）",
     "description": "南九州の縄文時代草創期を代表する国内最古級の集落跡の一つ。草創期の包含層から土器・石器約800点（鹿児島市指定有形文化財）が出土し、南九州でいち早く定住的な生活が展開していたことを示しました。鹿児島市立ふるさと考古歴史館では、掃除山遺跡を国内最大級の大規模模型で復元展示しています。",
     "url": "https://www.k-kb.or.jp/koukokan/info.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
       "土器"
     ],
@@ -4512,7 +4512,7 @@
     "address": "大分県速見郡日出町大字川崎字西深江（川崎4680-14）",
     "description": "別府湾を見渡す丘陵上に立地する重要遺跡。1960年代の発掘調査により縄文時代早期（約8,000年前）の大集落跡であることが確認されたほか、下層から出土した石器をめぐり日本の前期旧石器時代（3万年以前）の存否を問う論争の舞台ともなりました。関連資料は日出町歴史資料館等で紹介されています（※現地駐車場なし）。",
     "url": "https://hijinavi.com/spots/detail/28",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
     ],
@@ -4544,7 +4544,7 @@
     "address": "大分県豊後大野市三重町内田881（大石遺跡：豊後大野市緒方町大石）",
     "description": "大野川支流の十角川沿いの台地上に営まれた縄文時代晩期前半〜弥生時代の重要集落跡。1962〜1966年に別府大学や石田英一郎・泉靖一らによる発掘調査が行われ、九州における縄文晩期社会の研究上重要な位置を占めます。市内の考古・歴史資料は「豊後大野市資料館」で収蔵・展示されています。",
     "url": "https://www.bungo-ohno.jp/categories/shisetsu/shiryoukan/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -4610,7 +4610,7 @@
     "address": "鹿児島県熊毛郡南種子町島間（横峯地区）",
     "description": "種子島南部の標高120m台地上に立地する国指定史跡（中種子町の立切遺跡と一括指定）。種子島初の旧石器遺跡として約3万5,000年前の火山灰層下位から落とし穴遺構や礫群9基が検出されたほか、縄文時代草創期・早期の苦浜式・塞ノ神式土器や石皿・磨石・石鏃・磨製石斧が出土し、南西諸島北部の人類史を伝えます（※現地駐車場・トイレなし）。",
     "url": "https://online.bunka.go.jp/heritages/detail/594443",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
       "土器"
     ],
@@ -4807,7 +4807,7 @@
     "address": "沖縄県国頭郡国頭村字辺戸817（辺戸中畑）",
     "description": "沖縄本島北端・国頭半島先端の高さ20m以上の断崖直上に位置する縄文時代末〜弥生時代初頭（沖縄貝塚時代）の集落跡（国指定史跡）。沖縄の先史時代の遺構として初めて住居跡が発見された画期的な遺跡です（※現地は説明板・石柱のみで駐車場なし）。",
     "url": "https://online.bunka.go.jp/heritages/detail/192272",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
     ],
@@ -5104,7 +5104,7 @@
     "address": "東京都西東京市東伏見6丁目4番（西東京市郷土資料室：西東京市西原町4-5-6 西原総合教育施設2階）",
     "description": "武蔵野台地に営まれた東西約750m・南北約300m（13万平方メートル以上）に及ぶ南関東最大級の縄文時代中期の大集落跡（国指定史跡）。東伏見駅近くの「下野谷遺跡公園」として一部が整備されているほか、西東京市郷土資料室で出土品を見学できます。",
     "url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/sitanoyaisekikouen.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -5235,7 +5235,7 @@
     "address": "神奈川県横浜市磯子区岡村4-11-22",
     "description": "小高い丘の上に縄文・弥生・古墳の三時代にまたがって残る集落遺跡（1966年国指定史跡）。敷地内にはかや葺きの竪穴住居が復元されて中に入ることができるほか、1967年開館の横浜市三殿台考古館で出土品を展示しています。",
     "url": "https://santonodai.yokohama-history.org/visit/info/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -5268,7 +5268,7 @@
     "address": "石川県野々市市御経塚1丁目182番地",
     "description": "国指定史跡に指定された縄文時代の大集落跡。出土遺物は2009年（平成21年）に国指定重要文化財となっており、隣接する野々市市ふるさと歴史館にてその一部が公開展示されています。",
     "url": "https://www.city.nonoichi.lg.jp/soshiki/9/2613.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "博物館",
       "土器"
@@ -5301,7 +5301,7 @@
     "address": "長野県北佐久郡御代田町大字馬瀬口1901-1（エコールみよた内）",
     "description": "浅間南麓の縄文文化を紹介する「浅間縄文ミュージアム」の館内に、滝沢遺跡の敷石住居跡が展示されています。浅間山の自然史とあわせて地域の縄文文化を学べます。",
     "url": "https://www.aj-museum.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館",
       "土器"
@@ -8454,7 +8454,7 @@
     "address": "北海道苫前郡苫前町字苫前393",
     "description": "苫前町「古代の里」に、旧庁舎を活用した郷土資料館・独立した考古資料館・復元住居が一体整備された拠点。日本海北部の出土文化財を考古専門空間で見学できる。",
     "url": "http://www.town.tomamae.lg.jp/section/kyoiku/shakaikyoiku/lg6iib0000000ys5.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "博物館",
       "土器",
@@ -8665,7 +8665,7 @@
     "address": "北海道標津郡標津町字伊茶仁2784",
     "description": "国指定史跡「標津遺跡群」と天然記念物「標津湿原」を包含する広大な史跡自然公園。ビジターセンター等で縄文〜続縄文・擦文・オホーツク期の土器をはじめとする出土文化財を実物展示し、北海道開拓以前の文化的景観を現地体感できる。",
     "url": "https://www.shibetsutown.jp/administration/?category=86",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "遺跡公園",
       "土器",
@@ -8840,7 +8840,7 @@
     "address": "北海道釧路市北斗6-7",
     "description": "釧路湿原西縁「ふるさと歴史の広場」内に建つ国指定史跡「北斗遺跡」（旧石器・縄文〜続縄文・擦文期の大規模遺跡群）の現地ガイダンス施設。出土した縄文土器・石器等を実物展示し、屋外には遺跡群と湿原展望台が広がる。",
     "url": "https://www.city.kushiro.lg.jp/museum/bunkazai/1002742/1002743.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "遺跡公園",
       "土器",
@@ -9373,7 +9373,7 @@
     "address": "岩手県花巻市高松第26地割8-1",
     "description": "「考古」「歴史」「美術・工芸」の3分野で花巻の歩みを紹介する総合博物館。考古分野では縄文式住居や花巻地方の遺跡から出土した縄文土器・石器などの考古資料をわかりやすく常設展示する。",
     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/1008981/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館",
       "土器",
@@ -9513,7 +9513,7 @@
     "address": "岩手県奥州市水沢佐倉河字九蔵田96-1",
     "description": "国指定史跡・胆沢城跡に隣接し、奥州市内で発掘された埋蔵文化財を常設展示室・ロビーで公開する調査研究拠点。胆沢城関連資料に加え、縄文前期の環状集落「大清水上遺跡」をはじめ早期〜晩期の縄文遺物展示や縄文企画展を継続開催している。",
     "url": "https://www.oshu-bunka.or.jp/maibun/pages/37/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -9620,7 +9620,7 @@
     "address": "秋田県南秋田郡五城目町上樋口字山田沢156-1",
     "description": "八郎潟東岸の縄文時代「中山遺跡」から出土した日常品・装飾品の実物を常設展示し、当時の生活様式をジオラマで再現。秋田県指定有形文化財（縄文後期〜晩期考古資料）も公開する地域の考古拠点。",
     "url": "https://www.town.gojome.akita.jp/town/sosikiannai/kyouikuiinkai/syogaigakusyuuka/592",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "博物館",
       "県指定文化財",
