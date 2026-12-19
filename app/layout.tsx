@@ -4,6 +4,7 @@ import { unstable_noStore as noStore } from "next/cache";
 // ⚠️ Google Fonts removed for Cloudflare Pages compatibility (Turbopack issue)
 // System fonts fallback used in globals.css
 import Footer from "./components/Footer";
+import SiteHeader from "./components/SiteHeader";
 import PageViewTracker from "./components/PageViewTracker";
 import facilitiesRaw from "./data/facilities.json";
 import "./globals.css";
@@ -164,6 +165,7 @@ export default function RootLayout({
       </head>
       <body>
         <PageViewTracker />
+        <SiteHeader />
         {children}
         <Footer />
       </body>

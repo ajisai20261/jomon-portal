@@ -1,37 +1,46 @@
 .hero {
   position: relative;
   height: auto;
-  min-height: 290px;
-  padding: 2.5rem 1.25rem;
+  min-height: 220px;
+  padding: 1.75rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 10 C5 4 10 4 15 10 C20 16 25 16 30 10 C35 4 40 4 45 10' stroke='%23603820' stroke-width='1.3' fill='none' opacity='0.12'/%3E%3Cpath d='M0 10 C5 16 10 16 15 10 C20 4 25 4 30 10 C35 16 40 16 45 10' stroke='%23704828' stroke-width='0.9' fill='none' opacity='0.08'/%3E%3C/svg%3E") repeat,
-    linear-gradient(to bottom, rgba(255, 248, 235, 0.75) 0%, rgba(235, 218, 190, 0.68) 100%),
-    url('https://images.unsplash.com/photo-1601555541604-a63e691216d0?auto=format&fit=crop&q=80&w=2000') center/cover no-repeat;
+  background-color: #1a120b;
   color: #fff;
   text-align: center;
 }
 
 .heroContent {
-  animation: fadeInUp 1s ease-out;
-  padding: 1.75rem 2rem;
-  max-width: 560px;
+  animation: fadeInUp 0.8s ease-out;
+  padding: 1.15rem 1.75rem 1.1rem;
+  max-width: 600px;
   width: 100%;
-  /* 縄目テクスチャ：2本の位相反転サイン波が交差し、縄の撚りを表現 */
-  background-color: rgba(10, 7, 2, 0.70);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 10 C5 4 10 4 15 10 C20 16 25 16 30 10 C35 4 40 4 45 10' stroke='%23c8a040' stroke-width='1.6' fill='none' opacity='0.60'/%3E%3Cpath d='M0 10 C5 16 10 16 15 10 C20 4 25 4 30 10 C35 16 40 16 45 10' stroke='%23d4aa50' stroke-width='1.0' fill='none' opacity='0.42'/%3E%3C/svg%3E");
-  background-size: 40px 20px;
-  background-repeat: repeat;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-radius: 20px;
-  border: 1px solid rgba(200, 160, 80, 0.22);
+  background: linear-gradient(180deg, rgba(20, 14, 8, 0.62) 0%, rgba(14, 9, 4, 0.72) 100%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 14px;
+  border: 1px solid rgba(226, 188, 114, 0.36);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(253, 230, 138, 0.18);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.45rem;
+}
+
+.heroLogoHeading {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.heroRectLogo {
+  width: clamp(240px, 66vw, 370px);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.55));
 }
 
 .heroEyebrow {
@@ -1498,9 +1507,19 @@
     font-size: 0.82rem;
   }
 
+  .hero {
+    min-height: 155px;
+    padding: 1.15rem 0.9rem;
+  }
+
+  .heroContent {
+    padding: 0.85rem 1rem;
+    gap: 0.35rem;
+  }
+
   .heroLeadCopy {
-    font-size: 0.82rem;
-    letter-spacing: 0.03em;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
   }
 
   .heroSubCopy {

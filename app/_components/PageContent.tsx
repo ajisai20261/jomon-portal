@@ -379,39 +379,24 @@ export default function PageContent({
   return (
     <>
       <main className={styles.mainWithBar}>
-        {/* ── 1. ヒーローセクション（公式ヘッダー固定） ── */}
+        {/* ── 1. ヒーローセクション（紀行ポスター風ワイドビジュアル＋長方形ロゴ） ── */}
         <header
           className={styles.hero}
           style={{
             backgroundImage:
-              "linear-gradient(135deg, rgba(16, 12, 8, 0.36) 0%, rgba(16, 12, 8, 0.56) 100%), url('/images/jomon_portal_hero.webp')",
+              "linear-gradient(180deg, rgba(16, 11, 6, 0.34) 0%, rgba(16, 11, 6, 0.50) 100%), url('/images/jomon_portal_hero_v2.webp')",
             backgroundSize: "cover",
-            backgroundPosition: "center",
+            backgroundPosition: "center 42%",
           }}
         >
           <div className={styles.heroContent}>
-            <h1
-              style={{
-                margin: "0 auto 8px",
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-              }}
-            >
+            <h1 className={styles.heroLogoHeading}>
               <img
-                src="/images/jomon_portal_logo.webp"
-                alt={`全国${facilitiesData.length}カ所の縄文遺跡・博物館を探せる縄文ポータル｜JOMON PORTAL`}
-                width={148}
-                height={148}
-                style={{
-                  width: "clamp(112px, 28vw, 152px)",
-                  height: "clamp(112px, 28vw, 152px)",
-                  borderRadius: "50%",
-                  objectFit: "cover",
-                  border: "2.5px solid rgba(253, 230, 138, 0.72)",
-                  boxShadow: "0 10px 28px rgba(0, 0, 0, 0.55), 0 0 0 4px rgba(28, 21, 10, 0.35)",
-                  display: "block",
-                }}
+                src="/images/jomon_portal_logo_rect_v2.png"
+                alt={`全国${facilitiesData.length}カ所の縄文遺跡・博物館・埋文センターを探せる縄文ポータル｜JOMON PORTAL`}
+                width={380}
+                height={118}
+                className={styles.heroRectLogo}
               />
             </h1>
             <p className={styles.heroLeadCopy}>
@@ -420,92 +405,6 @@ export default function PageContent({
             <p className={styles.heroSubCopy}>
               最新の発掘ニュース・企画展・土偶図鑑まで、縄文の「今」がわかる総合ポータル
             </p>
-            <div style={{ marginTop: "8px", display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap", width: "100%" }}>
-              <Link
-                href="/guide"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "6px",
-                  background: "rgba(255, 255, 255, 0.14)",
-                  backdropFilter: "blur(8px)",
-                  color: "#fff",
-                  padding: "9px 15px",
-                  borderRadius: "999px",
-                  fontWeight: 600,
-                  fontSize: "0.86rem",
-                  textDecoration: "none",
-                  border: "1px solid rgba(255, 255, 255, 0.3)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                🧭 楽しみ方
-              </Link>
-              <Link
-                href="/events"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "6px",
-                  background: "rgba(255, 255, 255, 0.14)",
-                  backdropFilter: "blur(8px)",
-                  color: "#fff",
-                  padding: "9px 15px",
-                  borderRadius: "999px",
-                  fontWeight: 600,
-                  fontSize: "0.86rem",
-                  textDecoration: "none",
-                  border: "1px solid rgba(255, 255, 255, 0.3)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                📅 イベント
-              </Link>
-              <Link
-                href="/news"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "6px",
-                  background: "rgba(255, 255, 255, 0.14)",
-                  backdropFilter: "blur(8px)",
-                  color: "#fff",
-                  padding: "9px 15px",
-                  borderRadius: "999px",
-                  fontWeight: 600,
-                  fontSize: "0.86rem",
-                  textDecoration: "none",
-                  border: "1px solid rgba(255, 255, 255, 0.3)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                📰 ニュース
-              </Link>
-              <Link
-                href="/survivor"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "6px",
-                  background: "linear-gradient(135deg, #d96b27 0%, #b8401a 100%)",
-                  color: "#fff",
-                  padding: "9px 15px",
-                  borderRadius: "999px",
-                  fontWeight: 700,
-                  fontSize: "0.86rem",
-                  textDecoration: "none",
-                  boxShadow: "0 4px 14px rgba(184, 64, 26, 0.45)",
-                  border: "1px solid rgba(255, 255, 255, 0.25)",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                🎮 ゲーム
-              </Link>
-            </div>
           </div>
         </header>
 
