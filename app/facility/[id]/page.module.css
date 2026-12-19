@@ -511,14 +511,25 @@
 .heroRankChip {
     display: inline-flex;
     align-items: center;
-    gap: 2px;
+    gap: 5px;
     font-size: 0.72rem;
     font-weight: 700;
     color: #3f3222;
-    background: rgba(139, 98, 52, 0.1);
-    padding: 2px 8px;
+    background: rgba(139, 98, 52, 0.08);
+    padding: 2px 8px 2px 4px;
     border-radius: 5px;
     line-height: 1.4;
+}
+
+.heroAccessLabel {
+    display: inline-block;
+    font-size: 0.66rem;
+    font-weight: 800;
+    color: #2f5b43;
+    background: rgba(47, 91, 67, 0.14);
+    padding: 0 5px;
+    border-radius: 3px;
+    line-height: 1.45;
 }
 
 .heroAddressRow {

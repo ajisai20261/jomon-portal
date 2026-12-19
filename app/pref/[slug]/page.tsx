@@ -230,7 +230,7 @@ export default async function PrefecturePage({
                   </div>
                 )}
                 {fac.description && <p className={styles.cardDesc}>{fac.description}</p>}
-                {fac.address && <p className={styles.cardAddr}>📍 {fac.address}</p>}
+                {fac.address && <p className={styles.cardAddr}>{fac.address}</p>}
                 <span className={styles.cardMore}>詳細・アクセス・公式サイトを見る →</span>
               </div>
             </Link>

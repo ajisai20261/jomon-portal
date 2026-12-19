@@ -49,7 +49,7 @@ interface EventItem {
 const ACCESS_RANK_INFO: Record<string, { short: string; desc: string }> = {
     S: { short: "駅チカ", desc: "最寄り駅から徒歩圏内・公共交通で気軽に訪問可能" },
     A: { short: "公共交通良好", desc: "駅徒歩圏内またはバス便が多く公共交通で行きやすい" },
-    B: { short: "バス・車併用", desc: "最寄り駅からバス・タクシー、または車での訪問が便利" },
+    B: { short: "電車＋バス・車", desc: "最寄り駅からバス・タクシー、または車での訪問が便利" },
     C: { short: "車推奨", desc: "郊外・山間部のためマイカーやレンタカーでの訪問を推奨" },
 };
 
@@ -485,10 +485,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                         ))}
                                         {facility.access?.rank && (
                                             <span className={styles.heroRankChip}>
-                                                🚃 ランク{facility.access.rank}
-                                                {ACCESS_RANK_INFO[facility.access.rank]
-                                                    ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
-                                                    : ""}
+                                                <span className={styles.heroAccessLabel}>アクセス</span>
+                                                <span>
+                                                    {facility.access.rank}
+                                                    {ACCESS_RANK_INFO[facility.access.rank]
+                                                        ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
+                                                        : ""}
+                                                </span>
                                             </span>
                                         )}
                                     </div>
@@ -496,7 +499,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             })()}
 
                             <div className={styles.heroAddressRow}>
-                                <span className={styles.heroAddressMain}>📍 {facility.address}</span>
+                                <span className={styles.heroAddressMain}>{facility.address}</span>
                                 {(facility.address || (facility.lat && facility.lng)) && (
                                     <a
                                         href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
