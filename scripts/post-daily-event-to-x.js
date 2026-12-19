@@ -124,6 +124,11 @@ function buildEventTweet(ev) {
 
   const title = String(ev.title || '').trim().slice(0, 48);
   const facility = String(ev.facility_name || '').trim().slice(0, 32);
+  const facilityTag = (() => {
+    const base = String(ev.facility_name || '').replace(/[（(][^）)]*[）)]/g, '').trim() || String(ev.facility_name || '').trim();
+    const cleaned = base.replace(/[\s　・／/&＆〜～\-－―「」『』【】（）()!！?？、。,.：:｜|]/g, '');
+    return cleaned && cleaned !== '縄文' ? ` #${cleaned}` : '';
+  })();
   const link = ev.location_id
     ? `https://www.jomon-portal.jp/events`
     : 'https://www.jomon-portal.jp/events';
@@ -137,7 +142,7 @@ function buildEventTweet(ev) {
     '',
     `全国の縄文イベント一覧👇`,
     link,
-    `#縄文 #縄文イベント${prefTag}`,
+    `#縄文${facilityTag}`,
   ]
     .filter((line, idx, arr) => !(line === '' && arr[idx - 1] === ''))
     .join('\n')
@@ -145,7 +150,11 @@ function buildEventTweet(ev) {
 }
 
 function buildFacilityPickupTweet(f) {
-  const prefTag = f.prefecture ? ` #${f.prefecture.replace(/[都府県]$/, '')}` : '';
+  const nameTag = (() => {
+    const base = String(f.name || '').replace(/[（(][^）)]*[）)]/g, '').trim() || String(f.name || '').trim();
+    const cleaned = base.replace(/[\s　・／/&＆〜～\-－―「」『』【】（）()!！?？、。,.：:｜|]/g, '');
+    return cleaned && cleaned !== '縄文' ? ` #${cleaned}` : '';
+  })();
   const copy = String(f.copy || '').trim();
   const link = `https://www.jomon-portal.jp/facility/${f.id}`;
 
@@ -157,7 +166,7 @@ function buildFacilityPickupTweet(f) {
     '',
     `見どころ・アクセスはこちら👇`,
     link,
-    `#縄文 #縄文遺跡${prefTag}`,
+    `#縄文${nameTag}`,
   ]
     .filter((line, idx, arr) => !(line === '' && arr[idx - 1] === ''))
     .join('\n')

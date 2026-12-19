@@ -29,8 +29,17 @@ function formatShortDate(iso?: string): string {
   return `${Number(m[2])}/${Number(m[3])}`;
 }
 
+function toHashtag(raw?: string): string {
+  const base = String(raw || "")
+    .replace(/[（(][^）)]*[）)]/g, "")
+    .trim();
+  const source = base || String(raw || "").trim();
+  const cleaned = source.replace(/[\s　・／/&＆〜～\-－―「」『』【】（）()!！?？、。,.：:｜|]/g, "");
+  if (!cleaned || cleaned === "縄文") return "";
+  return ` #${cleaned}`;
+}
+
 function buildEventPostText(ev: EventItem): string {
-  const prefTag = ev.prefecture ? ` #${ev.prefecture.replace(/[都府県]$/, "")}` : "";
   const prefBadge = ev.prefecture ? `【${ev.prefecture}】` : "";
   const dateRange =
     ev.date_end && ev.date_end !== ev.date_start
@@ -38,6 +47,7 @@ function buildEventPostText(ev: EventItem): string {
       : formatShortDate(ev.date_start);
   const title = (ev.title || "").trim().slice(0, 48);
   const facility = (ev.facility_name || "").trim().slice(0, 32);
+  const facilityTag = toHashtag(ev.facility_name);
 
   return [
     `🏺 縄文イベント情報${prefBadge}`,
@@ -50,7 +60,7 @@ function buildEventPostText(ev: EventItem): string {
     ev.id
       ? `https://www.jomon-portal.jp/events#event-${ev.id}`
       : "https://www.jomon-portal.jp/events",
-    `#縄文 #縄文イベント${prefTag}`,
+    `#縄文${facilityTag}`,
   ]
     .filter((line, idx, arr) => !(line === "" && arr[idx - 1] === ""))
     .join("\n")
@@ -58,7 +68,7 @@ function buildEventPostText(ev: EventItem): string {
 }
 
 function buildFacilityPostText(f: FacilityItem): string {
-  const prefTag = f.prefecture ? ` #${f.prefecture.replace(/[都府県]$/, "")}` : "";
+  const nameTag = toHashtag(f.name);
   return [
     `🏺 今日の縄文ピックアップ【${f.prefecture}】`,
     "",
@@ -67,7 +77,7 @@ function buildFacilityPostText(f: FacilityItem): string {
     "",
     "見どころ・アクセスはこちら👇",
     `https://www.jomon-portal.jp/facility/${f.id}`,
-    `#縄文 #縄文遺跡${prefTag}`,
+    `#縄文${nameTag}`,
   ]
     .filter((line, idx, arr) => !(line === "" && arr[idx - 1] === ""))
     .join("\n")
