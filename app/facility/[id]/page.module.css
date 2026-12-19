@@ -132,7 +132,7 @@
 
 .pagerContextBadge {
     display: inline-block;
-    max-width: 11rem;
+    max-width: 15rem;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -203,7 +203,7 @@
         font-size: 0.68rem;
     }
     .pagerContextBadge {
-        max-width: 7.5rem;
+        max-width: 10rem;
         font-size: 0.6rem;
         padding: 0 5px;
     }

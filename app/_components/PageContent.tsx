@@ -867,7 +867,22 @@ export default function PageContent({
                     className={styles.card}
                     onClick={() => {
                       if (browseContextLabel) {
-                        saveBrowseContext(browseContextLabel, filteredAndSortedFacilities);
+                        const navItems = filteredAndSortedFacilities.map((f) => ({
+                          id: f.id,
+                          name: f.name,
+                          prefecture: f.prefecture,
+                          ...(sortByDistance && userLocation
+                            ? {
+                                distanceKm: calculateDistance(
+                                  userLocation.lat,
+                                  userLocation.lng,
+                                  f.lat,
+                                  f.lng
+                                ),
+                              }
+                            : {}),
+                        }));
+                        saveBrowseContext(browseContextLabel, navItems);
                       } else {
                         clearBrowseContext();
                       }

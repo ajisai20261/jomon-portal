@@ -26,6 +26,7 @@ interface ActivePagerState {
   position: number;
   total: number;
   label: string;
+  distanceKm?: number;
 }
 
 export default function FacilityPager({
@@ -52,6 +53,7 @@ export default function FacilityPager({
       const idx = ctx.items.findIndex((item) => item.id === currentId);
       if (idx >= 0) {
         const len = ctx.items.length;
+        const ctxCurrent = ctx.items[idx];
         const ctxPrev = ctx.items[(idx - 1 + len) % len];
         const ctxNext = ctx.items[(idx + 1) % len];
         setPager({
@@ -60,6 +62,10 @@ export default function FacilityPager({
           position: idx + 1,
           total: len,
           label: ctx.label,
+          distanceKm:
+            typeof ctxCurrent.distanceKm === 'number' && Number.isFinite(ctxCurrent.distanceKm)
+              ? ctxCurrent.distanceKm
+              : undefined,
         });
         return;
       }
@@ -165,7 +171,12 @@ export default function FacilityPager({
         )}
 
         <span className={styles.pagerCount}>
-          {pager.label && <span className={styles.pagerContextBadge}>{pager.label}</span>}
+          {pager.label && (
+            <span className={styles.pagerContextBadge}>
+              {pager.label}
+              {typeof pager.distanceKm === 'number' ? `・約${pager.distanceKm.toFixed(1)}km` : ''}
+            </span>
+          )}
           <span>{pager.position} / {pager.total}</span>
         </span>
 

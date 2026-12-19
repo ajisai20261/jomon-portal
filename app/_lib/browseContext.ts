@@ -4,6 +4,7 @@ export interface BrowseFacilityItem {
   id: string;
   name: string;
   prefecture: string;
+  distanceKm?: number;
 }
 
 export interface BrowseContextPayload {
@@ -34,6 +35,9 @@ export function saveBrowseContext(label: string, items: BrowseFacilityItem[]): v
         id: item.id,
         name: item.name,
         prefecture: item.prefecture,
+        ...(typeof item.distanceKm === 'number' && Number.isFinite(item.distanceKm)
+          ? { distanceKm: Math.round(item.distanceKm * 10) / 10 }
+          : {}),
       })),
       savedAt: Date.now(),
     };
