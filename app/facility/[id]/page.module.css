@@ -622,6 +622,84 @@
     line-height: 1.35;
 }
 
+.heroExhibitRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.5rem;
+    padding-top: 0.45rem;
+    border-top: 1px dashed rgba(139, 98, 52, 0.2);
+}
+
+.heroExhibitLabel {
+    display: inline-block;
+    font-size: 0.66rem;
+    font-weight: 800;
+    color: #1f4f6e;
+    background: rgba(31, 79, 110, 0.12);
+    padding: 1px 6px;
+    border-radius: 3px;
+    line-height: 1.45;
+    flex-shrink: 0;
+}
+
+.heroExhibitList {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.4rem;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.heroExhibitLink {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.15rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #1f4f6e;
+    background: rgba(31, 79, 110, 0.08);
+    border: 1px solid rgba(31, 79, 110, 0.2);
+    padding: 2px 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    line-height: 1.4;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.heroExhibitLink:hover {
+    background: rgba(31, 79, 110, 0.16);
+    border-color: rgba(31, 79, 110, 0.38);
+}
+
+.heroExhibitStatic {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.15rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #3f3222;
+    background: rgba(139, 98, 52, 0.08);
+    padding: 2px 8px;
+    border-radius: 6px;
+    line-height: 1.4;
+}
+
+.heroExhibitNote {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #6b5b49;
+}
+
+.heroExhibitArrow {
+    font-size: 0.72rem;
+    margin-left: 2px;
+    opacity: 0.85;
+}
+
 .inlineMapBtn {
     flex-shrink: 0;
     display: inline-flex;

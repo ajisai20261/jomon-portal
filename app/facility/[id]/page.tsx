@@ -142,6 +142,11 @@ interface Facility {
         car?: string;
         rank: "S" | "A" | "B" | "C";
     };
+    exhibitFacilities?: Array<{
+        id?: string;
+        name: string;
+        note?: string;
+    }>;
 }
 
 /** 電車フィールドに「徒歩X分」が含まれ、X≤10 のとき true */
@@ -537,6 +542,40 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     )}
                                 </div>
                             )}
+                            {facility.facilityType === "marker" &&
+                                facility.exhibitFacilities &&
+                                facility.exhibitFacilities.length > 0 && (
+                                    <div className={styles.heroExhibitRow}>
+                                        <span className={styles.heroExhibitLabel}>展示先</span>
+                                        <div className={styles.heroExhibitList}>
+                                            {facility.exhibitFacilities.map((ex, idx) =>
+                                                ex.id ? (
+                                                    <Link
+                                                        key={`${ex.id}-${idx}`}
+                                                        href={`/facility/${ex.id}`}
+                                                        className={styles.heroExhibitLink}
+                                                    >
+                                                        <span>🏛 {ex.name}</span>
+                                                        {ex.note && (
+                                                            <span className={styles.heroExhibitNote}>（{ex.note}）</span>
+                                                        )}
+                                                        <span className={styles.heroExhibitArrow}>→</span>
+                                                    </Link>
+                                                ) : (
+                                                    <span
+                                                        key={`${ex.name}-${idx}`}
+                                                        className={styles.heroExhibitStatic}
+                                                    >
+                                                        <span>🏛 {ex.name}</span>
+                                                        {ex.note && (
+                                                            <span className={styles.heroExhibitNote}>（{ex.note}）</span>
+                                                        )}
+                                                    </span>
+                                                )
+                                            )}
+                                        </div>
+                                    </div>
+                                )}
                         </div>
                     </div>
                 </div>

@@ -461,7 +461,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "064",
+        "name": "つがる市縄文住居展示資料館（カルコ）",
+        "note": "複製・関連展示"
+      },
+      {
+        "id": "170",
+        "name": "東京国立博物館",
+        "note": "遮光器土偶所蔵"
+      }
+    ]
   },
   {
     "id": "015",
@@ -690,7 +702,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "要ガイドツアー",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "484",
+        "name": "星ヶ塔ミュージアム矢の根や（しもすわ今昔館おいでや）",
+        "note": "ガイダンス・出土品展示"
+      }
+    ]
   },
   {
     "id": "022",
@@ -754,7 +773,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "006",
+        "name": "若狭三方縄文博物館",
+        "note": "隣接・常設展示"
+      }
+    ]
   },
   {
     "id": "024",
@@ -786,7 +812,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "433",
+        "name": "笠岡市立郷土館",
+        "note": "人骨・貝輪・土器展示"
+      }
+    ]
   },
   {
     "id": "025",
@@ -882,7 +915,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "367",
+        "name": "八ヶ岳美術館（原村歴史民俗資料館）",
+        "note": "一般公開展示"
+      }
+    ]
   },
   {
     "id": "028",
@@ -1336,7 +1376,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "442",
+        "name": "岡山市灘崎歴史文化資料館",
+        "note": "近隣・常設展示"
+      },
+      {
+        "id": "223",
+        "name": "岡山市埋蔵文化財センター",
+        "note": "収蔵・管理"
+      }
+    ]
   },
   {
     "id": "042",
@@ -1368,7 +1420,18 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "name": "岡山理科大学",
+        "note": "主に保管（通常非公開）"
+      },
+      {
+        "id": "432",
+        "name": "岡山県立博物館",
+        "note": "企画展等で出品例あり"
+      }
+    ]
   },
   {
     "id": "043",
@@ -1465,7 +1528,13 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "name": "愛南町 平城公民館（平城交流センター）展示室",
+        "note": "平城式土器・貝輪等を展示"
+      }
+    ]
   },
   {
     "id": "046",
@@ -1565,7 +1634,24 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "192",
+        "name": "沖縄県立博物館・美術館（おきみゅー）",
+        "note": "関連展示"
+      },
+      {
+        "id": "334",
+        "name": "東京大学総合研究博物館（本郷本館）",
+        "note": "発掘標本所蔵"
+      },
+      {
+        "id": "231",
+        "name": "沖縄県立埋蔵文化財センター",
+        "note": "関連資料"
+      }
+    ]
   },
   {
     "id": "049",
@@ -1663,7 +1749,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "453",
+        "name": "芦屋歴史の里",
+        "note": "装飾人骨・装身具を常設展示"
+      }
+    ]
   },
   {
     "id": "052",
@@ -1763,7 +1856,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "485",
+        "name": "宿毛歴史館",
+        "note": "出土品展示"
+      }
+    ]
   },
   {
     "id": "055",
@@ -2125,7 +2225,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "322",
+        "name": "さいたま市立岩槻郷土資料館",
+        "note": "一部出土品を展示"
+      },
+      {
+        "id": "170",
+        "name": "東京国立博物館",
+        "note": "みみずく土偶所蔵"
+      }
+    ]
   },
   {
     "id": "066",
@@ -2384,7 +2496,14 @@
     "access_car_en": "",
     "facilityType": "marker",
     "hours": "本体非公開",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "043",
+        "name": "大津市歴史博物館",
+        "note": "出土品展示"
+      }
+    ]
   },
   {
     "id": "074",
@@ -2674,7 +2793,14 @@
     "access_car_en": "",
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "465",
+        "name": "大分市歴史資料館",
+        "note": "出土品展示"
+      }
+    ]
   },
   {
     "id": "084",
@@ -2808,7 +2934,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "064",
+        "name": "つがる市縄文住居展示資料館（カルコ）",
+        "note": "貝輪・人骨等を展示"
+      }
+    ]
   },
   {
     "id": "088",
@@ -3463,7 +3596,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "078",
+        "name": "恵庭市郷土資料館（カリンバ遺跡）",
+        "note": "関連資料紹介"
+      }
+    ]
   },
   {
     "id": "108",
@@ -3495,7 +3635,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "246",
+        "name": "苫小牧市美術博物館",
+        "note": "収蔵・展示"
+      }
+    ]
   },
   {
     "id": "109",
@@ -3529,7 +3676,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "本体非公開",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "268",
+        "name": "野辺地町立歴史民俗資料館",
+        "note": "県重宝出土品を公開"
+      }
+    ]
   },
   {
     "id": "110",
@@ -3561,7 +3715,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "177",
+        "name": "山形県立博物館",
+        "note": "関連展示"
+      },
+      {
+        "id": "170",
+        "name": "東京国立博物館",
+        "note": "青銅刀子所蔵"
+      }
+    ]
   },
   {
     "id": "111",
@@ -3593,7 +3759,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "174",
+        "name": "岩手県立博物館",
+        "note": "保管・関連展示"
+      },
+      {
+        "id": "271",
+        "name": "大船渡市立博物館",
+        "note": "保管・関連展示"
+      }
+    ]
   },
   {
     "id": "112",
@@ -3626,7 +3804,18 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "271",
+        "name": "大船渡市立博物館",
+        "note": "出土品展示"
+      },
+      {
+        "name": "大洞ふれあい交流館",
+        "note": "解説パネル展示"
+      }
+    ]
   },
   {
     "id": "113",
@@ -3658,7 +3847,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "279",
+        "name": "一関市博物館",
+        "note": "保管・紹介"
+      }
+    ]
   },
   {
     "id": "114",
@@ -3690,7 +3886,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "486",
+        "name": "喜多方市郷土民俗館",
+        "note": "収蔵・紹介"
+      }
+    ]
   },
   {
     "id": "115",
@@ -3853,7 +4056,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "本体非公開",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "181",
+        "name": "横浜市歴史博物館",
+        "note": "出土品展示"
+      },
+      {
+        "id": "170",
+        "name": "東京国立博物館",
+        "note": "一部展示"
+      }
+    ]
   },
   {
     "id": "120",
@@ -3886,7 +4101,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "要ガイドツアー",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "182",
+        "name": "明治大学博物館",
+        "note": "国重文を常設展示"
+      },
+      {
+        "id": "351",
+        "name": "横須賀市自然・人文博物館",
+        "note": "関連資料紹介"
+      }
+    ]
   },
   {
     "id": "121",
@@ -3919,7 +4146,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "487",
+        "name": "神津島村郷土資料館",
+        "note": "黒曜石・歴史展示"
+      }
+    ]
   },
   {
     "id": "122",
@@ -3951,7 +4185,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "347",
+        "name": "八丈島歴史民俗資料館",
+        "note": "関連資料紹介"
+      }
+    ]
   },
   {
     "id": "123",
@@ -4082,7 +4323,18 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "210",
+        "name": "福井市文化財保護センター",
+        "note": "収蔵・紹介"
+      },
+      {
+        "name": "福井県教育庁埋蔵文化財調査センター",
+        "note": "調査・収蔵"
+      }
+    ]
   },
   {
     "id": "127",
@@ -4146,7 +4398,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "488",
+        "name": "開田考古博物館（長野県宝 山下家住宅）",
+        "note": "出土資料展示"
+      }
+    ]
   },
   {
     "id": "129",
@@ -4178,7 +4437,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "392",
+        "name": "岐阜県博物館",
+        "note": "ジオラマ・復元土器展示"
+      }
+    ]
   },
   {
     "id": "130",
@@ -4208,7 +4474,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "215",
+        "name": "沼津市文化財センター",
+        "note": "展示室で保管・展示"
+      }
+    ]
   },
   {
     "id": "131",
@@ -4241,7 +4514,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "495",
+        "name": "田原市博物館",
+        "note": "関連資料"
+      },
+      {
+        "id": "022",
+        "name": "吉胡貝塚",
+        "note": "関連貝塚展示"
+      }
+    ]
   },
   {
     "id": "132",
@@ -4306,7 +4591,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "445",
+        "name": "廿日市市吉和歴史民俗資料館",
+        "note": "関連出土品紹介"
+      }
+    ]
   },
   {
     "id": "134",
@@ -4339,7 +4631,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "224",
+        "name": "倉敷埋蔵文化財センター",
+        "note": "市内考古資料"
+      },
+      {
+        "id": "443",
+        "name": "公益財団法人 倉敷考古館",
+        "note": "市内考古展示"
+      }
+    ]
   },
   {
     "id": "135",
@@ -4372,7 +4676,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "189",
+        "name": "島根県立古代出雲歴史博物館",
+        "note": "主要出土品展示"
+      }
+    ]
   },
   {
     "id": "136",
@@ -4404,7 +4715,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "438",
+        "name": "高知県立歴史民俗資料館",
+        "note": "収蔵・展示"
+      }
+    ]
   },
   {
     "id": "137",
@@ -4437,7 +4755,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "079",
+        "name": "高知県立埋蔵文化財センター",
+        "note": "一部収蔵・紹介"
+      }
+    ]
   },
   {
     "id": "138",
@@ -4469,7 +4794,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "230",
+        "name": "鹿児島市立ふるさと考古歴史館",
+        "note": "大規模復元模型・展示"
+      }
+    ]
   },
   {
     "id": "139",
@@ -4534,7 +4866,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "489",
+        "name": "日出町歴史資料館",
+        "note": "関連資料紹介"
+      }
+    ]
   },
   {
     "id": "141",
@@ -4600,7 +4939,18 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "name": "宇土市立図書館 郷土資料室",
+        "note": "曽畑式土器等を展示"
+      },
+      {
+        "id": "191",
+        "name": "熊本博物館",
+        "note": "関連資料紹介"
+      }
+    ]
   },
   {
     "id": "143",
@@ -4632,7 +4982,24 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "493",
+        "name": "中種子町立歴史民俗資料館",
+        "note": "関連出土品を常設展示"
+      },
+      {
+        "id": "494",
+        "name": "広田遺跡ミュージアム",
+        "note": "企画展等で公開例あり"
+      },
+      {
+        "id": "008",
+        "name": "上野原縄文の森",
+        "note": "企画展等で公開例あり"
+      }
+    ]
   },
   {
     "id": "144",
@@ -4665,7 +5032,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "490",
+        "name": "伊仙町歴史民俗資料館",
+        "note": "県指定出土品を展示"
+      }
+    ]
   },
   {
     "id": "145",
@@ -4698,7 +5072,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "458",
+        "name": "対馬博物館",
+        "note": "関連展示"
+      }
+    ]
   },
   {
     "id": "146",
@@ -4731,7 +5112,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "478",
+        "name": "沖縄市立郷土博物館",
+        "note": "関連資料展示"
+      }
+    ]
   },
   {
     "id": "147",
@@ -4764,7 +5152,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "491",
+        "name": "かでな未来館（歴史民俗資料室）",
+        "note": "歴史民俗資料室で紹介"
+      }
+    ]
   },
   {
     "id": "148",
@@ -4797,7 +5192,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "492",
+        "name": "うるま市立石川歴史民俗資料館",
+        "note": "近隣・関連展示"
+      }
+    ]
   },
   {
     "id": "149",
@@ -4829,7 +5231,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "192",
+        "name": "沖縄県立博物館・美術館（おきみゅー）",
+        "note": "収蔵・紹介"
+      },
+      {
+        "id": "231",
+        "name": "沖縄県立埋蔵文化財センター",
+        "note": "関連資料"
+      }
+    ]
   },
   {
     "id": "150",
@@ -4862,7 +5276,19 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "483",
+        "name": "石垣市立八重山博物館",
+        "note": "出土品展示"
+      },
+      {
+        "id": "192",
+        "name": "沖縄県立博物館・美術館（おきみゅー）",
+        "note": "関連展示"
+      }
+    ]
   },
   {
     "id": "151",
@@ -5159,7 +5585,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "034",
+        "name": "飛ノ台史跡公園博物館",
+        "note": "貝塚・関連展示"
+      }
+    ]
   },
   {
     "id": "160",
@@ -5457,7 +5890,14 @@
     "userApproved": true,
     "facilityType": "marker",
     "hours": "常時見学可",
-    "closed": ""
+    "closed": "",
+    "exhibitFacilities": [
+      {
+        "id": "458",
+        "name": "対馬博物館",
+        "note": "出土土器を展示"
+      }
+    ]
   },
   {
     "id": "169",
@@ -16296,5 +16736,412 @@
     "lng": 124.159302,
     "hours": "9:00-17:00",
     "closed": "月・祝・年末年始"
+  },
+  {
+    "id": "484",
+    "name": "星ヶ塔ミュージアム矢の根や（しもすわ今昔館おいでや）",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県諏訪郡下諏訪町立町3289",
+    "description": "国指定史跡「星ヶ塔黒曜石原産地遺跡」のガイダンス施設として、黒曜石の採掘遺構や石器・縄文土器を展示解説するミュージアムです。現地への公認ガイドツアー情報も案内しています。",
+    "url": "https://konjakukan-oideya.jp/",
+    "thumbnail": "/images/survivor-icons/unique_nagawa_obsidian_blade.png",
+    "tags": [
+      "博物館",
+      "黒曜石",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR中央本線「下諏訪駅」から徒歩約10分",
+      "bus": "",
+      "car": "長野自動車道「岡谷IC」から車で約15分（駐車場あり）",
+      "rank": "A"
+    },
+    "copy": "星ヶ塔黒曜石の採掘と石器の拠点",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 36.07576,
+    "lng": 138.088623,
+    "hours": "9:00-17:00（12-2月は9:30-16:30）",
+    "closed": "無休（冬期水曜休あり）"
+  },
+  {
+    "id": "485",
+    "name": "宿毛歴史館",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県宿毛市中央2-7-14（宿毛文教センター内）",
+    "description": "四国最大級の縄文後期貝塚である国指定史跡「宿毛貝塚」の出土品（宿毛式・平城式土器や貝層関連資料）をはじめ、宿毛市の先史から近現代までの歴史資料を展示する市立歴史館です。",
+    "url": "https://www.city.sukumo.kochi.jp/docs-26/p010804.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "博物館",
+      "貝塚",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "土佐くろしお鉄道「東宿毛駅」から徒歩約12分",
+      "bus": "「宿毛文教センター前」下車すぐ",
+      "car": "中村宿毛道路「宿毛和田IC」から車で約3分（無料駐車場あり）",
+      "rank": "A"
+    },
+    "copy": "宿毛貝塚の出土品と黒潮の縄文文化",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 32.938866,
+    "lng": 132.730637,
+    "hours": "8:30-17:00",
+    "closed": "月（祝の場合翌日）・年末年始"
+  },
+  {
+    "id": "486",
+    "name": "喜多方市郷土民俗館",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "address": "福島県喜多方市字柳原7503-1（喜多方市立図書館3階）",
+    "description": "喜多方市内の考古資料や民俗資料を収蔵・展示する入館無料の施設です。福島県指定史跡「常世原田遺跡（常世式土器）」をはじめとする会津北部の縄文・歴史資料を紹介しています。",
+    "url": "https://www.city.kitakata.fukushima.jp/soshiki/bunka/1150.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "博物館",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR磐越西線「喜多方駅」から徒歩約10分",
+      "bus": "",
+      "car": "磐越自動車道「会津若松IC」から車で約25分（図書館駐車場利用可）",
+      "rank": "A"
+    },
+    "copy": "常世式土器など会津北部の考古資料",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 37.646687,
+    "lng": 139.875427,
+    "hours": "9:30-17:00（土日は16:00まで）",
+    "closed": "月・祝・年末年始"
+  },
+  {
+    "id": "487",
+    "name": "神津島村郷土資料館",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都神津島村118",
+    "description": "旧石器〜縄文時代に海を越えて本州各地へ運ばれた「神津島産黒曜石」の資料や石器をはじめ、神津島の先史から近現代に至る歴史・漁業・民俗文化を紹介する離島の資料館です。",
+    "url": "https://www.vill.kouzushima.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/unique_kozushima_obsidian.png",
+    "tags": [
+      "博物館",
+      "黒曜石",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "神津島港（前浜港）から徒歩約10〜15分",
+      "car": "神津島港から車で約5分",
+      "rank": "B"
+    },
+    "copy": "海を越えた神津島黒曜石と島の歴史",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 34.20549,
+    "lng": 139.134521,
+    "hours": "9:00-16:00",
+    "closed": "月（祝の場合翌日・7-8月と年末年始は無休）"
+  },
+  {
+    "id": "488",
+    "name": "開田考古博物館（長野県宝 山下家住宅）",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県木曽郡木曽町開田高原西野2730-5",
+    "description": "開田高原の伝統古民家（長野県宝・山下家住宅）と併設された考古博物館です。木曽地域最古級の「柳又遺跡」など開田高原一帯の旧石器〜縄文時代の出土資料を展示しています。",
+    "url": "https://www.town-kiso.com/facility/100027/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "博物館",
+      "石器",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "JR「木曽福島駅」からバス約60分「やまか旅館前」下車徒歩約3分",
+      "car": "中央自動車道「伊那IC」から車で約80分（無料駐車場あり）",
+      "rank": "C"
+    },
+    "copy": "柳又遺跡など開田高原の旧石器・縄文",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 35.965401,
+    "lng": 137.576675,
+    "hours": "9:00-16:30（4月〜11月開館）",
+    "closed": "月（祝の場合翌平日）・冬期休館（12-3月）"
+  },
+  {
+    "id": "489",
+    "name": "日出町歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県速見郡日出町2602-1",
+    "description": "縄文時代早期の大集落跡かつ日本考古学史上の論争地として知られる「早水台遺跡」の関連資料をはじめ、日出町の先史から近世までの歴史資料を展示する資料館です（帆足萬里記念館併設）。",
+    "url": "https://www.town.hiji.lg.jp/gyoseijoho/shisetsuannai/shiryokan_kinenkan/912.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "博物館",
+      "石器",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「暘谷駅」南口から徒歩約5分",
+      "bus": "",
+      "car": "大分空港道路「日出IC」から車で約5分（無料駐車場あり）",
+      "rank": "S"
+    },
+    "copy": "早水台遺跡と日出町の先史・歴史資料",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 33.367519,
+    "lng": 131.531097,
+    "hours": "9:00-17:00",
+    "closed": "月（祝の場合翌平日）・年末年始"
+  },
+  {
+    "id": "490",
+    "name": "伊仙町歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県大島郡伊仙町伊仙2945-3",
+    "description": "国指定史跡「面縄貝塚」の出土品（鹿児島県指定有形文化財の土器・石器・貝製品・埋葬人骨など）や国史跡「カムィヤキ陶器窯跡」の資料を保管・展示する徳之島南部の資料館です。",
+    "url": "https://www.town.isen.kagoshima.jp/kyouiku/shisetsu/yakubakanke/003.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "博物館",
+      "貝塚",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "「伊仙町役場」バス停から徒歩約6分",
+      "car": "徳之島空港から車で約40分・亀徳港から約25分",
+      "rank": "C"
+    },
+    "copy": "面縄貝塚の県指定出土品と徳之島の歴史",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 27.67935,
+    "lng": 128.93576,
+    "hours": "9:00-16:30",
+    "closed": "月（祝の場合翌日）・祝日の翌日・年末年始"
+  },
+  {
+    "id": "491",
+    "name": "かでな未来館（歴史民俗資料室）",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県中頭郡嘉手納町字嘉手納603-8",
+    "description": "2022年に開館した嘉手納町の文化拠点。2階の歴史民俗資料室では、沖縄県指定史跡「野国貝塚群」をはじめ琉球列島の成り立ちから現代に至る嘉手納町の遺跡・歴史・民俗資料を展示しています。",
+    "url": "https://www.town.kadena.okinawa.jp/facility/shi6922.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "博物館",
+      "貝塚",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "路線バス「嘉手納町役場前」下車徒歩約3分",
+      "car": "那覇方面から国道58号経由で約35分（役場駐車場共用）",
+      "rank": "B"
+    },
+    "copy": "野国貝塚群など嘉手納町の先史と歴史",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 26.362225,
+    "lng": 127.755684,
+    "hours": "9:00-17:00（歴史民俗資料室）",
+    "closed": "月・祝・年末年始"
+  },
+  {
+    "id": "492",
+    "name": "うるま市立石川歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県うるま市石川曙2-1-55（石川図書館2階）",
+    "description": "沖縄先史考古学の記念碑的な国指定史跡「伊波貝塚」の近隣に位置する市立資料館。伊波貝塚関連資料をはじめ、うるま市・石川地域の先史時代から近現代までの考古・民俗資料を展示しています。",
+    "url": "https://www.city.uruma.lg.jp/bunka/1282.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "博物館",
+      "貝塚",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "路線バス「石川公民館前」下車徒歩約4分",
+      "car": "沖縄自動車道「石川IC」から車で約7分",
+      "rank": "B"
+    },
+    "copy": "伊波貝塚の近隣で学ぶ沖縄先史文化",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 26.421574,
+    "lng": 127.825233,
+    "hours": "9:00-17:00",
+    "closed": "月（祝の場合翌日）・祝日の翌日・年末年始"
+  },
+  {
+    "id": "493",
+    "name": "中種子町立歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県熊毛郡中種子町野間5173-2",
+    "description": "約3万5,000年前の国内最古級の生活遺構が出土した国指定史跡「立切遺跡・横峯遺跡」の関連資料をはじめ、種子島の旧石器・縄文時代から現代までの歴史と民俗を常設展示する資料館です。",
+    "url": "https://town.nakatane.kagoshima.jp/korina/kyoiku-bunka/bunka/minzoku-koge/rekishiminzoku/shiryokan.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "博物館",
+      "石器",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "中種子町役場から徒歩約5分",
+      "car": "種子島空港から車で約10分・西之表港から約35分",
+      "rank": "B"
+    },
+    "copy": "立切・横峯遺跡など種子島の先史展示",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 30.535246,
+    "lng": 130.959137,
+    "hours": "9:00-17:00（水木は16:00まで）",
+    "closed": "月・年末年始"
+  },
+  {
+    "id": "494",
+    "name": "広田遺跡ミュージアム",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県熊毛郡南種子町平山2571",
+    "description": "国史跡「広田遺跡」の貝製アクセサリー（国重要文化財）を常設展示する南種子町の考古ミュージアム。同町の国史跡「横峯遺跡」に関する特別企画展等も開催される種子島南部の拠点です。",
+    "url": "http://www.town.minamitane.kagoshima.jp/institution/hirotasitemuseum.html",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "博物館",
+      "貝塚",
+      "体験可"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "",
+      "bus": "種子島空港から路線バス等で約45分",
+      "car": "種子島空港から車で約30分・西之表港から約55分",
+      "rank": "C"
+    },
+    "copy": "種子島南部の考古拠点と貝飾りの文化",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 30.429398,
+    "lng": 130.949493,
+    "hours": "9:00-17:00",
+    "closed": "月（祝の場合翌日）・年末年始"
+  },
+  {
+    "id": "495",
+    "name": "田原市博物館",
+    "region": "Chubu",
+    "prefecture": "愛知県",
+    "address": "愛知県田原市田原町巴江11-1",
+    "description": "田原城二ノ丸跡に建つ市立博物館。渡辺崋山関連資料とともに、渥美半島の縄文貝塚文化（伊川津貝塚・吉胡貝塚など）を含む郷土の考古・歴史資料を紹介しています。",
+    "url": "https://www.taharamuseum.gr.jp/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "博物館",
+      "貝塚",
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "豊橋鉄道渥美線「三河田原駅」から徒歩約15分",
+      "bus": "ぐるりんバス「博物館入口」下車徒歩約3分",
+      "car": "東名高速「豊川IC」から車で約60分（駐車場あり）",
+      "rank": "A"
+    },
+    "copy": "渥美半島の貝塚文化と田原の歴史資料",
+    "name_en": "",
+    "description_en": "",
+    "location_en": "",
+    "address_en": "",
+    "access_public_en": "",
+    "access_car_en": "",
+    "userApproved": true,
+    "lat": 34.673347,
+    "lng": 137.268082,
+    "hours": "9:00-17:00",
+    "closed": "月（祝の場合翌日）・年末年始"
   }
 ]
