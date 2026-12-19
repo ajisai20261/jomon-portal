@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import styles from '../page.module.css';
 
@@ -63,6 +63,23 @@ export default function NewsClient({ news }: { news: JomonNewsItem[] }) {
   const [selectedRegion, setSelectedRegion] = useState<string>('ALL');
   const [keyword, setKeyword] = useState<string>('');
   const [visibleCount, setVisibleCount] = useState<number>(30);
+  const [highlightedId, setHighlightedId] = useState<string>('');
+
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (!hash || !hash.startsWith('#news-')) return;
+    const targetId = hash.slice('#news-'.length);
+    setHighlightedId(targetId);
+    const idx = news.findIndex((n) => n.id === targetId);
+    if (idx >= 30) {
+      setVisibleCount(idx + 10);
+    }
+    const timer = setTimeout(() => {
+      const el = document.getElementById(`news-${targetId}`);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 150);
+    return () => clearTimeout(timer);
+  }, [news]);
 
   const latestDate = news[0]?.published_at || '';
 
@@ -230,7 +247,11 @@ export default function NewsClient({ news }: { news: JomonNewsItem[] }) {
           ) : (
             <ul className={styles.newsList}>
               {displayed.map((item) => (
-                <li key={item.id} className={styles.newsRow}>
+                <li
+                  key={item.id}
+                  id={`news-${item.id}`}
+                  className={`${styles.newsRow} ${highlightedId === item.id ? styles.newsRowHighlighted : ''}`}
+                >
                   <div className={styles.rowMeta}>
                     <time className={styles.dateText} dateTime={item.published_at}>
                       {formatDateShort(item.published_at)}

@@ -417,11 +417,11 @@ export default function PageContent({
           </div>
         </header>
 
-        {/* ── 1.5 直近イベント＆縄文サバイバー ローテーションバナー ── */}
+        {/* ── 1.5 直近イベント＆縄文ニュース＆縄文サバイバー スリムローテーションバナー ── */}
         {activeSlide && (
-          <section aria-label="開催中・予定の縄文イベント・企画展" style={{ padding: "0 14px", maxWidth: "928px", margin: "20px auto 4px" }}>
+          <section aria-label="開催中・予定の縄文イベント・最新ニュース" style={{ padding: "0 14px", maxWidth: "928px", margin: "14px auto 2px" }}>
             <h2 style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", clip: "rect(0, 0, 0, 0)", whiteSpace: "nowrap", border: 0 }}>
-              開催中・予定の縄文イベント・企画展
+              開催中・予定の縄文イベント・最新ニュース
             </h2>
             <div
               role="link"
@@ -430,15 +430,9 @@ export default function PageContent({
                 if (activeSlide.kind === "survivor") {
                   router.push("/survivor");
                 } else if (activeSlide.kind === "news") {
-                  if (activeSlide.news.url && /^https?:\/\//.test(activeSlide.news.url)) {
-                    window.open(activeSlide.news.url, "_blank", "noopener,noreferrer");
-                  } else {
-                    router.push("/news");
-                  }
-                } else if (activeSlide.event.url && /^https?:\/\//.test(activeSlide.event.url)) {
-                  window.open(activeSlide.event.url, "_blank", "noopener,noreferrer");
+                  router.push(`/news#news-${activeSlide.news.id}`);
                 } else {
-                  router.push("/events");
+                  router.push(`/events#event-${activeSlide.event.id}`);
                 }
               }}
               onKeyDown={(e) => {
@@ -447,15 +441,9 @@ export default function PageContent({
                   if (activeSlide.kind === "survivor") {
                     router.push("/survivor");
                   } else if (activeSlide.kind === "news") {
-                    if (activeSlide.news.url && /^https?:\/\//.test(activeSlide.news.url)) {
-                      window.open(activeSlide.news.url, "_blank", "noopener,noreferrer");
-                    } else {
-                      router.push("/news");
-                    }
-                  } else if (activeSlide.event.url && /^https?:\/\//.test(activeSlide.event.url)) {
-                    window.open(activeSlide.event.url, "_blank", "noopener,noreferrer");
+                    router.push(`/news#news-${activeSlide.news.id}`);
                   } else {
-                    router.push("/events");
+                    router.push(`/events#event-${activeSlide.event.id}`);
                   }
                 }
               }}
@@ -467,186 +455,109 @@ export default function PageContent({
                       ? "linear-gradient(135deg, #1E293B 0%, #0F172A 100%)"
                       : "linear-gradient(135deg, #3D2817 0%, #2B1F12 100%)",
                 color: "white",
-                padding: "clamp(12px, 3vw, 18px) clamp(14px, 3.5vw, 22px)",
-                borderRadius: "14px",
+                padding: "clamp(10px, 2.4vw, 14px) clamp(14px, 3vw, 20px)",
+                borderRadius: "12px",
                 border:
                   activeSlide.kind === "survivor"
                     ? "1px solid rgba(217, 119, 6, 0.5)"
                     : activeSlide.kind === "news"
                       ? "1px solid rgba(148, 163, 184, 0.35)"
                       : "1px solid rgba(255, 255, 255, 0.12)",
-                boxShadow: "0 8px 24px rgba(61, 40, 23, 0.42)",
+                boxShadow: "0 6px 18px rgba(61, 40, 23, 0.32)",
                 transition: "all 0.3s ease",
                 cursor: "pointer",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "12px",
               }}
             >
-              {activeSlide.kind === "event" ? (
-                <div style={{ marginBottom: "10px" }}>
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      flexWrap: "wrap",
-                      gap: "6px 12px",
-                      fontSize: "12px",
-                      opacity: 0.9,
-                      marginBottom: "6px",
-                    }}
-                  >
-                    <span style={{ fontWeight: 700, color: "#fde68a", whiteSpace: "nowrap" }}>
-                      🔥 イベント（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
-                    </span>
-                    <span style={{ whiteSpace: "nowrap" }}>
-                      📅 <strong>{activeSlide.event.date_start}</strong>
-                      {activeSlide.event.date_end &&
-                        activeSlide.event.date_end !== activeSlide.event.date_start &&
-                        `〜${activeSlide.event.date_end}`}
-                    </span>
-                    <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "100%" }}>
-                      📍 {activeSlide.event.prefecture}
-                      {activeSlide.event.facility_name &&
-                        `${activeSlide.event.prefecture ? " / " : ""}${activeSlide.event.facility_name}`}
-                    </span>
-                  </div>
-                  <h3 style={{ fontSize: "clamp(15.5px, 4vw, 19px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
-                    {activeSlide.event.title}
-                  </h3>
-                </div>
-              ) : activeSlide.kind === "news" ? (
-                <div style={{ marginBottom: "10px" }}>
-                  <div
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      flexWrap: "wrap",
-                      gap: "6px 12px",
-                      fontSize: "12px",
-                      opacity: 0.92,
-                      marginBottom: "6px",
-                    }}
-                  >
-                    <span style={{ fontWeight: 700, color: "#93c5fd", whiteSpace: "nowrap" }}>
-                      📰 縄文ニュース（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
-                    </span>
-                    <span style={{ whiteSpace: "nowrap" }}>
-                      <strong>{activeSlide.news.published_at}</strong>
-                    </span>
-                    <span style={{ whiteSpace: "nowrap", opacity: 0.9 }}>
-                      {activeSlide.news.category} ・ {activeSlide.news.source_name}
-                    </span>
-                    {activeSlide.news.prefecture && (
-                      <span style={{ whiteSpace: "nowrap" }}>📍 {activeSlide.news.prefecture}</span>
-                    )}
-                  </div>
-                  <h3 style={{ fontSize: "clamp(15.5px, 4vw, 19px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
-                    {activeSlide.news.title}
-                  </h3>
-                </div>
-              ) : (
-                <div style={{ marginBottom: "10px" }}>
-                  <div style={{ fontSize: "12px", color: "#fde68a", fontWeight: 700, marginBottom: "4px" }}>
-                    🎮 無料ブラウザゲーム・登録不要（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
-                  </div>
-                  <h3 style={{ fontSize: "clamp(16px, 4vw, 20px)", fontWeight: 800, margin: "0 0 4px", lineHeight: 1.3 }}>
-                    縄文サバイバーで1万年を生き抜こう！
-                  </h3>
-                  <p style={{ fontSize: "12.5px", opacity: 0.9, margin: 0, lineHeight: 1.45 }}>
-                    全国の縄文遺跡を巡りながら狩猟・採集・土偶の力で生き残るサバイバルアクション！
-                  </p>
-                </div>
-              )}
-
-              <div
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "space-between",
-                  gap: "12px",
-                  flexWrap: "wrap",
-                }}
-              >
-                <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
-                  {carouselSlides.map((_, idx) => (
-                    <button
-                      key={idx}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setCurrentEventIndex(idx);
-                      }}
-                      style={{
-                        width: "11px",
-                        height: "11px",
-                        borderRadius: "50%",
-                        border: "none",
-                        backgroundColor:
-                          idx === currentEventIndex % carouselSlides.length
-                            ? "white"
-                            : "rgba(255, 255, 255, 0.4)",
-                        cursor: "pointer",
-                        transition: "all 0.2s ease",
-                      }}
-                      aria-label={`Slide ${idx + 1}`}
-                    />
-                  ))}
-                </div>
-
+              <div style={{ minWidth: 0, flex: 1 }}>
                 {activeSlide.kind === "event" ? (
-                  <Link
-                    href="/events"
-                    onClick={(e) => e.stopPropagation()}
-                    style={{
-                      backgroundColor: "white",
-                      color: "#B8401A",
-                      padding: "9px 18px",
-                      borderRadius: "999px",
-                      fontWeight: "bold",
-                      fontSize: "13.5px",
-                      whiteSpace: "nowrap",
-                      textDecoration: "none",
-                      display: "inline-block",
-                    }}
-                  >
-                    イベント一覧を見る →
-                  </Link>
+                  <>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        flexWrap: "wrap",
+                        gap: "4px 10px",
+                        fontSize: "11.5px",
+                        opacity: 0.9,
+                        marginBottom: "4px",
+                      }}
+                    >
+                      <span style={{ fontWeight: 700, color: "#fde68a", whiteSpace: "nowrap" }}>
+                        🔥 イベント（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                      </span>
+                      <span style={{ whiteSpace: "nowrap" }}>
+                        📅 <strong>{activeSlide.event.date_start}</strong>
+                        {activeSlide.event.date_end &&
+                          activeSlide.event.date_end !== activeSlide.event.date_start &&
+                          `〜${activeSlide.event.date_end}`}
+                      </span>
+                      <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "100%" }}>
+                        📍 {activeSlide.event.prefecture}
+                        {activeSlide.event.facility_name &&
+                          `${activeSlide.event.prefecture ? " / " : ""}${activeSlide.event.facility_name}`}
+                      </span>
+                    </div>
+                    <h3 style={{ fontSize: "clamp(14.5px, 3.6vw, 17.5px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
+                      {activeSlide.event.title}
+                    </h3>
+                  </>
                 ) : activeSlide.kind === "news" ? (
-                  <Link
-                    href="/news"
-                    onClick={(e) => e.stopPropagation()}
-                    style={{
-                      backgroundColor: "white",
-                      color: "#1E293B",
-                      padding: "9px 18px",
-                      borderRadius: "999px",
-                      fontWeight: "bold",
-                      fontSize: "13.5px",
-                      whiteSpace: "nowrap",
-                      textDecoration: "none",
-                      display: "inline-block",
-                    }}
-                  >
-                    ニュース一覧を見る →
-                  </Link>
+                  <>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        flexWrap: "wrap",
+                        gap: "4px 10px",
+                        fontSize: "11.5px",
+                        opacity: 0.92,
+                        marginBottom: "4px",
+                      }}
+                    >
+                      <span style={{ fontWeight: 700, color: "#93c5fd", whiteSpace: "nowrap" }}>
+                        📰 縄文ニュース（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                      </span>
+                      <span style={{ whiteSpace: "nowrap" }}>
+                        <strong>{activeSlide.news.published_at}</strong>
+                      </span>
+                      <span style={{ whiteSpace: "nowrap", opacity: 0.9 }}>
+                        {activeSlide.news.category} ・ {activeSlide.news.source_name}
+                      </span>
+                      {activeSlide.news.prefecture && (
+                        <span style={{ whiteSpace: "nowrap" }}>📍 {activeSlide.news.prefecture}</span>
+                      )}
+                    </div>
+                    <h3 style={{ fontSize: "clamp(14.5px, 3.6vw, 17.5px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
+                      {activeSlide.news.title}
+                    </h3>
+                  </>
                 ) : (
-                  <Link
-                    href="/survivor"
-                    onClick={(e) => e.stopPropagation()}
-                    style={{
-                      background: "linear-gradient(135deg, #ea7528 0%, #b8401a 100%)",
-                      color: "#fff",
-                      padding: "9px 18px",
-                      borderRadius: "999px",
-                      fontWeight: "bold",
-                      fontSize: "13.5px",
-                      whiteSpace: "nowrap",
-                      textDecoration: "none",
-                      border: "1px solid rgba(255, 255, 255, 0.3)",
-                      display: "inline-block",
-                    }}
-                  >
-                    🎮 今すぐ遊ぶ →
-                  </Link>
+                  <>
+                    <div style={{ fontSize: "11.5px", color: "#fde68a", fontWeight: 700, marginBottom: "3px" }}>
+                      🎮 無料ブラウザゲーム・登録不要（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                    </div>
+                    <h3 style={{ fontSize: "clamp(15px, 3.8vw, 18px)", fontWeight: 800, margin: 0, lineHeight: 1.35 }}>
+                      縄文サバイバーで1万年を生き抜こう！
+                    </h3>
+                  </>
                 )}
               </div>
+              <span
+                aria-hidden="true"
+                style={{
+                  fontSize: "20px",
+                  fontWeight: 700,
+                  opacity: 0.72,
+                  flexShrink: 0,
+                  lineHeight: 1,
+                }}
+              >
+                ›
+              </span>
             </div>
           </section>
         )}
@@ -788,9 +699,6 @@ export default function PageContent({
                 </Link>
                 <Link href="/courses" className={styles.mapGuideLink}>
                   🚃 モデルコース
-                </Link>
-                <Link href="/stamps" className={styles.stampGuideLink}>
-                  📒 スタンプ帳
                 </Link>
               </div>
             </div>

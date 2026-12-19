@@ -292,6 +292,15 @@
 .newsRow {
   padding: 0.85rem 0;
   border-bottom: 1px solid #ece4d8;
+  scroll-margin-top: 76px;
+}
+
+.newsRowHighlighted {
+  background: #fffbeb;
+  margin: 0 -0.65rem;
+  padding: 0.85rem 0.65rem;
+  border-radius: 8px;
+  outline: 2px solid #d97706;
 }
 
 .newsRow:last-child {

@@ -176,6 +176,20 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
 
   const futureCount = upcomingEvents.length - ongoingCount;
 
+  const [highlightedId, setHighlightedId] = useState<string>('');
+
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (!hash || !hash.startsWith('#event-')) return;
+    const targetId = hash.slice('#event-'.length);
+    setHighlightedId(targetId);
+    const timer = setTimeout(() => {
+      const el = document.getElementById(`event-${targetId}`);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 120);
+    return () => clearTimeout(timer);
+  }, []);
+
   const EventCard = ({ event, isPast }: { event: JomonEvent; isPast: boolean }) => {
     const regionColor = REGION_COLORS[event.region] || '#666';
     const ongoing = !isPast && isOngoing(event);
@@ -190,11 +204,20 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
         : null;
     const isWant = Boolean(event.location_id && stamps.want.includes(event.location_id));
 
+    const isHighlighted = highlightedId === event.id;
+
     return (
       <div
+        id={`event-${event.id}`}
         style={{
-          backgroundColor: 'var(--bg-card)',
-          border: ongoing ? '1.5px solid rgba(21, 128, 61, 0.45)' : '1px solid var(--glass-border)',
+          backgroundColor: isHighlighted ? '#fffbeb' : 'var(--bg-card)',
+          border: isHighlighted
+            ? '2px solid #d97706'
+            : ongoing
+              ? '1.5px solid rgba(21, 128, 61, 0.45)'
+              : '1px solid var(--glass-border)',
+          boxShadow: isHighlighted ? '0 0 0 4px rgba(217, 119, 6, 0.18)' : undefined,
+          scrollMarginTop: '76px',
           borderRadius: '14px',
           padding: '14px 16px',
           marginBottom: '12px',
