@@ -711,13 +711,12 @@ export default function PageContent({
 
           <div className={styles.listSummaryRow}>
             <span className={styles.listSummaryText}>
-              <strong>{displayedFacilities.length}</strong> 件中{" "}
               {displayedFacilities.length > 0 ? (
                 <>
-                  <strong>{pageStartIndex + 1}〜{pageEndIndex}</strong> 件を表示
+                  <strong>{pageStartIndex + 1}-{pageEndIndex}</strong>/{displayedFacilities.length}
                 </>
               ) : (
-                "0 件"
+                "0/0"
               )}
             </span>
 
