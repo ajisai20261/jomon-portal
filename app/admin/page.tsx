@@ -14,6 +14,9 @@ interface Facility {
   region?: string;
   address?: string;
   tags?: string[];
+  facilityType?: "museum" | "park" | "marker";
+  hours?: string;
+  closed?: string;
   lat?: number;
   lng?: number;
   copy?: string;
@@ -114,6 +117,8 @@ export default function AdminPage() {
   const [facilities, setFacilities] = useState<Facility[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [iconOptions, setIconOptions] = useState<{ label: string; path: string }[]>(SURVIVOR_ICONS);
+  const [iconSearch, setIconSearch] = useState("");
   const [sortKey, setSortKey] = useState<"default" | "icon" | "id" | "name" | "prefecture">("default");
   const [sortDir, setSortDir] = useState<"asc" | "desc">("asc");
 
@@ -213,7 +218,7 @@ export default function AdminPage() {
     }
   };
 
-  // 施設一覧を読み込み（ID降順でソート）
+  // 施設一覧を読み込み（元の配列順＝001〜昇順を維持。編集保存時に順番が反転しないようにする）
   const loadFacilities = async () => {
     setLoading(true);
     setError("");
@@ -222,9 +227,7 @@ export default function AdminPage() {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       if (!Array.isArray(data)) throw new Error("Invalid response");
-      // ID降順でソート
-      const sorted = [...data].sort((a, b) => b.id.localeCompare(a.id));
-      setFacilities(sorted);
+      setFacilities(data);
     } catch (err) {
       const msg = err instanceof Error ? err.message : "Failed to load";
       setError(msg);
@@ -233,10 +236,42 @@ export default function AdminPage() {
     }
   };
 
-  // 初回ログイン時に施設を読み込み
+  // survivor-icons ディレクトリから全アイコン一覧を自動取得
+  const loadIcons = async () => {
+    try {
+      const res = await fetch("/api/admin/icons", { cache: "no-store" });
+      if (!res.ok) return;
+      const json = await res.json();
+      if (!Array.isArray(json.icons)) return;
+      const labelByPath = new Map(SURVIVOR_ICONS.map((ic) => [ic.path, ic.label]));
+      const merged: { label: string; path: string }[] = [];
+      const seen = new Set<string>();
+      for (const preset of SURVIVOR_ICONS) {
+        seen.add(preset.path);
+        merged.push(preset);
+      }
+      for (const item of json.icons as Array<{ file: string; path: string }>) {
+        if (seen.has(item.path)) continue;
+        seen.add(item.path);
+        const autoLabel =
+          labelByPath.get(item.path) ||
+          item.file
+            .replace(/\.(png|jpg|jpeg|webp)$/i, "")
+            .replace(/^(unique_|generic_|landmark_)/, "")
+            .replace(/_/g, " ");
+        merged.push({ label: autoLabel, path: item.path });
+      }
+      setIconOptions(merged);
+    } catch {
+      // fallback to SURVIVOR_ICONS
+    }
+  };
+
+  // 初回ログイン時に施設・アイコンを読み込み
   useEffect(() => {
     if (isAuthenticated) {
       loadFacilities();
+      loadIcons();
     }
   }, [isAuthenticated]);
 
@@ -1317,18 +1352,49 @@ export default function AdminPage() {
                       }}
                     />
                   </div>
+                  <div style={{ marginBottom: "6px", display: "flex", alignItems: "center", gap: "8px" }}>
+                    <input
+                      type="text"
+                      value={iconSearch}
+                      onChange={(e) => setIconSearch(e.target.value)}
+                      placeholder={`アイコン絞り込み（全${iconOptions.length}件：例 dogu / kaizuka / obsidian）`}
+                      style={{
+                        flex: 1,
+                        padding: "6px 8px",
+                        border: "1px solid #e5d8bf",
+                        borderRadius: "6px",
+                        fontSize: "12px",
+                        background: "#fff",
+                      }}
+                    />
+                    {iconSearch && (
+                      <button
+                        type="button"
+                        onClick={() => setIconSearch("")}
+                        style={{ padding: "5px 8px", fontSize: "11px", border: "1px solid #ddd", borderRadius: "4px", background: "#fff", cursor: "pointer" }}
+                      >
+                        クリア
+                      </button>
+                    )}
+                  </div>
                   <div style={{
                     display: "grid",
                     gridTemplateColumns: "repeat(auto-fill, minmax(76px, 1fr))",
                     gap: "6px",
-                    maxHeight: "220px",
+                    maxHeight: "240px",
                     overflowY: "auto",
                     padding: "8px",
                     background: "#faf7f0",
                     border: "1px solid #e5d8bf",
                     borderRadius: "8px"
                   }}>
-                    {SURVIVOR_ICONS.map((icon) => {
+                    {iconOptions
+                      .filter((icon) => {
+                        const q = iconSearch.trim().toLowerCase();
+                        if (!q) return true;
+                        return icon.label.toLowerCase().includes(q) || icon.path.toLowerCase().includes(q);
+                      })
+                      .map((icon) => {
                       const isSelected = editingFacility.thumbnail === icon.path;
                       return (
                         <button
@@ -1353,14 +1419,78 @@ export default function AdminPage() {
                           <img
                             src={icon.path}
                             alt={icon.label}
+                            loading="lazy"
                             style={{ width: "36px", height: "36px", objectFit: "contain" }}
                           />
-                          <span style={{ lineHeight: 1.1, textAlign: "center", wordBreak: "keep-all" }}>
+                          <span style={{ lineHeight: 1.1, textAlign: "center", wordBreak: "break-word" }}>
                             {icon.label}
                           </span>
                         </button>
                       );
                     })}
+                  </div>
+                </div>
+
+                {/* 施設種別・開館時間・休館日 */}
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "10px", marginTop: "12px" }}>
+                  <div>
+                    <label style={{ display: "block", marginBottom: "5px", fontWeight: "bold", fontSize: "13px" }}>施設種別</label>
+                    <select
+                      value={editingFacility.facilityType || "marker"}
+                      onChange={(e) =>
+                        setEditingFacility({
+                          ...editingFacility,
+                          facilityType: e.target.value as "museum" | "park" | "marker",
+                        })
+                      }
+                      style={{
+                        width: "100%",
+                        padding: "8px",
+                        border: "1px solid #ddd",
+                        borderRadius: "4px",
+                        fontSize: "13px",
+                        boxSizing: "border-box",
+                        background: "#fff",
+                      }}
+                    >
+                      <option value="museum">博物館・資料館</option>
+                      <option value="park">史跡公園・復元住居</option>
+                      <option value="marker">史跡現地（案内板等）</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label style={{ display: "block", marginBottom: "5px", fontWeight: "bold", fontSize: "13px" }}>開館時間</label>
+                    <input
+                      type="text"
+                      value={editingFacility.hours || ""}
+                      onChange={(e) => setEditingFacility({ ...editingFacility, hours: e.target.value })}
+                      placeholder="例: 9:00-17:00"
+                      style={{
+                        width: "100%",
+                        padding: "8px",
+                        border: "1px solid #ddd",
+                        borderRadius: "4px",
+                        fontSize: "13px",
+                        boxSizing: "border-box",
+                      }}
+                    />
+                  </div>
+                  <div>
+                    <label style={{ display: "block", marginBottom: "5px", fontWeight: "bold", fontSize: "13px" }}>休館日</label>
+                    <input
+                      type="text"
+                      value={editingFacility.closed || ""}
+                      onChange={(e) => setEditingFacility({ ...editingFacility, closed: e.target.value })}
+                      placeholder="例: 月・年末年始"
+                      style={{
+                        width: "100%",
+                        padding: "8px",
+                        border: "1px solid #ddd",
+                        borderRadius: "4px",
+                        fontSize: "13px",
+                        boxSizing: "border-box",
+                      }}
+                    />
                   </div>
                 </div>
               </div>

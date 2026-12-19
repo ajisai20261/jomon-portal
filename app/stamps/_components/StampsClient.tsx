@@ -226,7 +226,7 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
       {displayed.length === 0 ? (
         <div className={styles.emptyBox}>
           {tab === 'visited'
-            ? 'まだ「行った！」スタンプがありません。「📋 全150遺跡からチェック」タブや各施設ページからスタンプを押してみましょう！'
+            ? `まだ「行った！」スタンプがありません。「📋 全${totalCount}遺跡からチェック」タブや各施設ページからスタンプを押してみましょう！`
             : tab === 'want'
               ? 'まだ「行きたい！」リストは空です。気になる遺跡の ☆ ボタンを押して旅の計画を作りましょう！'
               : '条件に一致する遺跡が見つかりませんでした。'}

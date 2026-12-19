@@ -228,7 +228,7 @@ export default async function PrefecturePage({
                     loading="lazy"
                   />
                   {fac.access?.rank && (
-                    <span className={styles.rankPill}>🚃 ランク {fac.access.rank}</span>
+                    <span className={styles.rankPill}>アクセス {fac.access.rank}</span>
                   )}
                 </div>
                 <div className={styles.cardBody}>
