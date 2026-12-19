@@ -46,8 +46,10 @@ function buildEventPostText(ev: EventItem): string {
     `📅 ${dateRange}`,
     facility ? `🏛 ${facility}` : "",
     "",
-    "全国の縄文イベント一覧👇",
-    "https://www.jomon-portal.jp/events",
+    "詳細・全国の縄文イベントはこちら👇",
+    ev.id
+      ? `https://www.jomon-portal.jp/events#event-${ev.id}`
+      : "https://www.jomon-portal.jp/events",
     `#縄文 #縄文イベント${prefTag}`,
   ]
     .filter((line, idx, arr) => !(line === "" && arr[idx - 1] === ""))

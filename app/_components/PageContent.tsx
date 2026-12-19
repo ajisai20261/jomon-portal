@@ -758,6 +758,17 @@ export default function PageContent({
                       >
                         {REGION_LABELS[mapRegionToDisplay(facility.region)] ?? "縄文"}
                       </span>
+                      <span
+                        className={styles.cardRegionCorner}
+                        style={{ backgroundColor: REGION_COLORS[mapRegionToDisplay(facility.region)] ?? "#666" }}
+                      >
+                        {(() => {
+                          const reg = REGION_LABELS[mapRegionToDisplay(facility.region)] ?? "";
+                          const prefShort = facility.prefecture.replace(/[都府県]$/, "");
+                          const areaLabel = reg === prefShort || !reg ? facility.prefecture : `${reg}・${prefShort}`;
+                          return distance !== null ? `${areaLabel} ${distance.toFixed(1)}km` : areaLabel;
+                        })()}
+                      </span>
                       {(() => {
                         const ftMeta = getFacilityTypeMeta(facility.facilityType);
                         return (
@@ -771,6 +782,19 @@ export default function PageContent({
                           >
                             {ftMeta.shortLabel}
                           </span>
+                        );
+                      })()}
+                      {(() => {
+                        const specialTags = facility.tags.filter((tag: string) => tag === "世界遺産" || tag === "国宝");
+                        if (specialTags.length === 0) return null;
+                        return (
+                          <div className={styles.cardSpecialCorner}>
+                            {specialTags.map((tag: string) => (
+                              <span key={tag} className={styles.cardSpecialPill}>
+                                {tag === "世界遺産" ? "🌍 世界遺産" : "👑 国宝"}
+                              </span>
+                            ))}
+                          </div>
                         );
                       })()}
                       <div
@@ -789,25 +813,6 @@ export default function PageContent({
                       />
                     </div>
                     <div className={styles.cardContent}>
-                      <div className={styles.cardMeta}>
-                        <span
-                          className={styles.regionTag}
-                          style={{ backgroundColor: REGION_COLORS[mapRegionToDisplay(facility.region)] ?? "#666" }}
-                        >
-                          {REGION_LABELS[mapRegionToDisplay(facility.region)]}
-                        </span>
-                        <span className={styles.cardPref}>
-                          {facility.prefecture}
-                          {distance !== null && ` ・ ${distance.toFixed(1)} km`}
-                        </span>
-                        {facility.tags
-                          .filter((tag: string) => tag === "世界遺産" || tag === "国宝")
-                          .map((tag: string) => (
-                            <span key={tag} className={styles.cardTag}>
-                              {tag === "世界遺産" ? "🌍 世界遺産" : "👑 国宝"}
-                            </span>
-                          ))}
-                      </div>
                       <h3 className={styles.cardTitle}>{facility.name}</h3>
                       {facility.copy && <p className={styles.cardText}>{facility.copy as string}</p>}
                     </div>
