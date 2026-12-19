@@ -89,6 +89,22 @@ interface JomonNews {
   prefecture?: string;
 }
 
+const PAGE_SIZE = 24;
+
+function buildPaginationItems(current: number, total: number): Array<number | "ellipsis"> {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, i) => i + 1);
+  }
+  const items: Array<number | "ellipsis"> = [1];
+  const start = Math.max(2, current - 1);
+  const end = Math.min(total - 1, current + 1);
+  if (start > 2) items.push("ellipsis");
+  for (let p = start; p <= end; p++) items.push(p);
+  if (end < total - 1) items.push("ellipsis");
+  items.push(total);
+  return items;
+}
+
 export default function PageContent({
   facilitiesData,
   eventsData,
@@ -106,26 +122,25 @@ export default function PageContent({
   const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [sortByDistance, setSortByDistance] = useState(false);
   const [locationError, setLocationError] = useState("");
-  const [visibleCount, setVisibleCount] = useState(30);
-  const [firstVisibleIndex, setFirstVisibleIndex] = useState(0);
-  const [showFloating, setShowFloating] = useState(false);
+  const [currentPage, setCurrentPage] = useState(1);
   const [upcomingEventCount, setUpcomingEventCount] = useState(0);
   const [upcomingEvents, setUpcomingEvents] = useState<JomonEvent[]>([]);
   const [currentEventIndex, setCurrentEventIndex] = useState(0);
 
-  const cardWrapperRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const observerRef = useRef<IntersectionObserver | null>(null);
-  const visibleIndicesRef = useRef(new Set<number>());
+  const listTopRef = useRef<HTMLElement | null>(null);
+  const didMountFilterRef = useRef(false);
 
-  // URLパラメータ（?region= / ?pref= / ?q=）からフィルター初期化
+  // URLパラメータ（?region= / ?pref= / ?q= / ?page=）から初期化
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const region = params.get("region");
     const pref = params.get("pref");
     const q = params.get("q");
+    const pageParam = parseInt(params.get("page") || "1", 10);
     if (region && Object.keys(REGION_LABELS).includes(region)) setSelectedRegion(region);
     if (pref) setSelectedPrefecture(pref);
     if (q) setSearchQuery(q);
+    if (!Number.isNaN(pageParam) && pageParam >= 1) setCurrentPage(pageParam);
   }, []);
 
   // イベント情報を処理（開催中・今後のイベントからランダムに最大5件選出）
@@ -305,43 +320,36 @@ export default function PageContent({
   }, [facilitiesData, searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance, userLocation]);
 
   useEffect(() => {
-    setVisibleCount(30);
-  }, [searchQuery, selectedType, selectedRegion, selectedPrefecture]);
+    if (!didMountFilterRef.current) {
+      didMountFilterRef.current = true;
+      return;
+    }
+    setCurrentPage(1);
+    const params = new URLSearchParams(window.location.search);
+    params.delete("page");
+    const nextUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
+    window.history.replaceState({}, "", nextUrl);
+  }, [searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance]);
 
-  useEffect(() => {
-    observerRef.current?.disconnect();
-    visibleIndicesRef.current.clear();
+  const totalPages = Math.max(1, Math.ceil(filteredAndSortedFacilities.length / PAGE_SIZE));
+  const safePage = Math.min(currentPage, totalPages);
+  const pageStartIndex = (safePage - 1) * PAGE_SIZE;
+  const pageEndIndex = Math.min(pageStartIndex + PAGE_SIZE, filteredAndSortedFacilities.length);
+  const pagedFacilities = filteredAndSortedFacilities.slice(pageStartIndex, pageEndIndex);
 
-    observerRef.current = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          const idx = parseInt(entry.target.getAttribute("data-card-index") || "0", 10);
-          if (entry.isIntersecting) visibleIndicesRef.current.add(idx);
-          else visibleIndicesRef.current.delete(idx);
-        });
-        if (visibleIndicesRef.current.size > 0) {
-          setFirstVisibleIndex(Math.min(...visibleIndicesRef.current));
-        }
-      },
-      { threshold: 0.1, rootMargin: "-44px 0px 0px 0px" }
-    );
-
-    cardWrapperRefs.current.forEach((el) => {
-      if (el) observerRef.current?.observe(el);
-    });
-
-    return () => observerRef.current?.disconnect();
-  }, [filteredAndSortedFacilities, visibleCount]);
-
-  useEffect(() => {
-    const onScroll = () => {
-      const distFromBottom =
-        document.documentElement.scrollHeight - window.scrollY - window.innerHeight;
-      setShowFloating(window.scrollY > 500 && distFromBottom > 160);
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  const goToPage = (page: number) => {
+    const next = Math.max(1, Math.min(totalPages, page));
+    setCurrentPage(next);
+    const params = new URLSearchParams(window.location.search);
+    if (next <= 1) params.delete("page");
+    else params.set("page", String(next));
+    const nextUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
+    window.history.replaceState({}, "", nextUrl);
+    if (listTopRef.current) {
+      const y = listTopRef.current.getBoundingClientRect().top + window.scrollY - 64;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+    }
+  };
 
   const getImageUrl = (facility?: { thumbnail?: string; id: string }) => {
     if (facility?.thumbnail) return facility.thumbnail;
@@ -399,6 +407,7 @@ export default function PageContent({
                 className={styles.heroRectLogo}
               />
             </h1>
+            <p className={styles.heroJpName}>— 縄文ポータル —</p>
             <p className={styles.heroLeadCopy}>
               全国 {facilitiesData.length} カ所の縄文遺跡・博物館・埋文センターを網羅
             </p>
@@ -643,7 +652,7 @@ export default function PageContent({
         )}
 
         {/* ── 2. 遺跡一覧 ── */}
-        <section className={`${styles.section} container`}>
+        <section ref={listTopRef} className={`${styles.section} container`}>
           <h2 style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", clip: "rect(0, 0, 0, 0)", whiteSpace: "nowrap", border: 0 }}>
             全国の縄文遺跡・博物館一覧（全{facilitiesData.length}件）
           </h2>
@@ -801,20 +810,28 @@ export default function PageContent({
           </div>
           {locationError && <p className={styles.errorText}>{locationError}</p>}
 
+          <div className={styles.listSummaryRow}>
+            <span>
+              全 <strong>{displayedFacilities.length}</strong> 件中{" "}
+              {displayedFacilities.length > 0 ? (
+                <>
+                  <strong>{pageStartIndex + 1}〜{pageEndIndex}</strong> 件を表示
+                </>
+              ) : (
+                "0 件"
+              )}
+              {totalPages > 1 && `（${safePage} / ${totalPages} ページ）`}
+            </span>
+          </div>
+
           <div className={styles.grid}>
-            {displayedFacilities.map((facility, index) => {
+            {pagedFacilities.map((facility) => {
               const distance = userLocation
                 ? calculateDistance(userLocation.lat, userLocation.lng, facility.lat, facility.lng)
                 : null;
 
               return (
-                <div
-                  key={facility.id}
-                  ref={(el: HTMLDivElement | null) => {
-                    cardWrapperRefs.current[index] = el;
-                  }}
-                  data-card-index={index}
-                >
+                <div key={facility.id}>
                   <Link href={`/facility/${facility.id}`} className={styles.card}>
                     <div
                       className={styles.cardImageWrapper}
@@ -845,7 +862,7 @@ export default function PageContent({
                               borderColor: ftMeta.border,
                             }}
                           >
-                            {ftMeta.icon} {ftMeta.shortLabel}
+                            {ftMeta.shortLabel}
                           </span>
                         );
                       })()}
@@ -892,15 +909,48 @@ export default function PageContent({
               );
             })}
           </div>
+
+          {totalPages > 1 && (
+            <nav className={styles.pagination} aria-label="ページ切り替え">
+              <button
+                type="button"
+                className={styles.pageNavBtn}
+                onClick={() => goToPage(safePage - 1)}
+                disabled={safePage <= 1}
+              >
+                ← 前へ
+              </button>
+              <div className={styles.pageNumbers}>
+                {buildPaginationItems(safePage, totalPages).map((item, idx) =>
+                  item === "ellipsis" ? (
+                    <span key={`e-${idx}`} className={styles.pageEllipsis}>
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={item}
+                      type="button"
+                      className={`${styles.pageNumBtn} ${item === safePage ? styles.pageNumBtnActive : ""}`}
+                      onClick={() => goToPage(item)}
+                      aria-current={item === safePage ? "page" : undefined}
+                    >
+                      {item}
+                    </button>
+                  )
+                )}
+              </div>
+              <button
+                type="button"
+                className={styles.pageNavBtn}
+                onClick={() => goToPage(safePage + 1)}
+                disabled={safePage >= totalPages}
+              >
+                次へ →
+              </button>
+            </nav>
+          )}
         </section>
       </main>
-
-      {/* フローティングカウンター */}
-      {showFloating && (
-        <div className={styles.floatingCounter}>
-          全 {filteredAndSortedFacilities.length} 件中 <strong>{firstVisibleIndex + 1}</strong> 番目付近を表示中
-        </div>
-      )}
     </>
   );
 }

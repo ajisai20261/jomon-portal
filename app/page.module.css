@@ -404,21 +404,25 @@
 
 .cardTypeBadge {
   position: absolute;
-  top: 10px;
-  left: 10px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  line-height: 1.35;
-  padding: 2px 8px;
-  border-radius: 999px;
-  border: 1px solid transparent;
-  max-width: calc(100% - 86px);
+  top: 0;
+  left: 0;
+  font-size: 0.67rem;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  padding: 4px 10px 4px 9px;
+  border-radius: 0 0 10px 0;
+  border-right: 1px solid transparent;
+  border-bottom: 1px solid transparent;
+  border-top: none;
+  border-left: none;
+  max-width: 75%;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   z-index: 2;
   pointer-events: none;
-  box-shadow: 0 1px 3px rgba(60, 42, 20, 0.08);
+  box-shadow: 1px 1px 4px rgba(60, 42, 20, 0.08);
 }
 
 .cardIconRing {
@@ -1182,6 +1186,14 @@
   background: #a33614;
 }
 
+.heroJpName {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: rgba(253, 230, 138, 0.9);
+  margin: 2px 0 0;
+}
+
 .heroLeadCopy {
   font-size: 0.92rem;
   font-weight: 700;
@@ -1517,7 +1529,15 @@
     gap: 0.35rem;
   }
 
-  .heroLeadCopy {
+  .heroJpName {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: rgba(253, 230, 138, 0.9);
+  margin: 2px 0 0;
+}
+
+.heroLeadCopy {
     font-size: 0.8rem;
     letter-spacing: 0.02em;
   }
@@ -1583,4 +1603,109 @@
     border-radius: 999px;
     font-size: 0.74rem;
   }
+
+  .heroJpName {
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+  }
+
+  .pageNavBtn {
+    padding: 7px 12px;
+    font-size: 0.78rem;
+  }
+
+  .pageNumBtn {
+    min-width: 32px;
+    height: 32px;
+    font-size: 0.78rem;
+  }
+}
+
+.listSummaryRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  color: #6b533b;
+  margin: 0.25rem 0 0.75rem;
+  padding: 0 2px;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2rem;
+  padding: 0.5rem 0;
+}
+
+.pageNavBtn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(139, 98, 52, 0.32);
+  background: #fff;
+  color: #3d2817;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-base);
+  transition: all 0.15s ease;
+}
+
+.pageNavBtn:hover:not(:disabled) {
+  border-color: #b8401a;
+  color: #b8401a;
+  background: #fff8ef;
+}
+
+.pageNavBtn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.pageNumbers {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.pageNumBtn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(139, 98, 52, 0.25);
+  background: #fff;
+  color: #4a3520;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-base);
+  transition: all 0.15s ease;
+}
+
+.pageNumBtn:hover {
+  border-color: #b8401a;
+  color: #b8401a;
+  background: #fff8ef;
+}
+
+.pageNumBtnActive {
+  background: #3d2817;
+  border-color: #3d2817;
+  color: #fde68a;
+  box-shadow: 0 2px 6px rgba(61, 40, 23, 0.22);
+}
+
+.pageNumBtnActive:hover {
+  background: #2b1a0e;
+  color: #fff;
+}
+
+.pageEllipsis {
+  padding: 0 4px;
+  color: #8b7355;
+  font-size: 0.85rem;
 }
