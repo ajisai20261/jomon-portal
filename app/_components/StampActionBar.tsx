@@ -39,9 +39,9 @@ export default function StampActionBar({
         display: 'flex',
         flexWrap: 'wrap',
         alignItems: 'center',
-        gap: '8px',
-        margin: '12px 0 16px',
-        padding: '10px 12px',
+        gap: '6px',
+        margin: '8px 0 12px',
+        padding: '8px 10px',
         borderRadius: '12px',
         background: 'rgba(255, 252, 246, 0.94)',
         border: '1px solid rgba(139, 98, 52, 0.22)',
@@ -52,13 +52,13 @@ export default function StampActionBar({
         onClick={() => setStamps(toggleVisited(facilityId))}
         aria-pressed={isVisited}
         style={{
-          padding: '7px 14px',
+          padding: '6px 12px',
           borderRadius: '999px',
           border: isVisited ? '1.5px solid #15803d' : '1.5px solid rgba(21, 128, 61, 0.35)',
           background: isVisited ? '#15803d' : '#fff',
           color: isVisited ? '#fff' : '#166534',
           fontWeight: 800,
-          fontSize: '13px',
+          fontSize: '12.5px',
           cursor: 'pointer',
         }}
       >
@@ -70,13 +70,13 @@ export default function StampActionBar({
         onClick={() => setStamps(toggleWant(facilityId))}
         aria-pressed={isWant}
         style={{
-          padding: '7px 14px',
+          padding: '6px 12px',
           borderRadius: '999px',
           border: isWant ? '1.5px solid #d97706' : '1.5px solid rgba(217, 119, 6, 0.4)',
           background: isWant ? '#d97706' : '#fff',
           color: isWant ? '#fff' : '#92400e',
           fontWeight: 800,
-          fontSize: '13px',
+          fontSize: '12.5px',
           cursor: 'pointer',
         }}
       >
@@ -87,11 +87,11 @@ export default function StampActionBar({
         href="/stamps"
         style={{
           marginLeft: 'auto',
-          fontSize: '12.5px',
+          fontSize: '12px',
           fontWeight: 800,
           color: '#b8401a',
           textDecoration: 'none',
-          padding: '6px 10px',
+          padding: '5px 9px',
           borderRadius: '999px',
           background: 'rgba(184, 64, 26, 0.08)',
         }}

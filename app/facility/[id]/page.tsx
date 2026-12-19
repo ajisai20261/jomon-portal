@@ -242,7 +242,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 haversine(facility.lat!, facility.lng!, a.lat!, a.lng!) -
                 haversine(facility.lat!, facility.lng!, b.lat!, b.lng!)
             )
-            .slice(0, 3)
+            .slice(0, 4)
         : [];
 
     const BASE_URL = "https://www.jomon-portal.jp";
@@ -251,7 +251,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     const prefHref = prefInfo ? `/pref/${prefInfo.slug}` : `/?pref=${encodeURIComponent(facility.prefecture)}`;
     const prefFullUrl = `${BASE_URL}${prefHref}`;
 
-    // 同じ特徴の縄文遺跡（テーマ横串リンク：距離順と重複しない3件）
+    // 同じ特徴の縄文遺跡（テーマ横串リンク：距離順と重複しない4件）
     const FEATURE_PRIORITY = ["世界遺産", "国宝", "土偶", "環状列石", "貝塚", "土器", "博物館"];
     const primaryFeatureTag =
         FEATURE_PRIORITY.find((t) => facility.tags.includes(t)) ?? facility.tags[0] ?? null;
@@ -265,7 +265,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 if (bSamePref !== aSamePref) return bSamePref - aSamePref;
                 return a.id.localeCompare(b.id);
             })
-            .slice(0, 3)
+            .slice(0, 4)
         : [];
 
     const schemaType = facility.tags.some(t => ["博物館", "資料館"].includes(t))
@@ -466,9 +466,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     </div>
 
                     <div className={styles.heroSummary}>
-                        <div className={styles.heroBadgeRow}>
-                            <span className={styles.heroIndexBadge}>図鑑 No.{facility.id}</span>
-                        </div>
                         <p className={styles.heroCatchCopy}>
                             {facility.copy || `${facility.prefecture}の縄文文化を伝える史跡・施設`}
                         </p>
@@ -696,63 +693,18 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             )}
 
             {/* 関連ガイド・都道府県一覧への文脈リンク */}
-            <nav
-                aria-label="関連ガイド"
-                style={{
-                    display: "flex",
-                    flexWrap: "wrap",
-                    gap: "10px",
-                    marginTop: "20px",
-                    justifyContent: "center",
-                }}
-            >
+            <nav aria-label="関連ガイド" className={styles.guideNav}>
                 {prefInfo && (
-                    <Link
-                        href={`/pref/${prefInfo.slug}`}
-                        style={{
-                            padding: "8px 14px",
-                            borderRadius: "999px",
-                            border: "1px solid rgba(139, 98, 52, 0.3)",
-                            background: "#fcf8f0",
-                            color: "#5c3d1e",
-                            fontSize: "0.86rem",
-                            fontWeight: 600,
-                            textDecoration: "none",
-                        }}
-                    >
+                    <Link href={`/pref/${prefInfo.slug}`} className={styles.guidePill}>
                         🗾 {facility.prefecture}の縄文遺跡をすべて見る →
                     </Link>
                 )}
                 {(facility.tags.includes("土偶") || facility.tags.includes("国宝")) && (
-                    <Link
-                        href="/dogu"
-                        style={{
-                            padding: "8px 14px",
-                            borderRadius: "999px",
-                            border: "1px solid rgba(139, 98, 52, 0.3)",
-                            background: "#fcf8f0",
-                            color: "#5c3d1e",
-                            fontSize: "0.86rem",
-                            fontWeight: 600,
-                            textDecoration: "none",
-                        }}
-                    >
+                    <Link href="/dogu" className={styles.guidePill}>
                         🏺 国宝・重要文化財の土偶図鑑を見る →
                     </Link>
                 )}
-                <Link
-                    href="/history"
-                    style={{
-                        padding: "8px 14px",
-                        borderRadius: "999px",
-                        border: "1px solid rgba(139, 98, 52, 0.3)",
-                        background: "#fcf8f0",
-                        color: "#5c3d1e",
-                        fontSize: "0.86rem",
-                        fontWeight: 600,
-                        textDecoration: "none",
-                    }}
-                >
+                <Link href="/history" className={styles.guidePill}>
                     📚 縄文時代とは（6時期・地域差解説） →
                 </Link>
             </nav>
