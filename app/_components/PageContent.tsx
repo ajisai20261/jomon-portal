@@ -400,14 +400,13 @@ export default function PageContent({
           <div className={styles.heroContent}>
             <h1 className={styles.heroLogoHeading}>
               <img
-                src="/images/jomon_portal_logo_rect_v2.png"
+                src="/images/jomon_portal_logo_hero_jp.png"
                 alt={`全国${facilitiesData.length}カ所の縄文遺跡・博物館・埋文センターを探せる縄文ポータル｜JOMON PORTAL`}
                 width={380}
-                height={118}
+                height={145}
                 className={styles.heroRectLogo}
               />
             </h1>
-            <p className={styles.heroJpName}>— 縄文ポータル —</p>
             <p className={styles.heroLeadCopy}>
               全国 {facilitiesData.length} カ所の縄文遺跡・博物館・埋文センターを網羅
             </p>
