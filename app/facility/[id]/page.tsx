@@ -1,10 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { headers } from "next/headers";
 import { unstable_noStore as noStore } from "next/cache";
-import fs from "fs";
-import path from "path";
 import styles from "./page.module.css";
 import newsData from "../../data/news.json";
 import SurvivorBanner from "../../components/SurvivorBanner";
@@ -12,25 +9,11 @@ import FacilityPager from "./_components/FacilityPager";
 import StampActionBar from "../../_components/StampActionBar";
 import { getPrefByName } from "../../data/prefectures";
 import { getFacilityTypeMeta, type FacilityType } from "../../data/facilityTypes";
+import { getActiveEventsCached, getFacilityByIdCached } from "../../_lib/serverData";
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 export const dynamicParams = true;
-
-interface FacilityJSON {
-    id: string;
-    name: string;
-    [key: string]: unknown;
-}
-
-function resolveDataPath(filename: string): string {
-    const prodPath = `/root/jomon-portal/app/data/${filename}`;
-    if (fs.existsSync(prodPath)) return prodPath;
-    return path.join(process.cwd(), 'app', 'data', filename);
-}
-
-const DATA_FACILITIES_PATH = resolveDataPath('facilities.json');
-const DATA_EVENTS_PATH = resolveDataPath('events.json');
 
 interface EventItem {
     id: string;
@@ -54,29 +37,7 @@ const ACCESS_RANK_INFO: Record<string, { short: string; desc: string }> = {
 };
 
 function loadActiveEvents(): EventItem[] {
-    try {
-        if (!fs.existsSync(DATA_EVENTS_PATH)) return [];
-        const raw = JSON.parse(fs.readFileSync(DATA_EVENTS_PATH, 'utf-8')) as EventItem[];
-        const jstNow = new Date(Date.now() + 9 * 60 * 60 * 1000);
-        const today = jstNow.toISOString().slice(0, 10);
-        return raw.filter((e) => (e.date_end || e.date_start) >= today);
-    } catch {
-        return [];
-    }
-}
-
-function loadFacilities(): Facility[] {
-    console.log('[loadFacilities] Reading from:', DATA_FACILITIES_PATH);
-    try {
-        const fileContent = fs.readFileSync(DATA_FACILITIES_PATH, 'utf-8');
-        const data = JSON.parse(fileContent) as Facility[];
-        console.log(`[loadFacilities] Loaded from: ${DATA_FACILITIES_PATH}`);
-        console.log(`[loadFacilities] First 50 chars: ${fileContent.substring(0, 50)}`);
-        return data;
-    } catch (error) {
-        console.error('[loadFacilities] Error:', error);
-        return [];
-    }
+    return getActiveEventsCached<EventItem>();
 }
 
 const REGION_LABELS: Record<string, string> = {
@@ -157,15 +118,9 @@ function isWalkableFromStation(train?: string): boolean {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-    // Next.js に「このページは動的である」と強制認識させる
-    headers();
     noStore();
-    const _dynamicBuster = Date.now();
-    const _requestId = Math.random().toString(36).substring(2);
-
     const { id } = await params;
-    const facilitiesData = loadFacilities();
-    const facility = facilitiesData.find((f) => f.id === id) as Facility | undefined;
+    const { facility } = getFacilityByIdCached<Facility>(id);
     if (!facility) return { title: '施設が見つかりません' };
 
     const descBase = facility.description ? (facility.description as string).replace(/\s+/g, ' ').trim() : '';
@@ -204,15 +159,9 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 }
 
 export default async function FacilityPage({ params }: { params: Promise<{ id: string }> }) {
-    // Next.js に「このページは動的である」と強制認識させる
-    headers();
     noStore();
-    const _dynamicBuster = Date.now();
-    const _requestId = Math.random().toString(36).substring(2);
     const { id } = await params;
-    const facilitiesData = loadFacilities();
-    const facilityIndex = facilitiesData.findIndex((f) => f.id === id);
-    const facility = facilityIndex >= 0 ? (facilitiesData[facilityIndex] as Facility) : undefined;
+    const { facilities: facilitiesData, facility, index: facilityIndex } = getFacilityByIdCached<Facility>(id);
 
     if (!facility) {
         notFound();

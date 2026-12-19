@@ -1,9 +1,7 @@
 import type { Metadata } from 'next';
 import { unstable_noStore as noStore } from 'next/cache';
-import { headers } from 'next/headers';
-import fs from 'fs';
-import path from 'path';
 import NewsClient, { type JomonNewsItem } from './_components/NewsClient';
+import { getNewsCached } from '../_lib/serverData';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -24,25 +22,9 @@ export const metadata: Metadata = {
   },
 };
 
-function resolveDataPath(filename: string): string {
-  const prodPath = `/root/jomon-portal/app/data/${filename}`;
-  if (fs.existsSync(prodPath)) return prodPath;
-  return path.join(process.cwd(), 'app', 'data', filename);
-}
-
 function loadNewsSync(): JomonNewsItem[] {
-  headers();
   noStore();
-  try {
-    const filePath = resolveDataPath('jomon-news.json');
-    if (!fs.existsSync(filePath)) return [];
-    const raw = fs.readFileSync(filePath, 'utf-8');
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as JomonNewsItem[]) : [];
-  } catch (err) {
-    console.error('[news/page.tsx] Failed to load jomon-news.json:', err);
-    return [];
-  }
+  return getNewsCached<JomonNewsItem>();
 }
 
 export default function NewsPage() {

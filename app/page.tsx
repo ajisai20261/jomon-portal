@@ -1,21 +1,10 @@
 import { unstable_noStore as noStore } from "next/cache";
-import { headers } from "next/headers";
-import fs from "fs";
-import path from "path";
 import PageContent from './_components/PageContent';
+import type { FacilityType } from './data/facilityTypes';
+import { getActiveEventsCached, getFacilitiesCached, getNewsCached } from './_lib/serverData';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
-
-function resolveDataPath(filename: string): string {
-  const prodPath = `/root/jomon-portal/app/data/${filename}`;
-  if (fs.existsSync(prodPath)) return prodPath;
-  return path.join(process.cwd(), 'app', 'data', filename);
-}
-
-const DATA_FACILITIES_PATH = resolveDataPath('facilities.json');
-const DATA_EVENTS_PATH = resolveDataPath('events.json');
-const DATA_NEWS_PATH = resolveDataPath('jomon-news.json');
 
 interface Facility {
   id: string;
@@ -27,6 +16,8 @@ interface Facility {
   tags: string[];
   thumbnail?: string;
   description?: string;
+  copy?: string;
+  facilityType?: FacilityType;
   [key: string]: unknown;
 }
 
@@ -56,50 +47,30 @@ interface JomonNews {
 }
 
 function loadDataSync() {
-  // Next.js に「このページは動的である」と強制認識させる
-  headers();
   noStore();
+  const rawFacilities = getFacilitiesCached<Facility>();
+  // トップページ一覧・検索に必要な項目だけにスリム化してRSC転送量を大幅削減
+  const facilities: Facility[] = rawFacilities.map((f) => ({
+    id: f.id,
+    name: f.name,
+    region: f.region,
+    prefecture: f.prefecture,
+    lat: f.lat,
+    lng: f.lng,
+    tags: f.tags,
+    thumbnail: f.thumbnail,
+    copy: f.copy,
+    description: f.description,
+    facilityType: f.facilityType,
+  }));
+  const events = getActiveEventsCached<JomonEvent>();
+  const news = getNewsCached<JomonNews>().slice(0, 6);
 
-  const _dynamicBuster = Date.now();
-  const _requestId = Math.random().toString(36).substring(2);
-  console.log(`[Home/loadDataSync] Dynamic render - Request ${_requestId} at ${new Date(_dynamicBuster).toISOString()}`);
-  console.log('[Home/loadDataSync] Reading from:', DATA_FACILITIES_PATH);
-  console.log('[Home/loadDataSync] Reading from:', DATA_EVENTS_PATH);
-
-  try {
-    const facilitiesContent = fs.readFileSync(DATA_FACILITIES_PATH, 'utf-8');
-    const eventsContent = fs.readFileSync(DATA_EVENTS_PATH, 'utf-8');
-
-    const facilities = JSON.parse(facilitiesContent) as Facility[];
-    const events = JSON.parse(eventsContent) as JomonEvent[];
-    let news: JomonNews[] = [];
-    if (fs.existsSync(DATA_NEWS_PATH)) {
-      try {
-        const parsedNews = JSON.parse(fs.readFileSync(DATA_NEWS_PATH, 'utf-8'));
-        if (Array.isArray(parsedNews)) news = parsedNews as JomonNews[];
-      } catch {
-        news = [];
-      }
-    }
-
-    console.log(`[Home/loadDataSync] Loaded facilities from: ${DATA_FACILITIES_PATH}`);
-    console.log(`[Home/loadDataSync] First 50 chars: ${facilitiesContent.substring(0, 50)}`);
-    console.log(`[Home/loadDataSync] Loaded events from: ${DATA_EVENTS_PATH}`);
-    console.log(`[Home/loadDataSync] First 50 chars: ${eventsContent.substring(0, 50)}`);
-
-    return {
-      facilities,
-      events,
-      news,
-    };
-  } catch (error) {
-    console.error('[Home/loadDataSync] Error reading files:', error);
-    return {
-      facilities: [] as Facility[],
-      events: [] as JomonEvent[],
-      news: [] as JomonNews[],
-    };
-  }
+  return {
+    facilities,
+    events,
+    news,
+  };
 }
 
 export default async function Home() {
