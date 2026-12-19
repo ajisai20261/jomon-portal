@@ -501,7 +501,7 @@
     "address": "北海道虻田郡洞爺湖町高砂町44",
     "description": "噴火湾を望む縄文時代前期から晩期の貝塚群で、世界遺産「北海道・北東北の縄文遺跡群」の構成資産。入江貝塚からは本州から運ばれたイノシシの牙で作られた「猪牙製装身具」や、エゾシカの角・動物骨製の釣針や銛などの骨角器が多数出土しており、当時の活発な海獣漁や交易の様子を伝えています。（※入江・高砂貝塚館は通年開館・年末年始除く。入江貝塚公園の貝塚トンネルのみ12月〜3月は冬季閉鎖）",
     "url": "https://irie-takasago.net/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "世界遺産",
       "貝塚"
@@ -592,7 +592,7 @@
     "address": "東京都品川区大井6-21-6",
     "description": "【お知らせ】大規模改修工事のため閉園中（2026年11月5日〜2027年3月末予定）。最新情報は品川区公式ページをご確認ください。日本考古学発祥の地。エドワード・モースが汽車の窓から発見したことで有名。現在は大森貝塚遺跡庭園として整備されており、当時の発掘資料や耳飾りなどの出土品の多くは、近隣の品川区立品川歴史館に保管・展示されています。",
     "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -652,7 +652,7 @@
     "address": "愛知県田原市吉胡町矢崎42-4",
     "description": "国指定史跡。縄文後期〜晩期の日本を代表する貝塚です。300体を超える人骨が出土し、形質人類学の研究における聖地とされています。隣接する吉胡貝塚資料館では、人骨の埋葬状況を再現した展示や、当時の食生活を物語る豊富な貝層断面を観察することができます。",
     "url": "https://www.city.tahara.aichi.jp/shisetsu/bunka/1008231/1002487.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -772,7 +772,7 @@
     "address": "宮城県東松島市宮戸字里",
     "description": "国内最大級の規模を誇る貝塚。奥松島の豊かな海洋資源を活用した定住生活が数千年にわたり継続しました。遺跡は「奥松島縄文村歴史資料館」と一体的に整備されており、断面観察施設や、精巧な骨角器などの出土品を通じて、縄文の海辺の暮らしをリアルに体感できます。",
     "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/bunkazai/nationalsites.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚"
     ],
@@ -832,7 +832,7 @@
     "address": "千葉県市川市柏井町1丁目1212ほか（公園：柏井町1-1235）",
     "description": "国指定史跡。馬蹄形貝塚から5体の人骨が重なって発見された（一家族の可能性が指摘される）ことで有名な遺跡です。関東の縄文生活を知る上で極めて重要。出土資料や当時の生活再現は、近隣の市川考古博物館で詳しく展示されています。",
     "url": "https://www.city.ichikawa.lg.jp/page/6562.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚"
     ],
@@ -862,7 +862,7 @@
     "address": "千葉県市川市曽谷2丁目",
     "description": "千葉県市川市に位置する日本最大級の馬蹄形貝塚（国指定史跡）。貝塚・集落形成の中心および標式土器「曽谷式土器」は縄文時代後期に位置づけられており、後期の社会構造や東京湾岸の暮らしを知るうえで極めて重要な遺跡です。",
     "url": "https://www.city.ichikawa.lg.jp/page/6564.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1014,7 +1014,7 @@
     "address": "千葉県船橋市海神4-27-2",
     "description": "船橋市指定史跡。縄文時代早期の「炉穴（ろあな）」が多数発見された飛ノ台遺跡を保存・展示。最古級の貝塚の一つとしても知られ、海辺への進出を示す貴重な証拠が揃っています。館内では当時の食生活を再現した展示のほか、合葬された人骨など、生々しい生活の痕跡を学ぶことができます。",
     "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0001/p036786.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -1045,7 +1045,7 @@
     "address": "埼玉県富士見市水子2003-1",
     "description": "国指定史跡。縄文前期を代表する環状貝塚である水子貝塚を整備した史跡公園内にあります。50基以上の竪穴建物跡が確認されており、展示館では貝層の剥ぎ取り標本や、当時のムラの全貌を再現した模型が見学可能。武蔵野台地における縄文集落の広がりを体感できます。",
     "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -1197,7 +1197,7 @@
     "address": "茨城県稲敷郡美浦村土浦2359",
     "description": "「日本考古学の原点」とされる国指定史跡。明治時代、日本人自らの手で初めて学術的発掘が行われた記念碑的な遺跡です。霞ヶ浦を望む丘陵に広がる国内屈指の規模を誇る貝塚で、センターではその歴史的背景と、長期にわたる定住の変遷を詳しく紹介しています。",
     "url": "https://www.vill.miho.lg.jp/kankou-event/minohobunkazai/mihomurabunkazaicenter/page003523.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -1227,7 +1227,7 @@
     "address": "岡山県岡山市南区彦崎",
     "description": "国指定史跡。縄文前期から後期にかけての西日本屈指の規模を誇る貝塚です。瀬戸内地域の指標となる「彦崎式土器」のほか、30種類以上の貝類や獣魚骨、多数の人骨が出土。当時の豊かな食生活と瀬戸内を介した広域交流の様子を物語る、岡山を代表する遺跡です。",
     "url": "https://online.bunka.go.jp/heritages/detail/163248",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -1317,7 +1317,7 @@
     "address": "埼玉県蓮田市大字黒浜2787（隣接の蓮田市役所・文化財展示館は黒浜2799-1）",
     "description": "縄文前期を代表する「黒浜式土器」の標式遺跡です。中央に広場を持つ集落（環状集落）の構造が確認されており、関東地方の縄文社会形成期を知る上で欠かせません。隣接する蓮田市文化財展示館では、本遺跡の代表的な土器群や当時の生活資料が公開されています。",
     "url": "https://www.city.hasuda.saitama.jp/kyoiku/bunkazai/bunkazai/kurohamakaizuka/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1594,7 +1594,7 @@
     "address": "長野県南佐久郡北相木村2744",
     "description": "国指定史跡・栃原岩陰遺跡の出土品を展示。縄文時代早期の成人・子供あわせて12体の人骨が出土した日本最古級の埋葬跡として知られます。博物館では、草創期の土器や石器に加え、人骨のレプリカなどを通じ、高冷地での人類の歩みを具体的に学べます。",
     "url": "http://www.vill.kitaaiki.nagano.jp/museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1625,7 +1625,7 @@
     "address": "高知県宿毛市宿毛5559",
     "description": "高知県宿毛市の豊後水道に面した、縄文時代後期を中心とする四国最大級の国指定史跡の貝塚。宿毛式・平城式などの土器や豊富な貝層から、黒潮文化圏における西日本の縄文人の生業と交流を伝えています。（※出土品は近隣の宿毛歴史館で展示）",
     "url": "https://www.city.sukumo.kochi.jp/docs-26/p0108041001.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -1749,7 +1749,7 @@
     "address": "茨城県土浦市上高津1843",
     "description": "霞ヶ浦を見下ろす台地に広がる縄文時代中期〜晩期の国指定史跡・歴史公園。貝層の断面展示施設や復元竪穴住居、考古資料館が整備されており、土器製塩に使われた製塩土器や当時の霞ヶ浦周辺の暮らしを体感できます。",
     "url": "https://www.city.tsuchiura.lg.jp/kamitakatsukaizuka/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1810,7 +1810,7 @@
     "address": "静岡県浜松市中央区蜆塚四丁目22-1",
     "description": "国指定史跡・蜆塚（しじみづか）遺跡に隣接。東海地方を代表する後期〜晩期の貝塚集落です。博物館では、遺跡から出土した貝製品や土器のほか、実際の貝層断面を剥ぎ取った巨大な標本を展示。復元住居が並ぶ遺跡公園とあわせ、縄文時代のムラの構造を多角的に学べる施設です。",
     "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -1841,7 +1841,7 @@
     "address": "滋賀県東近江市山路町2225",
     "description": "東近江市内の発掘調査・資料収蔵・展示を担う中核施設。縄文草創期（約13,000年前）の大型竪穴建物跡や国内最古級の土偶が出土した「相谷熊原（あいだにくまはら）遺跡」をはじめ、近江の縄文黎明期を物語る貴重な土器・石器を展示しています。（※土日祝・年末年始休館、原則平日のみ開館）",
     "url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004258/1004262.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -1963,7 +1963,7 @@
     "address": "埼玉県さいたま市岩槻区城南3丁目",
     "description": "縄文時代後期から晩期（後期前葉〜晩期中葉）の内陸性貝塚です。重要文化財「みみずく土偶」（東京国立博物館蔵）の出土地として有名。ヤマトシジミ主体の貝層が良好に保存されており、当時の食生活を伝えています。出土品の一部は、さいたま市内の岩槻郷土資料館などで見学することが可能です。",
     "url": "https://www.city.saitama.lg.jp/004/005/006/001/005/001/001/p002183.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -2219,7 +2219,7 @@
     },
     "copy": "琵琶湖に眠る縄文の食卓",
     "userApproved": true,
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -2340,7 +2340,7 @@
       "rank": "A"
     },
     "copy": "松山平野の考古資料と瀬戸内の縄文文化",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2400,7 +2400,7 @@
       "rank": "A"
     },
     "copy": "黒潮が運んだ轟式土器と縄文の記憶",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2430,7 +2430,7 @@
       "rank": "B"
     },
     "copy": "貝飾りが伝える縄文九州の拠点",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2521,7 +2521,7 @@
       "rank": "B"
     },
     "copy": "九州東部と瀬戸内を結ぶ縄文の貝塚",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2552,7 +2552,7 @@
       "rank": "A"
     },
     "copy": "「東の縄文」を知る、国内最大級の貝塚",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2848,7 +2848,7 @@
     "address": "和歌山県田辺市東陽31-1（高山寺貝塚：田辺市稲成町糸田）",
     "description": "縄文時代早期の押型文土器の標式「高山寺式土器」の出土地として知られる貝塚。西日本の縄文早期編年を考えるうえで不可欠な記録を残しています。出土資料は近隣の田辺市立歴史民俗資料館で展示されています（※月曜・第4木曜・祝日翌日・年末年始休館）。",
     "url": "https://wakayama-bunkazai.jp/bunkazai/bunkazai-spot-684/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -2879,7 +2879,7 @@
     "address": "鳥取県米子市福市461-20",
     "description": "山陰を代表する縄文前期（約6,000年前）の低湿地遺跡「目久美（めぐみ）遺跡」や早期の「上福万遺跡」の出土品を無料展示。縄文海進期の内湾性貝類やクジラ類の骨、大型魚漁の鹿角斧などから、照葉樹林と海辺の暮らしを学べます（※火曜・祝翌日・年末年始休館）。",
     "url": "https://www.yonagobunka.net/kouko/information/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -2910,7 +2910,7 @@
     "address": "島根県松江市鹿島町名分1355-4",
     "description": "山陰最大級の縄文貝塚・国指定史跡「佐太講武（さだこうぶ）貝塚」の出土資料と迫力ある貝層剥ぎ取り断面を常設展示（佐太神社隣接）。日本海沿岸の海産資源と広域交流を学べます（※月曜［祝日の場合翌日］・年末年始休館。2027年1月18〜23日は展示替休館予定）。",
     "url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_bunkazaika/rekishi_bunkazai/1/2704.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -2941,7 +2941,7 @@
     "address": "山口県熊毛郡平生町大字平生町193-4（岩田遺跡：平生町大字佐賀）",
     "description": "山口県内では数少ない縄文時代のムラの実態を伝える重要遺跡・岩田遺跡（縄文中期〜弥生・古墳時代まで継続）の出土品を展示。瀬戸内海西部の狩猟採集生活から農耕生活への移行期を知る貴重な資料群を収蔵しています（※月曜・年末年始休館、祝日は事前確認推奨）。",
     "url": "https://www.town.hirao.lg.jp/soshiki/kyouikuiinkai/shakaikyoiku/toshokan/1526605753386.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器"
@@ -3093,7 +3093,7 @@
     "address": "宮城県宮城郡七ヶ浜町境山二丁目1番12号",
     "description": "松島湾南岸に広がる縄文前期〜中期の仙台湾最大級の環状・馬蹄形貝塚（国指定史跡）。東北南部の編年基準「大木（だいぎ）式土器」の標式遺跡で、隣接する七ヶ浜町歴史資料館（無料）で土器変遷や貝層標本を展示（※月曜・年末年始休館。2026年12月14〜18日はLED化工事のため臨時休館）。",
     "url": "https://www.shichigahama.com/history/museum.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -3428,7 +3428,7 @@
     "address": "岩手県一関市花泉町貝鳥（涌津・油島・花泉地内）",
     "description": "縄文時代中期から晩期・弥生時代にかけて形成された貝塚（1966年岩手県指定史跡）。発掘調査で多数の埋葬人骨（90体以上とされる）が出土したことで知られ、東北南部における貝塚形成と葬送・生業の実態を解明する上で重要な遺跡です。",
     "url": "http://www.bunka.pref.iwate.jp/archive/hist491",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
     ],
@@ -3458,7 +3458,7 @@
     "address": "福島県喜多方市塩川町常世字原田",
     "description": "会津地方の縄文時代早期を代表する貝殻文土器「常世（とこよ）式土器」の標式遺跡（福島県指定史跡「常世原田遺跡」）。東北地方における縄文早期土器編年の確立に重要な役割を果たした学術的価値の高い遺跡です（※史跡の正式所在地は旧塩川町＝現・喜多方市塩川町常世）。",
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/39611",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器"
     ],
@@ -3488,7 +3488,7 @@
     "address": "福島県いわき市常磐藤原町手這50-1（寺脇貝塚：いわき市小名浜字古湊・字寺ノ脇）",
     "description": "太平洋に突き出した小名浜の丘陵上に営まれた縄文時代後期〜晩期の貝塚で、いわき市を代表する貝塚遺跡。親潮と黒潮が交わる豊かな漁場での海洋生業を物語る出土品は福島県指定重要文化財に指定されています。遺跡本体は現在住宅団地（港ケ丘団地）となっており、出土品はいわき市考古資料館（入館無料・第3火曜［祝日の場合翌日］・1/1休館）で展示されています。",
     "url": "https://iwaki-museum.com/3d/17/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -3610,7 +3610,7 @@
     "address": "神奈川県横浜市都筑区見花山15・35周辺（出土品展示：横浜市歴史博物館）",
     "description": "港北ニュータウン開発に伴う調査で発見された、旧石器時代〜縄文時代草創期（約1万2,000〜1万5,000年前）を主体とする複合遺跡。復元土器32個体を含む約3,000点の草創期土器・石器（横浜市指定文化財）が一括出土し、土器出現期の様相を示す屈指の資料群です。遺跡本体は宅地化されており、出土品は横浜市歴史博物館や東京国立博物館で展示されています。",
     "url": "https://rekihaku.yokohama-history.org/events/10/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器",
       "博物館"
@@ -4306,7 +4306,7 @@
     "address": "熊本県宇土市岩古曽町（国道3号松橋バイパス周辺）",
     "description": "宇土半島基部の貝塚群の一つで、他の遺跡では残存しない貴重な情報を大量に包含する宇土市指定史跡の貝塚。近隣の国指定史跡・轟貝塚とあわせ、九州の縄文文化を知る上で極めて重要度の高い遺跡です。",
     "url": "https://www.city.uto.lg.jp/museum/article/view/46/338.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
       "土器"
@@ -4429,7 +4429,7 @@
     "address": "沖縄県沖縄市仲宗根町26-1（関連展示：沖縄市立郷土博物館 沖縄市上地2-19-6）",
     "description": "沖縄本島中部に立地する縄文時代の重要貝塚（沖縄市指定記念物・史跡）。1974年の発見以来、沖縄国際大学により5次にわたる発掘調査が行われ、沖縄先史時代の解明に大きな成果をもたらしました。関連資料は沖縄市立郷土博物館（入館無料・月曜・公休日・年末年始休館）で展示されています（※貝塚現地に駐車場なし）。",
     "url": "https://online.bunka.go.jp/heritages/detail/610453",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "土器"
@@ -4676,7 +4676,7 @@
     "address": "岩手県宮古市崎山第1地割16番地1",
     "description": "崎山貝塚縄文の森公園複合施設内に整備された史跡公園と「宮古市崎山貝塚縄文の森ミュージアム」。貝塚から出土した貴重な縄文土器や骨角器などの展示に加え、縄文時代の動物や人々の暮らしを映像化した大型プロジェクションマッピングを見学できます（※9:00〜17:00・最終入館16:30。月曜［祝日の場合翌平日］・毎月末日［12月は28日］・年末年始休館。大人200円・学生150円・高校生以下無料）。",
     "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/spo_bunka/1/1/1153/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
       "博物館",
@@ -4832,7 +4832,7 @@
     "address": "千葉県船橋市飯山満町1丁目1337番2他・米ケ崎町",
     "description": "東京湾東岸部で最古の貝塚として知られる船橋市初の国指定史跡。現地には説明看板が設置され（天気の良い日は富士山も遠望可能）、発掘された貝塚の一部や関連展示は近隣の飛ノ台史跡公園博物館（ID:034）で見学することができます。",
     "url": "https://online.bunka.go.jp/heritages/detail/598709",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -4863,7 +4863,7 @@
     "address": "千葉県松戸市小金原8丁目（関連展示：松戸市立博物館 千葉県松戸市千駄堀671）",
     "description": "縄文時代中期から後期・晩期にかけて形成され、ハマグリやサルボウなどの貝類が出土した貝塚遺跡。貝塚から徒歩約20分の位置にある松戸市立博物館（9:30〜17:00・月曜［祝休日の場合翌日］・館内整理日・年末年始休館、常設展一般300〜310円・高大150円・中学生以下無料）にて、松戸の縄文文化に関する展示を見学できます。",
     "url": "https://www.city.matsudo.chiba.jp/m_muse/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -4894,7 +4894,7 @@
     "address": "千葉県袖ケ浦市飯富3545-5ほか（関連展示：袖ケ浦市郷土博物館 袖ケ浦市下新田1133）",
     "description": "千葉県袖ケ浦市に位置する国指定史跡の縄文貝塚。袖ケ浦公園内に所在する袖ケ浦市郷土博物館（入館無料［特別展有料］、9:00〜17:00・月曜［祝日の場合開館］・祝日翌日・年末年始休館）では、古代から近代までの地域の歴史や文化を模型や写真を用いて解説しています。",
     "url": "https://www.city.sodegaura.lg.jp/soshiki/hakubutsukan/kyoudohakubutsukanriyou.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -5080,7 +5080,7 @@
     "address": "長崎県対馬市峰町佐賀（関連展示：峰町歴史民俗資料館 対馬市峰町三根451）",
     "description": "長崎県対馬市の東海岸に位置する貝塚遺跡で、出土品は国の重要文化財に指定されています。現在、遺跡現地自体の見どころはほぼありませんが、近隣の峰町歴史民俗資料館（無料・9:00〜17:00・年末年始休館）にて佐賀貝塚出土の土器などが展示されており、当時の暮らしを知ることができます。",
     "url": "https://nagasaki-bunkanet.jp/institution/%E5%B3%B0%E7%94%BA%E6%AD%B4%E5%8F%B2%E6%B0%91%E4%BF%97%E8%B3%87%E6%96%99%E9%A4%A8/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "博物館",
@@ -5280,7 +5280,7 @@
     "address": "北海道札幌市厚別区厚別町小野幌53-2",
     "description": "「森のちゃれんが」の愛称で親しまれる道立総合博物館。総合展示第1テーマ「北海道120万年物語」で北東アジアの視点から北海道の縄文文化を紹介し、国宝「中空土偶（函館市）」や重文「動物形土製品（千歳市）」等の道内代表資料は精巧な複製や3Dモデルで常設展示。開館5〜9月9:30〜17:00、10〜4月9:30〜16:30（入館30分前まで）、月曜休（祝日の場合は翌平日）・年末年始休。一般800円、高大生300円、中学生以下・65歳以上無料。",
     "url": "https://www.hm.pref.hokkaido.lg.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土偶",
@@ -5348,7 +5348,7 @@
     "address": "宮城県多賀城市高崎1-22-1",
     "description": "JR国府多賀城駅に隣接し、旧石器から近現代まで東北地方全体の歴史を総合展示室で紹介。仙台湾・三陸海岸を代表する国重要文化財「里浜貝塚出土品」「田柄貝塚出土品」の実物（製塩土器や高度な加工技術を示す骨角器など）を公開し、テーマ展示室でも随時特集を組む（展示替あり）。開館9:30〜17:00（発券16:30まで）、月曜休（祝日の場合は翌平日）・年末年始休。常設展一般500円、小・中・高・大学生無料。",
     "url": "https://www.thm.pref.miyagi.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -5488,7 +5488,7 @@
     "address": "群馬県高崎市綿貫町992-1",
     "description": "県立公園「群馬の森」内に立地。常設展の通史展示「原始」コーナーでは、旧石器時代から温暖な縄文時代の定住生活へ至る歩みを、県内出土の縄文土器・石器・土偶・耳飾りなどの実物資料と模型・映像で分かりやすく解説する（同館所蔵の国宝は古墳時代の「綿貫観音山古墳出土品」）。開館9:30〜17:00（入館16:30まで）、月曜休（祝日の場合は翌日）・展示替期間・年末年始休。常設展一般300円、高大生150円、中学生以下無料。",
     "url": "https://grekisi.pref.gunma.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -5555,7 +5555,7 @@
     "address": "神奈川県横浜市都筑区中川中央1-18-1",
     "description": "横浜の原始から開港期までをたどる常設展の縄文コーナーでは、縄文土器の誕生や狩猟・採集・漁労に支えられた人々の暮らし、土器や石材の広域交流を実物資料とパネルで紹介。特に都筑区・茅ヶ崎貝塚の貝層を樹脂で固めて剥ぎ取った実物標本は見応え十分で、隣接の大塚・歳勝土遺跡公園も散策できる。開館9:00〜17:00（券売16:30まで）、月曜休（祝日の場合は翌平日）・年末年始休。常設展一般400円、高大生200円、小中学生100円。",
     "url": "https://rekihaku.yokohama-history.org/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -5660,7 +5660,7 @@
     "address": "石川県金沢市中戸町18-1",
     "description": "県内の発掘調査成果をもとに石川の古代を解き明かす展示室と「古代体験ひろば」を備えた総合センター。1階展示室で県内出土の縄文〜古墳時代の土器・石器などの実物資料を解説するほか、屋外には復元竪穴住居や縄文農園、野焼き広場を整備し、勾玉・縄文アクセサリーづくりや火おこしを無料で体験できる。開館9:00〜17:00（入館16:30まで）、年末年始（12/29〜1/3）・展示替期間休館。入館・体験料無料。",
     "url": "https://www.ishikawa-maibun.net/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -5764,7 +5764,7 @@
     "address": "滋賀県近江八幡市安土町下豊浦6678",
     "description": "2025年春に第1・2常設展が「安土城と信長・戦国」テーマへ刷新された一方、回廊展示では琵琶湖の重要縄文遺跡「粟津湖底遺跡」の貝塚剥ぎ取り断面実物や遺物整理作業を通年公開。さらに企画展示室での特別陳列「滋賀の縄文・弥生・古墳時代」等で県内出土の縄文土器・石器の実物を随時紹介している。開館9:00〜17:00（入館16:30まで）、月曜休（祝日の場合は翌日）・年末年始休。常設展大人600円、大学生360円、小中高生無料。",
     "url": "https://azuchi-museum.or.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -5798,7 +5798,7 @@
     "address": "京都府京都市上京区今出川通大宮東入元伊佐町265-1",
     "description": "市登録文化財の旧西陣織物館を活用し、京都市埋蔵文化財研究所の発掘成果約1,000点を公開。2階常設展示室では旧石器から江戸時代までの土器変遷を時代別に展示し、京都市内で発掘された縄文時代の住居跡や縄文土器・石器を実物・写真パネル・レプリカで解説。本物の出土品に触れられるオープン展示も人気。開館9:00〜17:00（入館16:30まで）、月曜休（祝日の場合は翌平日）・年末年始（12/28〜1/3）休。入館無料。",
     "url": "https://www.kyoto-arc.or.jp/museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器",
@@ -5832,7 +5832,7 @@
     "address": "島根県出雲市大社町杵築東99-4",
     "description": "出雲大社東隣に立地し、約1年半の改修を経て2026年10月1日にリニューアルオープン。出雲・石見・隠岐の3地域を通史で俯瞰できる常設展では、縄文時代の森を伝える「三瓶小豆原埋没林」の輪切り実物標本など山陰の先史文化と自然環境を紹介（同館所蔵の国宝は荒神谷・加茂岩倉遺跡の弥生青銅器群）。開館3〜10月9:00〜18:00、11〜2月9:00〜17:00（入館30分前まで）、第1・3火曜休。一般680円、大学生450円、小中高生220円。",
     "url": "https://www.izm.ed.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "埋没林",
@@ -5866,7 +5866,7 @@
     "address": "福岡県小郡市三沢5208-3",
     "description": "九州の歴史と大宰府史跡等の調査研究を担う県立施設。第1展示室「旧石器・縄文時代―狩猟と採集―」では、北部九州特有の大型槍先形石器をはじめ、草創期から晩期に至る縄文土器の変遷、低地出土の木製品、貝塚出土の骨角牙器など福岡地域ならではの縄文実物資料を常設展示（大宰府関連の重文も展示）。開館9:30〜16:30（入館16:00まで）、月曜休（祝日の場合は翌日）・年末年始休。第1・3展示室は一般210円、高大生150円、中学生以下・65歳以上無料。",
     "url": "https://kyureki.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -5900,7 +5900,7 @@
     "address": "熊本県熊本市中央区古京町3-2",
     "description": "熊本城西側に位置する総合博物館。「未来へつなぐ熊本の記憶」をテーマに約4,100点を常設展示し、1階歴史展示室に設けた「縄文土器コーナー」を中心に、旧石器・縄文時代から近現代に至る熊本の歴史を実物資料で辿る（所蔵の重要文化財は「免田才園古墳出土品」など古墳時代以降）。2階では熊本の自然史も紹介。開館9:00〜17:00（入場16:30まで）、月曜休（祝日の場合は翌日）・年末年始休。一般400円、高大生300円、小中学生200円。",
     "url": "https://kumamoto-city-museum.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -5967,7 +5967,7 @@
     "address": "北海道札幌市中央区南22条西13丁目1-1",
     "description": "札幌市中央図書館に併設された埋蔵文化財の拠点。札幌市内の遺跡から出土した旧石器・縄文・続縄文・擦文・アイヌ文化期の土器や石器を時代別に常設展示し、続縄文文化のK135遺跡の復元ジオラマも見どころ。入館無料・予約不要。開館8:45〜17:15、祝日・振替休日（5/3〜5・11/3は開館）・年末年始休館（土日開館）。",
     "url": "https://www.city.sapporo.jp/s356/8607.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6243,7 +6243,7 @@
     "address": "群馬県渋川市北橘町下箱田784-2",
     "description": "資料展示室・収蔵展示室・遺跡情報室・体験学習室・図書室を備えた県民開放型の学習施設。群馬県内の発掘調査で出土した縄文土器や石器を豊富に公開し、土器の3D公開も行う。体験学習室（日〜木曜・要事前申込・材料費実費）では研究員の指導で縄文土器・土偶・耳飾り・勾玉づくりや秋の野焼き体験が楽しめる。入館無料・予約不要。開館9:00〜17:00、土曜・祝日・年末年始休館（※日曜は資料展示室のみ開室、収蔵展示室は平日のみ）。",
     "url": "https://gunmaibun.org/excavation",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6278,7 +6278,7 @@
     "address": "埼玉県所沢市北野2-12-1",
     "description": "所沢市内160か所以上の遺跡から発掘された旧石器時代の石器や縄文土器などを収蔵・復元・展示する調査拠点。「ところざわ埋文まつり」などの普及イベントも開催し、国指定天然記念物ミヤコタナゴの保護増殖にも取り組んでいる。入館無料・予約不要。開館は平日（月〜金曜）8:30〜17:15、土日祝休館。",
     "url": "https://www.city.tokorozawa.saitama.jp/shisetu/bunka/maizobunkazaichosacenter.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6378,7 +6378,7 @@
     "address": "神奈川県横浜市栄区野七里2-3-1",
     "description": "旧小学校校舎を活用した横浜市内の埋蔵文化財発掘・公開拠点。常設展示室「遺跡が語る横浜の歴史」やエントランス展示で、横浜市内遺跡から発掘された多彩な縄文土器・石器・勾玉などの考古資料を無料で公開している。入館無料・予約不要（受付で記帳・シューズカバー着用）。開館は平日（月〜金曜）9:00〜17:00、土日祝休館。",
     "url": "https://maibun.yokohama-history.org/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6552,7 +6552,7 @@
     "address": "福井県福井市渕4-748",
     "description": "第1〜第3展示室を備え、福井市内各地の発掘調査で出土した縄文時代から江戸時代までの特徴的な土器や遺物を常設公開する施設。「ふくいのときのながれ」「いにしえの暮らしとマツリ」などの展示に加え、勾玉づくり・火おこし・土器づくり等の体験コーナーも備える。予約不要。開館は平日（月〜金曜）9:00〜17:00、土日祝・年末年始休館。",
     "url": "https://www.city.fukui.lg.jp/kyoiku/gakusyu/sgakusyu/p018693.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6652,7 +6652,7 @@
     "address": "静岡県静岡市清水区横砂東町33-2",
     "description": "1階が一般公開スペースとなっており、静岡市内出土の旧石器・縄文時代から江戸時代までの遺物を時代順に常設展示する拠点。ギャラリーでの企画展・速報展や無料ギャラリートークも開催している。入館無料・予約不要。開館は平日（月〜金曜）および毎月第1・第3日曜の9:00〜16:30（第1・第3日曜以外の土日祝・年末年始休館）。",
     "url": "https://www.city.shizuoka.lg.jp/s6725/s005183.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6686,7 +6686,7 @@
     "address": "静岡県浜松市浜名区引佐町井伊谷616-5",
     "description": "浜松市内の埋蔵文化財発掘調査と公開を担う拠点。2階展示室で常設展「奥浜名湖の遺跡と文化財」および「出土品が語る浜松の歴史」を展開し、旧石器・縄文時代から江戸時代までの発掘成果や企画展を公開している（1階は井伊谷城・井伊直虎関連展示）。入館無料・予約不要。開館9:00〜17:00、月曜（祝日は翌平日）・年末年始休館（土日祝開館）。",
     "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/maibun/index.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6719,7 +6719,7 @@
     "address": "静岡県沼津市志下530",
     "description": "旧静浦西小学校跡地へ移転整備された沼津市の埋蔵文化財拠点。常設展示室では沼津市内各地の出土品を公開しており、縄文時代の単独展示コーナーをはじめ弥生土器・高尾山古墳関連資料などを紹介。静岡県埋蔵文化財センターの出張展会場としても活用されている。予約不要。展示室見学は平日（月〜金曜）9:00〜16:30、土日祝休館。",
     "url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/bunkazai.htm",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6855,7 +6855,7 @@
     "address": "奈良県桜井市大字芝58-2",
     "description": "芝運動公園内にあり、桜井市内の発掘調査資料を旧石器〜飛鳥・奈良時代まで時代順に常設展示する拠点。弥生・古墳時代の展示に加え、常設ケースで縄文時代の土器・石器を紹介（速報展では近畿で希少な分銅形土偶も公開）。ロビーでは本物の土器や石器に自由に触れられるハンズオンコーナーも人気。入館料200円（中学生以下無料）・予約不要。開館9:00〜16:30、月火（祝日は開館）・祝翌日・年末年始休館（土日祝開館）。",
     "url": "https://www.city.sakurai.lg.jp/sosiki/kyouikuiinkaijimukyoku/maizoubunkacenter/maibun.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -6957,7 +6957,7 @@
     "address": "岡山県岡山市北区西花尻1325-3",
     "description": "吉備中山の南山腹に位置する岡山県の発掘公開拠点。本館1階展示室では数万箱の収蔵品から約400点の出土品を常設展示しており、県内各地の発掘調査で出土した縄文土器や石器を通史の中で鑑賞できるほか、年数回の企画展示も開催。入館無料・予約不要。開館9:00〜17:00、年末年始・臨時休館日のみ休館（土日祝開館）。",
     "url": "https://www.pref.okayama.lg.jp/site/kodai/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -7025,7 +7025,7 @@
     "address": "岡山県倉敷市福田町古新田940",
     "description": "複合学習施設「ライフパーク倉敷」内にあり、旧石器時代から中世までの倉敷市内出土の土器・石器を時代順に常設展示する施設。土器の復元を体験できるパズルコーナーや保存処理室・遺物整理室も備える。入館無料・予約不要。開館9:00〜17:15、月曜（祝日は翌平日）・年末年始休館（土日祝開館）。",
     "url": "https://www.kurashiki-oky.ed.jp/lpk-maizo-bunkazai-c/index_2_2_2.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -7196,7 +7196,7 @@
     "address": "宮崎県宮崎市神宮2-4-4",
     "description": "宮崎県総合博物館に隣接する普及展示窓口。エントランスホール展示室で県内最新の発掘成果を常時公開しており、南九州の縄文早期を代表する前平式土器などの公開実績があるほか、本物の縄文土器に触れながら文様や形の変遷を学ぶ講座も実施している。入館無料・予約不要。開館9:00〜17:00、年末年始・特別整理期間休館（※隣接の総合博物館は火曜休館のため事前確認推奨）。",
     "url": "https://www.miyazaki-archive.jp/maibun/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -7366,7 +7366,7 @@
     "address": "北海道北斗市本町1-1-1",
     "description": "北斗市総合分庁舎2階にあり、旧石器・縄文時代（早期〜晩期）から続縄文・擦文・アイヌ文化期まで市内の歴史を体系展示。縄文土器・土偶・石器の実物展示が充実し、「かお」の無い土偶等の企画展も開催する。入館無料・予約不要。開館9:00〜17:00、月曜（祝日は開館し翌日休）・年末年始休館。",
     "url": "https://www.city.hokuto.hokkaido.jp/docs/8007.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -7533,7 +7533,7 @@
     "address": "北海道久遠郡せたな町瀬棚区本町651",
     "description": "北海道指定有形文化財「南川遺跡出土の遺物」（続縄文時代・恵山文化の墳墓群から出土した土器・石器群）を所蔵・公開する道南日本海側の続縄文葬制を知る重要拠点（※開館日時・料金は来館前に町へ要確認）。",
     "url": "https://donan-museums.jp/archives/3721",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -7695,7 +7695,7 @@
     "address": "北海道石狩市弁天町30-4",
     "description": "海・川・石狩川河口域の自然と歴史を軸に、「縄文時代の砂丘の人々」の暮らしと河口・砂丘域の出土遺物を常設展示する資料館。自然環境と縄文集落の関係をわかりやすく解説する。入館料300円（中学生以下無料）・予約不要。開館9:30〜17:00、火曜（祝日は翌平日）・年末年始休館。",
     "url": "https://www.city.ishikari.hokkaido.jp/museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -7728,7 +7728,7 @@
     "address": "北海道室蘭市陣屋町2-4-25",
     "description": "埋蔵文化財を含む約22,000点を収蔵展示し、噴火湾の「本輪西遺跡」など縄文時代前期〜続縄文時代の豊富な出土品を公開する無料資料館（館内撮影不可）。入館無料・予約不要。開館10:00〜16:00、月曜・祝翌日・年末年始および冬期休館（1/20〜3/19）あり。",
     "url": "https://www.city.muroran.lg.jp/culture/?content=1516",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -7795,7 +7795,7 @@
     "address": "北海道伊達市梅本町57-1",
     "description": "伊達市の縄文文化、アイヌ文化、武家文化を通史で常設展示する総合ミュージアム。世界遺産・北黄金貝塚や噴火湾文化研究所とあわせて伊達の先史からの歴史を俯瞰できる。入館料300円（小中学生200円）・予約不要。開館9:00〜17:00、月曜（祝日は翌日）・年末年始休館。",
     "url": "https://www.iburi.pref.hokkaido.lg.jp/hk/kks/ainu/191601.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -7827,7 +7827,7 @@
     "address": "北海道沙流郡平取町字二風谷",
     "description": "二風谷遺跡群など沙流川流域の発掘調査で出土した縄文時代〜続縄文・擦文・アイヌ文化期の遺物を展示し、日高西部における先史からの流域文化を無料で学べる歴史館。入館無料・予約不要。開館9:00〜16:30、月曜（祝日は翌平日）・年末年始休館。",
     "url": "https://www.biratori-ainu-culture.com/trip/sarugawa-museum/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器",
@@ -7861,7 +7861,7 @@
     "address": "北海道日高郡新ひだか町静内山手町",
     "description": "新ひだか町図書館に併設された無料博物館。日高管内で希少な縄文時代の土偶を含む出土文化財を常設展示し、祈りの造形をテーマにした企画展なども充実する。入館無料・予約不要。月曜・祝翌日・年末年始休館（※開館時間は事前確認推奨）。",
     "url": "https://www.hidaka.pref.hokkaido.lg.jp/hk/kks/hidakamuseum.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -8192,7 +8192,7 @@
     "address": "北海道網走市桂町1-1-3",
     "description": "昭和11年（1936年）創設の国登録有形文化財の洋風建築に、縄文・続縄文・オホーツク・擦文文化期の各時代の出土遺物を網羅展示する歴史ある博物館。分館モヨロ貝塚館と併せて巡ると網走の先史通史が完結する。入館料120円（小中学生60円）・予約不要。開館9:00〜17:00（11〜4月は〜16:00）、月曜・祝日・年末年始休館。",
     "url": "https://www.city.abashiri.hokkaido.jp/site/kyodo/1245.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -8225,7 +8225,7 @@
     "address": "北海道網走郡美幌町字美禽253-4",
     "description": "美幌地域の自然と歴史・埋蔵文化財を常設展示し、充実した特別展・調査研究活動を展開する町立博物館。常設展400円（高校生以下無料・企画展のみ無料）・予約不要。月曜・年末年始休館。",
     "url": "https://www.town.bihoro.hokkaido.jp/site/museum/2631.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器",
@@ -8258,7 +8258,7 @@
     "address": "北海道紋別市幸町3-1-4",
     "description": "オホーツク海中部沿岸の出土文化財をはじめ、紋別の歴史・産業・自然を無料で常設展示する市立博物館。入館無料・予約不要。開館9:30〜17:00、月曜・祝翌日（土日除く）・年末年始休館。",
     "url": "https://mombetsu.jp/sisetu/bunkasisetu/hakubutukan/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -8357,7 +8357,7 @@
     "address": "北海道川上郡標茶町字塘路1-12",
     "description": "釧路湿原・塘路湖畔に建ち、湿原縁辺の縄文時代を中心とした町内出土の考古資料と地域の自然・歴史を常設展示する博物館。開館9:30〜16:30、月曜（7・8月無休）・年末年始および冬期休館あり（11月下旬〜4月下旬）。",
     "url": "http://www.town.shibecha.hokkaido.jp/~kyodokan/top1/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -8389,7 +8389,7 @@
     "address": "北海道根室市花咲港209",
     "description": "旧海軍の赤レンガ通信施設を活用し、本土最東端・根室半島の出土文化財（土偶・縄文〜オホーツク文化遺物）から歴史・自然までを無料で常設展示する資料館。入館無料・予約不要。開館9:30〜16:30、月曜・祝日（月曜祝日の場合は翌平日も休）・年末年始休館。",
     "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -8625,7 +8625,7 @@
     "address": "秋田県大館市釈迦内字獅子ヶ森1",
     "description": "米代川流域の豊かな縄文文化を伝え、秋田県指定有形文化財（縄文時代後期考古資料）をはじめとする大館市内出土の土器・石器・土偶を常設展示。大湯環状列石（鹿角市）と伊勢堂岱遺跡（北秋田市）の中間に位置し、秋田県北の縄文遺跡群を結ぶ拠点となる。入館料は一般330円・高大生220円・小中学生110円。開館9:00〜16:30（入館16:00まで）、月曜（祝日の場合は翌日）・年末年始休館。",
     "url": "https://www.city.odate.lg.jp/museum",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "県指定文化財",
@@ -8726,7 +8726,7 @@
     "address": "青森県平川市光城2丁目30-1",
     "description": "平川市文化センター（タカシン文化センター）内にあり、平川市内の遺跡から出土した多彩な縄文土器・土偶の実物資料と丁寧な解説パネルを常設展示。津軽南部の縄文文化を気軽に学べる穴場スポット。入館無料・予約不要（※日祝は担当職員不在）。開館9:00〜17:00、月曜（祝日の場合は翌日）・年末年始休館。",
     "url": "https://www.city.hirakawa.lg.jp/bunka/bunka/kyoudoshiryoukan.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -8759,7 +8759,7 @@
     "address": "青森県十和田市大字奥瀬字中平61-8",
     "description": "十和田市内の寺上遺跡・明戸遺跡・中里(2)遺跡・高見遺跡・切田前谷地遺跡などから出土した縄文時代〜室町時代の土器・石器を歴史コーナーで常設展示。青森県埋蔵文化財調査センター「あおもり縄文カード」配布対象館でもある。入館無料・予約不要。開館9:00〜17:00、月曜・年末年始休館。",
     "url": "https://www.city.towada.lg.jp/bunka/bunka/kyoudokan.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -8792,7 +8792,7 @@
     "address": "岩手県陸前高田市高田町字並杉300-1",
     "description": "東日本大震災津波からの復興を経て再建された総合博物館。市内出土の縄文土器・石器を通じて三陸沿岸の豊かな漁撈文化と自然環境を紹介し、希少な有機質遺物（編み籠とクルミ殻）も収蔵する。学芸員による解説対応も好評。入館無料（特別展は有料の場合あり）・予約不要。開館9:00〜17:00（入館16:30まで）、月曜（祝日の場合は翌日）・年末年始休館。",
     "url": "https://www.city.rikuzentakata.iwate.jp/soshiki/kyouikusoumuka/hakubutsukan/riyouannai/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "土器",
@@ -9092,7 +9092,7 @@
     "address": "秋田県山本郡三種町鹿渡字東小瀬川51",
     "description": "土笛出土で知られる高石野遺跡など三種町の縄文資料と町指定有形文化財（縄文時代晩期考古資料）を展示する歴史民俗資料館。近隣の「道の駅ことおか（サンバリオ）」でも縄文土器展示コーナーや土笛づくり体験が楽しめる。※開館時間・休館日は三種町公式サイトで事前確認推奨。",
     "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/2/233.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土笛",
@@ -9125,7 +9125,7 @@
     "address": "秋田県横手市雄物川町沼館字高畑366",
     "description": "旧石器時代から現代までの横手の歴史を時代別に常設展示し、市内遺跡から出土した縄文土器・石器を公開。秋田県埋蔵文化財センターとの連携展示や考古特別展も継続的に開催する秋田県南の拠点施設。入館料は一般100円・高大生50円・中学生以下無料。開館9:00〜17:00（※公式時刻要確認）、月曜・祝翌日・年末年始休館。",
     "url": "https://www.city.yokote.lg.jp/shisetsu/1001528/1005103.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -9158,7 +9158,7 @@
     "address": "秋田県仙北市田沢湖生保内字男坂68",
     "description": "JR田沢湖駅の2階にあり、旧田沢湖郷土史料館から移設された縄文時代の「潟前遺跡」「黒倉遺跡」などの出土品（縄文土器・石器・天然アスファルト等）および秋田県指定有形文化財（縄文時代中期考古資料）を常設展示。新幹線待ち時間にも立ち寄れる抜群のアクセス。入館無料・予約不要。開館9:00〜16:00、年中無休。",
     "url": "https://www.city.semboku.akita.jp/citizens/12_07.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "県指定文化財",
@@ -9294,7 +9294,7 @@
     "address": "宮城県名取市増田1丁目7-37",
     "description": "「考古の展示室」と「歴史・民俗の展示室」の2室を備え、考古展示室の第1ゾーンで旧石器〜縄文時代のくらしを独立展開。宇賀崎貝塚・金剛寺貝塚・野田山遺跡・今熊野遺跡など名取市内出土の縄文文化財を無料で常設公開している。入館無料・予約不要。開館9:00〜17:00、月曜（祝日の場合は翌日）・年末年始休館。",
     "url": "https://natori-shiryokan.jp/tenji/145/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -9396,7 +9396,7 @@
     "address": "山形県飽海郡遊佐町藤崎字千代ノ藤2-2",
     "description": "鳥海山麓・庄内北部の縄文文化を伝える国指定史跡「小山崎遺跡」などの出土品を保管・公開する埋蔵文化財拠点。ケースに入っていない資料を間近で観察できる点が特徴で、現地展示施設のない三崎山遺跡の補完見学にも好適。入館無料・要事前予約（遊佐町教委文化係）。平日10:00〜12:00・13:00〜15:30（土日祝休館）。",
     "url": "https://www.town.yuza.yamagata.jp/archive/contents-837",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "埋蔵文化財センター",
       "国指定史跡",
@@ -9564,7 +9564,7 @@
     "address": "福島県南相馬市原町区牛来字出口194",
     "description": "市内に200か所以上の縄文遺跡を擁する南相馬市の総合博物館。市指定有形文化財の縄文土器群を管理し、同市小高区の「浦尻貝塚 貝塚観察館」と連動した縄文企画展や普及活動も展開している（※本館常設展の縄文出陳点数は公式サイトをご確認ください）。一般300円・高校生200円・小中学生100円。9:00〜16:45（入館16:00まで）、月曜（祝休日の場合は翌平日）・野馬追翌日・年末年始休館。",
     "url": "https://www.city.minamisoma.lg.jp/portal/culture/museum/index.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -9597,7 +9597,7 @@
     "address": "福島県河沼郡会津坂下町大字青木字青木139",
     "description": "会津盆地西部の発掘調査・保存を担う町立埋蔵文化財センター。一般公開の常設展示室で原始・縄文から近世に至る町内遺跡の出土品を時代別に展示し、テーマ企画展も随時開催している。奥会津・やないづ縄文館との周遊拠点にも好適。観覧無料・平日予約不要。開館は平日9:00〜16:30（土日祝・年末年始休館）。",
     "url": "https://www.town.aizubange.fukushima.jp/soshiki/30/11654.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -9631,7 +9631,7 @@
     "address": "茨城県水戸市緑町2-1-15",
     "description": "2階常設展「茨城の歴史をさぐる」の原始・古代コーナーで、県内出土の石器や土器をジオラマ・映像とともに体系的に紹介する県立博物館です。上高津貝塚の貝層はぎ取り標本や冬木貝塚の人骨など実物資料が充実し、茨城の貝塚・低湿地文化の入り口に最適です。通常期は一般180円・満70歳以上90円・高校生以下無料（企画・特別展は別料金）。9:30〜17:00（入館16:30まで）、月曜（祝日の場合は翌日）・年末年始等休館。",
     "url": "https://rekishikan-ibk.jp/exhibition/permanent/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -9697,7 +9697,7 @@
     "address": "茨城県稲敷市八千石18-1",
     "description": "椎塚貝塚・福田貝塚など縄文後・晩期の著名な貝塚を擁する霞ヶ浦南岸の資料館です。常設展「生活の始まりと文化の交流」では、福田貝塚出土の国指定重要文化財「人面装飾付注口土器」の精巧な複製（原品は東京国立博物館蔵）や、幸田・幸田台遺跡の出土遺物を展示しています。入館無料、開館時間は9:00〜17:00（入館16:30まで）。月曜・祝日・各月末金曜・年末年始休館。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.inashiki.lg.jp/page/page000756.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -9731,7 +9731,7 @@
     "address": "茨城県取手市吉田383",
     "description": "直径約2メートルの土坑から100体近くの人骨が発見された縄文後期の市指定文化財・中妻貝塚をはじめ、市内約90か所の遺跡出土品を調査・保管・公開する専門拠点です。中妻貝塚の食卓や祈りをテーマにした企画展も多数開催しています。開館時間は9:00〜17:00（入場16:30まで）、原則土日祝・年末年始（12月29日〜1月3日）休館（企画展中は土日開館の場合あり）。※最新の入館料・開館状況は公式サイトをご確認ください。",
     "url": "https://www.city.toride.ibaraki.jp/maibun/shisetsu/001.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "埋蔵文化財センター",
       "貝塚"
@@ -9762,7 +9762,7 @@
     "address": "茨城県鹿嶋市粟生2242-1",
     "description": "鹿嶋市の埋蔵文化財公開拠点です。第一展示室では旧石器時代から古墳時代までの市内出土遺物を常設展示しており、縄文土器や土偶の実物資料を鑑賞できるほか、原始・古代の出土品に直接触れられる体験要素も備えています。入館無料（管理棟にて受付）。開館時間は9:00〜16:30（入館16:00まで）、休館日は土日祝・年末年始（12月28日〜1月4日）です。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://cs-kashima.jp/maibun/sub010",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -9796,7 +9796,7 @@
     "address": "茨城県北相馬郡利根町大字中谷967",
     "description": "約8,000〜9,000年前の縄文時代早期を代表する花輪台貝塚（利根町早尾）から出土した貝類や遺物の一部、日本最古級のヴィーナス型土偶に関連する資料を常設展示しています。館内では解説放送が流れ、利根川下流域の初期縄文文化をじっくり学べます（館内撮影禁止）。入館無料、開館時間は9:00〜16:30。休館日は月・火曜・祝日・年末年始・館内整理日です。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/bunkashisetsu/page000168.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -9894,7 +9894,7 @@
     "address": "栃木県小山市乙女1-31-7",
     "description": "常設展「小山の文化のあゆみ」の古代コーナーで、発掘成果をもとに復元した乙女不動原北浦1号住居の竪穴住居展示をはじめ、市内遺跡から出土した縄文土器・土偶・装身具の実物資料を多数公開しています。国史跡・寺野東遺跡とあわせた周遊にも好適です。常設展無料（企画展は有料）。9:00〜17:00（入館16:30まで）、月曜（祝日除く）・祝日翌日・第4金曜・年末年始（12月29日〜1月3日）等休館です。",
     "url": "https://www.city.oyama.tochigi.jp/museum/exhibition/page002426.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土偶",
@@ -9927,7 +9927,7 @@
     "address": "栃木県佐野市大橋町2047",
     "description": "常設展示ホール「佐野の源流をたずねて」において、上林遺跡の旧石器時代資料に続く形で、佐野市内・周辺の縄文時代実物出土資料を常設展示しています。市内の遺跡を取り上げたテーマ展など考古資料の普及活動も盛んです。常設展無料（企画展時は大人330円・学生以下無料）。開館時間は9:00〜17:00、月曜（祝日開館・翌日休館）・祝日翌日・毎月末日・年末年始（12月29日〜1月3日）休館です。",
     "url": "https://sano-haku.com/jyousetutenji/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土偶",
@@ -9994,7 +9994,7 @@
     "address": "栃木県足利市東砂原後町1055",
     "description": "出土遺物の整理作業場を兼ねる足利市の考古展示拠点です。市内90か所の縄文遺跡から出土した土偶・縄文土器・石器を、古墳時代の形象埴輪や副葬品とともに保存状態の良好な実物で常設公開しており、職員による解説も受けられます。入館無料。開館時間は火〜金曜13:00〜16:00、土曜10:00〜16:00。日曜・月曜・祝日翌日・年末年始（12月29日〜1月3日）休館です。",
     "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000170/p000882.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -10093,7 +10093,7 @@
     "address": "群馬県渋川市北橘町真壁246-1",
     "description": "旧石器時代から現代までの北橘地域の歩みを時代別に紹介する資料館です。分郷八崎遺跡から出土した躍動感あふれる焼町式土器・勝坂式土器をはじめ、縄文時代の耳飾りなどの実物資料が充実し、夏休みには土器づくり教室も開かれます。入館料は大人200円・大高生100円・中学生以下・65歳以上無料。開館時間は10:00〜16:00、月・火曜（祝日除く）・祝日翌日・年末年始（12月28日〜1月4日）休館です。",
     "url": "https://www.city.shibukawa.lg.jp/kyouiku/000135/000140/p000272.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -10126,7 +10126,7 @@
     "address": "群馬県渋川市赤城町勝保沢1107",
     "description": "館内5展示室のうち考古展示室において、国指定史跡「瀧沢石器時代遺跡」の出土品を中心に、「赤城の縄文造形」として縄文土器や石器類を時代順に常設展示しています。赤城山南西麓の濃密な縄文文化を、国史跡・黒井峯遺跡の展示とあわせて堪能できます。大人200円・大高生100円・中学生以下・65歳以上無料。10:00〜16:00、月・火曜（祝日除く）・祝日翌日・年末年始（12月28日〜1月4日）休館です。",
     "url": "https://www.city.shibukawa.lg.jp/kyouiku/000135/000140/p000253.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -10190,7 +10190,7 @@
     "address": "群馬県藤岡市白石1291-1",
     "description": "国指定史跡・白石古墳群の中に立地し、旧石器〜中世を通史展示する歴史館です。縄文セクションは密度が高く、彩色が鮮明に残る土偶をはじめ、勝坂式・加曽利E式系の縄文土器、石棒、岩版、耳飾りなど多彩な実物遺物を間近に鑑賞できます。常設展無料（企画展は有料の場合あり）。9:00〜17:00（最終入館16:30）、年末年始（12月27日〜1月4日）のみ休館と訪れやすさも魅力です。",
     "url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/bunkazaihogo/3/2/1058.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "重要文化財",
@@ -10224,7 +10224,7 @@
     "address": "群馬県吾妻郡長野原町大字林1464-3",
     "description": "八ッ場ダム建設に伴う26年間の大規模発掘調査の成果を公開するため、2021年春に開館したミュージアムです。天明3年（1783年）の浅間山噴火に伴う天明泥流を主軸としつつ、ダム建設地一帯から出土した多数の縄文土器も常設展示しています。土日祝には学芸員の無料解説を実施。一般600円・小中学生400円・未就学児無料。9:00〜16:30（最終入館16:00）、水曜（祝日の場合は翌日）・年末年始休館です。",
     "url": "https://www.town.naganohara.gunma.jp/yamba-museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器"
@@ -10289,7 +10289,7 @@
     "address": "埼玉県さいたま市岩槻区本町2-2-34",
     "description": "昭和初期の旧岩槻警察署庁舎を活用した資料館です。国指定重要文化財「みみずく土偶」（東京国立博物館蔵）を出土した国指定史跡・真福寺貝塚の出土品の一部を見学できるほか、さいたま市や県内の土偶を紹介する企画展も盛んです。入館無料、開館時間は9:00〜16:30。月曜（祝日除く）・祝休日翌日・年末年始（12月28日〜1月4日）等休館です。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -10323,7 +10323,7 @@
     "address": "埼玉県桶川市川田谷4405-4",
     "description": "「台地と道」を基本テーマとする常設展示において、国指定重要文化財「埼玉県後谷遺跡」の出土品をはじめ、市内発掘の縄文土器などの考古資料を展示しています。「埼玉縄文カード」参加館でもあり、南関東の縄文時代晩期を理解するうえで欠かせない施設です。入館無料、開館時間は9:00〜16:30。月曜（祝日の場合は翌日）・年末年始等休館。※最新の休館日・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.okegawa.lg.jp/soshiki/kyoiku/rekishi/rekishi/15075.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -10387,7 +10387,7 @@
     "address": "埼玉県蓮田市黒浜2801-1",
     "description": "縄文時代前期（約6,000年前）の全国的標式遺跡である関山貝塚や、国指定史跡・黒浜貝塚を含む黒浜貝塚群の出土品を展示しています。県指定文化財「黒浜貝塚群出土品」を展示の核に、貝類・魚骨・獣骨・土器・石器・装飾品を紹介するほか、発掘速報展も実施。休館日は月曜・奇数月末日・祝日（一部除く）。※最新の入館料・開館時間・アクセスは公式サイトをご確認ください。",
     "url": "https://www.city.hasuda.saitama.jp/kyoiku/bunkazai/tenjikan/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -10421,7 +10421,7 @@
     "address": "埼玉県さいたま市大宮区高鼻町2-1-2",
     "description": "さいたま市域の歴史・考古・民俗資料を総合的に収集・展示する博物館です。常設展示室と郷土学習・体験コーナーを備え、縄文関連の展示やイベントも開催するなど、県都の地域考古発信拠点として親しまれています。入館無料、開館時間は9:00〜16:30。休館日は月曜（祝日除く）・祝休日翌日・年末年始（12月28日〜1月4日）等です。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.saitama.lg.jp/004/005/004/005/008/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -10452,7 +10452,7 @@
     "address": "千葉県千葉市中央区青葉町955-2",
     "description": "「房総の自然と人間」をテーマとする千葉県の総合基幹博物館です。全国最多の貝塚を擁する千葉の特性を象徴する展示として、常設展「房総の歴史」では有吉北貝塚の巨大な「貝層剥ぎ取り断面」をはじめ、房総各地の考古・自然資料を公開しています。通常期は一般300円・高大生150円・中学生以下・65歳以上無料。9:00〜16:30（最終入館16:00）、月曜（休日の場合は翌平日）・年末年始休館です。",
     "url": "https://www.chiba-muse.or.jp/NATURAL/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -10483,7 +10483,7 @@
     "address": "千葉県市原市能満1489",
     "description": "2022年秋に市原市フィールドミュージアムの中核拠点として開館しました。大規模縄文貝塚の西広貝塚や、竪穴住居跡51棟と大量の土器・土製品が出土した市指定史跡・祇園原貝塚の遺物を常設展示しています。土日祝には発掘体験や貝輪・勾玉づくりも実施。常設展は一般300円・高校生200円・中学生以下無料。9:00〜17:00（最終入館16:30）、月曜（祝日の場合は翌平日）・年末年始休館です。",
     "url": "https://www.imuseum.jp/rekisi_museum/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -10582,7 +10582,7 @@
     "address": "千葉県柏市大島田48-1",
     "description": "柏市役所沼南庁舎2階に設けられた展示室で、縄文時代に多くの集落が形成された柏市域の発掘成果と多数の縄文土器を紹介しています。出山遺跡の発掘調査速報展など、最新の調査成果を活かした企画展示の充実ぶりも魅力です。開館時間は9:30〜17:00、休館日は月曜（祝日除く）ほか。※最新の入館料・展示状況・アクセスは公式サイトをご確認ください。",
     "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/tenji/kyodoshiryotenji/deyama2025.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -10613,7 +10613,7 @@
     "address": "千葉県鎌ケ谷市中央1-8-31",
     "description": "原始・古代から現代までを4つのコーナーで構成する常設展示のうち、第1コーナー「土にきざまれた鎌ケ谷（原始〜中世）」において、市内遺跡から出土した縄文土器などの考古資料を常設展示しています。駅から近く立ち寄りやすい点も魅力です。開館時間は9:00〜17:00、月曜・祝日（月曜祝日の場合は火曜も休館）・年末年始（12月29日〜1月3日）休館。※最新の入館料は公式サイトをご確認ください。",
     "url": "https://www.city.kamagaya.chiba.jp/smph/sisetsu/kyoudoshiryokan/jousetsu00.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器"
@@ -10678,7 +10678,7 @@
     "address": "東京都文京区本郷7-3-1",
     "description": "日本の学術研究標本や貴重な考古資料を幅広く収蔵する総合大学博物館です。本郷本館では歴史ある研究コレクションや特別展示を無料で公開しており、都心で学術研究の奥深さに触れられます。開館時間は10:00〜17:00（最終入館16:30）、原則土日祝休館（特別展示期間中は土曜開館日あり）。※最新の開館カレンダーおよび縄文資料の展示状況は公式サイトをご確認ください。",
     "url": "https://www.um.u-tokyo.ac.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -10710,7 +10710,7 @@
     "address": "東京都品川区大井6-11-1",
     "description": "2024年4月にリニューアルオープンした区立歴史館です。エドワード・S・モースが発掘した「日本考古学発祥の地」大森貝塚（徒歩5分）に関する資料や、縄文時代の模型・出土品をはじめ、原始から近現代までの品川の歴史を常設展示しています。入館料は一般100円・小中学生50円。開館時間は9:00〜17:00（最終入館16:30）、月曜（祝日の場合は翌平日）・年末年始休館です。",
     "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_shinagawa_morse_omori.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -10839,7 +10839,7 @@
     "address": "東京都町田市下小山田町4016",
     "description": "約900か所の遺跡を擁する町田市の考古資料・発掘調査記録の収蔵拠点です。展示室では市域の歴史を特徴づける縄文時代の資料を中心に公開しており、夏休みには本物の縄文土器や石器に触れられる特別開室も実施しています。入館無料、10:00〜16:00。開室日は毎月第2・第4土日祝（7・8月は毎週土日祝開室、12月28日〜1月4日休室）です。",
     "url": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/cul/cul08.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -10872,7 +10872,7 @@
     "address": "東京都あきる野市二宮1151",
     "description": "二宮神社に隣接して建つ考古専門資料館です。あきる野市内で発掘された縄文時代の土器や石器などの生活用具を中心に約150点の考古遺物を展示しており、秋川流域・西多摩地域の縄文文化をわかりやすく学べます。駅近で立ち寄りやすいのも魅力。入館無料、開館時間は10:00〜16:00。年末年始（12月27日〜1月4日）および定例休館あり。※最新の休館日は公式サイトをご確認ください。",
     "url": "https://www.city.akiruno.tokyo.jp/0000001066.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -10905,7 +10905,7 @@
     "address": "東京都国分寺市西元町1-13-10",
     "description": "おたかの道湧水園内に位置し、史跡武蔵国分寺跡のガイダンスに加え、展示室2「国分寺市の文化財」で市重要有形文化財の縄文土器と硬玉製大珠を常設展示しています。恋ヶ窪遺跡など豊かな湧水に恵まれた国分寺の縄文文化を体感できます。大人100円・中学生以下無料（湧水園入園料）。9:00〜17:00（最終入園16:45）、月曜（祝日の場合は翌平日）・年末年始休館です。",
     "url": "https://www.city.kokubunji.tokyo.jp/shisetsu/kouen/1005196/1004239.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -10938,7 +10938,7 @@
     "address": "東京都府中市南町6-32",
     "description": "本館常設展示の原始・古代コーナーにおいて、府中市域で見つかった旧石器・縄文・弥生・古墳時代の出土品を紹介しています。コーナー中央には約1万1,000年前の縄文時代早期の集落を再現した展示が設けられ、多摩川流域における初期縄文人の暮らしを視覚的に学べます。月曜等休館。※最新の入館料・開館時間・アクセスは公式サイトをご確認ください。",
     "url": "https://www.fuchu-cpf.or.jp/museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "石器"
@@ -11002,7 +11002,7 @@
     "address": "東京都板橋区赤塚5-35-25",
     "description": "2020年1月に常設展示室をリニューアルオープンした区立資料館です。板橋区内で出土した縄文土器をはじめとする考古資料から、古文書・民俗資料・移築古民家までを幅広く収蔵・展示し、地域の歴史を通史的に紹介しています。入館無料（特別展は有料の場合あり）。開館時間は9:30〜17:00（最終入館16:30）、月曜（祝日の場合は翌平日）・年末年始休館です。",
     "url": "https://www.city.itabashi.tokyo.jp/kyodoshiryokan/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器",
@@ -11034,7 +11034,7 @@
     "address": "東京都世田谷区世田谷1-29-18",
     "description": "代官屋敷の敷地内に建つ、東京23区で最初の区立登録博物館です。原始・古代から現代に至る世田谷の歴史を常設展示しており、区内の発掘調査で出土した縄文土器などの考古遺物を間近に鑑賞できるほか、土器をモチーフにした体験講座も展開しています。入館無料、開館時間は9:00〜16:30。月曜・祝日（月曜祝日の場合は翌日も休館）・年末年始休館です。",
     "url": "https://www.city.setagaya.lg.jp/02423/9013.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -11066,7 +11066,7 @@
     "address": "東京都新宿区西早稲田1-6-1",
     "description": "約5万点の美術・学術資料を収蔵する會津八一記念博物館の分館として、大隈記念タワー10階「125記念室」で考古学・民族資料を展示しています。日本の縄文文化や古墳調査、大学各キャンパスの遺跡発掘調査資料を紹介。入館無料、開館時間は10:00〜17:00。休館日は大学の開館日程に準拠します。※最新の開館日程・展示状況は公式サイトをご確認ください。",
     "url": "https://www.waseda.jp/culture/aizu-museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -11097,7 +11097,7 @@
     "address": "東京都八丈島八丈町大賀郷1186",
     "description": "国登録有形文化財の建物を耐震・展示改修し、2025年10月にリニューアルオープンした資料館です。約1,500点の展示資料に島内出土の先史時代の縄文土器を含み、3面マルチプロジェクション映像も交えて八丈島の歴史を紹介しています。倉輪遺跡と併せて巡りたい離島縄文の拠点です。一般500円・町民100円・中学生以下無料（現金のみ）。9:00〜16:30、年中無休です。",
     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/minzokushiryoukan/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器"
@@ -11161,7 +11161,7 @@
     "address": "神奈川県横浜市中区南仲通5-60",
     "description": "国重要文化財・史跡の旧横浜正金銀行本店本館を活用し、改修工事を経て2026年10月に再開館した県立博物館です。常設展「さがみの古代に生きた人びと」では、県内の集落址・貝塚・洞窟からの出土品を中心に旧石器・縄文時代からの歩みを体系的に展示しています。常設展一般300円・学生200円・高校生・65歳以上100円・中学生以下無料。9:30〜17:00（最終入館16:30）、月曜（祝日開館）・年末年始休館です。",
     "url": "https://ch.kanagawa-museum.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -11226,7 +11226,7 @@
     "address": "神奈川県横須賀市深田台95",
     "description": "三浦半島の自然と人文を網羅する中核総合博物館です。神奈川県指定重要文化財の考古資料（ツノガイ小玉素材等）を所蔵するほか、県内の発掘調査出土品をテーマとする埋蔵文化財企画展も開催しており、東京湾口の海洋性縄文文化を学べます。入館無料、開館時間は9:00〜17:00。休館日は月曜（祝日の場合は翌平日）・年末年始（12月29日〜1月3日）です。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.museum.yokosuka.kanagawa.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -11259,7 +11259,7 @@
     "address": "神奈川県平塚市浅間町12-41",
     "description": "「相模川流域の自然と文化」をテーマとする人文・自然の総合博物館です。平塚市域および相模川下流域の考古資料を幅広く扱い、平塚ゆかりの考古名品を集めた特別展も開催するなど、地域の縄文文化に触れられる拠点です。入館無料（プラネタリウムは18歳以上200円）。9:00〜17:00（最終入館16:30）、月曜（祝日の場合は火曜）・毎月末日・年末年始・6月頃燻蒸期間休館です。",
     "url": "https://hirahaku.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -11290,7 +11290,7 @@
     "address": "神奈川県小田原市城内7-8",
     "description": "小田原城址公園内に位置し、市内の歴史・考古・民俗・自然資料を展示する文化館です。1階展示室では縄文前期の羽根尾貝塚などを擁する小田原市域の土器関連資料を紹介しており、おだわらデジタルミュージアムの3D公開とも連携しています。入館無料、開館時間は9:00〜17:00（最終入館16:30）。年末年始（12月28日〜1月3日）・臨時休館あり。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/kyodo/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -11354,7 +11354,7 @@
     "address": "神奈川県厚木市下川入1366-4",
     "description": "地学・考古学・歴史学・民俗学・自然科学の5分野（8コーナー）で構成された基本展示室で、太古から現在までの厚木を総合紹介しています。中荻野成井田遺跡から出土した縄文土器の実物などを展示し、素材の質感や風合いを間近に観察できます。開館時間は9:00〜17:00（最終入館16:30）、毎月最終月曜（祝日の場合は翌平日）・年末年始休館。※最新の入館料・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.atsugi.kanagawa.jp/atsugicitymuseum/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -11385,7 +11385,7 @@
     "address": "神奈川県茅ヶ崎市堤3786-1",
     "description": "「大地と人の物語」をテーマに、縄文時代の海、鎌倉時代の旧相模川橋脚、近世以降まで茅ヶ崎の自然と歴史を総合展示しています。市内遺跡の発掘調査成果の展示会や、文化財3Dコンテンツ・バーチャルツアーの公開も充実しています。常設展無料（企画展は有料の場合あり）。9:00〜17:00（最終入館16:30）、月曜（祝日の場合は翌平日）・年末年始休館。※最新の開館時間・アクセスは公式サイトをご確認ください。",
     "url": "https://chigamu.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -11450,7 +11450,7 @@
     "address": "山梨県笛吹市御坂町成田1501-1",
     "description": "日本遺産関連館。常設展示の縄文コーナーでは、他に類例のない渦巻文のみで構成された山梨県指定文化財「桂野遺跡出土大型深鉢土器」や関西系の鉢形土器など、甲府盆地の多彩な縄文文化を紹介しています。常設展は一般520円・大学生220円・高校生以下および65歳以上無料。9:00〜17:00（入館16:30まで）、火曜・祝日の翌日・年末年始休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "http://www.museum.pref.yamanashi.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -11482,7 +11482,7 @@
     "address": "山梨県韮崎市藤井町南下條786-3",
     "description": "八ヶ岳南麓・七里岩台地上に立地し、韮崎市内に密集する縄文集落遺跡の出土品をはじめとする考古・民俗資料を展示しています。最大の象徴は後田遺跡から出土した仮面土偶「ウーラ」で、山梨を代表する土偶の一つとして親しまれています。入館無料、9:00〜16:30（木曜は13:00〜16:30）。月曜・木曜午前・祝日振替日・年末年始休。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/bunkazaitanto/2_1/1270.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土偶",
@@ -11643,7 +11643,7 @@
     "address": "長野県諏訪市中洲171-2",
     "description": "日本遺産構成施設であり、構成文化財「諏訪地域考古資料（藤森栄一蒐集品）」を擁する博物館です。霧ヶ峰高原と諏訪湖を望む市内の遺跡から出土した縄文土器・石器や長野県宝を多数展示し、縄文時代から諏訪信仰へと続く地域史を紹介。「すわ大昔情報センター」や体験コーナーも併設します。一般310円・小中学生150円、9:00〜17:00（入館16:30まで）、月曜・祝日の翌日・年末年始休。",
     "url": "https://suwacitymuseum.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -11740,7 +11740,7 @@
     "address": "長野県諏訪郡原村17217-1611",
     "description": "建築家・村野藤吾設計の美術館に併設された「原村歴史民俗資料館」で、縄文時代前期の大規模祭祀遺跡・国指定史跡「阿久遺跡」をはじめ原村内の縄文土器や石器、玦状耳飾などを常設展示しています。日本遺産構成施設として八ヶ岳西南麓の縄文文化を伝える拠点です。大人510円・小中学生250円、9:00〜17:00（最終16:30）、年末年始・展示替え期間休。",
     "url": "https://www.vill.hara.lg.jp/sightseeing/facility/61036.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器"
@@ -11771,7 +11771,7 @@
     "address": "長野県松本市中山3738-1",
     "description": "古墳と縄文遺跡が集中する中山地区の考古拠点です。常設展示では松本平で最盛期を迎えた縄文時代中期の華やかな土器を間近に観察でき、後晩期の「エリ穴遺跡」コーナーも設置。触れる土器片や土器パズル、耳飾り試着、火おこし体験も充実しています。大人200円・中学生以下無料、9:00〜17:00（入館16:30まで）。12〜2月は土日祝のみ開館。※最新の休館日・料金は公式サイトをご確認ください。",
     "url": "https://matsu-haku.com/kouko/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -11867,7 +11867,7 @@
     "address": "長野県飯田市上郷別府2428-1",
     "description": "飯田・下伊那地方の旧石器時代から平安時代までの考古資料を時代順に紹介する伊那谷の拠点です。縄文展示では狩猟採集生活を立体的に表した「縄文カレンダー」や、上郷地区など近隣遺跡から出土した土器・石器を通して地域の精神文化を探ることができます。一般200円・高校生以下無料、9:30〜17:00（受付16:30まで）、月曜・祝日の翌日・年末年始・展示替え休。",
     "url": "https://www.city.iida.lg.jp/site/bunkazai/kouko.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -11963,7 +11963,7 @@
     "address": "長野県佐久市中込2913",
     "description": "佐久地域の埋蔵文化財調査拠点に併設され、リニューアル整備された考古遺物展示室です。約3万2千年前からの佐久平の歴史をたどる出土品をはじめ、近年の発掘調査遺物や寺畑遺跡の石器など、原始・古代の考古資料を見学できます。入館無料、平日9:00〜17:00開館（土日祝・年末年始休）。※平日のみ開館のため、最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.saku.nagano.jp/bunka/bunkazai/isekishutudohin.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -12025,7 +12025,7 @@
     "address": "長野県上伊那郡箕輪町中箕輪10286-3",
     "description": "2024年9月にリニューアルオープンし、入館無料となった総合郷土博物館です。2階の歴史展示室（考古・歴史展示室）では、発掘調査で出土した時代ごとの土器・石器などの考古資料や長野県宝・町有形文化財指定資料を中心に約400点を常設展示しています。入館無料、9:00〜17:00、月曜・祝日の翌日・年末年始休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.town.minowa.lg.jp/soshiki/bunka_sport/gyomu/10/1306.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -12192,7 +12192,7 @@
     "address": "新潟県佐渡市八幡2041",
     "description": "約1,200か所の埋蔵文化財包蔵地を有する佐渡島の総合博物館です。2階の自然・考古・歴史・民俗展示室で、佐渡島の縄文時代以降の土器・石器や遺跡資料を常設展示し、離島独自の縄文・貝塚文化を伝えています。予約不要の勾玉づくり体験（有料）も実施。大人500円・小中学生200円、8:30〜17:00（入館16:30まで）、年末年始休。",
     "url": "https://www.city.sado.niigata.jp/site/museum/457.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_sado_obsidian_jade.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -12291,7 +12291,7 @@
     "address": "新潟県東蒲原郡阿賀町両郷甲2200",
     "description": "阿賀野川上中流域・下越地域の縄文文化を発信する資料館です。常設展示に加え、縄文時代中期（約5,000年前）の「原遺跡」出土土器群と複式炉レプリカの展示や、阿賀野市との合同企画展など地域密着の考古展示を継続しています。入館無料、10:00〜16:00、月火曜・年末年始休。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/373.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器",
@@ -12323,7 +12323,7 @@
     "address": "新潟県阿賀野市福永910",
     "description": "阿賀野川中下流域の縄文文化拠点です。縄文時代後期（約4,000年前）の「土橋遺跡」の発掘調査成果を中心に、新潟県内最大級のハート型土偶や焼人骨などの貴重な考古資料を紹介してきました。入館無料、9:30〜16:30、原則土日祝のみ開館（平日は5名以上で1週間前までに要電話予約）・年末年始休。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/shogaigakushu/3/5/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -12355,7 +12355,7 @@
     "address": "新潟県見附市学校町2-7-9",
     "description": "国指定史跡「耳取遺跡」から出土した縄文土器を中心とした考古資料を常設展示するほか、見附市の歴史・民俗資料も紹介している資料館です。中越地域の縄文史跡の出土品を間近に見学できます。10:00〜17:00（入館16:30まで）、月曜（祝日は翌平日）休、12月1日〜2月末日は冬期休館。※入館料や最新の開館状況は公式サイトをご確認ください。",
     "url": "https://www.city.mitsuke.niigata.jp/soshiki/4/2530.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器"
@@ -12386,7 +12386,7 @@
     "address": "新潟県妙高市大字五日市1123-6",
     "description": "原始・古代から現代までの妙高地域の歩みを紹介する資料館です。約1万年以上前の旧石器時代や縄文時代以降の石器・土器を、雪国の生活用具とともに展示しています。入館無料、9:30〜16:00、土日祝休（平日開館）、12月16日〜3月31日は冬期休館。※開館日や最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.myoko.niigata.jp/docs/845.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -12418,7 +12418,7 @@
     "address": "静岡県富士宮市長貫747-1",
     "description": "縄文時代草創期〜早期の日本最古級の定住集落跡とされる大鹿窪遺跡の土器・石器をはじめ、富士宮市内発掘の石鏃や祭祀具を公開する埋蔵文化財拠点です。ガラスなしで実物土器を間近に観察できるオープン展示（撮影可）が大きな魅力。見学無料、9:00〜17:00（入館16:30まで）、土日祝・年末年始休。※最新の開館状況は公式サイトをご確認ください。",
     "url": "https://www.city.fujinomiya.lg.jp/citizen/llti2b000000otmp.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -12450,7 +12450,7 @@
     "address": "愛知県刈谷市逢妻町4丁目25-1",
     "description": "2019年開館の博物館。県内でも縄文遺跡・貝塚が多い刈谷の特色を活かし、常設展示「歴史ひろば」冒頭に縄文時代コーナーを設けています。芋川遺跡出土の深鉢形土器など多彩な出土遺物と体験型展示で、海産資源に恵まれた縄文人の暮らしを伝えます。常設展無料（企画展別料金）、9:00〜17:00、月曜（祝日は開館）・祝日の翌日・年末年始休。",
     "url": "https://www.city.kariya.lg.jp/rekihaku/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -12549,7 +12549,7 @@
     "address": "岐阜県関市小屋名1989",
     "description": "岐阜県百年公園内の県立総合博物館。人文展示室「岐阜のあゆみ」冒頭の「縄文時代のくらし」で竪穴建物や狩猟採集の生活を紹介し、自然展示室の最終氷期動物化石やブナ原生林ジオラマと併せて縄文期の古環境を体感できます。一般330〜370円程度・高校生以下無料（特別展別途）、4〜10月9:00〜16:30／11〜3月9:30〜16:30（入館16:00まで）、月曜・年末年始休。※最新料金は公式サイトをご確認ください。",
     "url": "https://www.gifu-kenpaku.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "石棒"
@@ -12580,7 +12580,7 @@
     "address": "三重県津市一身田上津部田3060",
     "description": "三重県埋蔵文化財センター保管資料の公開窓口も担う県立総合博物館です。基本展示室や特集展示を通じ、装飾豊かな縄文土器、草創期〜早期の石鏃・石錐などの石器、食生活や墓にまつわる出土品を紹介しています。基本展示室は一般520円・学生310円・高校生以下無料。9:00〜17:00（入室16:30まで）、月曜（祝日は翌平日）・年末年始休。",
     "url": "https://www.bunka.pref.mie.lg.jp/MieMu/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -12645,7 +12645,7 @@
     "address": "石川県金沢市出羽町3-1",
     "description": "国指定重要文化財の赤煉瓦棟を活用した歴史博物館。常設展示第1展示室「森と海に生きる縄文人」では、能登町新保遺跡出土の石槍や後晩期の呪具、七尾市三引遺跡の骨をもとに復元した縄文犬模型などを展示し、石川県の豊かな縄文文化を紹介しています。常設展一般300円・大学生および65歳以上240円・高校生以下無料、9:00〜17:00。※休館日等は公式サイトをご確認ください。",
     "url": "https://www.ishikawa-rekihaku.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "重要文化財"
@@ -12709,7 +12709,7 @@
     "address": "福井県福井市大宮2-19-15",
     "description": "「歴史ゾーン」「トピックゾーン」「オープン収蔵庫」で越前・若狭全域の通史を紹介する県立基幹博物館です。県内各地の縄文土器をはじめとする考古・歴史資料に触れられます。常設展は一般・大学生100円、高校生以下・70歳以上無料。9:00〜17:00（入館16:30まで）、第2・第4水曜・年末年始休。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://www.pref.fukui.lg.jp/muse/Cul-Hist/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -12740,7 +12740,7 @@
     "address": "静岡県富士市伝法66-2",
     "description": "広見公園内に立地し、「富士に生きる」をテーマに富士市の歴史・文化を紹介する博物館です。天間沢遺跡出土の縄文時代中期深鉢形土器をはじめ、石器・打製石斧・装身具・土偶や市内発掘調査の出土遺物を収蔵・公開しています。入館無料、9:00〜17:00（冬期は16:30閉館の場合あり）、月曜（祝日は開館）・祝日の翌日・年末年始休。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://museum.city.fuji.shizuoka.jp/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土偶",
@@ -12773,7 +12773,7 @@
     "address": "静岡県駿東郡長泉町下土狩1283-11",
     "description": "3万2千年以上前の旧石器から江戸時代までを常設展示し、本物の土器に触れられるコーナーを併設した展示館です。柏窪遺跡出土の五領ヶ台Ⅱb式土器をはじめ、関東と中部高地の様式を併せ持つ隆起文土器や顔面把手付土器、大型石棒、中期土偶などが見どころ。入館無料、9:00〜17:00、月曜（祝日は開館）・年末年始休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.town.nagaizumi.lg.jp/soshiki/syogai/200/1177.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "石棒",
@@ -12807,7 +12807,7 @@
     "address": "静岡県磐田市見付3678-1",
     "description": "磐田市内の遺跡から発掘された土器や石器などの収蔵保管・調査研究拠点です。1階展示スペースでは、旧石器時代から縄文時代、中世に至る市内の代表的な遺跡や遺物の移り変わりを年代順に常設展示しています。入館無料、8:30〜17:00、祝日・年末年始休。※週末の開館状況や最新の展示内容は公式サイトをご確認ください。",
     "url": "https://www.city.iwata.shizuoka.jp/shisetsu_guide/toshokan_bunka/tenji/1003512.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -12839,7 +12839,7 @@
     "address": "愛知県名古屋市瑞穂区山下通5-1",
     "description": "2026年4月22日に開館した大曲輪貝塚のガイダンス・展示施設です。パロマ瑞穂スタジアム1階に整備され、縄文時代前期の貝塚として知られる大曲輪貝塚・大曲輪遺跡の本物の出土資料を常設展示。隣接の「おおぐるわ広場」とあわせて現地で縄文の歴史を体感できます。9:00〜17:00、第3月曜休。※入館料や最新の開館日は公式サイトをご確認ください。",
     "url": "https://www.city.nagoya.jp/kankou/rekishi/1017203/1017387.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -12900,7 +12900,7 @@
     "address": "愛知県知多郡東浦町大字石浜字桜見台18-4",
     "description": "2019年に常設展示をリニューアルし、町内出土遺物や塩づくりなどを3テーマで紹介する郷土資料館です。考古展示では、縄文時代早期「入海式土器」の標識遺跡となった国指定史跡「入海貝塚」をはじめ、町内貝塚や古窯の出土品を実物公開しています。入館無料、9:00〜17:00、月曜（祝日も休館）・年末年始休。※最新の開館状況は公式サイトをご確認ください。",
     "url": "https://www.town.aichi-higashiura.lg.jp/soshiki/kankokoryu/kyodokanko/unohana/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -12997,7 +12997,7 @@
     "address": "岐阜県美濃加茂市蜂屋町上蜂屋3299-1",
     "description": "美濃加茂市の自然・歴史・文化を総合的に紹介する拠点です。常設展示室では市内および近隣市町村の遺跡から出土した本物の縄文土器・石器や弥生土器を展示しており、大きさや質感、内側の様子まで至近距離で観察できる学習環境を備えています。入館無料、9:00〜17:00、月曜（祝日は翌平日）・年末年始休。",
     "url": "https://www.forest.minokamo.gifu.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -13029,7 +13029,7 @@
     "address": "三重県鈴鹿市国分町224",
     "description": "国指定史跡「伊勢国分寺跡」に隣接する考古専門博物館です。常設展示室では鈴鹿市内で発掘された縄文土器をはじめ各時代の考古資料を紹介しており、土日祝には勾玉づくりや土器づくりなどの体験学習も開催しています。常設展は一般・学生200円、小中学生100円、70歳以上無料。9:00〜17:00（入館16:30まで）、月曜・第3火曜・祝休日の翌日・年末年始休。",
     "url": "https://www.city.suzuka.lg.jp/kouko/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器"
@@ -13092,7 +13092,7 @@
     "address": "富山県高岡市西広谷249",
     "description": "呉西地域の連携企画「呉西の縄文ワールド」参画拠点の一つです。高岡市内出土の考古資料を展示するとともに、本物の土器や石器に直接触れて重さや感触を確かめられるコーナーを常設。開館日は毎日、勾玉づくり（参加料200円等）の体験学習も開催しています。観覧無料、9:00〜16:00、月火曜休、12月29日〜2月末日は冬期休館。",
     "url": "https://www.city.takaoka.toyama.jp/soshiki/kyoikuiinkai_bunkazaihogokatsuyoka/1/2/4/2463.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -13124,7 +13124,7 @@
     "address": "富山県砺波市頼成566",
     "description": "「呉西の縄文ワールド」参画施設の一つで、古代豪族・利波臣志留志にちなむ愛称を持つ埋蔵文化財センターです。砺波市内の遺跡出土品を保管・常設展示しており、幅広い世代や子どもにも親しみやすい簡潔な解説構成が特徴です。入館無料、9:00〜17:00、月曜・第3日曜・祝日・年末年始休。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.tonami.lg.jp/section/1770p/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "埋蔵文化財センター",
       "入館無料"
@@ -13155,7 +13155,7 @@
     "address": "石川県河北郡津幡町字清水リ1-1",
     "description": "加賀・能登・越中の三叉路を望む津幡城跡の高台に建つ博物館です。常設展示の第1コーナーでは津幡町内の縄文・弥生遺跡から出土した遺物を紹介し、当時の暮らしぶりを伝えています。国指定史跡「加茂遺跡」の床下展示など古代以降の展示も充実。観覧料100円、10:00〜17:00（入館16:30まで）、月曜（祝日は翌平日）・年末年始・展示替え期間休。",
     "url": "https://www.town.tsubata.lg.jp/shisetsu/rekishiru/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館"
     ],
@@ -13185,7 +13185,7 @@
     "address": "福井県大野市天神町2-4",
     "description": "大野市の縄文時代から近代までの歴史資料を収蔵・常設展示する拠点館です。縄文時代の土器・出土品から始まり、白山信仰・立山信仰の関連資料や幕末大野藩土井家の藩政史料まで、奥越前の通史を一貫して紹介しています。大人400円・中学生以下無料、平日・土曜9:00〜16:00／日祝9:00〜17:00、月曜（祝日は翌日）・祝日の翌日・年末年始休。",
     "url": "https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/hakubutsukan/shisetsu/hakubutsukan/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -13217,7 +13217,7 @@
     "address": "滋賀県草津市下物町109121",
     "description": "B展示室で穴太遺跡の発掘成果をもとに約4,000年前の琵琶湖周辺の森と縄文人の暮らしを実物大ジオラマで再現。滋賀県が誇る木器や漁撈用具の実物コレクションを常設公開するほか、屋外「縄文・弥生の森」を全長150mの「樹冠トレイル」から観察できます。常設展は一般840円・大学生470円・高校生以下無料。開館9:30〜17:00（最終入館16:00）、月曜（祝日は開館）・年末年始休館。",
     "url": "https://www.biwahaku.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_biwako_marukibune.png",
     "tags": [
       "博物館"
     ],
@@ -13279,7 +13279,7 @@
     "address": "京都府京都市左京区吉田本町38",
     "description": "1897年設立以来蓄積された約260万点の学術標本を収蔵する大学博物館です。2階の考古常設展示室で土器や石棺などの考古資料を公開し、京都大学構内や北白川など鴨東エリアの縄文世界を研究・発信する学術中核拠点となっています。入館料は一般400円・大学生300円・高校生以下無料（現金のみ）。開館9:30〜16:30（入館16:00まで）、月・火曜・6月18日・8月第3水曜・年末年始休館。",
     "url": "https://www.museum.kyoto-u.ac.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -13311,7 +13311,7 @@
     "address": "大阪府大阪市中央区大手前4-1-3248",
     "description": "10階から7階へ時代を下りながら「都市おおさか」の歴史を辿る常設展に加え、8階「歴史を掘る」や特集展示室で最新の発掘成果を公開。森の宮遺跡をはじめ河内・大阪市内の縄文土器や、旧鍾秀館収蔵の縄文後期〜晩期土偶コレクションを所蔵します。常設展は大人600円・高大生400円・中学生以下無料。開館9:30〜17:00（入館16:30まで）、火曜（祝日は翌日）・年末年始休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.osakamushis.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -13376,7 +13376,7 @@
     "address": "和歌山県和歌山市吹上1-4-1478",
     "description": "黒川紀章設計の館内で和歌山3万年の歴史を紹介する中核館。常設展冒頭の「貝塚にみる縄文時代の生活」コーナーでは、国指定史跡・鳴神貝塚や高山寺貝塚の出土資料を公開してきました。入館料は一般310円・大学生190円・高校生以下および65歳以上無料（第1日曜無料）。開館9:30〜17:00（入館16:30まで）、月曜（祝日は翌平日）・年末年始・展示替え休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://hakubutu.wakayama.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -13408,7 +13408,7 @@
     "address": "京都府木津川市山城町上狛千両岩85",
     "description": "南山城地域の考古・歴史・民俗を常設展示する京都府立博物館です。木津川市の代表的縄文資料である涌出宮遺跡出土の縄文土器をはじめ、史跡恭仁宮跡の発掘調査で出土した縄文〜古墳時代の遺物なども紹介しています。常設展は一般220円（65歳以上110円）・小中学生50円。開館9:00〜16:30、月曜（祝日は翌平日）・年末年始休館。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.kyoto-be.ne.jp/yamasiro-m/cms/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器"
@@ -13439,7 +13439,7 @@
     "address": "京都府京丹後市丹後町宮10892",
     "description": "京丹後市内から出土した考古資料を中心に、縄文時代から丹後国成立・中世までの流れを9つのコーナーで常設展示しています。石器・土器・玉類などの実物資料を通じて、日本海側・丹後半島に息づいた豊かな縄文〜古代文化を体感できる貴重な稼働拠点です。入館料は大人290円・小中学生150円。開館9:30〜16:00、火曜（祝日は翌平日）・年末年始休館。",
     "url": "https://www.city.kyotango.lg.jp/kodainosato/menu/2704.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器"
@@ -13502,7 +13502,7 @@
     "address": "京都府城陽市寺田今堀1番地",
     "description": "文化パルク城陽西館4階に位置し、旧石器時代から現代までの城陽市の歴史・自然・民俗を通史展示しています。旧石器・縄文期の考古遺物や重要文化財の古墳資料を鑑賞できるほか、土器パズルや勾玉づくりなどの体験学習も充実。開館10:00〜17:00（入館16:30まで）、月曜（祝日は開館）・祝翌日・年末年始休。大人200円・小中学生100円。※最新の料金・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.joyo.kyoto.jp/category/8-3-2-0-0-0-0-0-0-0.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -13534,7 +13534,7 @@
     "address": "大阪府八尾市千塚3-180-1111",
     "description": "縄文時代から近代までの八尾市全域の歴史を常設展示する市立資料館です。生駒西麓・河内地方を代表する恩智遺跡出土の縄文土器をはじめとする市内出土の考古資料を公開しており、河内平野と山麓の縄文文化を実物で辿ることができます。常設展は大人220円・高大生110円・中学生以下および65歳以上無料。開館9:00〜17:00（入館16:30まで）、火曜（祝日は翌日）・年末年始休。",
     "url": "https://rekimin-yao.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -13566,7 +13566,7 @@
     "address": "兵庫県神戸市中央区京町24番地",
     "description": "1階「神戸の歴史展示室」（入場無料）で、約2万年前から現代までの神戸の歩みを海と港の視点から常設展示しています。須磨区最古の縄文早期・境川遺跡の出土資料をはじめ縄文土器を所蔵し、旧居留地・三宮の都心部で気軽に立ち寄れるのが魅力です。開館9:30〜17:30（金・土曜は20:00まで）、月曜（祝日は翌平日）・年末年始・展示替え休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.kobecitymuseum.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -13598,7 +13598,7 @@
     "address": "兵庫県豊岡市日高町祢布808130",
     "description": "祢布ヶ森遺跡に隣接し、2019年に常設展示をリニューアル。「絵で見る歴史」をテーマに、周辺遺跡から出土した縄文〜弥生時代の生活資料や発掘品を分かりやすいイラストとともに紹介しています。但馬地域で縄文実物に触れられる希少な拠点で、土器・勾玉づくり体験も実施。大人500円・高校生200円・小中学生150円。開館9:00〜17:00（入館16:30まで）、水曜（祝日は翌日）・年末年始休。",
     "url": "https://www3.city.toyooka.lg.jp/kokubunjikan/html/gaiyou.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器"
@@ -13691,7 +13691,7 @@
     "address": "奈良県吉野郡吉野町大字宮滝34816",
     "description": "縄文時代早期から人々が暮らした宮滝遺跡のすぐそばに建ち、同遺跡出土の縄文後期土器をはじめ縄文から奈良時代（吉野宮）に至る遺物を常設展示しています。吉野川沿いの現地空間とあわせて奈良南部の縄文文化を学べる要衝です。一般200円・高校生以下および65歳以上100円。3月〜11月の土日祝のみ開館（10:00〜16:00、入館15:30まで）、12月〜2月は冬期休館。",
     "url": "https://www.town.yoshino.nara.jp/soshiki/siryoukan/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -13722,7 +13722,7 @@
     "address": "奈良県橿原市川西町858-1147",
     "description": "常設展示室の第1室「かしはらの夜明け＜縄文〜弥生時代＞」で、橿原市域に人々が集住を始めた縄文晩期から弥生時代の実物考古資料を詳しく紹介しています。実物土器に触れられるハンズオンコーナーや平日の出土品整理・復元作業の見学など体験性も抜群。大人300円・高大生200円・小中学生100円。開館9:00〜17:00（受付16:30まで）、月曜（祝日は翌平日）・年末年始休。",
     "url": "https://www.city.kashihara.nara.jp/soshiki/1059/gyomu/2_2/20685.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -13753,7 +13753,7 @@
     "address": "和歌山県和歌山市湊本町3-2151",
     "description": "常設展「資料が語る和歌山の歴史」で、原始から戦後復興期までの和歌山の歩みを6コーナーで通史展示しています。県内の縄文土器・土偶・石棒など学芸蓄積があり、南海和歌山市駅から徒歩約5分・一般100円と気軽に立ち寄れる歴史拠点です。一般・大学生100円・高校生以下無料。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌日）・祝翌日・年末年始休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "http://www.wakayama-city-museum.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "土偶",
@@ -13785,7 +13785,7 @@
     "address": "鳥取県鳥取市東町2-12435",
     "description": "2024年5月に常設展示をリニューアルした総合博物館です。「旧石器・縄文・弥生時代（鳥取県のあけぼの）」コーナーで県内の先史・縄文資料を体系展示し、布勢遺跡出土の大珠や湖山池周辺の縄文遺跡群など豊富な収蔵実績を持ちます。一般180円・大学生以下および70歳以上無料。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌平日）・祝翌日・年末年始休。※2028年秋〜2031年冬に改修休館予定。",
     "url": "https://www.pref.tottori.lg.jp/265293.htm",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -13881,7 +13881,7 @@
     "address": "広島県三次市小田幸町12266",
     "description": "広島県立みよし風土記の丘に併設され、県内の原始・古代資料約1,000点を公開。縄文コーナーでは福山市の馬取貝塚・洗谷貝塚出土の深鉢形土器、円明寺遺跡の有茎尖頭器・石鏃、神辺御領遺跡の打製石斧など広島全域の代表的な縄文遺物を体系展示しています。常設展は大人200円・大学生150円・高校生以下無料。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌平日）・年末年始・臨時休館あり。",
     "url": "https://www.pref.hiroshima.lg.jp/site/rekimin/tenji-jyoumon.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -13913,7 +13913,7 @@
     "address": "山口県山口市春日町8番2号",
     "description": "理工・地学・生物・天文・歴史・考古の7部門で約35万点を収蔵する総合博物館です。考古部門では県埋蔵文化財センターと連携し、山口県固有と考えられる下関市・的場遺跡出土の縄文土器など県内先史資料を常設展示。一般200円・学生130円・18歳以下および70歳以上無料。開館9:00〜16:30（入館16:00まで）、月曜（祝日は翌平日）・年末年始休。※2027年1〜2月はLED化工事で休館予定。",
     "url": "https://www.yamahaku.pref.yamaguchi.lg.jp/kouko_rekishi.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -13944,7 +13944,7 @@
     "address": "徳島県徳島市八万町向寺山180",
     "description": "2021年8月に常設展示をリニューアルした総合博物館です。「徳島の自然と歴史」13テーマの中で、約2万年前〜1万5千年前の各種石器や、約1万6千年前から弥生開始期に至る縄文土器・石器を体系的に常設展示しています。常設展は大人400円・高大生200円・小中学生100円（祝日は無料、土日・夏休みは高校生以下無料）。開館9:30〜17:00、月曜（祝日は翌日）・年末年始休館。",
     "url": "https://museum.bunmori.tokushima.jp/newgakugei/ooshio/tenji.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -13976,7 +13976,7 @@
     "address": "愛媛県西予市宇和町卯之町4-11-290",
     "description": "全国有数の規模を誇る県立歴史博物館です。2階の歴史展示室「愛媛のあけぼの」では、瀬戸内海が陸地だった旧石器時代から縄文・弥生・古代の暮らしを、県内各地の実物出土品と原寸大の竪穴住居復元模型を組み合わせて立体的に常設展示しています。開館9:00〜17:30（入室17:00まで）、月曜（第1月曜は翌火曜、祝日は翌平日）・年末年始休。※最新の観覧料は公式サイトをご確認ください。",
     "url": "https://www.i-rekihaku.jp/exhibition/jyousetu/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -14007,7 +14007,7 @@
     "address": "高知県南国市岡豊町八幡1099-199",
     "description": "岡豊城跡に立地する高知県の総合歴史博物館です。通常展で旧石器から近現代までを通史展示し、国内最古級の縄文草創期・細隆起線文土器を出土した国指定史跡「不動ガ岩屋洞窟遺跡」の国指定重要文化財資料などを紹介しています。通常展は大人500円・高校生以下無料（企画展時は700円）。開館9:00〜17:00（入館16:30まで）、年末年始（12/27〜1/1）および展示入替休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.kochi-rekimin.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -14039,7 +14039,7 @@
     "address": "鳥取県鳥取市上町88110",
     "description": "2021年4月に地下1階の常設展示室を一新し、実物資料を中心に縄文時代から現代までの鳥取市域（因幡国）の資料約400点を系統的に展示しています。遺跡出土の土器などから縄文期の暮らしを辿れ、無料音声ガイドや体験スペースも充実。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌火曜）・祝翌日・年末年始休、高校生以下無料。※最新の観覧料・展示状況は公式サイトをご確認ください。",
     "url": "https://www.tbz.or.jp/yamabikokan/exhibition/prehistory/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -14071,7 +14071,7 @@
     "address": "鳥取県倉吉市仲ノ町3445-8120",
     "description": "打吹公園内に建つ美術・考古・民俗の総合博物館です。島根県隠岐島久見産の黒曜石製石器や、山陰最古級の縄文土器出土で知られる取木遺跡・中田遺跡の縄文土器を所蔵・紹介し、倉吉周辺の豊かな先史文化を伝えています。入館料は一般220円・高大生110円・中学生以下および70歳以上無料。※最新の開館時間・休館日・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.kurayoshi.lg.jp/5695.htm",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "黒曜石",
@@ -14103,7 +14103,7 @@
     "address": "島根県松江市西川津町106032",
     "description": "中国地方の国立大学でも希少な総合博物館です。約200平方メートルの常設展示室に「古代出雲の世界」などのコーナーを設け、島根大学松江キャンパス内から出土した丸木舟や縄文時代の考古資料を無料で公開しています。地域の縄文学習拠点としても親しまれています。入館無料。開館10:00〜17:00、日曜・祝日・年末年始・入試日等休館。※最新の開館・展示状況は公式サイトをご確認ください。",
     "url": "https://museum.shimane-u.ac.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -14134,7 +14134,7 @@
     "address": "岡山県岡山市南区片岡186130",
     "description": "縄文時代前期の基準となる標式資料を出土し、貝・骨製の腕輪やペンダントなどの装身具、抜歯事例を含む多数の縄文人骨で学術的価値が高い国指定史跡「彦崎貝塚」の出土遺物を中心に常設展示しています。駅徒歩5分で遺跡現地とあわせて訪れたい実物見学拠点です。入館無料。開館9:00〜17:00、月曜（祝日は翌日）・祝翌日・年末年始・文化センター休館日休。",
     "url": "https://www.city.okayama.jp/shisei/0000005149.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -14166,7 +14166,7 @@
     "address": "岡山県倉敷市中央1-3-1322",
     "description": "1950年開館、江戸時代の倉を改装した歴史ある考古専門博物館です。岡山県（吉備地方）の旧石器・縄文・弥生・古墳時代の考古資料を時代順に常設展示しており、縄文早期の押型文土器や石鏃などの調査・保管実績を誇ります。金・土・日・祝日のみ開館（10:00〜15:00）、月〜木曜・年末年始休。一般500円・高大生400円・小中学生300円。※最新の開館・料金状況は公式サイトをご確認ください。",
     "url": "https://www.kurashikikoukokan.com/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -14228,7 +14228,7 @@
     "address": "広島県廿日市市吉和1886番地1144",
     "description": "約4万2,300年前の石器発見で注目される冠遺跡群の至近、吉和ふれあい交流センター内に所在する資料館です。旧吉和村内で出土した旧石器時代の石器、縄文・弥生時代の土器や石器、山村林業の民俗資料を公開し、中国山地高地の先史文化を伝えています。開館9:00〜17:00、月曜休館。※最新の入館料・祝日開館・冬期利用状況は公式サイトをご確認ください。",
     "url": "https://hatsu-navi.jp/experience/yoshiwaminzoku/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -14259,7 +14259,7 @@
     "address": "山口県山口市春日町3番22号",
     "description": "山口県全域の発掘調査・資料整理を担う中核機関です。常設展示や1階エントランス展示を通じて縄文時代から平安時代の県内出土考古資料を公開し、巡回展などでも最新成果を発信しています。隣接する山口県立山口博物館・山口市歴史民俗資料館とあわせて3館連携で回遊できる好立地です。土・日・祝日休館。※最新の開館時間・料金・展示状況は公式サイトをご確認ください。",
     "url": "https://www.y-maibun.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "埋蔵文化財センター"
     ],
@@ -14289,7 +14289,7 @@
     "address": "山口県山口市春日町5-115",
     "description": "山口市の歴史・民俗・考古資料を収集展示する市立資料館です。常設展示で旧石器時代から平安時代の考古資料を中心に公開しており、縄文資料の少ない山口県内で実物を鑑賞できる貴重な拠点となっています。至近の県立山口博物館・県埋文センターとの周遊もおすすめ。一般110円・18歳以下および70歳以上無料。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌平日）・祝翌日・年末年始休。",
     "url": "https://yrekimin.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館"
     ],
@@ -14319,7 +14319,7 @@
     "address": "山口県防府市桑山二丁目1番1号",
     "description": "長年の発掘調査で蓄積された防府市内の出土遺物を保管・展示する資料館です。常設展示の第1コーナー「私たちの社会の始まり」で市内所在の縄文遺跡出土品を紹介し、原始・古代から現代までを11テーマで体系化しています。大人100円・小中学生50円。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌日）・年末年始休。※企画展開催中は2階常設展示休止のため公式サイトをご確認ください。",
     "url": "https://www.city.hofu.yamaguchi.jp/site/kankou-site/kyoudosiryokan-tenji.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館"
     ],
@@ -14381,7 +14381,7 @@
     "address": "香川県さぬき市大川町富田中3286番地",
     "description": "みろく自然公園内に立地し、大川地区周辺の特色ある考古・歴史・民俗資料を系統的に展示しています。さぬき市最古の人類の痕跡である約1万年前の石器（縄文草創期〜早期）や、長尾西上辛立遺跡など地域の縄文時代以降の歩みを紹介する貴重な拠点です。大人100円・小中学生50円。開館9:00〜17:00（入館16:30まで）、水曜（祝日は翌日）・年末年始休。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.sanuki.lg.jp/soshiki/shogaigakushu/gyomu/1/3/2286.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -14413,7 +14413,7 @@
     "address": "福岡県福岡市早良区百道浜3丁目1-127",
     "description": "アジア諸地域との人・もの・文化の交流が育んだ福岡の歴史とくらしを11のコーナーで紹介する地域中核館です。市内の発掘調査で蓄積された縄文土器の変遷など先史資料を収蔵・公開しています。一般200円・高大生150円・中学生以下無料。開館9:30〜17:30（入館17:00まで）、月曜（祝日は翌平日）・年末年始休。※企画展示室2・3は改修休室中（常設展は開館中）。最新情報は公式サイトをご確認ください。",
     "url": "https://museum.city.fukuoka.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_fukuoka_acorn_storage.png",
     "tags": [
       "博物館",
       "土器",
@@ -14445,7 +14445,7 @@
     "address": "福岡県北九州市八幡東区東田2-4-137",
     "description": "「自然と人間の関わりを考える共生博物館」を理念とする自然史・歴史複合博物館です。歴史ゾーンでは自然環境史と接続する形で、山鹿貝塚出土の縄文土器をはじめ北部九州の縄文時代資料を紹介しています。常設展は大人600円・高大生360円・小中学生240円。開館9:00〜17:00（最終入館16:30）、年末年始および1月下旬〜2月上旬頃の害虫駆除期間休館。",
     "url": "https://www.kmnh.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -14512,7 +14512,7 @@
     "address": "佐賀県佐賀市城内1-15-2356",
     "description": "佐賀県の自然史と原始・古代から近現代までの通史を無料で常設展示する中核館です。旧石器時代から始まる考古展示を展開し、白蛇山岩陰遺跡など縄文時代のはじまりや県内最新の発掘成果を発信しています。常設展無料（主催企画展は別途）。開館9:30〜18:00（入館17:30まで）、月曜（祝日は翌日）・年末年始・臨時休館あり。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://saga-museum.jp/museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -14606,7 +14606,7 @@
     "address": "長崎県佐世保市島瀬町6-2274",
     "description": "美術館と博物館を併設し、考古展示室で国指定史跡「泉福寺洞窟」出土の国指定重要文化財「豆粒文土器」や隆起線文土器など、世界最古級の縄文草創期土器・石器群を常設展示しています。5万点超の出土遺物のうち約2,000点が国重要文化財に指定され、土器誕生史を辿る必訪拠点です。常設展無料（特別展は有料）。開館10:00〜18:00（入館17:30まで）、火曜・年末年始休館。",
     "url": "https://shimabi.com/information/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -14672,7 +14672,7 @@
     "address": "長崎県島原市有明町大三東戊138287",
     "description": "縄文時代後期から古代にかけて継続した島原市を代表する「大野原遺跡」の専用展示施設です。発掘調査で見つかった縄文土器を焼成した遺構や多数の縄文土器・考古資料を展示するほか、土器製作を行う縄文人の暮らしをジオラマで再現しています。入館無料（有明文化会館入口事務室で当日受付要）。開館9:00〜17:00、火曜・年末年始休館。",
     "url": "https://www.city.shimabara.lg.jp/page1504.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -14704,7 +14704,7 @@
     "address": "長崎県五島市池田町1番4号",
     "description": "福江城二の丸跡に建ち、福江島を中心とする五島列島の考古・歴史・民俗資料を網羅する総合資料館です。約2万年前の旧石器時代から縄文時代草創期〜晩期にかけて列島内の遺跡から出土した石器・土器などの実物資料を収蔵・公開しています。一般300円・小中高生100円。開館は10〜5月9:00〜17:00、6〜9月9:00〜18:00（入館30分前まで）、年末年始・メンテナンス休館あり。",
     "url": "https://www.city.goto.nagasaki.jp/rekishi/index.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器",
@@ -14736,7 +14736,7 @@
     "address": "熊本県山鹿市鹿央町岩原3085番地",
     "description": "国指定史跡・岩原古墳群の中に安藤忠雄氏の設計で建つ国内初の装飾古墳専門博物館です。県内12カ所の装飾古墳再現展示に加え、館内の考古展示で先土器（旧石器）時代から縄文・弥生・中世までの県内出土遺物を幅広く実物展示しています。一般430円・大学生260円・高校生以下無料。開館9:30〜17:15（入館16:45まで）、月曜（祝日は翌日）・年末年始（12/25〜1/4）休館。",
     "url": "https://kofunkan.pref.kumamoto.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "土器",
@@ -14799,7 +14799,7 @@
     "address": "熊本県天草市五和町二江384109",
     "description": "縄文時代の「沖の原貝塚」の実物出土品を常設展示するほか、縄文時代の土器による塩づくりを再現した製塩装置を公開しています。通詞島周辺に分布する縄文遺跡を背景に、島嶼部・沿岸域における縄文人の海洋資源利用と製塩技術を具体的に学べる特色ある施設です。入館無料。開館8:30〜17:00（最終入館16:30）、月曜・祝翌日・年末年始休館。",
     "url": "https://www.t-island.jp/spot/63",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -14832,7 +14832,7 @@
     "address": "熊本県天草市今釜新町3706番地",
     "description": "天草諸島の歴史・考古資料・民具など約9,000点を所蔵し、古代からの通史と実物の10分の1サイズの生活再現ジオラマを常設展示しています。海岸部採集の石器・土器など海揚がりの考古遺物の公開にも積極的で、島嶼部ならではの先史文化に触れられます。入館無料。開館8:30〜17:00（最終入館16:30）、月曜（祝日は直近平日）・年末年始休館。",
     "url": "https://rekimin.amakusa-web.jp/MyHp/Pub/Free.aspx?CNo=5",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器",
@@ -14896,7 +14896,7 @@
     "address": "大分県中津市三ノ丁1290番地",
     "description": "展示室1で中津市内出土の旧石器・縄文時代から現代までを通史展示する博物館です。山・川・海の生業に関わる道具をケースを通さず間近で観察できる展示工夫や、各時代に沿った「触る展示」、縄文体験学習会など市民参加型の普及活動も充実しています。高校生以上300円・中学生以下無料。開館9:00〜17:00（入館16:30まで）、月曜（祝日は翌日）・年末年始休館。",
     "url": "https://nakahaku.jp/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -14927,7 +14927,7 @@
     "address": "宮崎県宮崎市神宮2丁目4番4号",
     "description": "1階の自然史展示室と2階の歴史・民俗展示室で構成される県内最大の総合博物館です。歴史展示室では約2万年前の旧石器時代から現代に至る宮崎県の通史を時代順に常設展示し、南九州の自然環境と縄文文化の展開を実物資料で体系的に学べます。常設展無料（特別展は有料）。開館9:00〜17:00（入館16:30まで）、火曜・祝翌日・年末年始・定期メンテナンス期間休館。",
     "url": "https://www.miyazaki-archive.jp/museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -14990,7 +14990,7 @@
     "address": "宮崎県都城市都島町803番地",
     "description": "城山公園内に立地し、旧石器時代から現代まで「都城三万年の歴史」を常設展示する資料館です。埋蔵文化財展示の代表格として、土器全面に縄目の文様が施された南九州では極めて珍しい「五十市（いそいち）式土器」を紹介・収蔵し、南九州縄文土器の多様性を伝えています。大人220円・高校生160円・小中学生110円。開館9:30〜17:00（入館16:30まで）、月曜（祝日は翌日）・年末年始休館。",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/history-museum/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -15021,7 +15021,7 @@
     "address": "鹿児島県鹿児島市城山町7-2157",
     "description": "鹿児島城本丸跡に建ち、考古・歴史・民俗・美術工芸資料18万点超を収蔵する県立中核館です。1階「先史・古代のかごしま」で南九州の先史時代を通観できます。一般430円・高大生270円・小中学生160円。開館9:00〜18:00（入館17:30まで）、月曜（祝日は翌平日）・毎月25日（土日祝は開館）・年末年始休。※2026年12月〜2027年4月26日はLED化工事のため2階のみ休止（1・3階公開）。",
     "url": "https://www.pref.kagoshima.jp/reimeikan/",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_reimeikan_tsubogata.png",
     "tags": [
       "博物館",
       "入館無料"
@@ -15052,7 +15052,7 @@
     "address": "鹿児島県奄美市名瀬長浜町517番地",
     "description": "「黒潮の流れに生きる」をテーマとする奄美群島唯一の総合博物館です。奄美群島の自然・歴史・生活文化の豊富な資料を展示しており、九州本土と沖縄の結節点に位置する奄美諸島の先史・縄文文化を体系的に学べる中核拠点となっています。開館9:00〜17:00（入館16:30まで）、第3月曜・年末年始休館。※最新の観覧料・展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/hakubutsukan/shokai.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "博物館",
       "土器"
@@ -15083,7 +15083,7 @@
     "address": "鹿児島県奄美市笠利町大字宇宿字大籠230124",
     "description": "奄美大島北部を代表する国指定史跡「宇宿（うしゅく）貝塚」の遺構展示公開施設です。奄美空港から車で約5分という好立地にあり、南西諸島の貝塚時代・縄文時代相当の発掘遺構と関連資料を現地で直接見学できます。開館9:00〜17:00（昼休館ありの場合あり、入館16:30まで）、月曜・祝翌日・年末年始休。※最新の料金・開館運用は公式サイトをご確認ください。",
     "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/hakubutsukan/usyuku.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "遺跡公園",
       "貝塚"
@@ -15114,7 +15114,7 @@
     "address": "鹿児島県大島郡喜界町滝川1203番地",
     "description": "常設展示の第1コーナー「縄文時代の喜界島」で、総合グラウンド遺跡など町内発掘調査出土の縄文実物資料を中心に公開しています。国指定史跡「城久遺跡」など中世資料とあわせ、喜界島の縄文〜中世の歩みを通観できる拠点です。観覧無料。開館9:00〜17:00、年末年始休館。※土日祝の開館可否は公式サイトをご確認ください。",
     "url": "https://www.town.kikai.lg.jp/maibun/kurashi/kyoiku-bunka/bunkashisetsu/maizobunkazai/gaiyo.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "埋蔵文化財センター",
       "入館無料"
@@ -15145,7 +15145,7 @@
     "address": "沖縄県中頭郡読谷村字座喜味708-6176",
     "description": "2018年6月にリニューアルオープンした読谷村の中核博物館です。1階で世界遺産・座喜味城跡を紹介しつつ、2階常設展示室の考古コーナーでは約3,000年前の竪穴住居跡を含む村内の沖縄貝塚時代（本土の縄文時代相当）の発掘資料を公開しています。村外高校生以上500円・小中学生300円（村民割引あり）。開館9:00〜18:00（入館17:30まで）、水曜（祝日は翌営業日）・年末年始休。",
     "url": "https://www.tsunagaru-map.com/yuntanza-museum/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_yuntanza_shell_tools.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -15177,7 +15177,7 @@
     "address": "沖縄県中頭郡北谷町伊平1丁目11番1号",
     "description": "2025年7月公開の国指定史跡「伊礼原遺跡公園」と一体となった沖縄最新の縄文・貝塚時代中核博物館です。「7000年の記憶」をテーマに、伊礼原遺跡出土の縄文土器や平安山C遺跡の貝塚剥ぎ取り土層・石斧などを実物展示し、他文化圏との交流の軌跡を伝えます。入館無料。開館9:00〜17:00、月曜・祝日・第4木曜・慰霊の日・年末年始休館。",
     "url": "https://museum.chatan.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -15242,7 +15242,7 @@
     "address": "沖縄県宜野湾市真志喜1-25-1196",
     "description": "常設展示室のリニューアルを経て、宜野湾の土地の成り立ちから沖縄貝塚時代、琉球王国時代、近現代に至る考古・歴史・民俗資料を無料で常設展示しています。地域から発掘された古代人の人骨や復元顔像など、貝塚時代の暮らしを伝える実物資料が見どころです。開館9:00〜17:00（入館16:30まで）、火曜・祝日（慰霊の日・文化の日は開館）・年末年始・臨時休館あり。※最新日程は公式サイトをご確認ください。",
     "url": "https://www.city.ginowan.lg.jp/soshiki/kyoiku/1/2/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -15274,7 +15274,7 @@
     "address": "沖縄県沖縄市上地2-19-6201",
     "description": "沖縄市文化センター3階に位置し、沖縄市の歴史・民俗・自然資料を無料で公開する地域博物館です。市指定史跡・室川貝塚をはじめ沖縄市域の貝塚時代・先史文化を学ぶ拠点として、地域の歩みを幅広く紹介しています。入館無料。開館9:00〜17:00、月曜・祝日（文化の日は開館）・慰霊の日・年末年始休館。※最新の展示状況は公式サイトをご確認ください。",
     "url": "https://www.city.okinawa.okinawa.jp/k063/shiseijouhou/gaiyou/shisetsu/shisetsuannai/kouminkan/015.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -15307,7 +15307,7 @@
     "address": "沖縄県名護市大中4-20-5020",
     "description": "「名護・やんばるのくらしと自然」をテーマに地域特有の文化・歴史を常設展示する博物館です。貝塚時代後期の名護を掘り下げる展示解説や市民講座も活発で、沖縄本島北部（やんばる）の貝塚時代文化を学べる拠点となっています。大人440円・高大生330円・小中学生220円。開館10:00〜18:00（入館17:30まで）、月曜・公休日・慰霊の日・第4木曜・年末年始休館。",
     "url": "https://www.city.nago.okinawa.jp/museum/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -15371,7 +15371,7 @@
     "address": "沖縄県島尻郡八重瀬町字具志頭352番地",
     "description": "約2万年前の旧石器時代人骨「港川人」の関連資料展示で知られる充実した町立資料館です。2階常設展示室では町内の考古・歴史・民俗資料を公開しており、沖縄本島南部の先史・貝塚時代からの歩みを学べます。一般200円・高校生以下100円（窓口受付要）。開館9:00〜17:00（最終受付16:30）、月曜（祝日は翌日）・祝翌日・慰霊の日・年末年始休館。",
     "url": "https://www.fureai-cloud.jp/_view/yaese-museum",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -15404,7 +15404,7 @@
     "address": "沖縄県宮古島市平良字東仲宗根添1166番地287218",
     "description": "第1展示室の歴史・民俗部門において、宮古諸島の先史時代から太平洋戦争までの歴史を実物資料・レプリカ・ジオラマで分かりやすく紹介する総合博物館です。サンゴ礁の島に根ざした先島諸島ならではの先史文化を学べます。一般300円・高大生200円・小中学生100円（土日・長期休みは高校生以下無料）。開館9:00〜16:30（入館16:00まで）、月曜・祝日・慰霊の日・年末年始休。",
     "url": "https://www.city.miyakojima.lg.jp/soshiki/kyouiku/syougaigakusyu/hakubutsukan/nyuukan-annai.html",
-    "thumbnail": "/images/survivor-icons/standard_doki.png",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "博物館",
       "土器"
