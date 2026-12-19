@@ -515,7 +515,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                         rel="noopener noreferrer"
                                         className={styles.inlineMapBtn}
                                     >
-                                        🗺 地図 ↗
+                                        地図 ↗
                                     </a>
                                 )}
                             </div>
