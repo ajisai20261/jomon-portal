@@ -525,16 +525,20 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             <div className={styles.accessSection}>
                                 <h2 className={styles.sectionTitle}>アクセス情報</h2>
                                 <div className={styles.accessBox}>
-                                    {facility.access.train ? (
+                                    {facility.access.train || facility.access.bus || facility.access.car ? (
                                         <div className={styles.accessSections}>
-                                            <div className={styles.accessRow}>
-                                                <span className={styles.accessModeLabel}>🚌 公共交通機関</span>
-                                                <p className={styles.accessInfoText}>
-                                                    {isWalkableFromStation(facility.access.train) || !facility.access.bus
-                                                        ? facility.access.train
-                                                        : `${facility.access.train}。${facility.access.bus}`}
-                                                </p>
-                                            </div>
+                                            {(facility.access.train || facility.access.bus) && (
+                                                <div className={styles.accessRow}>
+                                                    <span className={styles.accessModeLabel}>🚌 公共交通機関</span>
+                                                    <p className={styles.accessInfoText}>
+                                                        {facility.access.train
+                                                            ? isWalkableFromStation(facility.access.train) || !facility.access.bus
+                                                                ? facility.access.train
+                                                                : `${facility.access.train}。${facility.access.bus}`
+                                                            : facility.access.bus}
+                                                    </p>
+                                                </div>
+                                            )}
                                             {facility.access.car && (
                                                 <div className={styles.accessRow}>
                                                     <span className={styles.accessModeLabel}>🚗 車</span>
@@ -543,7 +547,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                             )}
                                         </div>
                                     ) : (
-                                        <p className={styles.accessInfoText}>{facility.access.info}</p>
+                                        <p className={styles.accessInfoText}>{facility.access.info || "現在、詳細なアクセス情報を準備中です。"}</p>
                                     )}
                                 </div>
                             </div>
