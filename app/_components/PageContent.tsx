@@ -712,8 +712,8 @@ export default function PageContent({
           {locationError && <p className={styles.errorText}>{locationError}</p>}
 
           <div className={styles.listSummaryRow}>
-            <span>
-              全 <strong>{displayedFacilities.length}</strong> 件中{" "}
+            <span className={styles.listSummaryText}>
+              <strong>{displayedFacilities.length}</strong> 件中{" "}
               {displayedFacilities.length > 0 ? (
                 <>
                   <strong>{pageStartIndex + 1}〜{pageEndIndex}</strong> 件を表示
@@ -722,47 +722,49 @@ export default function PageContent({
                 "0 件"
               )}
             </span>
-          </div>
 
-          {totalPages > 1 && (
-            <nav className={`${styles.pagination} ${styles.paginationTop}`} aria-label="ページ切り替え（上部）">
-              <button
-                type="button"
-                className={styles.pageNavBtn}
-                onClick={() => goToPage(safePage - 1)}
-                disabled={safePage <= 1}
-              >
-                ← 前へ
-              </button>
-              <div className={styles.pageNumbers}>
-                {buildPaginationItems(safePage, totalPages).map((item, idx) =>
-                  item === "ellipsis" ? (
-                    <span key={`et-${idx}`} className={styles.pageEllipsis}>
-                      …
-                    </span>
-                  ) : (
-                    <button
-                      key={`t-${item}`}
-                      type="button"
-                      className={`${styles.pageNumBtn} ${item === safePage ? styles.pageNumBtnActive : ""}`}
-                      onClick={() => goToPage(item)}
-                      aria-current={item === safePage ? "page" : undefined}
-                    >
-                      {item}
-                    </button>
-                  )
-                )}
-              </div>
-              <button
-                type="button"
-                className={styles.pageNavBtn}
-                onClick={() => goToPage(safePage + 1)}
-                disabled={safePage >= totalPages}
-              >
-                次へ →
-              </button>
-            </nav>
-          )}
+            {totalPages > 1 && (
+              <nav className={`${styles.pagination} ${styles.paginationTop}`} aria-label="ページ切り替え（上部）">
+                <button
+                  type="button"
+                  className={styles.pageNavBtn}
+                  onClick={() => goToPage(safePage - 1)}
+                  disabled={safePage <= 1}
+                  aria-label="前のページへ"
+                >
+                  ←<span className={styles.pageNavLabel}> 前へ</span>
+                </button>
+                <div className={styles.pageNumbers}>
+                  {buildPaginationItems(safePage, totalPages).map((item, idx) =>
+                    item === "ellipsis" ? (
+                      <span key={`et-${idx}`} className={styles.pageEllipsis}>
+                        …
+                      </span>
+                    ) : (
+                      <button
+                        key={`t-${item}`}
+                        type="button"
+                        className={`${styles.pageNumBtn} ${item === safePage ? styles.pageNumBtnActive : ""}`}
+                        onClick={() => goToPage(item)}
+                        aria-current={item === safePage ? "page" : undefined}
+                      >
+                        {item}
+                      </button>
+                    )
+                  )}
+                </div>
+                <button
+                  type="button"
+                  className={styles.pageNavBtn}
+                  onClick={() => goToPage(safePage + 1)}
+                  disabled={safePage >= totalPages}
+                  aria-label="次のページへ"
+                >
+                  <span className={styles.pageNavLabel}>次へ </span>→
+                </button>
+              </nav>
+            )}
+          </div>
 
           <div className={styles.grid}>
             {pagedFacilities.map((facility) => {
