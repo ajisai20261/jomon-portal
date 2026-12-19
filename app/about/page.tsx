@@ -40,7 +40,7 @@ export default function AboutPage() {
                   textDecoration: "none",
                 }}
               >
-                🧭 Jomon Portal の楽しみ方・全7機能ガイドを見る →
+                🧭 Jomon Portal の楽しみ方・全9機能ガイドを見る →
               </Link>
             </p>
           </section>
