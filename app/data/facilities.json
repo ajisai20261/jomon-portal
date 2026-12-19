@@ -7299,7 +7299,7 @@
     "address": "北海道二海郡八雲町末広町154",
     "description": "重要文化財「コタン温泉遺跡」出土品をはじめ、赤彩注口土器など八雲町内の縄文文化を代表する実物遺物を充実展示する道南の拠点館。アイヌ文化や木彫り熊資料館も併設する。入館無料・予約不要。開館9:00〜16:30、月曜・祝日・年末年始休館（通年開館）。",
     "url": "https://www.town.yakumo.lg.jp/soshiki/kyoudo/",
-    "thumbnail": "/images/survivor-icons/unique_akita_chukodoki.png",
+    "thumbnail": "/images/survivor-icons/unique_yakumo_red_pot.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -7566,7 +7566,7 @@
     "address": "北海道江別市緑町西1-38",
     "description": "続縄文文化を代表する「元江別1遺跡」（計41基の土壙墓）から出土した碧玉製管玉・コハク製玉類3,669個をはじめとする副葬品群や、縄文土器・ペア土偶など石狩低地帯の第一級資料を実物公開。近隣の北海道立埋蔵文化財センターとのハシゴもおすすめ。入館料200円（小中学生100円）・予約不要。開館9:30〜17:00、月曜（祝日は開館）・祝翌日・年末年始休館。",
     "url": "https://www.city.ebetsu.hokkaido.jp/site/kyouiku/3022.html",
-    "thumbnail": "/images/survivor-icons/unique_okadama_amber_beads.png",
+    "thumbnail": "/images/survivor-icons/unique_ebetsu_beads_dogu.png",
     "tags": [
       "博物館",
       "土偶",
@@ -7599,7 +7599,7 @@
     "address": "北海道余市郡余市町栄町87",
     "description": "約5,000年前の縄文海進による海食洞に、続縄文時代後半（約1,500〜2,000年前）に彫られた岩面刻画が残る国内稀有の洞窟遺跡。舟・魚・翼や角で仮装した人物像などが刻まれ、保護施設内の展示室では出土土器・骨角器・炉跡も見学できる（撮影禁止）。入館料300円（小中高100円）・予約不要。開館9:00〜16:30、月曜（祝日は開館）・祝翌日休館、冬期休館あり（12月中旬〜4月上旬）。",
     "url": "https://www.town.yoichi.hokkaido.jp/machi/syoukai/fugoppe.html",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/unique_fugoppe_cave_art.png",
     "tags": [
       "博物館",
       "土器",
@@ -8025,7 +8025,7 @@
     "address": "北海道紋別郡遠軽町白滝138-1",
     "description": "2023年に国宝に指定された『北海道白滝遺跡群出土品』を所蔵・展示する、日本屈指の黒曜石原産地遺跡群の拠点。2階常設展示室では町内出土の土器・石器や国内外の黒曜石・石器製作技術を体系公開し、学芸員の無料解説や黒曜石体験も実施（1階ジオパーク交流センターは無料）。2階展示室320円（高校生以下160円）・予約不要。開館9:00〜17:00、火曜（祝日は翌平日）・年末年始休館。",
     "url": "https://engaru.jp/tourism/page.php?id=476",
-    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
+    "thumbnail": "/images/survivor-icons/unique_shirataki_obsidian.png",
     "tags": [
       "埋蔵文化財センター",
       "国宝",
@@ -8059,7 +8059,7 @@
     "address": "北海道網走市北1条東2",
     "description": "網走川河口左岸の国指定史跡「モヨロ貝塚」の現地展示館。オホーツク文化の住居・墓葬展示を中核としつつ、縄文文化・続縄文時代の住居跡群および出土遺物も一体で常設展示し、地下展示室では発掘当時の層位と遺構をそのまま見学できる。開館9:00〜17:00（11〜4月は〜16:00）、月曜・祝日・年末年始休館（GW・7〜9月無休）。",
     "url": "http://moyoro.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/unique_moyoro_okhotsk.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -8092,7 +8092,7 @@
     "address": "北海道斜里郡斜里町本町49-2",
     "description": "国指定史跡「朱円周堤墓（しゅえんしゅうていぼ）」の関連出土品・調査成果をはじめ、知床地域の縄文・続縄文・オホーツク・擦文文化を高い学術水準で常設展示する登録博物館。道央のキウス周堤墓群と対比して道東の周堤墓文化を学べる希少拠点。入館料300円（中学生以下無料）・予約不要。開館9:00〜17:00、月曜（祝日は開館し翌火曜休）・冬期祝日・年末年始休館。",
     "url": "https://shiretoko-museum.jpn.org/guidance-index/shisetsu/",
-    "thumbnail": "/images/survivor-icons/landmark_earth_ring.png",
+    "thumbnail": "/images/survivor-icons/unique_shuen_stone_ring.png",
     "tags": [
       "博物館",
       "土器",
