@@ -15,6 +15,7 @@ export interface DoguEntry {
   regionLabel: string;
   areaGroup: DoguAreaGroup;
   isNationalTreasure?: boolean;
+  isImportantCulturalProperty?: boolean;
   icon: string;
   tagline: string;
   description: string;
@@ -124,17 +125,19 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文晩期（約3,000〜2,400年前）',
     regionLabel: '青森県・東北一帯',
     areaGroup: 'hokkaido_tohoku',
+    isImportantCulturalProperty: true,
     icon: '/images/survivor-icons/dogu_shakoki.png',
     tagline: '大きな目と華麗な装飾で最も有名な縄文土偶',
     description:
       '北方民族の雪中サングラス（遮光器）に似た大きな目が特徴的な、縄文晩期・亀ヶ岡文化を代表する土偶。大型品を中心に精巧な中空構造をもち、亀ヶ岡石器時代遺跡（高さ34.2cm）・岩手県手代森遺跡・宮城県恵比須田遺跡の出土品などが国の重要文化財に指定されています。',
     whereToSeeReal:
-      '亀ヶ岡出土の代表作（重文・左脚欠損）や恵比須田出土品の実物は「東京国立博物館」所蔵（展示替えあり）。その他、手代森出土品（重文）は岩手県立博物館、亀ヶ岡出土の別個体は明治大学博物館が所蔵しています。地元つがる市の「カルコ」では精巧なレプリカを展示しています。',
+      '亀ヶ岡出土の代表作（重文・左脚欠損）や恵比須田出土品の実物は「東京国立博物館」所蔵（展示替えあり）。その他、手代森出土品（重文）は岩手県立博物館、亀ヶ岡出土の別個体は明治大学博物館、宮城・泉沢貝塚出土の遮光器土偶は石巻市博物館が所蔵しています。地元つがる市の「カルコ」では精巧なレプリカを展示しています。',
     highlights: ['亀ヶ岡石器時代遺跡が代表的な出土地・聖地', 'あえて脚などを欠損させて祭祀に使われた説', '重要文化財を含む名品が東北各地から出土'],
     facilities: [
       { id: '170', status: 'original', note: '亀ヶ岡出土の遮光器土偶（重文）等を所蔵（※展示替えあり）' },
       { id: '174', status: 'original', note: '手代森遺跡出土の遮光器土偶（重文）を所蔵・展示' },
       { id: '182', status: 'original', note: '亀ヶ岡出土の遮光器土偶など重要考古資料を所蔵・展示' },
+      { id: '289', status: 'original', note: '泉沢貝塚出土の遮光器土偶など仙台湾北部の晩期遺物を常設展示' },
       { id: '004', status: 'original', note: '是川石器時代遺跡（亀ヶ岡文化圏）の晩期土偶実物を展示' },
       { id: '064', status: 'replica', note: '実物から型どりした精巧な遮光器土偶レプリカと亀ヶ岡文化資料を展示' },
       { id: '014', status: 'site_only', note: '代表的な出土地・世界遺産（史跡現地のため展示館はカルコを利用）' },
@@ -146,15 +149,18 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期後半〜晩期前半（約3,500〜2,500年前）',
     regionLabel: '埼玉県・千葉県など関東平野',
     areaGroup: 'kanto_koshin',
+    isImportantCulturalProperty: true,
     icon: '/images/survivor-icons/unique_mimizuku_dogu.png',
     tagline: '丸い耳飾りとフクロウのような顔が愛らしい関東のスター',
     description:
       '埼玉県の真福寺貝塚（高さ20.5cm・重文）や千葉県の余山貝塚（高さ13.2cm・重文）など、関東平野の貝塚を中心に数多く出土する土偶。大きな円盤状の耳飾りと頭頂部の突起がミミズク（フクロウ）に似ていることから名付けられました。',
     whereToSeeReal:
-      '真福寺貝塚出土の重要文化財は「東京国立博物館」所蔵（展示替えあり）、余山貝塚出土の重要文化財は「辰馬考古資料館」（兵庫県・常時展示ではない）所蔵です。関東の貝塚系資料館でも関連個体や資料を鑑賞できます。',
+      '真福寺貝塚出土の重要文化財は「東京国立博物館」所蔵（展示替えあり）、余山貝塚出土の重要文化財は「辰馬考古資料館」（兵庫県・常時展示ではない）所蔵です。埼玉県立歴史と民俗の博物館やいせきぴあ茨城、加曽利貝塚博物館でも関連個体や資料を鑑賞できます。',
     highlights: ['真福寺貝塚・余山貝塚の出土品が国の重要文化財', '大きな円盤状耳飾りと丸い目・口がトレードマーク', '関東の貝塚文化を象徴する人気土偶'],
     facilities: [
       { id: '170', status: 'original', note: '真福寺貝塚出土のみみずく土偶（重文）を所蔵（※展示替えあり）' },
+      { id: '180', status: 'original', note: '埼玉県内出土のみみずく土偶・縄文後晩期資料を展示' },
+      { id: '198', status: 'original', note: '茨城県内出土のみみずく土偶など埋蔵文化財を無料公開' },
       { id: '003', status: 'original', note: '加曽利貝塚博物館でみみずく形土偶などの関連展示を実施（展示替えあり）' },
       { id: '039', status: 'related', note: '千葉・市川エリアの縄文後・晩期貝塚文化の拠点博物館' },
       { id: '065', status: 'site_only', note: '重要文化財みみずく土偶の出土地（史跡現地のみ・実物は東京国立博物館蔵）' },
@@ -188,15 +194,17 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期前半（約4,000〜3,500年前）',
     regionLabel: '群馬県・関東甲信〜東北南部',
     areaGroup: 'kanto_koshin',
+    isImportantCulturalProperty: true,
     icon: '/images/survivor-icons/dogu_heart_v2.png',
     tagline: 'ハート型の顔に癒やされる重要文化財のユニーク土偶',
     description:
       '顔を正面から見ると愛らしいハート型に見えることから名付けられた縄文後期前半の土偶。群馬県東吾妻町の郷原遺跡から出土した高さ約30.5cmの個体（国の重要文化財）が特に有名で、南関東〜北関東・東北南部にかけて広く作られました。',
     whereToSeeReal:
-      '郷原遺跡出土の重要文化財「ハート形土偶」は「東京国立博物館」（東京都・個人蔵寄託）で保管・展示されています（展示替えあり）。',
-    highlights: ['郷原遺跡出土品（高さ約30.5cm）が国の重要文化財', '眉と鼻が連続した独特のハート型フェイス', '実物は東京国立博物館で保管・展示'],
+      '郷原遺跡出土の重要文化財「ハート形土偶」は「東京国立博物館」（東京都・個人蔵寄託）で保管・展示されています（展示替えあり）。また仙台市博物館では大野田遺跡出土のハート型土偶など東北南部の個体も公開されています。',
+    highlights: ['郷原遺跡出土品（高さ約30.5cm）が国の重要文化財', '眉と鼻が連続した独特のハート型フェイス', '関東から仙台平野まで広く分布する人気形式'],
     facilities: [
       { id: '170', status: 'original', note: '郷原遺跡出土の重要文化財「ハート形土偶」を保管・展示（※展示替えあり）' },
+      { id: '290', status: 'original', note: '仙台市・大野田遺跡出土のハート型土偶などを季節替わりで展示' },
       { id: '088', status: 'related', note: '群馬の縄文後期〜晩期文化（茅野遺跡の耳飾り・土偶等）を体感できる関連施設' },
     ],
   },
@@ -206,6 +214,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期主体（約5,000年前）',
     regionLabel: '山梨県・甲府盆地',
     areaGroup: 'kanto_koshin',
+    isImportantCulturalProperty: true,
     icon: '/images/survivor-icons/unique_shakado_dogu.png',
     tagline: '1遺跡群から1,116点が出土した日本屈指の土偶の聖地',
     description:
@@ -223,18 +232,21 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     id: 'banjo',
     name: '板状土偶',
     era: '縄文中期〜後期（約5,000〜3,500年前）',
-    regionLabel: '青森県・秋田県など北東北',
+    regionLabel: '青森県・秋田県・北海道',
     areaGroup: 'hokkaido_tohoku',
+    isImportantCulturalProperty: true,
     icon: '/images/survivor-icons/unique_isedotai_dogu.png',
-    tagline: '十字形など扁平な板状の体を持つ北東北の土偶',
+    tagline: '十字形など扁平な板状の体を持つ北東北・北海道の土偶',
     description:
-      '板状土偶は早期・前期には東日本各地に見られましたが、他地域が立体化した中期以降も、北東北では三内丸山遺跡の大型板状土偶（高さ約32cm・重文）や伊勢堂岱遺跡の板状土偶など、扁平な造形が独自に発展・継続しました。',
+      '板状土偶は早期・前期には東日本各地に見られましたが、他地域が立体化した中期以降も、北東北〜道央では三内丸山遺跡の大型板状土偶（高さ約32cm・重文）や伊勢堂岱遺跡の板状土偶など、扁平な造形が独自に発展・継続しました。',
     whereToSeeReal:
-      '三内丸山遺跡の大型板状土偶は「さんまるミュージアム」、伊勢堂岱遺跡の板状土偶は「伊勢堂岱縄文館」で実物が常設展示されています。',
+      '三内丸山遺跡の大型板状土偶は「さんまるミュージアム」、伊勢堂岱遺跡の板状土偶は「伊勢堂岱縄文館」で実物が常設展示されています。北海道の江別市郷土資料館や青森のつがる市森田歴史民俗資料館でも関連資料を鑑賞できます。',
     highlights: ['三内丸山遺跡からは2,000点以上の土偶が出土（日本最多）', '伊勢堂岱遺跡の環状列石周辺からも約200点が出土', '両腕を広げた十字形など扁平で力強いデザイン'],
     facilities: [
       { id: '001', status: 'original', note: 'さんまるミュージアムで大型板状土偶（重要文化財）の実物を常設展示' },
       { id: '012', status: 'original', note: '伊勢堂岱縄文館で完形復元品を含む板状土偶の実物を常設展示' },
+      { id: '267', status: 'original', note: '石神遺跡出土の円筒土器群とともに津軽の土偶資料を展示' },
+      { id: '240', status: 'original', note: '北海道・江別エリアの縄文〜続縄文の土偶・装身具を展示' },
       { id: '013', status: 'related', note: '北東北の環状列石と土偶祭祀の広がりを体感できる世界遺産' },
     ],
   },
@@ -244,6 +256,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期中葉〜晩期（約3,500〜2,500年前）',
     regionLabel: '奈良県・三重県',
     areaGroup: 'west_tokai',
+    isImportantCulturalProperty: true,
     icon: '/images/survivor-icons/unique_kashihara_dogu.png',
     tagline: '東日本との交流を物語る近畿屈指の祭祀土偶',
     description:
@@ -291,6 +304,187 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     facilities: [
       { id: '025', status: 'replica', note: '隣接の上黒岩遺跡考古館で展示（一部レプリカ含・12/1〜3/31冬季休館）' },
       { id: '061', status: 'replica', note: '日本最古級の粘土製土偶（相谷熊原遺跡・約13,000年前）のレプリカ等を展示' },
+    ],
+  },
+  // === 新規追加10種（北海道・東北・関東・西日本のスター土偶＆土製品） ===
+  {
+    id: 'jomon_kurara',
+    name: '板状立脚土偶「縄文くらら」',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '青森県・野辺地町',
+    areaGroup: 'hokkaido_tohoku',
+    isImportantCulturalProperty: true,
+    icon: '/images/survivor-icons/unique_noheji_jomon_kurara.png',
+    tagline: 'ちょこんと自立する姿が愛らしい国指定重要文化財',
+    description:
+      '青森県野辺地町の有戸鳥井平（4）遺跡から出土した縄文時代後期の板状立脚土偶。扁平な板状の体でありながら2本の足でしっかり自立する構造をもち、親しみやすい表情から「縄文くらら」の愛称で愛されています。',
+    whereToSeeReal:
+      '実物は「野辺地町立歴史民俗資料館」（青森県野辺地町）の1階考古コーナーで、同じく国重文の「赤漆塗木鉢」とともに常設展示されています。',
+    highlights: ['国指定重要文化財（有戸鳥井平遺跡出土）', '扁平な板状ボディで自立する希少な立脚構造', '同館で日本最古級の螺鈿痕跡を持つ赤漆塗木鉢も同時鑑賞可能'],
+    facilities: [
+      { id: '268', status: 'original', note: '国重文「板状立脚土偶（縄文くらら）」と「赤漆塗木鉢」を常設展示' },
+    ],
+  },
+  {
+    id: 'keppatsu',
+    name: '結髪土偶',
+    era: '縄文晩期（約3,000〜2,500年前）',
+    regionLabel: '山形県・秋田県など東北日本海側',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_yamagata_keppatu_dogu.png',
+    tagline: 'アーチ状に結い上げた髪型が象徴的な東北のオシャレ土偶',
+    description:
+      '頭頂部にアーチ状の髷（まげ）を結い上げたような華やかな髪型表現が特徴の縄文晩期土偶。山形県寒河江市出土の個体（高さ15cm・山形大学附属博物館蔵）や、秋田県湯沢市の鐙田遺跡出土の結髪土偶（秋田県立博物館展示）が名品として知られます。',
+    whereToSeeReal:
+      '寒河江市出土の結髪土偶は「山形大学附属博物館」（平日無料・公開日程要確認）、秋田・鐙田遺跡出土の結髪土偶は「秋田県立博物館」で鑑賞できます。',
+    highlights: ['縄文人の洗練されたヘアスタイルを伝える造形', '山形大学附属博物館の象徴的コレクション（平日無料）', '秋田県立博物館でも東北日本海側の名品を公開'],
+    facilities: [
+      { id: '293', status: 'original', note: '寒河江市出土の「結髪土偶」を所蔵（※展示日程・平日開館を要確認）' },
+      { id: '176', status: 'original', note: '湯沢市・鐙田遺跡出土の結髪土偶など秋田の縄文名品を展示' },
+    ],
+  },
+  {
+    id: 'ikechan',
+    name: '土偶付き土器「イケちゃん」',
+    era: '縄文中期中葉（約5,000年前）',
+    regionLabel: '福島県・奥会津（柳津町）',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_yanaizu_ikechan_doki.png',
+    tagline: '土器のフチからちょこんと顔を出す超希少な人体像把手付き土器',
+    description:
+      '福島県柳津町の石生前遺跡など奥会津の縄文文化を象徴する、東北南部の大木8a式としては極めて希少な「土偶付き土器（人体像把手付土器）」。深鉢の口縁に小さな土偶がちょこんと佇むユーモラスな姿から「イケちゃん」の愛称で親しまれています。',
+    whereToSeeReal:
+      '実物は「やないづ縄文館 〜土器とくらしのミュージアム〜」（福島県柳津町・入館無料）で、県重文の石生前遺跡出土品・火焔系土器とともに公開されています。',
+    highlights: ['大木8a式としては極めて珍しい人体像把手付き土器', '入館無料で2階収蔵庫の膨大な土器群も間近に見学可能', '新潟方面との交流を物語る火焔系土器も同時展示'],
+    facilities: [
+      { id: '297', status: 'original', note: '土偶付き土器「イケちゃん」と県重文・石生前遺跡出土品を無料公開' },
+    ],
+  },
+  {
+    id: 'misawa_oldest',
+    name: '北日本最古の土偶',
+    era: '縄文早期（約8,000年前）',
+    regionLabel: '青森県・三沢市',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_misawa_oldest_dogu.png',
+    tagline: '東北・北日本の土偶文化の幕開けを告げる素朴な古式土偶',
+    description:
+      '青森県三沢市から出土した、北日本における最古級の土偶。後期・晩期の華麗な遮光器土偶へと至る数千年の歴史の原点ともいえる素朴で神秘的な造形が特徴で、縄文早期の祈りの形を今に伝えています。',
+    whereToSeeReal:
+      '実物は「三沢市歴史民俗資料館」（青森県三沢市・入館無料）で、三沢市内の先史・古代出土品とともに常設展示されています。',
+    highlights: ['北日本最古級とされる縄文早期の貴重な土偶', '入館無料・解説員による丁寧な案内も受けられる', '前日予約でものづくり体験教室にも参加可能'],
+    facilities: [
+      { id: '273', status: 'original', note: '「北日本最古の土偶」をはじめ三沢の先史遺物を無料常設展示' },
+    ],
+  },
+  {
+    id: 'hirosaki_boar',
+    name: '猪形土製品（動物形土製品）',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '青森県・弘前市',
+    areaGroup: 'hokkaido_tohoku',
+    isImportantCulturalProperty: true,
+    icon: '/images/survivor-icons/unique_hirosaki_boar_clay.png',
+    tagline: '丸っこい背中とウリ坊模様が愛らしい国重文のイノシシ',
+    description:
+      '青森県弘前市の十腰内（とこしない）2遺跡から出土した国指定重要文化財「猪形土製品」。縄文人にとって重要な狩猟対象であり豊穣の象徴でもあったイノシシを、丸みのある愛らしいフォルムと背中の線刻表現で見事に造形しています。',
+    whereToSeeReal:
+      '実物は「弘前市立博物館」（青森県弘前市・弘前公園内）が所蔵しています（※企画展・展示替えにより展示状況が変わるため、訪問前に公式サイトで公開状況をご確認ください）。',
+    highlights: ['国指定重要文化財（十腰内2遺跡出土）', '動物形土製品のなかでも屈指の完成度と愛らしさ', '前川國男設計の名建築・弘前市立博物館が所蔵'],
+    facilities: [
+      { id: '269', status: 'original', note: '国重文「猪形土製品」を所蔵（※展示替えがあるため来館前に公式要確認）' },
+    ],
+  },
+  {
+    id: 'hatten_face',
+    name: '耳・鼻・口の土製品（八天遺跡）',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '岩手県・北上市',
+    areaGroup: 'hokkaido_tohoku',
+    isImportantCulturalProperty: true,
+    icon: '/images/survivor-icons/unique_kitakami_hatten_face_v2.png',
+    tagline: '実物大の耳・T字の鼻・突起びっしりの口！異彩を放つ国重文',
+    description:
+      '岩手県北上市の国指定史跡「八天遺跡」の墓壙とみられる遺構から出土した、鼻5点・口2点・耳1点の国指定重要文化財土製品群。ほぼ実物大の耳、紐通し穴の空いたT字型の鼻、口髭を思わせる無数の突起で囲まれた口など、日本考古学史上でも唯一無二の造形です。',
+    whereToSeeReal:
+      '「北上市立博物館」（岩手県北上市）の常設テーマ「縄文人の生活と祈り『樺山遺跡と八天遺跡』」で展示紹介されています（※実物・複製の公開状況は公式要確認）。',
+    highlights: ['国指定重要文化財（耳1・鼻5・口2のパーツ土製品）', '紐通し穴があり仮面や遺体装飾に使われた可能性も議論', '国史跡・樺山遺跡の出土資料とあわせて常設展示'],
+    facilities: [
+      { id: '270', status: 'original', note: '八天遺跡の耳・鼻・口土製品と樺山遺跡資料を常設展示' },
+    ],
+  },
+  {
+    id: 'kayumi_ijiri',
+    name: '粥見井尻遺跡の土偶',
+    era: '縄文草創期（約11,000年前）',
+    regionLabel: '三重県・松阪市',
+    areaGroup: 'west_tokai',
+    isImportantCulturalProperty: true,
+    icon: '/images/survivor-icons/unique_kayumi_ijiri_dogu.png',
+    tagline: '日本最古級の粘土製立像土偶（国指定重要文化財）',
+    description:
+      '三重県松阪市の粥見井尻（かゆみいじり）遺跡から出土した縄文草創期（約11,000年前）の小型土偶。乳房と腰のくびれを表現した立体的な女性像で、滋賀・相谷熊原遺跡出土品と並び「日本最古級の粘土製土偶」として国の重要文化財に指定されています。',
+    whereToSeeReal:
+      '実物は「松阪市文化財センター はにわ館」（三重県松阪市）で常設公開されています（貸出期間を除く）。',
+    highlights: ['約11,000年前・日本最古級の粘土製土偶（国重文）', '高さ約6.8cmの掌サイズに込められた縄文草創期の祈り', '三重・天白遺跡や滋賀・相谷熊原遺跡とあわせて西日本土偶の系譜を体感'],
+    facilities: [
+      { id: '165', status: 'original', note: '国重文・粥見井尻遺跡の縄文草創期土偶を展示' },
+      { id: '061', status: 'related', note: '同じく日本最古級（約13,000年前）の相谷熊原遺跡土偶の関連展示' },
+    ],
+  },
+  {
+    id: 'kobe_oshigatamon',
+    name: '押型文土器期の早期土偶（西日本最古級）',
+    era: '縄文早期（約9,000年前）',
+    regionLabel: '兵庫県・神戸市',
+    areaGroup: 'west_tokai',
+    icon: '/images/survivor-icons/unique_kobe_oshigatamon_dogu.png',
+    tagline: '西日本の縄文早期・押型文文化が育んだ素朴な小型土偶',
+    description:
+      '兵庫県神戸市の大歳山遺跡・日暮遺跡など押型文土器を伴う縄文早期の遺跡群から出土した西日本最古級の土偶。東日本の大型土偶とは異なるコンパクトでシンプルなフォルムに、西日本独自の縄文精神文化が息づいています。',
+    whereToSeeReal:
+      '「神戸市埋蔵文化財センター」（兵庫県神戸市・入館無料）の常設展示室で、押型文土器や神戸の縄文遺跡出土品とともに見学できます。',
+    highlights: ['西日本における縄文早期土偶の貴重な作例', '入館無料で神戸市内の発掘成果を幅広く公開', '近畿の橿原遺跡・天白遺跡へと繋がる西日本土偶史の重要ピース'],
+    facilities: [
+      { id: '218', status: 'original', note: '押型文土器期の早期土偶や神戸市内出土の縄文遺物を無料展示' },
+    ],
+  },
+  {
+    id: 'kitakanto_dogu',
+    name: '北関東の土偶（友蔵遺跡ほか）',
+    era: '縄文中期〜晩期（約4,500〜2,500年前）',
+    regionLabel: '栃木県・茨城県',
+    areaGroup: 'kanto_koshin',
+    icon: '/images/survivor-icons/unique_tochigi_tomozo_dogu.png',
+    tagline: '東北と南関東の文化が交差する北関東の個性派土偶',
+    description:
+      '栃木県・茨城県の北関東エリアは、南関東の山形・みみずく土偶文化と東北の亀ヶ岡・大木文化が交差する豊かな縄文地帯。栃木県埋蔵文化財センターの友蔵遺跡出土土偶をはじめ、ひたちなか市・茨城県内の埋文センターで多彩な実物土偶に出会えます。',
+    whereToSeeReal:
+      '「栃木県埋蔵文化財センター」（下野市・無料）や「ひたちなか市埋蔵文化財調査センター」（無料）などで、発掘されたばかりの最新成果を含め実物展示を行っています。',
+    highlights: ['東北系と関東系の造形が融合した多様なバリエーション', '埋蔵文化財センターならではの無料＆濃密な実物展示', 'ハート形土偶やみみずく土偶との比較鑑賞にも最適'],
+    facilities: [
+      { id: '200', status: 'original', note: '友蔵遺跡出土土偶など栃木県内の縄文埋蔵文化財を無料公開' },
+      { id: '199', status: 'original', note: 'ひたちなか市内出土の縄文土偶・土器を無料展示' },
+      { id: '198', status: 'original', note: 'いせきぴあ茨城で茨城県内の土偶・貝塚資料を無料公開' },
+    ],
+  },
+  {
+    id: 'jinmen_doban_domen',
+    name: '人面付土版・土面',
+    era: '縄文後期〜晩期（約3,500〜2,500年前）',
+    regionLabel: '千葉県・長野県・岩手県ほか',
+    areaGroup: 'kanto_koshin',
+    icon: '/images/survivor-icons/unique_chiba_jinmen_doban.png',
+    tagline: '顔が刻まれたお守り「土版」と祭祀の仮面「土面」',
+    description:
+      '土偶と密接な関係にあるのが、粘土板に顔や幾何学文様を刻んだ「人面付土版」と、人の顔をかたどった「土面」です。千葉県の貝塚群や岩手県軽米町の大日向2遺跡の人面付土版、長野県の土面など、縄文人の祈りと護符文化を伝える重要な遺物群です。',
+    whereToSeeReal:
+      '「千葉市埋蔵文化財調査センター」（無料）、「長野県立歴史館」、岩手県の「かるまい文化交流センター 宇漢米館」などで関連資料を鑑賞できます。',
+    highlights: ['土偶から派生した携帯用お守り（護符）とされる土版', '顔や眉・目の表現に地域ごとの個性が表れる', '関東・中部・東北と広域に広がる縄文後晩期の精神文化'],
+    facilities: [
+      { id: '203', status: 'original', note: '千葉市内出土の人面付土版や貝塚の縄文遺物を無料公開' },
+      { id: '183', status: 'original', note: '長野県内の土面・土偶など中部高地の考古名品を展示' },
+      { id: '283', status: 'related', note: '大日向2遺跡「人面付土版」（北いわて縄文カード題材）の関連拠点' },
     ],
   },
 ];

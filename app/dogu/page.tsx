@@ -5,10 +5,12 @@ import { DOGU_ENTRIES } from '@/app/data/dogu';
 import DoguExplorer, { type SimpleFacility } from './_components/DoguExplorer';
 import styles from './page.module.css';
 
+const DOGU_COUNT = DOGU_ENTRIES.length;
+const FACILITY_COUNT = (facilitiesRaw as SimpleFacility[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/dogu';
-const PAGE_TITLE = '🏺 縄文土偶アイコン図鑑・会いに行ける博物館ガイド（国宝5体完全収録・遮光器・みみずく・山形土偶など全14種） | Jomon Portal';
+const PAGE_TITLE = `🏺 縄文土偶・土製品アイコン図鑑（国宝5体完全収録・縄文くらら・結髪土偶など全${DOGU_COUNT}種） | Jomon Portal`;
 const PAGE_DESCRIPTION =
-  '国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ、遮光器土偶・みみずく土偶・山形土偶・ハート形土偶・釈迦堂の土偶など全14種の土偶アイコンから、実物に会える全国の縄文遺跡・博物館を探せるビジュアルガイド。';
+  `国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ、遮光器土偶・みみずく土偶・ハート形土偶・縄文くらら・結髪土偶・土偶付き土器イケちゃんなど全${DOGU_COUNT}種の土偶・土製品アイコンから、実物に会える全国の縄文遺跡・博物館を探せるビジュアルガイド。`;
 
 export const metadata: Metadata = {
   title: {
@@ -85,7 +87,7 @@ export default function DoguPage() {
             height={16}
             style={{ width: 16, height: 16, objectFit: 'contain', verticalAlign: '-3px', marginRight: 5 }}
           />
-          国宝土偶5体完全収録＋全国を代表する縄文土偶・ヴィーナス 全14種
+          国宝土偶5体完全収録＋全国を代表する縄文土偶・土製品 全{DOGU_COUNT}種
         </span>
         <h1 className={styles.h1}>土偶アイコンから、会いに行ける縄文遺跡・博物館を探す</h1>
       </header>
@@ -112,7 +114,7 @@ export default function DoguPage() {
             📚 縄文時代 総合解説へ
           </Link>
           <Link href="/" className={styles.ctaGhost}>
-            🏛 全国150遺跡一覧へ
+            🏛 全国{FACILITY_COUNT}施設一覧へ
           </Link>
         </div>
       </section>

@@ -14,7 +14,7 @@ export interface SimpleFacility {
   thumbnail?: string;
 }
 
-type FilterKey = 'all' | 'nt' | DoguAreaGroup;
+type FilterKey = 'all' | 'nt' | 'icp' | DoguAreaGroup;
 
 const REGION_JA: Record<string, string> = {
   Hokkaido: '北海道',
@@ -33,14 +33,6 @@ const STATUS_META: Record<FacilityDisplayStatus, { label: string; className: str
   related: { label: '🏛 関連文化圏', className: 'statusRelated' },
 };
 
-const FILTERS: Array<{ key: FilterKey; label: string }> = [
-  { key: 'all', label: 'すべて（14）' },
-  { key: 'nt', label: '👑 国宝土偶（5）' },
-  { key: 'hokkaido_tohoku', label: '北海道・東北' },
-  { key: 'kanto_koshin', label: '関東・甲信' },
-  { key: 'west_tokai', label: '東海・西日本' },
-];
-
 export default function DoguExplorer({
   entries,
   facilitiesById,
@@ -52,9 +44,23 @@ export default function DoguExplorer({
   const [selectedId, setSelectedId] = useState<string>(entries[0]?.id || '');
   const detailRef = useRef<HTMLDivElement | null>(null);
 
+  const filters = useMemo<Array<{ key: FilterKey; label: string }>>(() => {
+    const ntCount = entries.filter((e) => e.isNationalTreasure).length;
+    const icpCount = entries.filter((e) => e.isImportantCulturalProperty).length;
+    return [
+      { key: 'all', label: `すべて（${entries.length}）` },
+      { key: 'nt', label: `👑 国宝土偶（${ntCount}）` },
+      { key: 'icp', label: `⭐ 重要文化財（${icpCount}）` },
+      { key: 'hokkaido_tohoku', label: '北海道・東北' },
+      { key: 'kanto_koshin', label: '関東・甲信' },
+      { key: 'west_tokai', label: '東海・西日本' },
+    ];
+  }, [entries]);
+
   const visibleEntries = useMemo(() => {
     if (filter === 'all') return entries;
     if (filter === 'nt') return entries.filter((e) => e.isNationalTreasure);
+    if (filter === 'icp') return entries.filter((e) => e.isImportantCulturalProperty);
     return entries.filter((e) => e.areaGroup === filter);
   }, [entries, filter]);
 
@@ -91,7 +97,7 @@ export default function DoguExplorer({
     <>
       {/* 絞り込みタブ */}
       <div className={styles.filterBar} role="tablist" aria-label="土偶の絞り込み">
-        {FILTERS.map((f) => {
+        {filters.map((f) => {
           const active = filter === f.key;
           return (
             <button
@@ -107,7 +113,9 @@ export default function DoguExplorer({
                     ? entries
                     : f.key === 'nt'
                       ? entries.filter((e) => e.isNationalTreasure)
-                      : entries.filter((e) => e.areaGroup === f.key);
+                      : f.key === 'icp'
+                        ? entries.filter((e) => e.isImportantCulturalProperty)
+                        : entries.filter((e) => e.areaGroup === f.key);
                 if (nextList.length > 0 && !nextList.some((e) => e.id === selectedId)) {
                   setSelectedId(nextList[0].id);
                 }
@@ -131,7 +139,11 @@ export default function DoguExplorer({
               onClick={() => handleSelectDogu(dogu.id)}
               aria-pressed={isActive}
             >
-              {dogu.isNationalTreasure && <span className={styles.ntBadge}>👑国宝</span>}
+              {dogu.isNationalTreasure ? (
+                <span className={styles.ntBadge}>👑国宝</span>
+              ) : dogu.isImportantCulturalProperty ? (
+                <span className={styles.icpBadge}>⭐重文</span>
+              ) : null}
               <div className={styles.tileIconWrap}>
                 <img
                   src={dogu.icon}
