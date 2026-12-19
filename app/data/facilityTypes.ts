@@ -15,7 +15,7 @@ export const FACILITY_TYPE_META: Record<FacilityType, FacilityTypeMeta> = {
   both: {
     key: 'both',
     shortLabel: '遺跡＋展示館',
-    label: '遺跡＋展示館（一体型）',
+    label: '遺跡＋展示館',
     icon: '🏕',
     bg: '#eef6f0',
     color: '#215a32',

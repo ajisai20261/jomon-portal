@@ -557,9 +557,7 @@ export default function PageContent({
 
         {/* ── 2. 遺跡一覧 ── */}
         <section ref={listTopRef} className={`${styles.section} container`}>
-          <h2 style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", clip: "rect(0, 0, 0, 0)", whiteSpace: "nowrap", border: 0 }}>
-            全国の縄文遺跡・博物館一覧（全{facilitiesData.length}件）
-          </h2>
+          <h2 className={styles.filterSectionHeading}>縄文を訪ねる</h2>
           {/* スマホ最適化 統合検索・絞り込みパネル */}
           <div className={styles.filterPanel}>
             {/* 1段目: 検索ボックス ＋ 都道府県 ＆ 種類（PCは横1列・スマホは検索1行＋2プルダウン1行） */}

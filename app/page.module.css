@@ -1130,6 +1130,27 @@
 }
 
 /* ===== スマホ最適化 統合検索・絞り込みパネル ===== */
+.filterSectionHeading {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--accent-forest);
+  letter-spacing: 0.06em;
+  margin: 0 0 0.5rem 2px;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.filterSectionHeading::before {
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 1.05em;
+  border-radius: 2px;
+  background: var(--accent-terracotta);
+}
+
 .filterPanel {
   background: rgba(255, 252, 246, 0.92);
   border: 1px solid rgba(139, 98, 52, 0.18);

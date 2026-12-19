@@ -461,38 +461,39 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         <p className={styles.heroCatchCopy}>
                             {facility.copy || `${facility.prefecture}の縄文文化を伝える史跡・施設`}
                         </p>
-                        {facility.facilityType === "marker" && (
-                            <p
-                                style={{
-                                    margin: "0 0 10px",
-                                    padding: "7px 11px",
-                                    borderRadius: "8px",
-                                    background: "rgba(255, 255, 255, 0.72)",
-                                    border: "1px solid rgba(139, 98, 52, 0.25)",
-                                    fontSize: "0.8rem",
-                                    lineHeight: 1.5,
-                                    color: "#5c4a38",
-                                }}
-                            >
-                                🪧 <strong>史跡現地スポット：</strong>現地は案内板・史跡本体が中心です。出土品の展示先は下の概要欄をご確認ください。
-                            </p>
-                        )}
                         <div className={styles.heroInfoCard}>
-                            {(facility.tags.length > 0 || facility.access?.rank) && (
-                                <div className={styles.heroInfoRow}>
-                                    {facility.tags.map((tag) => (
-                                        <span key={tag} className={styles.heroTagPill}>{tag}</span>
-                                    ))}
-                                    {facility.access?.rank && (
-                                        <span className={styles.heroRankChip}>
-                                            🚃 ランク{facility.access.rank}
-                                            {ACCESS_RANK_INFO[facility.access.rank]
-                                                ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
-                                                : ""}
-                                        </span>
-                                    )}
-                                </div>
-                            )}
+                            {(() => {
+                                const TAG_PRIORITY = [
+                                    "世界遺産", "国宝", "重要文化財", "指定文化財",
+                                    "土偶", "環状列石", "貝塚", "火焔型土器", "土器", "石器",
+                                    "漆器", "丸木舟", "黒曜石", "翡翠", "洞窟", "竪穴住居",
+                                    "集落", "旧石器", "入館無料",
+                                ];
+                                const filtered = facility.tags.filter((t) => t !== "博物館");
+                                const baseTags = filtered.length > 0 ? filtered : facility.tags;
+                                const heroTags = [...baseTags]
+                                    .sort((a, b) => {
+                                        const ia = TAG_PRIORITY.indexOf(a);
+                                        const ib = TAG_PRIORITY.indexOf(b);
+                                        return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+                                    })
+                                    .slice(0, 2);
+                                return (heroTags.length > 0 || facility.access?.rank) ? (
+                                    <div className={styles.heroInfoRow}>
+                                        {heroTags.map((tag) => (
+                                            <span key={tag} className={styles.heroTagPill}>{tag}</span>
+                                        ))}
+                                        {facility.access?.rank && (
+                                            <span className={styles.heroRankChip}>
+                                                🚃 ランク{facility.access.rank}
+                                                {ACCESS_RANK_INFO[facility.access.rank]
+                                                    ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
+                                                    : ""}
+                                            </span>
+                                        )}
+                                    </div>
+                                ) : null;
+                            })()}
 
                             <div className={styles.heroAddressRow}>
                                 <span className={styles.heroAddressMain}>📍 {facility.address}</span>
@@ -512,7 +513,12 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             {(facility.hours || facility.closed) && (
                                 <div className={styles.heroHoursRow}>
                                     <div className={styles.heroHoursMain}>
-                                        <span>🕒 {facility.hours || "要公式確認"}</span>
+                                        <span>
+                                            🕒{" "}
+                                            {facility.facilityType === "marker" && facility.hours === "常時見学可"
+                                                ? "見学自由。案内板・史跡本体等があります。"
+                                                : (facility.hours || "要公式確認")}
+                                        </span>
                                         {facility.closed && (
                                             <>
                                                 <span className={styles.heroHoursSep}>/</span>
@@ -536,7 +542,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 {/* Main Content */}
                 <div className={hasSidebarContent ? styles.contentGrid : styles.contentGridSingle}>
                     <section className={styles.mainInfo}>
-                        <h2 className={styles.sectionTitle}>{facility.name}の見どころ・施設概要</h2>
+                        <h2 className={styles.sectionTitle}>{facility.name}の見どころ</h2>
                         <p className={styles.description}>{facility.description}</p>
 
                         <StampActionBar facilityId={facility.id} totalFacilities={facilitiesData.length} />
