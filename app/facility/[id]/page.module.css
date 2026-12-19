@@ -119,11 +119,30 @@
 }
 
 .pagerCount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
     font-size: 0.72rem;
     font-weight: 700;
     color: #78716c;
     padding: 0 0.25rem;
     white-space: nowrap;
+}
+
+.pagerContextBadge {
+    display: inline-block;
+    max-width: 11rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.66rem;
+    font-weight: 700;
+    color: #2f5b43;
+    background: rgba(47, 91, 67, 0.12);
+    padding: 1px 6px;
+    border-radius: 999px;
+    line-height: 1.4;
 }
 
 .floatingNavBtn {
@@ -179,7 +198,14 @@
         font-size: 0.72rem;
     }
     .pagerCount {
+        flex-direction: column;
+        gap: 0.1rem;
         font-size: 0.68rem;
+    }
+    .pagerContextBadge {
+        max-width: 7.5rem;
+        font-size: 0.6rem;
+        padding: 0 5px;
     }
 }
 

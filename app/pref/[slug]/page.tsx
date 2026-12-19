@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import PrefBrowseContextLink from './_components/PrefBrowseContextLink';
 import { notFound } from 'next/navigation';
 import facilitiesRaw from '@/app/data/facilities.json';
 import eventsRaw from '@/app/data/events.json';
@@ -205,36 +206,49 @@ export default async function PrefecturePage({
       <section className={styles.section}>
         <h2 className={styles.h2}>🏛 {pref.name}の縄文遺跡・博物館（{facilities.length}件）</h2>
         <div className={styles.facilityGrid}>
-          {facilities.map((fac) => (
-            <Link key={fac.id} href={`/facility/${fac.id}`} className={styles.facilityCard}>
-              <div className={styles.thumbWrap}>
-                <img
-                  src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
-                  alt={fac.name}
-                  className={styles.thumbImg}
-                  loading="lazy"
-                />
-                {fac.access?.rank && (
-                  <span className={styles.rankPill}>🚃 ランク {fac.access.rank}</span>
-                )}
-              </div>
-              <div className={styles.cardBody}>
-                <h3 className={styles.cardTitle}>{fac.name}</h3>
-                {fac.tags && fac.tags.length > 0 && (
-                  <div className={styles.tagList}>
-                    {fac.tags.map((t) => (
-                      <span key={t} className={styles.tag}>
-                        {t}
-                      </span>
-                    ))}
-                  </div>
-                )}
-                {fac.description && <p className={styles.cardDesc}>{fac.description}</p>}
-                {fac.address && <p className={styles.cardAddr}>{fac.address}</p>}
-                <span className={styles.cardMore}>詳細・アクセス・公式サイトを見る →</span>
-              </div>
-            </Link>
-          ))}
+          {(() => {
+            const prefNavItems = facilities.map((f) => ({
+              id: f.id,
+              name: f.name,
+              prefecture: f.prefecture || pref.name,
+            }));
+            return facilities.map((fac) => (
+              <PrefBrowseContextLink
+                key={fac.id}
+                href={`/facility/${fac.id}`}
+                className={styles.facilityCard}
+                label={pref.name}
+                items={prefNavItems}
+              >
+                <div className={styles.thumbWrap}>
+                  <img
+                    src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                    alt={fac.name}
+                    className={styles.thumbImg}
+                    loading="lazy"
+                  />
+                  {fac.access?.rank && (
+                    <span className={styles.rankPill}>🚃 ランク {fac.access.rank}</span>
+                  )}
+                </div>
+                <div className={styles.cardBody}>
+                  <h3 className={styles.cardTitle}>{fac.name}</h3>
+                  {fac.tags && fac.tags.length > 0 && (
+                    <div className={styles.tagList}>
+                      {fac.tags.map((t) => (
+                        <span key={t} className={styles.tag}>
+                          {t}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                  {fac.description && <p className={styles.cardDesc}>{fac.description}</p>}
+                  {fac.address && <p className={styles.cardAddr}>{fac.address}</p>}
+                  <span className={styles.cardMore}>詳細・アクセス・公式サイトを見る →</span>
+                </div>
+              </PrefBrowseContextLink>
+            ));
+          })()}
         </div>
       </section>
 

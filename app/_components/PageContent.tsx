@@ -5,6 +5,13 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useMemo, useEffect, useRef } from "react";
 import { FACILITY_TYPE_META, FACILITY_TYPE_ORDER, getFacilityTypeMeta, type FacilityType } from "@/app/data/facilityTypes";
+import {
+  clearBrowseContext,
+  clearTopFilterState,
+  loadTopFilterState,
+  saveBrowseContext,
+  saveTopFilterState,
+} from "@/app/_lib/browseContext";
 import styles from "../page.module.css";
 
 const REGION_LABELS: Record<string, string> = {
@@ -121,6 +128,7 @@ export default function PageContent({
   const [selectedPrefecture, setSelectedPrefecture] = useState("");
   const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [sortByDistance, setSortByDistance] = useState(false);
+  const [isLocating, setIsLocating] = useState(false);
   const [locationError, setLocationError] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
   const [upcomingEventCount, setUpcomingEventCount] = useState(0);
@@ -129,18 +137,45 @@ export default function PageContent({
 
   const listTopRef = useRef<HTMLElement | null>(null);
   const didMountFilterRef = useRef(false);
+  const skipNextPageResetRef = useRef(false);
+  const hasRestoredFiltersRef = useRef(false);
 
-  // URLパラメータ（?region= / ?pref= / ?q= / ?page=）から初期化
+  // URLパラメータ（?region= / ?pref= / ?q= / ?page=）または sessionStorage から初期化
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const region = params.get("region");
     const pref = params.get("pref");
     const q = params.get("q");
-    const pageParam = parseInt(params.get("page") || "1", 10);
-    if (region && Object.keys(REGION_LABELS).includes(region)) setSelectedRegion(region);
-    if (pref) setSelectedPrefecture(pref);
-    if (q) setSearchQuery(q);
-    if (!Number.isNaN(pageParam) && pageParam >= 1) setCurrentPage(pageParam);
+    const pageRaw = params.get("page");
+    const pageParam = parseInt(pageRaw || "1", 10);
+    const hasExplicitUrlFilter = Boolean(region || pref || q);
+
+    if (hasExplicitUrlFilter) {
+      skipNextPageResetRef.current = true;
+      if (region && Object.keys(REGION_LABELS).includes(region)) setSelectedRegion(region);
+      if (pref) setSelectedPrefecture(pref);
+      if (q) setSearchQuery(q);
+      if (!Number.isNaN(pageParam) && pageParam >= 1) setCurrentPage(pageParam);
+    } else {
+      const saved = loadTopFilterState();
+      if (saved) {
+        skipNextPageResetRef.current = true;
+        setSearchQuery(saved.searchQuery);
+        setSelectedType(saved.selectedType);
+        setSelectedRegion(saved.selectedRegion);
+        setSelectedPrefecture(saved.selectedPrefecture);
+        setUserLocation(saved.userLocation);
+        setSortByDistance(Boolean(saved.sortByDistance && saved.userLocation));
+        if (pageRaw && !Number.isNaN(pageParam) && pageParam >= 1) {
+          setCurrentPage(pageParam);
+        } else {
+          setCurrentPage(saved.currentPage);
+        }
+      } else if (!Number.isNaN(pageParam) && pageParam >= 1) {
+        setCurrentPage(pageParam);
+      }
+    }
+    hasRestoredFiltersRef.current = true;
   }, []);
 
   // イベント情報を処理（開催中・今後のイベントからランダムに最大5件選出）
@@ -255,21 +290,29 @@ export default function PageContent({
   const handleToggleLocationSort = () => {
     const next = !sortByDistance;
     setSortByDistance(next);
+    if (!next) {
+      setIsLocating(false);
+      return;
+    }
     if (next && !userLocation) {
       if (navigator.geolocation) {
+        setIsLocating(true);
         navigator.geolocation.getCurrentPosition(
           (position) => {
             setUserLocation({ lat: position.coords.latitude, lng: position.coords.longitude });
             setLocationError("");
+            setIsLocating(false);
           },
           () => {
             setLocationError("現在地を取得できませんでした。ブラウザの設定を確認してください。");
             setSortByDistance(false);
+            setIsLocating(false);
           }
         );
       } else {
         setLocationError("お使いのブラウザは位置情報に対応していません。");
         setSortByDistance(false);
+        setIsLocating(false);
       }
     }
   };
@@ -281,13 +324,37 @@ export default function PageContent({
     Boolean(selectedPrefecture) ||
     sortByDistance;
 
+  const browseContextLabel = useMemo(() => {
+    const parts: string[] = [];
+    if (sortByDistance && userLocation) parts.push("近くの遺跡");
+    if (selectedPrefecture) {
+      parts.push(selectedPrefecture);
+    } else if (selectedRegion && REGION_LABELS[selectedRegion]) {
+      parts.push(REGION_LABELS[selectedRegion]);
+    }
+    if (selectedType) {
+      if (selectedType === "special:world_or_kokuhou") {
+        parts.push("世界遺産・国宝");
+      } else if (selectedType.startsWith("ftype:")) {
+        parts.push(getFacilityTypeMeta(selectedType.slice("ftype:".length)).label);
+      } else {
+        parts.push(selectedType);
+      }
+    }
+    if (searchQuery.trim()) parts.push(`「${searchQuery.trim()}」`);
+    return parts.join("・");
+  }, [sortByDistance, userLocation, selectedPrefecture, selectedRegion, selectedType, searchQuery]);
+
   const resetAllFilters = () => {
     setSearchQuery("");
     setSelectedRegion("");
     setSelectedType("");
     setSelectedPrefecture("");
     setSortByDistance(false);
+    setIsLocating(false);
     setLocationError("");
+    clearTopFilterState();
+    clearBrowseContext();
     window.history.replaceState({}, "", window.location.pathname);
   };
 
@@ -324,12 +391,34 @@ export default function PageContent({
       didMountFilterRef.current = true;
       return;
     }
+    if (skipNextPageResetRef.current) {
+      skipNextPageResetRef.current = false;
+      return;
+    }
     setCurrentPage(1);
     const params = new URLSearchParams(window.location.search);
     params.delete("page");
     const nextUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
     window.history.replaceState({}, "", nextUrl);
   }, [searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance]);
+
+  // 絞り込み・並び替え・ページ状態を sessionStorage へ保存（詳細ページから戻った際に復元）
+  useEffect(() => {
+    if (!hasRestoredFiltersRef.current) return;
+    if (!hasActiveFilters && currentPage === 1 && !userLocation) {
+      clearTopFilterState();
+      return;
+    }
+    saveTopFilterState({
+      searchQuery,
+      selectedType,
+      selectedRegion,
+      selectedPrefecture,
+      sortByDistance,
+      userLocation,
+      currentPage,
+    });
+  }, [hasActiveFilters, searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance, userLocation, currentPage]);
 
   const totalPages = Math.max(1, Math.ceil(filteredAndSortedFacilities.length / PAGE_SIZE));
   const safePage = Math.min(currentPage, totalPages);
@@ -655,8 +744,9 @@ export default function PageContent({
                   onClick={handleToggleLocationSort}
                   className={`${styles.nearPillBtn} ${sortByDistance ? styles.nearPillBtnActive : ""}`}
                   aria-pressed={sortByDistance}
+                  disabled={isLocating}
                 >
-                  {sortByDistance ? "📍 近くの遺跡 ✓" : "📍 近くの遺跡"}
+                  {isLocating ? "📍 取得中…" : sortByDistance ? "📍 近くの遺跡 ✓" : "📍 近くの遺跡"}
                 </button>
                 {QUICK_TAGS.map((item) => {
                   const active = selectedType === item.key;
@@ -765,13 +855,24 @@ export default function PageContent({
 
           <div className={styles.grid}>
             {pagedFacilities.map((facility) => {
-              const distance = userLocation
-                ? calculateDistance(userLocation.lat, userLocation.lng, facility.lat, facility.lng)
-                : null;
+              const distance =
+                sortByDistance && userLocation
+                  ? calculateDistance(userLocation.lat, userLocation.lng, facility.lat, facility.lng)
+                  : null;
 
               return (
                 <div key={facility.id}>
-                  <Link href={`/facility/${facility.id}`} className={styles.card}>
+                  <Link
+                    href={`/facility/${facility.id}`}
+                    className={styles.card}
+                    onClick={() => {
+                      if (browseContextLabel) {
+                        saveBrowseContext(browseContextLabel, filteredAndSortedFacilities);
+                      } else {
+                        clearBrowseContext();
+                      }
+                    }}
+                  >
                     <div
                       className={styles.cardImageWrapper}
                       style={{

@@ -366,6 +366,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 prev={{ id: prevFacility.id, name: prevFacility.name, prefecture: prevFacility.prefecture }}
                 next={{ id: nextFacility.id, name: nextFacility.name, prefecture: nextFacility.prefecture }}
                 currentId={facility.id}
+                currentIndex={facilityIndex + 1}
                 total={totalFacilities}
             />
 

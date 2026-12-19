@@ -1,8 +1,9 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { loadBrowseContext } from '@/app/_lib/browseContext';
 import styles from '../page.module.css';
 
 export interface FacilityNavItem {
@@ -15,14 +16,68 @@ interface FacilityPagerProps {
   prev: FacilityNavItem;
   next: FacilityNavItem;
   currentId: string;
+  currentIndex: number;
   total: number;
 }
 
-export default function FacilityPager({ prev, next, currentId, total }: FacilityPagerProps) {
+interface ActivePagerState {
+  prev: FacilityNavItem;
+  next: FacilityNavItem;
+  position: number;
+  total: number;
+  label: string;
+}
+
+export default function FacilityPager({
+  prev,
+  next,
+  currentId,
+  currentIndex,
+  total,
+}: FacilityPagerProps) {
   const router = useRouter();
   const touchStartRef = useRef<{ x: number; y: number; time: number } | null>(null);
 
+  const [pager, setPager] = useState<ActivePagerState>({
+    prev,
+    next,
+    position: currentIndex,
+    total,
+    label: '',
+  });
+
   useEffect(() => {
+    const ctx = loadBrowseContext();
+    if (ctx && ctx.items.length > 0) {
+      const idx = ctx.items.findIndex((item) => item.id === currentId);
+      if (idx >= 0) {
+        const len = ctx.items.length;
+        const ctxPrev = ctx.items[(idx - 1 + len) % len];
+        const ctxNext = ctx.items[(idx + 1) % len];
+        setPager({
+          prev: ctxPrev,
+          next: ctxNext,
+          position: idx + 1,
+          total: len,
+          label: ctx.label,
+        });
+        return;
+      }
+    }
+    setPager({
+      prev,
+      next,
+      position: currentIndex,
+      total,
+      label: '',
+    });
+  }, [currentId, currentIndex, next, prev, total]);
+
+  const canNavigate = pager.total > 1;
+
+  useEffect(() => {
+    if (!canNavigate) return;
+
     const onTouchStart = (e: TouchEvent) => {
       if (e.touches.length !== 1) return;
       const t = e.touches[0];
@@ -43,9 +98,9 @@ export default function FacilityPager({ prev, next, currentId, total }: Facility
       if (Math.abs(dx) <= Math.abs(dy) * 1.6) return;
 
       if (dx < 0) {
-        router.push(`/facility/${next.id}`);
+        router.push(`/facility/${pager.next.id}`);
       } else {
-        router.push(`/facility/${prev.id}`);
+        router.push(`/facility/${pager.prev.id}`);
       }
     };
 
@@ -54,9 +109,9 @@ export default function FacilityPager({ prev, next, currentId, total }: Facility
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === 'ArrowLeft') {
-        router.push(`/facility/${prev.id}`);
+        router.push(`/facility/${pager.prev.id}`);
       } else if (e.key === 'ArrowRight') {
-        router.push(`/facility/${next.id}`);
+        router.push(`/facility/${pager.next.id}`);
       }
     };
 
@@ -68,45 +123,64 @@ export default function FacilityPager({ prev, next, currentId, total }: Facility
       window.removeEventListener('touchend', onTouchEnd);
       window.removeEventListener('keydown', onKeyDown);
     };
-  }, [next.id, prev.id, router]);
+  }, [canNavigate, pager.next.id, pager.prev.id, router]);
 
   return (
     <>
       {/* PC用 画面左右フローティング矢印 */}
-      <Link
-        href={`/facility/${prev.id}`}
-        className={`${styles.floatingNavBtn} ${styles.floatingNavPrev}`}
-        aria-label={`前の遺跡：${prev.name}`}
-        title={`← No.${prev.id} ${prev.name}（${prev.prefecture}）`}
-      >
-        ‹
-      </Link>
-      <Link
-        href={`/facility/${next.id}`}
-        className={`${styles.floatingNavBtn} ${styles.floatingNavNext}`}
-        aria-label={`次の遺跡：${next.name}`}
-        title={`No.${next.id} ${next.name}（${next.prefecture}） →`}
-      >
-        ›
-      </Link>
+      {canNavigate && (
+        <>
+          <Link
+            href={`/facility/${pager.prev.id}`}
+            className={`${styles.floatingNavBtn} ${styles.floatingNavPrev}`}
+            aria-label={`前の遺跡：${pager.prev.name}`}
+            title={`← ${pager.prev.name}（${pager.prev.prefecture}）`}
+          >
+            ‹
+          </Link>
+          <Link
+            href={`/facility/${pager.next.id}`}
+            className={`${styles.floatingNavBtn} ${styles.floatingNavNext}`}
+            aria-label={`次の遺跡：${pager.next.name}`}
+            title={`${pager.next.name}（${pager.next.prefecture}） →`}
+          >
+            ›
+          </Link>
+        </>
+      )}
 
       {/* 上部インライン前後ナビバー */}
       <nav aria-label="前後の遺跡ナビゲーション" className={styles.facilityPagerBar}>
-        <Link href={`/facility/${prev.id}`} className={styles.pagerLink} title={`前の遺跡：${prev.name}（${prev.prefecture}）`}>
-          <span className={styles.pagerArrow}>←</span>
-          <span className={styles.pagerName}>{prev.name}</span>
-        </Link>
+        {canNavigate ? (
+          <Link
+            href={`/facility/${pager.prev.id}`}
+            className={styles.pagerLink}
+            title={`前の遺跡：${pager.prev.name}（${pager.prev.prefecture}）`}
+          >
+            <span className={styles.pagerArrow}>←</span>
+            <span className={styles.pagerName}>{pager.prev.name}</span>
+          </Link>
+        ) : (
+          <span aria-hidden="true" />
+        )}
 
-        <span className={styles.pagerCount}>{currentId} / {total}</span>
+        <span className={styles.pagerCount}>
+          {pager.label && <span className={styles.pagerContextBadge}>{pager.label}</span>}
+          <span>{pager.position} / {pager.total}</span>
+        </span>
 
-        <Link
-          href={`/facility/${next.id}`}
-          className={`${styles.pagerLink} ${styles.pagerLinkNext}`}
-          title={`次の遺跡：${next.name}（${next.prefecture}）`}
-        >
-          <span className={styles.pagerName}>{next.name}</span>
-          <span className={styles.pagerArrow}>→</span>
-        </Link>
+        {canNavigate ? (
+          <Link
+            href={`/facility/${pager.next.id}`}
+            className={`${styles.pagerLink} ${styles.pagerLinkNext}`}
+            title={`次の遺跡：${pager.next.name}（${pager.next.prefecture}）`}
+          >
+            <span className={styles.pagerName}>{pager.next.name}</span>
+            <span className={styles.pagerArrow}>→</span>
+          </Link>
+        ) : (
+          <span aria-hidden="true" />
+        )}
       </nav>
     </>
   );
