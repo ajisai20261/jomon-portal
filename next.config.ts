@@ -28,6 +28,30 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   // 静的画像・ゲームアセットをブラウザで積極キャッシュして表示を高速化
+  async redirects() {
+    return [
+      {
+        source: '/facility/076',
+        destination: '/facility/015/',
+        permanent: true,
+      },
+      {
+        source: '/facility/338',
+        destination: '/facility/337/',
+        permanent: true,
+      },
+      {
+        source: '/facility/455',
+        destination: '/facility/052/',
+        permanent: true,
+      },
+      {
+        source: '/facility/456',
+        destination: '/facility/030/',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
