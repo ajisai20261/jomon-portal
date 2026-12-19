@@ -242,15 +242,32 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             Math.sin(dLon / 2) ** 2;
         return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     };
-    const relatedFacilities = facility.lat != null && facility.lng != null
+    // 展示先施設（史跡現地の場合、最優先で関連施設の先頭に配置）
+    const exhibitNoteById = new Map<string, string>();
+    const exhibitLinkedFacilities: Facility[] = [];
+    if (facility.facilityType === "marker" && facility.exhibitFacilities?.length) {
+        const seenExhibit = new Set<string>();
+        for (const ex of facility.exhibitFacilities) {
+            if (!ex.id || ex.id === facility.id || seenExhibit.has(ex.id)) continue;
+            const found = facilitiesData.find((f) => f.id === ex.id) as Facility | undefined;
+            if (found) {
+                seenExhibit.add(found.id);
+                exhibitLinkedFacilities.push(found);
+                exhibitNoteById.set(found.id, ex.note || "出土品の展示先");
+            }
+        }
+    }
+
+    const exhibitIdSet = new Set(exhibitLinkedFacilities.map((f) => f.id));
+    const nearbyCandidates = facility.lat != null && facility.lng != null
         ? facilitiesData
-            .filter(f => f.id !== facility.id && f.lat != null && f.lng != null)
+            .filter(f => f.id !== facility.id && !exhibitIdSet.has(f.id) && f.lat != null && f.lng != null)
             .sort((a, b) =>
                 haversine(facility.lat!, facility.lng!, a.lat!, a.lng!) -
                 haversine(facility.lat!, facility.lng!, b.lat!, b.lng!)
             )
-            .slice(0, 4)
         : [];
+    const relatedFacilities = [...exhibitLinkedFacilities, ...nearbyCandidates].slice(0, 4);
 
     const BASE_URL = "https://www.jomon-portal.jp";
     const regionLabel = REGION_LABELS[facility.region] ?? facility.region;
@@ -542,40 +559,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     )}
                                 </div>
                             )}
-                            {facility.facilityType === "marker" &&
-                                facility.exhibitFacilities &&
-                                facility.exhibitFacilities.length > 0 && (
-                                    <div className={styles.heroExhibitRow}>
-                                        <span className={styles.heroExhibitLabel}>展示先</span>
-                                        <div className={styles.heroExhibitList}>
-                                            {facility.exhibitFacilities.map((ex, idx) =>
-                                                ex.id ? (
-                                                    <Link
-                                                        key={`${ex.id}-${idx}`}
-                                                        href={`/facility/${ex.id}`}
-                                                        className={styles.heroExhibitLink}
-                                                    >
-                                                        <span>🏛 {ex.name}</span>
-                                                        {ex.note && (
-                                                            <span className={styles.heroExhibitNote}>（{ex.note}）</span>
-                                                        )}
-                                                        <span className={styles.heroExhibitArrow}>→</span>
-                                                    </Link>
-                                                ) : (
-                                                    <span
-                                                        key={`${ex.name}-${idx}`}
-                                                        className={styles.heroExhibitStatic}
-                                                    >
-                                                        <span>🏛 {ex.name}</span>
-                                                        {ex.note && (
-                                                            <span className={styles.heroExhibitNote}>（{ex.note}）</span>
-                                                        )}
-                                                    </span>
-                                                )
-                                            )}
-                                        </div>
-                                    </div>
-                                )}
                         </div>
                     </div>
                 </div>
@@ -689,33 +672,43 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 </div>
             </article>
 
-            {/* 関連遺跡セクション（距離順） */}
+            {/* 関連遺跡セクション（展示先を最優先＋距離順） */}
             {relatedFacilities.length > 0 && (
                 <section className={styles.relatedSection}>
-                    <h2 className={styles.relatedTitle}>あわせて巡りたい近くの縄文遺跡・博物館</h2>
+                    <h2 className={styles.relatedTitle}>
+                        {exhibitLinkedFacilities.length > 0
+                            ? "出土品の展示先・近くの縄文遺跡・博物館"
+                            : "あわせて巡りたい近くの縄文遺跡・博物館"}
+                    </h2>
                     <div className={styles.relatedGrid}>
-                        {relatedFacilities.map(rel => (
-                            <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
-                                <div className={styles.relatedImageWrapper}>
-                                    <Image
-                                        src={rel.thumbnail || ''}
-                                        alt={rel.name}
-                                        fill
-                                        sizes="(max-width: 768px) 100vw, 320px"
-                                        className={styles.relatedImage}
-                                    />
-                                </div>
-                                <div className={styles.relatedCardBody}>
-                                    <p className={styles.relatedName}>{rel.name}</p>
-                                    <div className={styles.relatedMeta}>
-                                        <span className={styles.relatedPref}>{rel.prefecture}</span>
-                                        {rel.tags.slice(0, 2).map(tag => (
-                                            <span key={tag} className={styles.relatedTag}>{tag}</span>
-                                        ))}
+                        {relatedFacilities.map(rel => {
+                            const isExhibit = exhibitIdSet.has(rel.id);
+                            return (
+                                <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
+                                    <div className={styles.relatedImageWrapper}>
+                                        <Image
+                                            src={rel.thumbnail || ''}
+                                            alt={rel.name}
+                                            fill
+                                            sizes="(max-width: 768px) 100vw, 320px"
+                                            className={styles.relatedImage}
+                                        />
                                     </div>
-                                </div>
-                            </Link>
-                        ))}
+                                    <div className={styles.relatedCardBody}>
+                                        <p className={styles.relatedName}>{rel.name}</p>
+                                        <div className={styles.relatedMeta}>
+                                            {isExhibit && (
+                                                <span className={styles.relatedExhibitBadge}>展示先</span>
+                                            )}
+                                            <span className={styles.relatedPref}>{rel.prefecture}</span>
+                                            {rel.tags.slice(0, isExhibit ? 1 : 2).map(tag => (
+                                                <span key={tag} className={styles.relatedTag}>{tag}</span>
+                                            ))}
+                                        </div>
+                                    </div>
+                                </Link>
+                            );
+                        })}
                     </div>
                 </section>
             )}
