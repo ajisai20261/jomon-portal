@@ -541,6 +541,50 @@
     min-width: 0;
 }
 
+.heroHoursRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.15rem 0.6rem;
+    padding-top: 0.45rem;
+    border-top: 1px dashed rgba(139, 98, 52, 0.2);
+}
+
+.heroHoursMain {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.2rem 0.35rem;
+    font-size: 0.81rem;
+    font-weight: 600;
+    color: #2b1f12;
+    line-height: 1.4;
+}
+
+.heroHoursSep {
+    color: rgba(139, 98, 52, 0.45);
+    font-weight: 400;
+}
+
+.heroClosedLabel {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 800;
+    color: #8b3a1a;
+    background: rgba(200, 90, 23, 0.12);
+    padding: 0 4px;
+    border-radius: 3px;
+    margin-right: 2px;
+    line-height: 1.45;
+}
+
+.heroHoursNote {
+    font-size: 0.68rem;
+    color: #7c6a55;
+    line-height: 1.35;
+}
+
 .inlineMapBtn {
     flex-shrink: 0;
     display: inline-flex;

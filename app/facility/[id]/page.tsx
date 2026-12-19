@@ -117,6 +117,8 @@ interface Facility {
     prefecture: string;
     address: string;
     address_en?: string;
+    hours?: string;
+    closed?: string;
     description: string;
     description_en?: string;
     location_en?: string;
@@ -507,6 +509,24 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     </a>
                                 )}
                             </div>
+                            {(facility.hours || facility.closed) && (
+                                <div className={styles.heroHoursRow}>
+                                    <div className={styles.heroHoursMain}>
+                                        <span>🕒 {facility.hours || "要公式確認"}</span>
+                                        {facility.closed && (
+                                            <>
+                                                <span className={styles.heroHoursSep}>/</span>
+                                                <span>
+                                                    <span className={styles.heroClosedLabel}>休</span> {facility.closed}
+                                                </span>
+                                            </>
+                                        )}
+                                    </div>
+                                    {facility.closed && (
+                                        <span className={styles.heroHoursNote}>※祝休・臨時休館は公式要確認</span>
+                                    )}
+                                </div>
+                            )}
                         </div>
                     </div>
                 </div>
