@@ -486,7 +486,7 @@ export default function PageContent({
                       }}
                     >
                       <span style={{ fontWeight: 700, color: "#fde68a", whiteSpace: "nowrap" }}>
-                        🔥 イベント（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                        🔥 縄文イベント
                       </span>
                       <span style={{ whiteSpace: "nowrap" }}>
                         📅 <strong>{activeSlide.event.date_start}</strong>
@@ -518,17 +518,11 @@ export default function PageContent({
                       }}
                     >
                       <span style={{ fontWeight: 700, color: "#93c5fd", whiteSpace: "nowrap" }}>
-                        📰 縄文ニュース（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                        📰 縄文ニュース
                       </span>
                       <span style={{ whiteSpace: "nowrap" }}>
                         <strong>{activeSlide.news.published_at}</strong>
                       </span>
-                      <span style={{ whiteSpace: "nowrap", opacity: 0.9 }}>
-                        {activeSlide.news.category} ・ {activeSlide.news.source_name}
-                      </span>
-                      {activeSlide.news.prefecture && (
-                        <span style={{ whiteSpace: "nowrap" }}>📍 {activeSlide.news.prefecture}</span>
-                      )}
                     </div>
                     <h3 style={{ fontSize: "clamp(14.5px, 3.6vw, 17.5px)", fontWeight: "bold", margin: 0, lineHeight: 1.35 }}>
                       {activeSlide.news.title}
@@ -537,7 +531,7 @@ export default function PageContent({
                 ) : (
                   <>
                     <div style={{ fontSize: "11.5px", color: "#fde68a", fontWeight: 700, marginBottom: "3px" }}>
-                      🎮 無料ブラウザゲーム・登録不要（{(currentEventIndex % carouselSlides.length) + 1}/{carouselSlides.length}）
+                      🎮 無料ブラウザゲーム・登録不要
                     </div>
                     <h3 style={{ fontSize: "clamp(15px, 3.8vw, 18px)", fontWeight: 800, margin: 0, lineHeight: 1.35 }}>
                       縄文サバイバーで1万年を生き抜こう！
