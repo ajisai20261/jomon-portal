@@ -1134,8 +1134,16 @@
   outline: none;
   background: transparent;
   font-size: 0.9rem;
-  color: var(--text-primary);
+  color: #2b1f12;
+  -webkit-text-fill-color: #2b1f12;
+  caret-color: #2b1f12;
   font-family: var(--font-base);
+}
+
+.filterSearchInput::placeholder {
+  color: #8a7865;
+  -webkit-text-fill-color: #8a7865;
+  opacity: 1;
 }
 
 .filterClearBtn {

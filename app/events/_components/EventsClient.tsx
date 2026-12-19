@@ -210,13 +210,13 @@ export default function EventsClient({ initialEvents }: { initialEvents: JomonEv
       <div
         id={`event-${event.id}`}
         style={{
-          backgroundColor: isHighlighted ? '#fffbeb' : 'var(--bg-card)',
+          backgroundColor: isHighlighted ? 'rgba(217, 119, 6, 0.22)' : 'var(--bg-card)',
           border: isHighlighted
-            ? '2px solid #d97706'
+            ? '2px solid #f59e0b'
             : ongoing
               ? '1.5px solid rgba(21, 128, 61, 0.45)'
               : '1px solid var(--glass-border)',
-          boxShadow: isHighlighted ? '0 0 0 4px rgba(217, 119, 6, 0.18)' : undefined,
+          boxShadow: isHighlighted ? '0 0 0 4px rgba(245, 158, 11, 0.24)' : undefined,
           scrollMarginTop: '76px',
           borderRadius: '14px',
           padding: '14px 16px',
