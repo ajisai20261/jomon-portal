@@ -327,9 +327,47 @@
     border-radius: 16px;
     overflow: hidden;
     margin-bottom: 1.4rem;
-    padding: 1.15rem 1.45rem;
+    padding: 2.05rem 1.45rem 1.25rem;
     box-shadow: var(--shadow-sm);
     border: 1px solid rgba(139, 98, 52, 0.18);
+}
+
+.heroRegionCorner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    color: #fff;
+    text-decoration: none;
+    padding: 4px 12px 4px 10px;
+    border-radius: 0 0 10px 0;
+    z-index: 3;
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.14);
+    white-space: nowrap;
+}
+
+.heroRegionCorner:hover {
+    filter: brightness(1.08);
+}
+
+.heroTypeCorner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 0.7rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    padding: 4px 10px 4px 12px;
+    border-radius: 0 0 0 10px;
+    border-left: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    z-index: 3;
+    box-shadow: -1px 1px 4px rgba(60, 42, 20, 0.08);
+    white-space: nowrap;
 }
 
 .heroShowcase::before {
@@ -454,36 +492,43 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.3rem 0.5rem;
-    font-size: 0.82rem;
+    gap: 0.3rem 0.35rem;
+    font-size: 0.8rem;
     color: #2b1f12;
 }
 
-.heroInfoItem {
-    display: inline-flex;
-    align-items: center;
-    gap: 3px;
+.heroTagPill {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--accent-terracotta);
+    background: rgba(200, 90, 23, 0.1);
+    padding: 2px 8px;
+    border-radius: 5px;
+    line-height: 1.4;
 }
 
-.heroInfoDivider {
-    color: rgba(139, 98, 52, 0.35);
+.heroRankChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #3f3222;
+    background: rgba(139, 98, 52, 0.1);
+    padding: 2px 8px;
+    border-radius: 5px;
+    line-height: 1.4;
 }
 
 .heroAddressRow {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
+    gap: 0.35rem 0.6rem;
     padding-top: 0.5rem;
     border-top: 1px dashed rgba(139, 98, 52, 0.2);
-}
-
-.heroAddressText {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    min-width: 0;
-    text-align: left;
 }
 
 .heroAddressMain {
@@ -491,12 +536,9 @@
     color: #2b1f12;
     font-weight: 600;
     line-height: 1.4;
-}
-
-.heroCoordSub {
-    font-size: 0.7rem;
-    color: #78716c;
-    font-variant-numeric: tabular-nums;
+    text-align: left;
+    flex: 1 1 auto;
+    min-width: 0;
 }
 
 .inlineMapBtn {
@@ -565,28 +607,36 @@
 @media (max-width: 768px) {
     .heroShowcase {
         grid-template-columns: 1fr;
-        gap: 0.7rem;
-        padding: 0.85rem 0.8rem;
+        gap: 0.65rem;
+        padding: 1.9rem 0.8rem 0.85rem;
         margin-bottom: 1.05rem;
         text-align: center;
     }
+    .heroRegionCorner {
+        font-size: 0.66rem;
+        padding: 3px 10px 3px 8px;
+    }
+    .heroTypeCorner {
+        font-size: 0.64rem;
+        padding: 3px 8px 3px 10px;
+    }
     .iconStage {
-        height: 118px;
+        height: 112px;
     }
     .stageWatermark {
         font-size: 2rem;
     }
     .stageRing {
-        width: 108px;
-        height: 108px;
+        width: 104px;
+        height: 104px;
     }
     .stageImageBox {
-        width: 102px;
-        height: 102px;
+        width: 98px;
+        height: 98px;
     }
     .stageShadow {
-        bottom: 8px;
-        width: 78px;
+        bottom: 6px;
+        width: 76px;
         height: 12px;
     }
     .heroSummary {
@@ -595,7 +645,7 @@
         gap: 0.55rem;
     }
     .heroCatchCopy {
-        font-size: 0.98rem;
+        font-size: 0.96rem;
         line-height: 1.42;
     }
     .heroBadgeRow {
@@ -607,26 +657,29 @@
         gap: 0.45rem;
     }
     .heroInfoRow {
-        justify-content: center;
-        font-size: 0.76rem;
-        gap: 0.2rem 0.4rem;
+        justify-content: flex-start;
+        gap: 0.25rem 0.3rem;
+    }
+    .heroTagPill,
+    .heroRankChip {
+        font-size: 0.68rem;
+        padding: 2px 7px;
     }
     .heroAddressRow {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0.45rem;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.35rem 0.5rem;
         padding-top: 0.45rem;
     }
     .heroAddressMain {
         font-size: 0.78rem;
-    }
-    .heroCoordSub {
-        font-size: 0.66rem;
+        flex: 1 1 auto;
     }
     .inlineMapBtn {
-        justify-content: center;
-        padding: 7px 12px;
-        font-size: 0.78rem;
+        padding: 4px 10px;
+        font-size: 0.72rem;
+        margin-left: auto;
     }
     .quickFacts {
         justify-content: center;

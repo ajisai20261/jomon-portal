@@ -385,54 +385,12 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             <span className={styles.officialBtnDisabled}>公式サイト準備中</span>
                         )}
                     </div>
-                    <div className={styles.regionMeta}>
-                        <span
-                            className={styles.regionTag}
-                            style={{ backgroundColor: REGION_COLORS[facility.region] ?? '#666' }}
-                        >
-                            {REGION_LABELS[facility.region]}
-                        </span>
-                        {(() => {
-                            const prefInfo = getPrefByName(facility.prefecture);
-                            return prefInfo ? (
-                                <Link
-                                    href={`/pref/${prefInfo.slug}`}
-                                    className={styles.prefLabel}
-                                    style={{ textDecoration: "underline", color: "inherit" }}
-                                    title={`${facility.prefecture}の縄文遺跡一覧を見る`}
-                                >
-                                    {facility.prefecture}
-                                </Link>
-                            ) : (
-                                <span className={styles.prefLabel}>{facility.prefecture}</span>
-                            );
-                        })()}
-                        {(() => {
-                            const ftMeta = getFacilityTypeMeta(facility.facilityType);
-                            return (
-                                <span
-                                    className={styles.tag}
-                                    style={{
-                                        backgroundColor: ftMeta.bg,
-                                        color: ftMeta.color,
-                                        border: `1px solid ${ftMeta.border}`,
-                                        fontWeight: 700,
-                                    }}
-                                    title={ftMeta.description}
-                                >
-                                    {ftMeta.icon} {ftMeta.label}
-                                </span>
-                            );
-                        })()}
-                        {facility.tags.map(tag => (
-                            <span key={tag} className={styles.tag}>{tag}</span>
-                        ))}
-                    </div>
                 </header>
 
-                <StampActionBar facilityId={facility.id} totalFacilities={facilitiesData.length} />
-
                 {/* Thumbnail / Zukan Hero Section */}
+                {(() => {
+                    const ftMeta = getFacilityTypeMeta(facility.facilityType);
+                    return (
                 <div
                     className={styles.heroShowcase}
                     style={{
@@ -441,6 +399,38 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             "linear-gradient(135deg, #fcf8f0 0%, #eadec8 100%)",
                     }}
                 >
+                    {/* カード左上：地方・都道府県リボン */}
+                    {prefInfo ? (
+                        <Link
+                            href={`/pref/${prefInfo.slug}`}
+                            className={styles.heroRegionCorner}
+                            style={{ backgroundColor: REGION_COLORS[facility.region] ?? '#666' }}
+                            title={`${facility.prefecture}の縄文遺跡一覧を見る`}
+                        >
+                            {regionLabel}・{facility.prefecture}
+                        </Link>
+                    ) : (
+                        <span
+                            className={styles.heroRegionCorner}
+                            style={{ backgroundColor: REGION_COLORS[facility.region] ?? '#666' }}
+                        >
+                            {regionLabel}・{facility.prefecture}
+                        </span>
+                    )}
+
+                    {/* カード右上：施設種別リボン */}
+                    <span
+                        className={styles.heroTypeCorner}
+                        style={{
+                            backgroundColor: ftMeta.bg,
+                            color: ftMeta.color,
+                            borderColor: ftMeta.border,
+                        }}
+                        title={ftMeta.description}
+                    >
+                        {ftMeta.label}
+                    </span>
+
                     <div className={styles.iconStage}>
                         <span
                             className={styles.stageWatermark}
@@ -486,32 +476,24 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                             </p>
                         )}
                         <div className={styles.heroInfoCard}>
-                            <div className={styles.heroInfoRow}>
-                                <span className={styles.heroInfoItem}>
-                                    🗾 <strong>{facility.prefecture}</strong>（{regionLabel}）
-                                </span>
-                                {facility.access?.rank && (
-                                    <>
-                                        <span className={styles.heroInfoDivider} aria-hidden="true">｜</span>
-                                        <span className={styles.heroInfoItem}>
-                                            🚃 <strong>ランク {facility.access.rank}</strong>
+                            {(facility.tags.length > 0 || facility.access?.rank) && (
+                                <div className={styles.heroInfoRow}>
+                                    {facility.tags.map((tag) => (
+                                        <span key={tag} className={styles.heroTagPill}>{tag}</span>
+                                    ))}
+                                    {facility.access?.rank && (
+                                        <span className={styles.heroRankChip}>
+                                            🚃 ランク{facility.access.rank}
                                             {ACCESS_RANK_INFO[facility.access.rank]
                                                 ? `（${ACCESS_RANK_INFO[facility.access.rank].short}）`
                                                 : ""}
                                         </span>
-                                    </>
-                                )}
-                            </div>
-
-                            <div className={styles.heroAddressRow}>
-                                <div className={styles.heroAddressText}>
-                                    <span className={styles.heroAddressMain}>📍 {facility.address}</span>
-                                    {facility.lat != null && facility.lng != null && (
-                                        <span className={styles.heroCoordSub}>
-                                            N {facility.lat.toFixed(4)}° / E {facility.lng.toFixed(4)}°
-                                        </span>
                                     )}
                                 </div>
+                            )}
+
+                            <div className={styles.heroAddressRow}>
+                                <span className={styles.heroAddressMain}>📍 {facility.address}</span>
                                 {(facility.address || (facility.lat && facility.lng)) && (
                                     <a
                                         href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
@@ -528,6 +510,8 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         </div>
                     </div>
                 </div>
+                    );
+                })()}
 
                 {/* Main Content */}
                 <div className={hasSidebarContent ? styles.contentGrid : styles.contentGridSingle}>
@@ -535,9 +519,11 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         <h2 className={styles.sectionTitle}>{facility.name}の見どころ・施設概要</h2>
                         <p className={styles.description}>{facility.description}</p>
 
+                        <StampActionBar facilityId={facility.id} totalFacilities={facilitiesData.length} />
+
                         {facility.access ? (
                             <div className={styles.accessSection}>
-                                <h2 className={styles.sectionTitle}>アクセス情報（電車・バス・車・地図）</h2>
+                                <h2 className={styles.sectionTitle}>アクセス情報</h2>
                                 <div className={styles.accessBox}>
                                     {facility.access.train ? (
                                         <div className={styles.accessSections}>
@@ -716,6 +702,9 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 <strong>{facility.name}</strong>は、{facility.prefecture}（{regionLabel}エリア）にある縄文時代の
                 {facility.tags.length > 0 ? facility.tags.join("・") : "史跡・関連"}スポットです。
                 所在地は{facility.address}
+                {facility.lat != null && facility.lng != null
+                    ? `（座標：N ${facility.lat.toFixed(4)}° / E ${facility.lng.toFixed(4)}°）`
+                    : ""}
                 {facility.access?.train ? `で、主なアクセスは${facility.access.train}` : ""}。
             </aside>
         </main>

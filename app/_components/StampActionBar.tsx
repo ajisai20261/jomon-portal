@@ -37,14 +37,15 @@ export default function StampActionBar({
     <div
       style={{
         display: 'flex',
-        flexWrap: 'wrap',
+        flexWrap: 'nowrap',
         alignItems: 'center',
         gap: '6px',
-        margin: '8px 0 12px',
-        padding: '8px 10px',
+        margin: '0 0 18px',
+        padding: '7px 8px',
         borderRadius: '12px',
         background: 'rgba(255, 252, 246, 0.94)',
         border: '1px solid rgba(139, 98, 52, 0.22)',
+        overflowX: 'auto',
       }}
     >
       <button
@@ -52,17 +53,20 @@ export default function StampActionBar({
         onClick={() => setStamps(toggleVisited(facilityId))}
         aria-pressed={isVisited}
         style={{
-          padding: '6px 12px',
+          flex: '1 1 0',
+          padding: '6px 8px',
           borderRadius: '999px',
           border: isVisited ? '1.5px solid #15803d' : '1.5px solid rgba(21, 128, 61, 0.35)',
           background: isVisited ? '#15803d' : '#fff',
           color: isVisited ? '#fff' : '#166534',
           fontWeight: 800,
-          fontSize: '12.5px',
+          fontSize: '12px',
+          whiteSpace: 'nowrap',
           cursor: 'pointer',
+          textAlign: 'center',
         }}
       >
-        {isVisited ? '✅ 行った！（スタンプ済）' : '✅ 行った！'}
+        {isVisited ? '✅ 行った済' : '✅ 行った！'}
       </button>
 
       <button
@@ -70,33 +74,37 @@ export default function StampActionBar({
         onClick={() => setStamps(toggleWant(facilityId))}
         aria-pressed={isWant}
         style={{
-          padding: '6px 12px',
+          flex: '1 1 0',
+          padding: '6px 8px',
           borderRadius: '999px',
           border: isWant ? '1.5px solid #d97706' : '1.5px solid rgba(217, 119, 6, 0.4)',
           background: isWant ? '#d97706' : '#fff',
           color: isWant ? '#fff' : '#92400e',
           fontWeight: 800,
-          fontSize: '12.5px',
+          fontSize: '12px',
+          whiteSpace: 'nowrap',
           cursor: 'pointer',
+          textAlign: 'center',
         }}
       >
-        {isWant ? '⭐ 行きたいリスト済' : '⭐ 行きたい！'}
+        {isWant ? '⭐ 行きたい済' : '⭐ 行きたい！'}
       </button>
 
       <Link
         href="/stamps"
         style={{
-          marginLeft: 'auto',
-          fontSize: '12px',
+          flex: '0 0 auto',
+          fontSize: '11.5px',
           fontWeight: 800,
           color: '#b8401a',
           textDecoration: 'none',
-          padding: '5px 9px',
+          padding: '6px 9px',
           borderRadius: '999px',
           background: 'rgba(184, 64, 26, 0.08)',
+          whiteSpace: 'nowrap',
         }}
       >
-        📒 スタンプ帳（{stamps.visited.length}/{totalFacilities}）→
+        📒 スタンプ帳 →
       </Link>
     </div>
   );
