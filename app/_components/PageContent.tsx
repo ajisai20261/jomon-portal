@@ -977,8 +977,9 @@ export default function PageContent({
                 className={styles.pageNavBtn}
                 onClick={() => goToPage(safePage - 1)}
                 disabled={safePage <= 1}
+                aria-label="前のページへ"
               >
-                ← 前へ
+                ←<span className={styles.pageNavLabel}> 前へ</span>
               </button>
               <div className={styles.pageNumbers}>
                 {buildPaginationItems(safePage, totalPages).map((item, idx) =>
@@ -1004,8 +1005,9 @@ export default function PageContent({
                 className={styles.pageNavBtn}
                 onClick={() => goToPage(safePage + 1)}
                 disabled={safePage >= totalPages}
+                aria-label="次のページへ"
               >
-                次へ →
+                <span className={styles.pageNavLabel}>次へ </span>→
               </button>
             </nav>
           )}

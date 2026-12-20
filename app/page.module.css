@@ -1749,21 +1749,54 @@
 @media (max-width: 640px) {
   .listSummaryRow {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
     font-size: 0.75rem;
-    gap: 0.35rem 0.55rem;
-    margin: 0.2rem 0 0.7rem;
+    gap: 0.35rem;
+    margin: 0.2rem 0 0.75rem;
+  }
+
+  .listSummaryText {
+    align-self: flex-start;
+  }
+
+  .pagination {
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 4px;
+    justify-content: center;
+    margin-top: 1.5rem;
   }
 
   .paginationTop {
+    margin-top: 0;
     gap: 3px;
-    justify-content: center;
   }
 
-  .paginationTop .pageNavLabel {
+  .pagination .pageNavLabel {
     display: none;
+  }
+
+  .pagination .pageNavBtn {
+    padding: 4px 9px;
+    font-size: 0.76rem;
+    flex-shrink: 0;
+  }
+
+  .pagination .pageNumbers {
+    gap: 3px;
+  }
+
+  .pagination .pageNumBtn {
+    min-width: 28px;
+    height: 28px;
+    padding: 0 5px;
+    font-size: 0.74rem;
+  }
+
+  .pagination .pageEllipsis {
+    padding: 0 1px;
+    font-size: 0.74rem;
   }
 
   .paginationTop .pageNavBtn {
@@ -1771,13 +1804,9 @@
     font-size: 0.72rem;
   }
 
-  .paginationTop .pageNumbers {
-    gap: 3px;
-  }
-
   .paginationTop .pageNumBtn {
-    min-width: 24px;
-    height: 24px;
+    min-width: 25px;
+    height: 25px;
     padding: 0 4px;
     font-size: 0.72rem;
   }
