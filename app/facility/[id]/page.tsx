@@ -222,23 +222,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     const prefHref = prefInfo ? `/pref/${prefInfo.slug}` : `/?pref=${encodeURIComponent(facility.prefecture)}`;
     const prefFullUrl = `${BASE_URL}${prefHref}`;
 
-    // 同じ特徴の縄文遺跡（テーマ横串リンク：距離順と重複しない4件）
-    const FEATURE_PRIORITY = ["世界遺産", "国宝", "土偶", "環状列石", "貝塚", "土器", "博物館"];
-    const primaryFeatureTag =
-        FEATURE_PRIORITY.find((t) => facility.tags.includes(t)) ?? facility.tags[0] ?? null;
-    const nearbyIds = new Set(relatedFacilities.map((r) => r.id));
-    const sameFeatureFacilities = primaryFeatureTag
-        ? facilitiesData
-            .filter((f) => f.id !== facility.id && !nearbyIds.has(f.id) && f.tags.includes(primaryFeatureTag))
-            .sort((a, b) => {
-                const aSamePref = a.prefecture === facility.prefecture ? 2 : a.region === facility.region ? 1 : 0;
-                const bSamePref = b.prefecture === facility.prefecture ? 2 : b.region === facility.region ? 1 : 0;
-                if (bSamePref !== aSamePref) return bSamePref - aSamePref;
-                return a.id.localeCompare(b.id);
-            })
-            .slice(0, 4)
-        : [];
-
     const schemaType = facility.tags.some(t => ["博物館", "資料館"].includes(t))
         ? "Museum"
         : "LandmarksOrHistoricalBuildings";
@@ -624,8 +607,8 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 <section className={styles.relatedSection}>
                     <h2 className={styles.relatedTitle}>
                         {exhibitLinkedFacilities.length > 0
-                            ? "出土品の展示先・近くの縄文遺跡・博物館"
-                            : "あわせて巡りたい近くの縄文遺跡・博物館"}
+                            ? "出土品の展示先・近くの縄文遺跡・展示施設"
+                            : "近くの縄文遺跡・展示施設"}
                     </h2>
                     <div className={styles.relatedGrid}>
                         {relatedFacilities.map(rel => {
@@ -656,37 +639,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                 </Link>
                             );
                         })}
-                    </div>
-                </section>
-            )}
-
-            {/* 同じ特徴の縄文遺跡（テーマ横串リンク） */}
-            {sameFeatureFacilities.length > 0 && primaryFeatureTag && (
-                <section className={styles.relatedSection}>
-                    <h2 className={styles.relatedTitle}>同じ特徴の縄文遺跡・博物館（{primaryFeatureTag}）</h2>
-                    <div className={styles.relatedGrid}>
-                        {sameFeatureFacilities.map(rel => (
-                            <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
-                                <div className={styles.relatedImageWrapper}>
-                                    <Image
-                                        src={rel.thumbnail || ''}
-                                        alt={rel.name}
-                                        fill
-                                        sizes="(max-width: 768px) 100vw, 320px"
-                                        className={styles.relatedImage}
-                                    />
-                                </div>
-                                <div className={styles.relatedCardBody}>
-                                    <p className={styles.relatedName}>{rel.name}</p>
-                                    <div className={styles.relatedMeta}>
-                                        <span className={styles.relatedPref}>{rel.prefecture}</span>
-                                        {rel.tags.slice(0, 2).map(tag => (
-                                            <span key={tag} className={styles.relatedTag}>{tag}</span>
-                                        ))}
-                                    </div>
-                                </div>
-                            </Link>
-                        ))}
                     </div>
                 </section>
             )}

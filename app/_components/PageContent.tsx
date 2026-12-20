@@ -709,7 +709,7 @@ export default function PageContent({
                     className={styles.filterSelect}
                   >
                     <option value="">🏛 種類（すべて）</option>
-                    <optgroup label="施設タイプ（遺跡／博物館）">
+                    <optgroup label="施設タイプ">
                       {FACILITY_TYPE_ORDER.map((ft) => {
                         const meta = FACILITY_TYPE_META[ft];
                         const cnt = facilityTypeCounts[ft] || 0;
