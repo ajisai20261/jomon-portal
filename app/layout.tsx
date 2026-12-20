@@ -1,6 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { headers } from "next/headers";
-import { unstable_noStore as noStore } from "next/cache";
 // ⚠️ Google Fonts removed for Cloudflare Pages compatibility (Turbopack issue)
 // System fonts fallback used in globals.css
 import Footer from "./components/Footer";
@@ -8,9 +6,6 @@ import SiteHeader from "./components/SiteHeader";
 import PageViewTracker from "./components/PageViewTracker";
 import facilitiesRaw from "./data/facilities.json";
 import "./globals.css";
-
-export const dynamic = "force-dynamic";
-export const revalidate = 0;
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -128,8 +123,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  noStore();
-  const _h = headers();
   return (
     <html lang="ja">
       <head>
