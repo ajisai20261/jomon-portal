@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { unstable_noStore as noStore } from "next/cache";
 import styles from "./page.module.css";
 import newsData from "../../data/news.json";
 import SurvivorBanner from "../../components/SurvivorBanner";
@@ -11,8 +10,9 @@ import { getPrefByName } from "../../data/prefectures";
 import { getFacilityTypeMeta, type FacilityType } from "../../data/facilityTypes";
 import { getActiveEventsCached, getFacilityByIdCached } from "../../_lib/serverData";
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+// ISR（5分キャッシュ＋管理画面保存時は revalidatePath で即時反映）
+// force-dynamic を外すことで Link のフル先読み（prefetch）とサーバーキャッシュが効き、遷移が爆速になる
+export const revalidate = 300;
 export const dynamicParams = true;
 
 interface EventItem {
@@ -118,7 +118,6 @@ function isWalkableFromStation(train?: string): boolean {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
-    noStore();
     const { id } = await params;
     const { facility } = getFacilityByIdCached<Facility>(id);
     if (!facility) return { title: '施設が見つかりません' };
@@ -159,7 +158,6 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 }
 
 export default async function FacilityPage({ params }: { params: Promise<{ id: string }> }) {
-    noStore();
     const { id } = await params;
     const { facilities: facilitiesData, facility, index: facilityIndex } = getFacilityByIdCached<Facility>(id);
 

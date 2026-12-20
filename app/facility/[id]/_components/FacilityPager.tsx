@@ -138,6 +138,7 @@ export default function FacilityPager({
         <>
           <Link
             href={`/facility/${pager.prev.id}`}
+            prefetch={true}
             className={`${styles.floatingNavBtn} ${styles.floatingNavPrev}`}
             aria-label={`前の遺跡：${pager.prev.name}`}
             title={`← ${pager.prev.name}（${pager.prev.prefecture}）`}
@@ -146,6 +147,7 @@ export default function FacilityPager({
           </Link>
           <Link
             href={`/facility/${pager.next.id}`}
+            prefetch={true}
             className={`${styles.floatingNavBtn} ${styles.floatingNavNext}`}
             aria-label={`次の遺跡：${pager.next.name}`}
             title={`${pager.next.name}（${pager.next.prefecture}） →`}
@@ -160,6 +162,7 @@ export default function FacilityPager({
         {canNavigate ? (
           <Link
             href={`/facility/${pager.prev.id}`}
+            prefetch={true}
             className={styles.pagerLink}
             title={`前の遺跡：${pager.prev.name}（${pager.prev.prefecture}）`}
           >
@@ -183,6 +186,7 @@ export default function FacilityPager({
         {canNavigate ? (
           <Link
             href={`/facility/${pager.next.id}`}
+            prefetch={true}
             className={`${styles.pagerLink} ${styles.pagerLinkNext}`}
             title={`次の遺跡：${pager.next.name}（${pager.next.prefecture}）`}
           >
