@@ -613,9 +613,37 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     <div className={styles.relatedGrid}>
                         {relatedFacilities.map(rel => {
                             const isExhibit = exhibitIdSet.has(rel.id);
+                            const distKm =
+                                facility.lat != null &&
+                                facility.lng != null &&
+                                rel.lat != null &&
+                                rel.lng != null
+                                    ? haversine(facility.lat, facility.lng, rel.lat, rel.lng)
+                                    : null;
+                            const regShort = (REGION_LABELS[rel.region] ?? "").replace(/・/g, "");
+                            const prefShort = rel.prefecture.replace(/[都府県]$/, "");
+                            const areaLabel =
+                                regShort === prefShort || !regShort ? rel.prefecture : `${regShort}・${prefShort}`;
+                            const ftMeta = getFacilityTypeMeta(rel.facilityType);
                             return (
                                 <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
                                     <div className={styles.relatedImageWrapper}>
+                                        <span
+                                            className={styles.relatedRegionCorner}
+                                            style={{ backgroundColor: REGION_COLORS[rel.region] ?? "#666" }}
+                                        >
+                                            {distKm !== null ? `${areaLabel} ${distKm.toFixed(1)}km` : areaLabel}
+                                        </span>
+                                        <span
+                                            className={styles.relatedTypeBadge}
+                                            style={{
+                                                backgroundColor: ftMeta.bg,
+                                                color: ftMeta.color,
+                                                borderColor: ftMeta.border,
+                                            }}
+                                        >
+                                            {ftMeta.icon} {ftMeta.shortLabel}
+                                        </span>
                                         <Image
                                             src={rel.thumbnail || ''}
                                             alt={rel.name}
@@ -630,7 +658,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                             {isExhibit && (
                                                 <span className={styles.relatedExhibitBadge}>展示先</span>
                                             )}
-                                            <span className={styles.relatedPref}>{rel.prefecture}</span>
                                             {rel.tags.slice(0, isExhibit ? 1 : 2).map(tag => (
                                                 <span key={tag} className={styles.relatedTag}>{tag}</span>
                                             ))}
