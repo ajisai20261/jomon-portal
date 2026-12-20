@@ -1,9 +1,18 @@
 [
   {
-    "id": "news-91c07a3995c8",
+    "id": "news-131bb00676dd",
+    "title": "湯坂遺跡で見る「縄文」 大田原・湯津上資料館 発掘開始から来年70年記念 成果の土器50点展示",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZld1aFYzN2xfNzRpVlVqRjUxT1ltbS1pLWJXaHlTQ2FFM3dvMDk1d19SajZGLTA1eUhUMUp1SFk5MThzanF1RVVldXp3LUVCRGQ4WUd2ekcwblU?oc=5",
+    "source_name": "下野新聞社",
+    "published_at": "2026-12-19",
+    "category": "発掘・新発見"
+  },
+  {
+    "id": "news-6ea9ea82d47d",
     "title": "DNAから縄文文化考える 千歳で記念フォーラム キウス世界遺産登録5周年",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjF2aUhDd1U3bW1TT0FmdUpiSnl4TC1UbmN1cEhwdGZtamFhRmFRSmlJMWduODdVN3RfZTZmSFZoWGlJUnBwWWluX1RSSDRpSTlBbExLTXBKRll0dDVxNXFSQ2p1djc5eG5qN05LdHRRUElCQW1jYTU5cE1lM0trWlhzaFh3S3dFOHk5akZB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1daS2FTNnVRdDloN0JHLVRIbFdqa0N2YmdEWjRObmRFTkFLX1NSaV93cVBEV3V5cXd3V3F3MGFkY1g3WktZXzlUTGd1bDRrQUV5VFVSbUtYRUFLSHBhb2RleVpHWFVuZUhuS2tTeTJuTzc3NHVMM0J2QWo0cG94eFBJOVZoLWNX?oc=5",
     "source_name": "北海道新聞デジタル",
     "published_at": "2026-12-19",
     "category": "研究・分析",
@@ -171,7 +180,7 @@
     "prefecture": "東京都",
     "region": "Kanto",
     "facility_id": "158",
-    "facility_name": "国史跡 下野谷遺跡（下野谷遺跡公園・西東京市郷土資料室）"
+    "facility_name": "国史跡 下野谷遺跡（下野谷遺跡公園）"
   },
   {
     "id": "news-463206680e98",
@@ -234,6 +243,17 @@
     "region": "Kanto"
   },
   {
+    "id": "news-013290091135",
+    "title": "縄文遺跡、岩木山噴火の関連は？ 地形、堆積物通じ歴史紹介 青森県・弘前市教委「まいぶん講座」（Web東奥）",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5veUhBSllGbkxXTUg4WHZBU0VrOXhKV3Y2bUdpM2p4MnBWaHlpdGdRT0NwVHpac0RjLU54RnZsU2MwcVQtWjRRcHg0Q3l5T0V0X2JyZnl5eVU3U29halRsWUdpWUpIVzhWT3J6ZUJNNWNqOHNfZmZ0anJnaWhFcWs?oc=5",
+    "source_name": "Yahoo!ニュース",
+    "published_at": "2026-12-07",
+    "category": "トピック",
+    "prefecture": "青森県",
+    "region": "Tohoku"
+  },
+  {
     "id": "news-f4fd4ca178fe",
     "title": "講座「縄文時代を学ぶ」の開催について",
     "summary": "",
@@ -289,6 +309,15 @@
     "category": "発掘・新発見",
     "prefecture": "埼玉県",
     "region": "Kanto"
+  },
+  {
+    "id": "news-c49436e799f4",
+    "title": "【12/12】日笠山貝塚発掘調査 現地説明会の開催",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeEFMMURLY1pGSGFydFJ5NkNXQmlBemNkejMyRFVpTEZPWG45cURIbFdDQ2UyR2FzSG8tNXZpM19wVTlXTnJ2ZXd6NnMxTHE0REF0R2xGamlGTGZRRmNhVjBlbmpDRHo1SVVTQVY5N1JLT2NmbjRQV1dIM2pPTHlHM3o2YXBiZ1cycVRwYjF3?oc=5",
+    "source_name": "高砂市",
+    "published_at": "2026-12-04",
+    "category": "発掘・新発見"
   },
   {
     "id": "news-fd763703a3ba",
@@ -469,7 +498,9 @@
     "published_at": "2026-11-20",
     "category": "発掘・新発見",
     "prefecture": "千葉県",
-    "region": "Kanto"
+    "region": "Kanto",
+    "facility_id": "328",
+    "facility_name": "市原歴史博物館"
   },
   {
     "id": "news-30f8d8f9908f",
@@ -536,13 +567,13 @@
     "category": "トピック"
   },
   {
-    "id": "news-b66f78e27c5a",
-    "title": "共催講演会 「国史跡デーノタメ遺跡と縄文の世界」開催のおしらせ",
+    "id": "news-443dfe887cd9",
+    "title": "資源利用史研究クラスター講演会「国史跡デーノタメ遺跡と縄文の世界」開催のお知らせ",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiR3hDV1NNc3lVRTYzVDRwc21HZUV0YjRjeDJxbUtVc3ZHRGJKNjJrR3lyYUhuWmo3eHplZlR1S3NZeThFUzE3LTNwWUhqSXRDeERRdGMwMlU2X0hHWkVFcFFJbC0wbjhQVXpJUnpYdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlAxYmhTQVBSUV8tMmZpd0pVc0VmUnY5aU0xWXhzem4tOXY2ZG1mTzdtVHRWZGNwZTlZNXVfbFJKSFJ6alowckRsY0NWeF9LakhCTm43SXEtQnc3c2R0VEEyejMwY2YzTFljTTIxSm9adC1yeDdYT2hsdldmakNqZ3B3?oc=5",
     "source_name": "明治大学",
     "published_at": "2026-11-08",
-    "category": "文化財・指定"
+    "category": "研究・分析"
   },
   {
     "id": "news-485a0deb33e5",
@@ -694,7 +725,9 @@
     "published_at": "2026-10-29",
     "category": "文化財・指定",
     "prefecture": "神奈川県",
-    "region": "Kanto"
+    "region": "Kanto",
+    "facility_id": "349",
+    "facility_name": "神奈川県立歴史博物館"
   },
   {
     "id": "news-aa9a2b1ec531",
@@ -725,11 +758,7 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mNWZ3NEZJWkFhMXVpaXRJM3V3Ym5WUWJLekJYbWlpZnNJY2VKdmlQbnBFc0l0NGRYaFl4dl91NVdWVGI2WkpkelhyaVU3c0UzMHFoMmJRQQ?oc=5",
     "source_name": "札幌市",
     "published_at": "2026-10-26",
-    "category": "トピック",
-    "prefecture": "北海道",
-    "region": "Hokkaido",
-    "facility_id": "194",
-    "facility_name": "札幌市埋蔵文化財センター 体験学習施設「丘珠縄文遺跡」（おかだま縄文展示室）"
+    "category": "トピック"
   },
   {
     "id": "news-13e4b47c89f5",
@@ -754,6 +783,15 @@
     "category": "発掘・新発見",
     "prefecture": "埼玉県",
     "region": "Kanto"
+  },
+  {
+    "id": "news-6806a9efa229",
+    "title": "市川歴史セミナー公開講演会「貝輪の考古学 －貝のブレスレットから見えてくる縄文社会・交易・装身習俗」",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGVmZBaW5JX0lvRThSMUZXMVJGaU9rUmJhRkdzRnV3andqdjlpdTFhUXVEM2NMUG5pblBlcEZEbGRGSjZIajhmVnZZRGw2Tl9tVU5ZdlJnb0VtTmpnU3JiajNzRQ?oc=5",
+    "source_name": "市川市公式Webサイト",
+    "published_at": "2026-10-22",
+    "category": "トピック"
   },
   {
     "id": "news-6e57e3edbe36",
@@ -833,7 +871,9 @@
     "published_at": "2026-10-18",
     "category": "発掘・新発見",
     "prefecture": "長崎県",
-    "region": "KyushuOkinawa"
+    "region": "KyushuOkinawa",
+    "facility_id": "458",
+    "facility_name": "対馬博物館"
   },
   {
     "id": "news-45c867a7b643",
@@ -1104,7 +1144,7 @@
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVRmFqZDJJNjBtbFdrbWs3TFFKZG1nVzhlMnJ5MFlfRHBQTzdWVTJyejR6NS1EQjRocWY2V2ZaOHNiZHh2eWtDMlZKZFVDamdwQ1JZa0trWFU?oc=5",
     "source_name": "千葉日報オンライン",
-    "published_at": "2026-09-23",
+    "published_at": "2026-09-24",
     "category": "発掘・新発見",
     "prefecture": "千葉県",
     "region": "Kanto"
@@ -1198,6 +1238,17 @@
     "region": "Tohoku"
   },
   {
+    "id": "news-174c88e3ee90",
+    "title": "縄文遺跡群の未来どうする 世界遺産登録５周年、青森市でフォーラム",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZM0l2dTRUUDhSQUFGQkJsX1lzcFVLaWh2ZkEwOXBoLS1FVGtZVHl3WVRUbFgyN05fdjVwbFQ3UmRtMTV1Rm5peHpMMU5QRXphMHAwUjR3WHZWbnhpY3EwN0RHSm45Wmc?oc=5",
+    "source_name": "デーリー東北",
+    "published_at": "2026-09-13",
+    "category": "文化財・指定",
+    "prefecture": "青森県",
+    "region": "Tohoku"
+  },
+  {
     "id": "news-7b0a6631aa14",
     "title": "＜縄文遺産 道南から世界へ＞世界遺産5周年祝う 27日から函館で催し 講演や特産品販売も",
     "summary": "",
@@ -1276,6 +1327,15 @@
     "category": "トピック"
   },
   {
+    "id": "news-0bc331c96e1a",
+    "title": "特別展の魅力、深く味わって 世界遺産登録「北の縄文とアジア」の図録発売中",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkanh4d1d0N2l0dWFQTlB5VV8wRUxyb0d1Zi1nczYwVEdJMUw3MTROdHpvMHdOQWtsbnBTZVpoSGlxX1N2UTQ2TE1mSUVpSXdzOE11d1JaeUczOVZYUDd3WWJadjh5WUk?oc=5",
+    "source_name": "デーリー東北",
+    "published_at": "2026-09-05",
+    "category": "文化財・指定"
+  },
+  {
     "id": "news-b86814b18e5c",
     "title": "「ちばの宝物」披露 加曽利貝塚博物館 優品土器、価値ある破片も",
     "summary": "",
@@ -1330,7 +1390,11 @@
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4VW82cV84d0E4RUdmVVBEMEppUzlTdVFzbWN2QXFsU3E2YXlQa05tNktMR0FRZ1ZYejBrNGthNWdTUWQ1eUd6Y0NTcw?oc=5",
     "source_name": "47NEWS",
     "published_at": "2026-08-27",
-    "category": "文化財・指定"
+    "category": "文化財・指定",
+    "prefecture": "三重県",
+    "region": "Kinki",
+    "facility_id": "407",
+    "facility_name": "鈴鹿市考古博物館"
   },
   {
     "id": "news-66bd41fd13a3",
@@ -1509,7 +1573,11 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIY2YybnpMUFFKcC1yYlhxdkdWV0xrYnVmczduekdvbFlKVzFTNTN4R01HbHNOTkJVaGE1eWZZdDR1MFFOOVIya1ZqMk9aVlVTVTJRdlpnWQ?oc=5",
     "source_name": "伊那谷ねっと",
     "published_at": "2026-08-05",
-    "category": "文化財・指定"
+    "category": "文化財・指定",
+    "prefecture": "長野県",
+    "region": "Chubu",
+    "facility_id": "376",
+    "facility_name": "箕輪町郷土博物館"
   },
   {
     "id": "news-71aa56f37c7a",
@@ -1528,67 +1596,5 @@
     "source_name": "Japaaan",
     "published_at": "2026-08-05",
     "category": "文化財・指定"
-  },
-  {
-    "id": "news-2149d042e060",
-    "title": "縄文世界遺産登録5周年 北海道博物館で国宝・カックウやビビちゃんなど展示",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obWkyNkNQUWVTNDZlNHlXV285aXlBQjhWU01xTVlOcGI0ckVmZXpGc3NaaWdCVkRBZzNybmxjT1JKODRLZkFNV08tVlVGRFBnbmtYejRlbTd4dw?oc=5",
-    "source_name": "北海道新聞デジタル",
-    "published_at": "2026-08-03",
-    "category": "文化財・指定",
-    "prefecture": "北海道",
-    "region": "Hokkaido",
-    "facility_id": "173",
-    "facility_name": "北海道博物館"
-  },
-  {
-    "id": "news-6536ce20bb69",
-    "title": "なぜ「日暮里・舎人ライナー」「西鉄貝塚線」はラッシュ時に超満員なのか？ 国交省が混雑率調査結果を発表 #エキスパートトピ",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXgza2lQTngwQTg0Q0lvUHBGb2s5M0pXYmNqemQ4SVhhTVp1eWxsc2wwMGVfd09ta1FQc0Z3UEVMZmRORHdfMHZENUFIUkRlNnBpenFwTm9WSE1QMm50RlBtaDUzam9FX3VSY2VXdC1Xd25YOEZPcjBYY1lNY3R5NUJ0N1RZa1N5?oc=5",
-    "source_name": "Yahoo!ニュース",
-    "published_at": "2026-08-03",
-    "category": "トピック"
-  },
-  {
-    "id": "news-71799080d787",
-    "title": "【WEB限定記事】都立埋蔵文化財調査センター「縄文土器の野焼き」",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaUDl6aDBKZnRsUFAzeG1maXdxUzV5N0x0UEx1X0N5NjZBRXVscXNNVWFkVUxDSE4yV1cwYzlYVWs5d3k0d3JxT19UMjhHNGxFdHNFMldwb1NpZEsyc19BdjYtTjZvc0JK?oc=5",
-    "source_name": "WEB広報東京都",
-    "published_at": "2026-08-01",
-    "category": "トピック",
-    "prefecture": "東京都",
-    "region": "Kanto"
-  },
-  {
-    "id": "news-5141920774ac",
-    "title": "高精度な縄文人・弥生人ゲノムが明らかに 祖先集団の歴史と食への適応進化 農研機構",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSN2FnV21CM3dsRV83cjNzVExfTkZ4T051clRQb1dTWE0yN0xNeU9wSlVkanl1ZVE2NGIwb1hadkYtTkpibWFWQUM2SzNDTENmY09zZW16NW9WXzIyVHFrZk9JZEQ?oc=5",
-    "source_name": "JAcom 農業協同組合新聞",
-    "published_at": "2026-07-28",
-    "category": "研究・分析"
-  },
-  {
-    "id": "news-d6389c1f7d37",
-    "title": "青森：縄文遺跡群誘客に明暗 世界遺産５年 三内丸山一極集中 ■ 大森勝山クマ閉鎖も ：地域ニュース",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jR1VxNDFhSTVjOWZSM1Z0YTNlaktOZkdYUXdPcl9mclpacEV5SGpjSHM1Z1NQQWkwUENwRmhWbkZZYlhRV1U1VVN4bFRVLVNaWmgtTkozdWhFVjI2SUN2MjdMRWhxMUJRRTQzaGFoWEhaQQ?oc=5",
-    "source_name": "読売新聞",
-    "published_at": "2026-07-28",
-    "category": "文化財・指定",
-    "prefecture": "青森県",
-    "region": "Tohoku"
-  },
-  {
-    "id": "news-12e0cfc8d6f4",
-    "title": "古代ゲノム分析で迫る日本人の起源「渡来人が縄文人と混ざり合って弥生人となっていく」という定説を覆す驚きの結果とは？【新・古代史】",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zbWJRSmtYUkwtTGdsclZ4dnFJb3UxOHE4VE9GZkVxRURVYkZLYWNTaDFSUnd5SHBra0tXZG83S1MzcGFhZFJwa2hBZExDTFI1WXc?oc=5",
-    "source_name": "NHK出版デジタルマガジン",
-    "published_at": "2026-07-27",
-    "category": "研究・分析"
   }
 ]
