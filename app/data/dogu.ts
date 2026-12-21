@@ -494,7 +494,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '福島県・福島市',
     areaGroup: 'hokkaido_tohoku',
     isImportantCulturalProperty: true,
-    icon: '/images/survivor-icons/unique_fukushima_shagamu_dogu.png',
+    icon: '/images/survivor-icons/unique_fukushima_shagamu_dogu_v2.png',
     tagline: '膝を立てて胸の前で腕を組む、福島県唯一の単独国重文土偶',
     description:
       '福島市の上岡遺跡から出土した高さ21.3cmの大型土偶。膝を立ててしゃがみ込み、胸の前で両腕を組む特異な姿勢と、横から見ると妊婦のように膨らんだ腹部が特徴です。愛称「ぴ〜ぐ〜」で親しまれ、座産や祈りの姿とも考えられています。',
@@ -580,7 +580,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文晩期（約3,000〜2,500年前）',
     regionLabel: '山梨県・都留市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_tsuru_nakaya_dogu.png',
+    icon: '/images/survivor-icons/unique_tsuru_nakaya_dogu_v2.png',
     tagline: '巨大な滑車形耳飾りと全身の赤彩が目を引く山梨県指定土偶',
     description:
       '山梨県都留市の中谷遺跡の配石遺構から出土した県指定有形文化財。横に張り出したハート形の顔の両脇に、全国的にも極めて珍しい大型の滑車形耳飾りが表現され、全身を赤い顔料が覆っています。',
@@ -597,7 +597,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期前葉（約4,000年前）',
     regionLabel: '秋田県・大館市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_odate_asphalt_dogu.png',
+    icon: '/images/survivor-icons/unique_odate_asphalt_dogu_v2.png',
     tagline: '両眼に漆黒の天然アスファルトが輝く秋田県指定の大型立像',
     description:
       '秋田県大館市の塚ノ下遺跡から出土した身長約24cmの大型立像土偶。全国的にも極めてまれな「両眼への真っ黒な天然アスファルト充填」が施されており、シンプルな2本脚の立ち姿と鋭い目元のコントラストが忘れられない逸品です。',
@@ -614,7 +614,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期後半（約4,500年前）',
     regionLabel: '秋田県・湯沢市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_yuzawa_murakami_dogu.png',
+    icon: '/images/survivor-icons/unique_yuzawa_murakami_dogu_v2.png',
     tagline: '眉間のしわと3本指の足先まで残る、ほぼ完形の秋田県指定土偶',
     description:
       '秋田県湯沢市の東福寺村上遺跡から出土した高さ19.6cmの薄手板状土偶。粘土貼り付けの眉・鼻・口と刺突の目で「眉間にしわが寄ったような」表情をつくり、足先には3本の指まで丁寧に刻まれています。',

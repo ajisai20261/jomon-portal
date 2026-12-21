@@ -1063,7 +1063,7 @@
     "address": "福島県福島市岡島字宮田78",
     "description": "縄文時代中期〜晩期の重要集落である宮畑遺跡を整備した史跡公園。シンボルである「大規模掘立柱建物」や「土屋根竪穴建物」が精緻に復元されています。体験学習施設では、出土した「土面」などの貴重な資料見学や、当時の生活体験が可能で、福島の縄文文化を五感で楽しめます。",
     "url": "https://www.f-shinkoukousha.or.jp/jyomopia/",
-    "thumbnail": "/images/survivor-icons/unique_fukushima_shagamu_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_fukushima_shagamu_dogu_v2.png",
     "tags": [
       "博物館"
     ],
@@ -9600,7 +9600,7 @@
     "address": "秋田県大館市釈迦内字獅子ヶ森1",
     "description": "米代川流域の豊かな縄文文化を伝え、秋田県指定有形文化財（縄文時代後期考古資料）をはじめとする大館市内出土の土器・石器・土偶を常設展示。大湯環状列石（鹿角市）と伊勢堂岱遺跡（北秋田市）の中間に位置し、秋田県北の縄文遺跡群を結ぶ拠点となる。",
     "url": "https://www.city.odate.lg.jp/museum",
-    "thumbnail": "/images/survivor-icons/unique_odate_asphalt_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_odate_asphalt_dogu_v2.png",
     "tags": [
       "博物館",
       "県指定文化財",
@@ -12631,7 +12631,7 @@
     "address": "山梨県都留市上谷1-5-1",
     "description": "【臨時休館】くん蒸・資料整理および年末年始のため、2026年12月14日〜2027年1月4日は休館となります。山梨県東部・郡内地域の縄文文化を伝える博物館です。第1展示室では、市内100か所以上で発見された遺跡の考古資料を中心に、3万年以上前の旧石器時代石器や縄文土器、山梨県指定有形文化財「中谷遺跡出土土偶」を常設展示しています。",
     "url": "https://www.city.tsuru.yamanashi.jp/soshiki/shougaigakushuu/museum_tsuru/1340.html",
-    "thumbnail": "/images/survivor-icons/unique_tsuru_nakaya_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_tsuru_nakaya_dogu_v2.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -13962,7 +13962,7 @@
     "address": "静岡県駿東郡長泉町下土狩1283-11",
     "description": "3万2千年以上前の旧石器から江戸時代までを常設展示し、本物の土器に触れられるコーナーを併設した展示館です。柏窪遺跡出土の五領ヶ台Ⅱb式土器をはじめ、関東と中部高地の様式を併せ持つ隆起文土器や顔面把手付土器、大型石棒、中期土偶などが見どころです。",
     "url": "https://www.town.nagaizumi.lg.jp/soshiki/syogai/200/1177.html",
-    "thumbnail": "/images/survivor-icons/unique_nagaizumi_ganmen_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_nagaizumi_ganmen_doki_v2.png",
     "tags": [
       "博物館",
       "石棒",
@@ -18852,7 +18852,7 @@
       "土器",
       "土偶"
     ],
-    "thumbnail": "/images/survivor-icons/unique_hanamaki_tateishi_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_hanamaki_tateishi_dogu_v2.png",
     "access": {
       "train": "",
       "bus": "",
@@ -19010,7 +19010,7 @@
       "石器",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/unique_yuzawa_murakami_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_yuzawa_murakami_dogu_v2.png",
     "access": {
       "train": "",
       "bus": "",
