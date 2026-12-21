@@ -1,5 +1,16 @@
 [
   {
+    "id": "news-12d0c83e8d97",
+    "title": "「喜ばれる施設に」 北海道が2031年度に縄文遺跡群拠点施設開設 函館・南茅部地区",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUd3clkydWNlbVMzZlhlMENxOTFlcWl3N3F3UWlTMDFPY0xITkhSRUFoalRTTXFjWDh3S0tSaTdfeEtmVzNZRUt0aUxuZGNUY19HdEpWVkdDdElySlFfVGlZbFBfWV9SQUt3TW13VWxZdTZBdVA2dko0VmhwWGN0Um1jZ285QmJ0ZGhLNmFWcw?oc=5",
+    "source_name": "北海道新聞デジタル",
+    "published_at": "2026-12-20",
+    "category": "トピック",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
+  },
+  {
     "id": "news-131bb00676dd",
     "title": "湯坂遺跡で見る「縄文」 大田原・湯津上資料館 発掘開始から来年70年記念 成果の土器50点展示",
     "summary": "",
@@ -66,6 +77,17 @@
     "region": "Hokkaido"
   },
   {
+    "id": "news-a28870cce4f2",
+    "title": "富山で出土石器 遠軽の黒曜石 6500年前 最長級980キロ移動 南山大と南砺市発表",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90OUcxYjMtT1FxVjBJMjY1am5zSmI5Mm95VGxTZ0NoY2lJV2JONnZlbEFJcmZwRFIteWVSYjduTURoU2JldFRiQVNvNTBxTTFuS3JjbXUxYWFVQQ?oc=5",
+    "source_name": "北海道新聞デジタル",
+    "published_at": "2026-12-17",
+    "category": "発掘・新発見",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
+  },
+  {
     "id": "news-0f5dfef744f8",
     "title": "北海道産の縄文石器、富山で出土 国内最長級９８０キロ移動",
     "summary": "",
@@ -84,6 +106,17 @@
     "source_name": "南海日日新聞｜奄美",
     "published_at": "2026-12-16",
     "category": "研究・分析"
+  },
+  {
+    "id": "news-b0da260a15aa",
+    "title": "「最長距離級と言っていいような超長距離移動」南砺市福野町で発見の石器 北海道産の黒曜石が材料と判明 南山大学教授が分析 富山（チューリップテレビ）",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMb09wdnNVQk01cEJNZkI2SV9JLXJ5S0hNT0RWS0lJU2g4RTljRjBERlVpb1p3bFJtcVdiRFJEWUItSW1HTkpqUlE0cEg1RU55T0txWkI2enRKeVBJTjdfNHVMSHJoQ0szSVk0UXUtWE5ZbFhRUGpXQ1FVVXozSDg?oc=5",
+    "source_name": "Yahoo!ニュース",
+    "published_at": "2026-12-16",
+    "category": "発掘・新発見",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
   },
   {
     "id": "news-eae29b71ec06",
@@ -558,6 +591,19 @@
     "facility_name": "市川考古博物館・堀之内貝塚"
   },
   {
+    "id": "news-10249b06a4f1",
+    "title": "国宝縄文のヴィーナス復元模刻とその絵画と彫刻 ｜ POSTS【ユーザー投稿】",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81c2VxRy1RNXhkSU9yR2xwcWhuY0lkR1U3UlB0Mk1OcW5IT1lvVmJDaXJabnFyNnIwUHBCUU1Ta0hQYVN1T0FkTll4SEJIYVJRVDlYWl9zSDVoTlVLN1FISVJWTnBiQQ?oc=5",
+    "source_name": "美術館・展覧会情報サイト アートアジェンダ",
+    "published_at": "2026-11-11",
+    "category": "研究・分析",
+    "prefecture": "沖縄県",
+    "region": "KyushuOkinawa",
+    "facility_id": "192",
+    "facility_name": "沖縄県立博物館・美術館（おきみゅー）"
+  },
+  {
     "id": "news-8f9fb82b6a4f",
     "title": "縄文時代の遺跡を親子で楽しもう｜十日町市",
     "summary": "",
@@ -816,6 +862,19 @@
     "region": "Kanto"
   },
   {
+    "id": "news-fc7c44e08ec8",
+    "title": "土器で知る縄文の生活 相模原市立博物館、勝坂遺跡調査１００年で企画展",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lSmRsY1B5V1RzLVZQUnpnOE9mYXRKYXdKempodmxtZm9YeUxOQl9BR3R6dnl0bXN1UkVFdW00SENER0tBZGFWLUNDaE81YlNXdlpwaVY0UzV2ajJEdV9sM1Z1eDg?oc=5",
+    "source_name": "カナロコ",
+    "published_at": "2026-10-21",
+    "category": "文化財・指定",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "facility_id": "350",
+    "facility_name": "相模原市立博物館"
+  },
+  {
     "id": "news-5aea34aa8434",
     "title": "愛子さま“推し土偶”を発見？ 「かわいらしいですね」と足を止めた土偶は…時代を超え父と娘で味わう「縄文の美」",
     "summary": "",
@@ -834,6 +893,17 @@
     "category": "トピック"
   },
   {
+    "id": "news-31f919f02918",
+    "title": "福岡市科学館が遺跡をメタバース空間に再現！「バーチャル（メタバース）探検！縄文人の家に入ってみよう」開催",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6M3Q3SW8wb2x5NmlaRTdZUXl3a3Q2dkYzN25KYVNRSnBwQnROYUZuUy04Y3Z4UDVBWDJ5LXQtUmNjWmVad1BDS0VRazR4TTBKVV8yMWszRlNuVkZ6RGpOZXdYM09FZTVNZTZj?oc=5",
+    "source_name": "prtimes.com",
+    "published_at": "2026-10-19",
+    "category": "研究・分析",
+    "prefecture": "福岡県",
+    "region": "KyushuOkinawa"
+  },
+  {
     "id": "news-6d745954a3c9",
     "title": "おかだま縄文公開講座",
     "summary": "",
@@ -841,17 +911,6 @@
     "source_name": "札幌市",
     "published_at": "2026-10-19",
     "category": "トピック"
-  },
-  {
-    "id": "news-a83584087bdb",
-    "title": "福岡市科学館が遺跡をメタバース空間に再現！「バーチャル（メタバース）探検！縄文人の家に入ってみよう」開催",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rMmI2TzBuRDZYVGtGRUg0QVJ2dkV0OVVxaEx2RUhQS1dfSWhiMjJpdEhqSENlVnBLYnF1dHJMTDRha0JMc1NxRGRpZUxqbUxLaFlFM1RiWEZVRnNYeTBVRDlKSkJyd19QYVE?oc=5",
-    "source_name": "PR TIMES",
-    "published_at": "2026-10-19",
-    "category": "研究・分析",
-    "prefecture": "福岡県",
-    "region": "KyushuOkinawa"
   },
   {
     "id": "news-07e1f2962b0e",
@@ -1520,7 +1579,7 @@
     "title": "小企画展「堀之内貝塚の地上と地下～縄文から現代へ～」",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UQjN4M1lQcXV4cGRLXzFOMF8ya0h5bVdrUTAtcEFoUGdXYlh2VDF2U0FVWmQ4RkJMWk1KSk02WUxXaHE1YjdYZTkwSnBZdi11ZTV3VkFBMG85VWVXTzRUT0JRTQ?oc=5",
-    "source_name": "市川市",
+    "source_name": "市川市公式Webサイト",
     "published_at": "2026-08-08",
     "category": "トピック",
     "prefecture": "千葉県",
@@ -1547,54 +1606,5 @@
     "source_name": "札幌市",
     "published_at": "2026-08-06",
     "category": "トピック"
-  },
-  {
-    "id": "news-fdba8d9d7499",
-    "title": "普天間飛行場内に眠る縄文時代の遺跡 ～上原濡原遺跡～",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFlQWkVBbGswZ2lTeWxjM2lzLXNtWUtmRThaWkgweU91eVc0VThXeGdWNHYxcmptWHFKSkloWUw2SHVsVWplT244bjhkb21jSWZSTHRzcnBkSDdKMEM0cG5tQ2FOY2xGWTE0dXlPa2Q2SHRqb3VrWmhRRXZuUGRjbVZVNlhzZE9KM2ppa2dKc1RTUQ?oc=5",
-    "source_name": "宜野湾市",
-    "published_at": "2026-08-06",
-    "category": "トピック"
-  },
-  {
-    "id": "news-35f3fbde068e",
-    "title": "縄文体験学習「縄文土器づくり」・「縄文玉づくり」の概要",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EQThtMEszalZMM1lWVWxhN25zRUwyMTVrYjdHQ0hlRFBodTZ1OURqRW5mOHRySGlTWDVMcGF2SXprQmhrSjBhbVFONWxxeWx4cjBhM0xFZw?oc=5",
-    "source_name": "札幌市",
-    "published_at": "2026-08-05",
-    "category": "トピック"
-  },
-  {
-    "id": "news-4f2c0a655f76",
-    "title": "箕輪町郷土博物館 縄文時代の土器「埋甕」展示会｜ニュース",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIY2YybnpMUFFKcC1yYlhxdkdWV0xrYnVmczduekdvbFlKVzFTNTN4R01HbHNOTkJVaGE1eWZZdDR1MFFOOVIya1ZqMk9aVlVTVTJRdlpnWQ?oc=5",
-    "source_name": "伊那谷ねっと",
-    "published_at": "2026-08-05",
-    "category": "文化財・指定",
-    "prefecture": "長野県",
-    "region": "Chubu",
-    "facility_id": "376",
-    "facility_name": "箕輪町郷土博物館"
-  },
-  {
-    "id": "news-71aa56f37c7a",
-    "title": "縄文土器づくり",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80N3VEZC1yOHlQaVBwdnRFeDJWRThHeHM5d29RMkxZQmR0NUtaZ1A0R1NwSWV1OGhFU2xmMzFIS1h5NGJVN3VjRGdJMzFHRVUzRldobHFpMA?oc=5",
-    "source_name": "札幌市",
-    "published_at": "2026-08-05",
-    "category": "トピック"
-  },
-  {
-    "id": "news-836edceee43c",
-    "title": "あの装飾は「炎」ではない？縄文時代の国宝・火焔型土器、5000年前の人々が刻んだ謎とデザインの秘密",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByZHZmVjRtX1VNNVE5dzNnUkdadkxtTTkxZmhDMDl4eVk5ekNzb3I4TGR3SEdjbEFiVHpoLUplOW9CbHJhaDF2R1ZtaDJiOFI0?oc=5",
-    "source_name": "Japaaan",
-    "published_at": "2026-08-05",
-    "category": "文化財・指定"
   }
 ]
