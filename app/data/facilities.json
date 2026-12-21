@@ -790,7 +790,7 @@
     "address": "岡山県笠岡市西大島",
     "description": "国指定史跡。170体以上の人骨が出土し、縄文時代の「抜歯」風習を学術的に証明した極めて重要な遺跡です。通常、酸性土壌の日本では骨は分解されますが、ここでは貝殻の炭酸カルシウムが土壌を中和する「保存カプセル」の役割を果たしたため、奇跡的に良好な状態で残されました。当時の葬送儀礼や身体的特徴を解明する上で不可欠な証拠を提供しています。出土品（人骨資料・貝輪・縄文土器など）は笠岡市立郷土館で展示されています。",
     "url": "https://www.city.kasaoka.okayama.jp/soshiki/39/2424.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚"
     ],
@@ -1289,7 +1289,7 @@
     "address": "千葉県市川市堀之内2-26-1",
     "description": "国指定史跡。後期を代表する「堀之内式土器」の標式遺跡です。U字型の美しい馬蹄形貝塚の景観が保存されています。隣接する博物館では、市川市内の姥山貝塚や曽谷貝塚など、周辺の重要遺跡の資料も一括して学ぶことができ、下総台地の縄文文化の厚みを感じられます。",
     "url": "https://www.city.ichikawa.lg.jp/site/edu14/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚",
       "博物館"
@@ -1398,7 +1398,7 @@
     "address": "岡山県岡山市北区津島東3丁目",
     "description": "縄文前期〜後期の貝塚。約6,000年前の地層から、日本最古級とされる栽培種イネのプラント・オパール（細胞化石）が発見されたことで知られます。日本の稲作の起源論争に一石を投じた極めて重要な遺跡であり、当時の生業の多様性を今に伝えています（※プラント・オパールの検出量はごく微量であるため、上層からの混入等を指摘する慎重論も存在します）。出土品は発掘調査を行った岡山理科大学で主に保管されており、特別展・企画展等で岡山県立博物館などに出品されることがあります。",
     "url": "https://townweb.e-okayamacity.jp/mino-rengou/minorekisi/asanebana/asanebana.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚"
     ],
@@ -1506,7 +1506,7 @@
     "address": "愛媛県南宇和郡愛南町御荘平城",
     "description": "国指定史跡（2024年10月11日指定）。四国最大級の規模を誇る縄文後期の貝塚で、「平城（ひらじょう）式土器」の標式遺跡です。多くの人骨や貝製品のほか、九州・瀬戸内との交流を示す遺物が出土しており、西日本の縄文文化を知る上で欠かせない遺跡です。平城式土器や貝輪などの出土品は、愛南町の平城公民館（平城交流センター）内の展示室で展示されています。",
     "url": "https://www.town.ainan.ehime.jp/kanko/sightseeing/rekishi/hirajo-kaizuka.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚"
     ],
@@ -1612,7 +1612,7 @@
     "description": "国指定史跡。沖縄の貝塚時代前期を代表する標式遺跡で、特徴的な文様を持つ「荻堂式土器」が出土しました。本土の縄文文化とは異なる、南島独自の発展を遂げた沖縄縄文文化の到達点を示す重要な拠点であり、九州地方との文化交流の形跡も残されています。発掘調査資料の多くは東京大学総合研究博物館に所蔵されているほか、関連展示は沖縄県立博物館・美術館（おきみゅー）や沖縄県立埋蔵文化財センターで見学できます。",
     "copy": "沖縄縄文前期を映す標式遺跡",
     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3022",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚",
       "土器"
@@ -1728,7 +1728,7 @@
     "description": "響灘に面した砂丘上に形成された縄文時代後期を中心とする福岡県指定史跡の貝塚。サメの歯や貝輪などの豪華な装身具を身につけた埋葬人骨が出土しており、北部九州の縄文人の海洋文化と装身文化を伝えています。装飾人骨やサメの歯の耳飾り・貝輪などの出土品は、町内の芦屋歴史民俗資料館（芦屋歴史の里）で常設展示されています。",
     "copy": "豊かな装飾品と眠る縄文人",
     "url": "https://www.town.ashiya.lg.jp/site/rekishinosato/31288.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚"
     ],
@@ -2911,7 +2911,7 @@
     "address": "青森県つがる市木造館岡田小屋野",
     "description": "世界遺産「北海道・北東北の縄文遺跡群」の構成資産・国指定史跡。縄文前期〜中期の貝塚を伴う集落遺跡で、海獣骨や骨角器、ベンケイガイ製貝輪の未製品が出土。至近の亀ヶ岡石器時代遺跡（徒歩約5分）や「カルコ」とあわせて見学できます（※現地駐車場なし、亀ヶ岡側案内所駐車場利用。12月1日〜冬期閉鎖）。出土した土器・石器・ベンケイガイ製貝輪や成人女性の人骨などは、つがる市の「縄文住居展示資料館 カルコ」で展示されています。",
     "url": "https://jomon-japan.jp/learn/jomon-sites/tagoyano",
-    "thumbnail": "/images/survivor-icons/unique_tagoyano_shell_ring.png",
+    "thumbnail": "/images/survivor-icons/unique_tagoyano_shell_ring_v2.png",
     "tags": [
       "世界遺産",
       "貝塚"
@@ -5009,7 +5009,7 @@
     "address": "鹿児島県大島郡伊仙町面縄",
     "description": "徳之島最南端のサンゴ礁の浅海に面した海岸砂丘・石灰岩地帯に立地する、第1〜第4の4つの貝塚からなる国指定史跡。縄文時代後期（貝塚時代前4期）を中心とした集落跡で、土器・石器・骨製品・貝製品に加え、集落の生活跡や埋葬人骨が発見されており、奄美・南島先史文化の重要拠点です。県指定文化財の出土品（土器・石器・貝製品・埋葬人骨など）は、伊仙町歴史民俗資料館で保管・展示されています。",
     "url": "https://online.bunka.go.jp/heritages/detail/400168",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚",
       "土器"
@@ -5129,7 +5129,7 @@
     "address": "沖縄県中頭郡嘉手納町字野国（関連展示：かでな未来館 嘉手納町字嘉手納603-8）",
     "description": "沖縄本島中部の嘉手納町字野国に所在する沖縄県指定史跡の貝塚群。沖縄先史時代（貝塚時代）の展開を知る上で重要な遺跡群です。町の歴史・文化資料は「かでな未来館」等で紹介されています。",
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/20309",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚",
       "土器"
@@ -5253,7 +5253,7 @@
     "address": "沖縄県八重山郡竹富町字波照間小字下田原5994ほか",
     "description": "日本最南端の有人島・波照間島の北海岸（標高3〜9m）に位置する国指定史跡。本土の縄文時代後期と同じ頃に形成された八重山諸島を代表する先史貝塚で、沖縄本島とは異なる先島諸島独自の先史海洋文化を解明する上で極めて重要な拠点です。下田原式土器などの出土品は石垣市立八重山博物館や沖縄県立博物館・美術館（おきみゅー）等で展示・紹介されています。",
     "url": "https://sitereports.nabunken.go.jp/ja/22413",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚",
       "土器"
@@ -5867,7 +5867,7 @@
     "address": "長崎県対馬市上県町志多留（関連展示：対馬博物館 対馬市厳原町今屋敷668-2）",
     "description": "長崎県対馬市北西部・上県町志多留に所在する史跡貝塚。出土した土器などは厳原町の対馬博物館で展示されており、遺跡からは離れているものの、あわせて見学することで海峡に暮らした縄文時代の人々の生活を具体的に知ることができます。",
     "url": "https://www.city.tsushima.nagasaki.jp/material/files/group/42/R8youran.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "貝塚",
       "土器"
@@ -6778,7 +6778,7 @@
     "address": "北海道札幌市中央区南22条西13丁目1-1",
     "description": "札幌市中央図書館に併設された埋蔵文化財の拠点。札幌市内の遺跡から出土した旧石器・縄文・続縄文・擦文・アイヌ文化期の土器や石器を時代別に常設展示し、続縄文文化のK135遺跡の復元ジオラマも見どころ。",
     "url": "https://www.city.sapporo.jp/s356/8607.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -7645,7 +7645,7 @@
     "address": "愛知県名古屋市南区見晴町47",
     "description": "笠寺公園内に位置し、名古屋市内の埋蔵文化財発掘調査実務と公開を担う拠点。常設の主軸は弥生時代の見晴台遺跡だが、ロビー展や企画展（大曲輪貝塚縄文図鑑連動展示等）で名古屋市内出土の縄文土器・石器・骨角器を積極的に公開。発掘模擬体験の土器パズルコーナーも人気。",
     "url": "https://www.museum.city.nagoya.jp/miharudai/index.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "貝塚",
@@ -8299,7 +8299,7 @@
     "address": "北海道亀田郡七飯町本町6-1-3",
     "description": "広い展示空間を備え、七飯町峠下地区の「聖山遺跡」出土品を中心に縄文土器・祭具などの実物を充実展示する町立歴史館。特別展「縄文のカタチ」等の縄文企画も活発。",
     "url": "https://hokkaido-digital-museum.jp/facility/nanae-historical-museum/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -8717,7 +8717,7 @@
     "address": "北海道伊達市梅本町57-1",
     "description": "伊達市の縄文文化、アイヌ文化、武家文化を通史で常設展示する総合ミュージアム。世界遺産・北黄金貝塚とあわせて伊達の先史からの歴史を俯瞰できる。",
     "url": "https://www.city.date.hokkaido.jp/funkawan/category/168.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -9140,7 +9140,7 @@
     "address": "北海道網走市桂町1-1-3",
     "description": "昭和11年（1936年）創設の国登録有形文化財の洋風建築に、縄文・続縄文・オホーツク・擦文文化期の各時代の出土遺物を網羅展示する歴史ある博物館。分館モヨロ貝塚館と併せて巡ると網走の先史通史が完結する。",
     "url": "https://www.city.abashiri.hokkaido.jp/site/kyodo/1245.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -9349,7 +9349,7 @@
     "address": "北海道根室市花咲港209",
     "description": "旧海軍の赤レンガ通信施設を活用し、本土最東端・根室半島の出土文化財（土偶・縄文〜オホーツク文化遺物）から歴史・自然までを常設展示する資料館。",
     "url": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/kyoikuiinkai/kyoikushiryokan/index.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土偶",
@@ -9848,7 +9848,7 @@
     "address": "岩手県一関市厳美町字沖野々215-1",
     "description": "【臨時休館】2026年11月24日〜2027年1月4日は設備改修工事・資料整理等のため休館。道の駅「厳美渓」に隣接する総合博物館。通史展示「一関のあゆみ」の導入で原始・古代の暮らしをたどり、縄文時代晩期の貝塚出土資料をはじめ地域の考古資料を公開。貝鳥貝塚とあわせて岩手県南の縄文文化を俯瞰できる。",
     "url": "https://www.city.ichinoseki.iwate.jp/museum/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -10418,7 +10418,7 @@
     "address": "山形県飽海郡遊佐町藤崎字千代ノ藤2-2",
     "description": "鳥海山麓・庄内北部の縄文文化を伝える国指定史跡「小山崎遺跡」などの出土品を保管・公開する埋蔵文化財拠点。ケースに入っていない資料を間近で観察できる点が特徴で、現地展示施設のない三崎山遺跡の補完見学にも好適（※12:00〜13:00昼休み・要事前予約）。",
     "url": "https://www.town.yuza.yamagata.jp/archive/contents-837",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "国指定史跡",
@@ -10632,7 +10632,7 @@
     "address": "福島県河沼郡会津坂下町大字青木字青木139",
     "description": "会津盆地西部の発掘調査・保存を担う町立埋蔵文化財センター。一般公開の常設展示室で原始・縄文から近世に至る町内遺跡の出土品を時代別に展示し、テーマ企画展も随時開催している。奥会津・やないづ縄文館との周遊拠点にも好適。",
     "url": "https://www.town.aizubange.fukushima.jp/soshiki/30/11654.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "土器",
@@ -11053,7 +11053,7 @@
     "address": "栃木県足利市東砂原後町1055",
     "description": "出土遺物の整理作業場を兼ねる足利市の考古展示拠点です。市内90か所の縄文遺跡から出土した土偶・縄文土器・石器を、古墳時代の形象埴輪や副葬品とともに保存状態の良好な実物で常設公開しており、職員による解説も受けられます。",
     "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000170/p000882.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土偶",
@@ -11641,7 +11641,7 @@
     "address": "千葉県船橋市薬円台4-25-19",
     "description": "2018年1月にリニューアルオープンした薬円台公園内の資料館です。2階常設展示室「船橋の歴史」では旧石器時代から中世に至る考古資料を通史展示し、原始時代コーナーに市内出土の土偶・縄文土器・石器を多数陳列しています。飛ノ台史跡公園博物館との併訪もおすすめです。",
     "url": "https://www.city.funabashi.lg.jp/soshiki/140000/140300/140338/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -11677,7 +11677,7 @@
     "address": "千葉県柏市大島田48-1",
     "description": "柏市役所沼南庁舎2階に設けられた展示室で、縄文時代に多くの集落が形成された柏市域の発掘成果と多数の縄文土器を紹介しています。最新の調査成果を活かした企画展示の充実ぶりも魅力です。",
     "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/bunkashisetsu/tenjishitsu.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -12052,7 +12052,7 @@
     "address": "東京都中野区江古田4-3-4",
     "description": "2020年に常設展示をリニューアルした資料館です。中野区内の遺跡から出土した縄文土器や石器を展示しており、全体が赤漆で丁寧に塗られた縄文土器など見応えある資料を通じて、台地上に息づいた縄文文化を紹介しています。",
     "url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/rekishiminzoku/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -12461,7 +12461,7 @@
     "address": "神奈川県厚木市下川入1366-4",
     "description": "地学・考古学・歴史学・民俗学・自然科学の5分野（8コーナー）で構成された基本展示室で、太古から現在までの厚木を総合紹介しています。中荻野成井田遺跡から出土した縄文土器の実物などを展示し、素材の質感や風合いを間近に観察できます。",
     "url": "https://www.city.atsugi.kanagawa.jp/atsugicitymuseum/index.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -12667,7 +12667,7 @@
     "address": "山梨県笛吹市春日居町寺本170-1",
     "description": "「甲斐国千年の都・縄文の千年」をテーマに掲げる日本遺産構成施設です。桂野遺跡から出土した日本遺産構成文化財の立つ土偶「みさかっぱ」や土偶「ヤッホー」などを展示しており、甲府盆地東部の土偶文化を巡る上で外せない拠点です。",
     "url": "https://www.city.fuefuki.yamanashi.jp/shisetsu/museum/003.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土偶"
@@ -13485,7 +13485,7 @@
     "address": "新潟県阿賀野市福永910",
     "description": "阿賀野川中下流域の縄文文化拠点です。縄文時代後期（約4,000年前）の「土橋遺跡」の発掘調査成果を中心に、新潟県内最大級のハート型土偶や焼人骨などの貴重な考古資料を紹介しています。（平日は5名以上で1週間前までに要電話予約）",
     "url": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/shogaigakushu/3/5/14561.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土偶",
@@ -13656,7 +13656,7 @@
     "address": "愛知県豊橋市今橋町3-1",
     "description": "豊橋公園内に建つ博物館で、2階展示室にて郷土の歴史資料を常設展示しています。縄文時代の章では、東三河最古の縄文遺跡である嵩山蛇穴遺跡や海浜部の貝塚群、大蚊里遺跡などを通じ、約1万2千年前から約2,300年前までの暮らしを紹介しています。",
     "url": "https://toyohashi-bihaku.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -13859,7 +13859,7 @@
     "address": "福井県小浜市遠敷2丁目104",
     "description": "嶺南地域の歴史・文化財を総覧する県立博物館。常設展示「鳥浜貝塚と嶺南の縄文時代」で自然環境の変化と人々の営みを紹介し、鳥浜貝塚や嶺南各地の縄文資料を展示しています。推定約5,900年前の国指定重要文化財「赤彩土器」も所蔵。※重文の出陳時期は公式サイトをご確認ください。",
     "url": "https://wakahaku.pref.fukui.lg.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -13894,7 +13894,7 @@
     "address": "福井県福井市大宮2-19-15",
     "description": "「歴史ゾーン」「トピックゾーン」「オープン収蔵庫」で越前・若狭全域の通史を紹介する県立基幹博物館です。県内各地の縄文土器をはじめとする考古・歴史資料に触れられます。",
     "url": "https://www.pref.fukui.lg.jp/muse/Cul-Hist/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -14501,7 +14501,7 @@
     "address": "京都府京都市左京区吉田本町",
     "description": "1897年設立以来蓄積された約260万点の学術標本を収蔵する大学博物館です。2階の考古常設展示室で土器や石棺などの考古資料を公開し、京都大学構内や北白川など鴨東エリアの縄文世界を研究・発信する学術中核拠点となっています。",
     "url": "https://www.museum.kyoto-u.ac.jp/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -14704,7 +14704,7 @@
     "address": "京都府長岡京市奥海印寺東条10番地の1",
     "description": "2020年9月に常設展示室をリニューアルし、長岡京市内出土の旧石器時代から江戸時代までの遺物を時代順に紹介しています。最大の縄文ハイライトは雲宮遺跡出土の土偶の常設展示で、京都府南部（乙訓地域）で縄文土偶の実物を鑑賞できる希少な施設です。",
     "url": "http://nagaokakyo-maibun.or.jp/information.html",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "土偶",
@@ -15306,7 +15306,7 @@
     "address": "鳥取県鳥取市上町88",
     "description": "2021年4月に地下1階の常設展示室を一新し、実物資料を中心に縄文時代から現代までの鳥取市域（因幡国）の資料約400点を系統的に展示しています。遺跡出土の土器などから縄文期の暮らしを辿れ、音声ガイドや体験スペースも充実しています。",
     "url": "https://www.tbz.or.jp/yamabikokan/exhibition/prehistory/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -15507,7 +15507,7 @@
     "address": "広島県廿日市市吉和1886番地1",
     "description": "約4万2,300年前の石器発見で注目される冠遺跡群の至近、吉和ふれあい交流センター内に所在する資料館です。旧吉和村内で出土した旧石器時代の石器、縄文・弥生時代の土器や石器、山村林業の民俗資料を公開し、中国山地高地の先史文化を伝えています。",
     "url": "https://hatsu-navi.jp/experience/yoshiwaminzoku/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -15771,7 +15771,7 @@
     "address": "福岡県遠賀郡芦屋町大字山鹿1200番地",
     "description": "2階常設展示室で、縄文早期初頭〜晩期後半の複合遺跡で18体以上の縄文人骨が出土した福岡県指定史跡「山鹿貝塚」の関連資料を展示しています。貝輪や耳飾り・足飾り・大珠を伴う女性人骨の埋葬事例（復元模型等）を通じ、響灘沿岸の豊かな縄文文化を学べます。",
     "url": "https://www.town.ashiya.lg.jp/site/rekishinosato/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "指定文化財",
@@ -16008,7 +16008,7 @@
     "address": "熊本県熊本市南区城南町塚原1924番地",
     "description": "塚原古墳公園内に立地し、考古・歴史・民俗の3展示室で約400点の資料を公開する資料館です。考古コーナーを縄文・弥生・古墳・古代の4時代に分けて解説しており、阿高・黒橋貝塚をはじめ縄文貝塚が分布する城南町周辺の先史文化を実物で学べます。",
     "url": "https://tsukawara.kumamoto-city-museum.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -16110,7 +16110,7 @@
     "address": "大分県大分市大字国分960番地の1",
     "description": "「大分のあけぼの」から近世までの通史を常設展示し、縄文コーナーでは国指定史跡「横尾貝塚」（横尾遺跡群）の出土品など大分市内の縄文時代実物資料を公開しています。JR豊後国分駅から徒歩約2〜5分の好立地で、大分市の縄文文化をじっくり学べる拠点です。",
     "url": "https://www.city.oita.oita.jp/bunkasports/rekishi/shiryokan/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚"
@@ -16242,7 +16242,7 @@
     "address": "宮崎県都城市都島町803番地",
     "description": "城山公園内に立地し、旧石器時代から現代まで「都城三万年の歴史」を常設展示する資料館です。埋蔵文化財展示の代表格として、土器全面に縄目の文様が施された南九州では極めて珍しい「五十市（いそいち）式土器」を紹介・収蔵し、南九州縄文土器の多様性を伝えています。",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/history-museum/",
-    "thumbnail": "/images/survivor-icons/doki.png",
+    "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -16474,7 +16474,7 @@
     "address": "沖縄県うるま市与那城屋平4番地",
     "description": "「海の駅あやはし館」2階に設けられた、うるま市の海に関わる歴史・人文資料の拠点施設です。海中道路の景観とともに、沖縄本島中部の沿岸・島嶼部が育んだ先史・貝塚時代からの海洋文化を学べます。",
     "url": "https://www.city.uruma.lg.jp/3001005000/shisetsu/umiindex.html",
-    "thumbnail": "/images/survivor-icons/unique_uruma_shell_ornament.png",
+    "thumbnail": "/images/survivor-icons/unique_uruma_shell_ornament_v2.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -16610,7 +16610,7 @@
     "address": "沖縄県国頭郡恩納村字仲泊1656-8",
     "description": "恩納村字仲泊に立地し、2階に第1〜3常設展示室を備える村立博物館です。西海岸エリアにありながら、沖縄貝塚時代を含む恩納村の豊かな歴史と暮らしの歩みをじっくり鑑賞できます。",
     "url": "https://www.onna-culture.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -16711,7 +16711,7 @@
     "address": "沖縄県石垣市字登野城4-1",
     "description": "石垣島・竹富町・与那国島など八重山諸島の考古・歴史・民俗・美術工芸資料を網羅する市立博物館です。国指定史跡・下田原貝塚と同じ八重山諸島圏の豊かな先史・貝塚時代文化を俯瞰できる中核拠点となっています。",
     "url": "https://www.city.ishigaki.okinawa.jp/kurashi_gyosei/kanko_bunka_sport/hakubutsukan/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚",
@@ -16982,7 +16982,7 @@
     "address": "沖縄県中頭郡嘉手納町字嘉手納603-8",
     "description": "2022年に開館した嘉手納町の文化拠点。2階の歴史民俗資料室では、沖縄県指定史跡「野国貝塚群」をはじめ琉球列島の成り立ちから現代に至る嘉手納町の遺跡・歴史・民俗資料を展示しています。",
     "url": "https://www.town.kadena.okinawa.jp/facility/shi6922.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
       "博物館",
       "貝塚",
