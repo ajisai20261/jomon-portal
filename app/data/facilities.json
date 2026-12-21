@@ -18469,5 +18469,577 @@
       "car": "access.html)",
       "rank": "B"
     }
+  },
+  {
+    "id": "547",
+    "name": "八戸市博物館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県八戸市大字根城字東構35-1",
+    "lat": 40.508213,
+    "lng": 141.463882,
+    "hours": "9:00-17:00",
+    "closed": "月(第1月除く)・祝翌日・年末年始",
+    "copy": "重文・櫛引遺跡出土品と八戸の縄文史",
+    "description": "常設の考古展示室で縄文時代から中世までの八戸地域の歩みを通観でき、市内の多彩な縄文遺物を鑑賞できる。なかでも国指定重要文化財「櫛引遺跡出土品」は必見であり、八戸地域における縄文土器づくりの流儀と精神文化の豊かさを伝えている。",
+    "url": "https://hachinohe-city-museum.jp/",
+    "tags": [
+      "土器",
+      "重要文化財"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "train": "",
+      "bus": "JR八戸駅から市営・南部バス約12〜15分「根城（博物館前）」下車徒歩約1分",
+      "car": "八戸自動車道八戸ICから車約5〜10分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "548",
+    "name": "八戸市南郷歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県八戸市南郷大字島守字小山田7-1",
+    "lat": 40.394753,
+    "lng": 141.495636,
+    "hours": "9:00-17:00",
+    "closed": "月(第1月除く)・祝翌日・年末年始",
+    "copy": "八戸南郷の暮らしと地元出土の縄文遺物",
+    "description": "八戸市南郷地域の歴史・民俗資料に加え、地元出土の縄文時代遺物を所蔵・公開しており、青森県埋蔵文化財調査センターの「あおもり縄文カード」関連所蔵館にも名を連ねている。戦時中や昭和の暮らしを伝える民俗展示とともに、南郷地域における原始時代からの文化の積み重なりをたどることができる。",
+    "url": "https://nango-hf.jp/",
+    "tags": [
+      "土器",
+      "考古資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "IGRいわて銀河鉄道北高岩駅からタクシー約25分、八戸自動車道南郷ICから車約10分",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "549",
+    "name": "あおもり北のまほろば歴史館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県青森市沖館2丁目2-1",
+    "lat": 40.837547,
+    "lng": 140.7258,
+    "hours": "9:00-17:00",
+    "closed": "年末年始",
+    "copy": "縄文から近代まで青森の歩みを一望",
+    "description": "青森市を中心とした郷土の歴史・民俗を総合的に紹介する常設展示の導入コーナー「青森の歴史 ～縄文時代から近代の歩み～」にて、市所蔵の縄文土器を展示している。国指定重要有形民俗文化財のムダマハギ型漁船コレクションや刺し子着とあわせ、縄文から近現代へ続く地域の生活文化を通覧できる。",
+    "url": "https://kitanomahoroba.jp/",
+    "tags": [
+      "土器",
+      "歴史展示"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "train": "JR青森駅西口から徒歩約20分",
+      "bus": "市営バス「沖館仲通り」または「沖館消防分署前」下車徒歩約10分",
+      "car": "青森中央ICから車約15分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "550",
+    "name": "ごのへ郷土館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県三戸郡五戸町大字豊間内字五ケ久保3-1",
+    "lat": 40.502316,
+    "lng": 141.346024,
+    "hours": "10:00-17:00",
+    "closed": "月・年末年始",
+    "copy": "廃校舎で出会う五戸町の縄文土器と石器",
+    "description": "閉校した旧豊間内小学校の校舎を再利用した郷土館で、教室を活用した展示室に五戸町内出土の埋蔵文化財を常設展示している。地元から出土した縄文土器や石器類を中心に、農具などの民俗資料や南部鉄道資料とあわせて町の歴史を身近に学べる。",
+    "url": "https://www.town.gonohe.aomori.jp/kurashi/kyoiku/gonohekyoudokan_kaikan.html",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "train": "",
+      "bus": "南部バス「ごのへ郷土館前」下車徒歩約1分",
+      "car": "JR八戸駅から車約15分、八戸西スマートICから車約10分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "551",
+    "name": "横浜町郷土館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県上北郡横浜町字林ノ脇79-7",
+    "lat": 41.082138,
+    "lng": 141.260376,
+    "hours": "3-12月 10:00-16:00",
+    "closed": "月・火・祝翌日・年末年始・冬期(1-2月)",
+    "copy": "桧木遺跡の縄文晩期土器が光る新郷土館",
+    "description": "令和7年（2025年）の開館計画のもと整備・公開された横浜町の郷土資料展示施設であり、町内の貴重な縄文遺物を間近に鑑賞できる。なかでも桧木遺跡から出土し町の有形文化財に指定された縄文時代晩期の「獣面突起付土器」などが展示の目玉と位置づけられている。",
+    "url": "https://www.town.yokohama.lg.jp/index.cfm/1,0,17,230,html",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "552",
+    "name": "三戸町立歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県三戸郡三戸町大字梅内字城ノ下34-29",
+    "lat": 40.380692,
+    "lng": 141.264923,
+    "hours": "4-11月 9:00-16:00",
+    "closed": "月・祝翌日・冬期(12-3月)",
+    "copy": "城山公園でたどる三戸の縄文から南部氏",
+    "description": "国史跡三戸城跡の城山公園内に立地し、南部氏ゆかりの歴史資料とあわせて縄文時代から古代にかけての地元出土遺物を常設展示している。縄文から近代に至る生活用具や歴史資料を幅広く収めており、三戸地域の暮らしと文化の変遷をコンパクトにたどることができる。",
+    "url": "https://www.town.sannohe.aomori.jp/soshiki/kyouikuiinkaijimukyoku/2863.html",
+    "tags": [
+      "土器",
+      "考古資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "三戸駅から車約10分",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "553",
+    "name": "深浦町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県西津軽郡深浦町大字深浦字苗代沢80-1",
+    "lat": 40.63343,
+    "lng": 139.915665,
+    "hours": "8:30-17:00",
+    "closed": "月・年末年始",
+    "copy": "津山遺跡など深浦に息づく縄文文化",
+    "description": "正倉院を思わせる校倉造り風の館内で、縄文文化を受け継ぎ港町として栄えた深浦地域の古代から現代に至る歴史を紹介している。三内丸山遺跡の関連施設案内でも津山遺跡に関わる資料館として紹介されており、西津軽・深浦に根付いた縄文の足跡に触れられる。",
+    "url": "https://www.town.fukaura.lg.jp/",
+    "tags": [
+      "土器",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "train": "JR五能線深浦駅から徒歩約5分",
+      "bus": "",
+      "car": "",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "554",
+    "name": "中泊町博物館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県北津軽郡中泊町大字中里字紅葉坂210",
+    "lat": 41.022434,
+    "lng": 140.489685,
+    "hours": "9:00-16:45",
+    "closed": "月・第4木・祝",
+    "copy": "聖山式土器や板状土偶が語る北の交流",
+    "description": "中泊町総合文化センター「パルナス」内に設けられ、津軽半島と旧中里地域を中心とする考古資料・古文書・民俗資料を収蔵・展示している。個人見学記によれば、聖山式土器や板状土偶などが展示されており、北海道とのつながりを感じさせる北津軽の縄文文化を見学できる。",
+    "url": "http://www2.town.nakadomari.aomori.jp/hakubutsukan/",
+    "tags": [
+      "土器",
+      "土偶"
+    ],
+    "thumbnail": "/images/survivor-icons/dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "中泊町総合文化センター「パルナス」内",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "555",
+    "name": "平内町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県東津軽郡平内町小湊字小湊79-3",
+    "lat": 40.92849,
+    "lng": 140.954605,
+    "hours": "9:00-16:00",
+    "closed": "月(第2・4除く)・第2・4日・祝・年末年始",
+    "copy": "駅徒歩1分で出会う平内の縄文土器と石器",
+    "description": "平内町内の縄文遺跡から発掘された資料を常設展示しており、地域の歴史を気軽に学べる町立資料館である。お出かけ案内サイト等によれば、展示室では地元出土の縄文土器や石器などを用いて縄文時代の文化がわかりやすく紹介されている。",
+    "url": "https://www.town.hiranai.aomori.jp/",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "train": "小湊駅から徒歩約1分",
+      "bus": "",
+      "car": "",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "556",
+    "name": "板柳町立郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県北津軽郡板柳町大字灰沼字岩井70",
+    "lat": 40.700722,
+    "lng": 140.45575,
+    "hours": "4-11月 9:00-16:00（冬期要予約）",
+    "closed": "日・月・水・金・祝・冬期(12-3月)",
+    "copy": "津軽の美意識が息づく土偶と縄文土器",
+    "description": "ノスタルジックな建築様式が印象的な町立郷土資料館で、りんご畑が広がる板柳町の郷土史資料を公開している。ウェブ紹介記事によれば、館内には津軽地域の文化水準の高さを物語る土偶・縄文土器・石器類が展示されている。",
+    "url": "https://www.town.itayanagi.aomori.jp/tourism/kyoudo/index.html",
+    "tags": [
+      "土偶",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "557",
+    "name": "六戸町郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県上北郡六戸町犬落瀬字柴山3-9",
+    "lat": 40.611225,
+    "lng": 141.331604,
+    "hours": "日・第2・4土 9:00-16:30（冬期-16:00）",
+    "closed": "月-金・第1・3・5土・年末年始",
+    "copy": "東北らしい円筒土器と石器に出会う郷土館",
+    "description": "六戸町教育委員会が所管する郷土資料館で、町内出土の考古資料を保存・公開している。個人見学記では東北らしい円筒土器と石器類が印象的な展示として紹介されており、上北地域の縄文文化に触れられる（開館詳細・料金は訪問前の公式確認推奨）。",
+    "url": "https://www.town.rokunohe.aomori.jp/",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "558",
+    "name": "田舎館村埋蔵文化財センター",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "both",
+    "address": "青森県南津軽郡田舎館村大字高樋字大曲63",
+    "lat": 40.632114,
+    "lng": 140.576523,
+    "hours": "10:00-17:00",
+    "closed": "月・年末年始",
+    "copy": "弥生と縄文の歩みをたどる村の考古拠点",
+    "description": "田舎館村博物館を併設し、弥生〜古墳時代の豊富な発掘資料や復元模型を中心に田舎館村の古代史を詳しく伝えている。個人見学記では縄文遺物を見られる施設の一つとしても紹介されており、縄文から弥生・古墳時代へと続く地域の変遷を学べる。",
+    "url": "http://www.vill.inakadate.lg.jp/_common/themes/inakadate/maibun_hp/",
+    "tags": [
+      "土器",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "train": "田舎館駅から徒歩約10分",
+      "bus": "",
+      "car": "",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "559",
+    "name": "佐井村海峡ミュウジアム",
+    "region": "Tohoku",
+    "prefecture": "青森県",
+    "facilityType": "museum",
+    "address": "青森県下北郡佐井村大字佐井字大佐井112",
+    "lat": 41.403862,
+    "lng": 140.882935,
+    "hours": "4月下旬-10月 9:00-15:00",
+    "closed": "月・冬期(11-4月下旬)",
+    "copy": "下北半島・佐井の縄文遺跡土器と矢じり",
+    "description": "佐井村内にある4カ所の縄文遺跡から発掘された土器や矢じり（石鏃）を、北前船によって伝えられたアイヌ様式の蝦夷錦などの歴史資料とともに展示している。なお、年によって展示内容が変更される場合があるため、縄文遺物の公開状況は訪問前に確認しておくと安心である。",
+    "url": "https://saikanko.sakura.ne.jp/history/musium",
+    "tags": [
+      "石器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "560",
+    "name": "雫石町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "museum",
+    "address": "岩手県岩手郡雫石町西安庭第15地割39-7",
+    "lat": 39.671326,
+    "lng": 140.984024,
+    "hours": "9:00-16:00",
+    "closed": "木・4/1・年末年始",
+    "copy": "御所湖畔に並ぶ縄文晩期土器と復元住居",
+    "description": "御所ダム建設を契機に設けられた資料館で、本館に町内発掘調査で出土した旧石器時代から古代までの遺物を多数常設展示している。とくに縄文時代晩期の土器・石器類が収蔵・展示されているほか、屋外敷地内には竪穴住居も復元されており、雫石地域の縄文の暮らしを体感できる。",
+    "url": "https://www.town.shizukuishi.iwate.jp/docs/2018030800055/",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "JR雫石駅から車約10分",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "561",
+    "name": "花巻市総合文化財センター",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "maibun",
+    "address": "岩手県花巻市大迫町大迫3-39-1",
+    "lat": 39.472183,
+    "lng": 141.285965,
+    "hours": "9:00-17:00",
+    "closed": "月・年末年始",
+    "copy": "花巻市内出土の縄文土器と土偶が集結",
+    "description": "花巻市大迫地域に立地する埋蔵文化財拠点で、市内で発掘された著名な縄文遺跡の土器や土偶をはじめとする出土資料を展示・公開している。ユネスコ無形文化遺産に登録された早池峰神楽や早池峰山の自然展示とあわせ、花巻地域の縄文・弥生時代からの歴史を幅広く学べる。",
+    "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sogobunkazai/1002065.html",
+    "tags": [
+      "土器",
+      "土偶"
+    ],
+    "thumbnail": "/images/survivor-icons/dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "JR新花巻駅から車約20分",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "562",
+    "name": "矢巾町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "museum",
+    "address": "岩手県紫波郡矢巾町大字西徳田第3地割188-2",
+    "lat": 39.607883,
+    "lng": 141.168884,
+    "hours": "9:00-16:30",
+    "closed": "月・年末年始",
+    "copy": "縄文から徳丹城へ続く矢巾の考古遺産",
+    "description": "国指定史跡「徳丹城跡」に隣接し、徳丹城跡や藤沢狄森古墳群の出土品に加えて、町内遺跡群から見つかった土器や勾玉などの考古資料を常設展示している。見学記でも縄文時代から始まる矢巾の歴史をたどれる展示として紹介されており、古代城柵へと至る地域の歴史的連続性を学べる。",
+    "url": "https://www.town.yahaba.iwate.jp/soshiki/kyouiku/manabi/2019021500046",
+    "tags": [
+      "土器",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "train": "JR矢幅駅から徒歩約25分",
+      "bus": "",
+      "car": "",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "563",
+    "name": "遠野まちなか・ドキ・土器館",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "museum",
+    "address": "岩手県遠野市新町5-3",
+    "lat": 39.329861,
+    "lng": 141.525925,
+    "hours": "10:00-16:00",
+    "closed": "月・盆・年末年始",
+    "copy": "たそがれ土偶に会える遠野の縄文拠点",
+    "description": "城下町の街なかに位置し、遠野市内で出土した縄文土器や土偶を集中的に見学できる考古展示施設である。ユーモラスな造形で親しまれる「たそがれ土偶」をはじめとする個性豊かな土偶コレクションが見どころで、縄文人の生活や精神文化を間近に感じられる。",
+    "url": "https://www.city.tono.iwate.jp/",
+    "tags": [
+      "土偶",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/dogu.png",
+    "access": {
+      "train": "JR遠野駅から徒歩約10〜13分",
+      "bus": "",
+      "car": "",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "564",
+    "name": "岩泉町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "museum",
+    "address": "岩手県下閉伊郡岩泉町門字町向9-1",
+    "lat": 39.902637,
+    "lng": 141.587875,
+    "hours": "9:00-16:00（土のみ通常開館・平日要予約）",
+    "closed": "日・月-金(平日予約対応可)",
+    "copy": "茂師貝塚や洞窟遺跡の縄文土器を展示",
+    "description": "旧校舎を活用した本館3階の考古学資料展示室にて、岩泉町の縄文時代早期の洞窟利用から前期以降の平地集落形成へ至る歩みを展示している。一ツ石遺跡出土の貝殻文土器片、松林Ⅲ遺跡出土の円筒型土器、茂師貝塚出土の縄文後期土器など、町内各地の多彩な縄文土器がそろう。",
+    "url": "https://www.town.iwaizumi.lg.jp/minzoku/kouko1.html",
+    "tags": [
+      "土器",
+      "貝塚"
+    ],
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "access": {
+      "train": "",
+      "bus": "JR盛岡駅からJRバス早坂高原線約110分「小川中学校前」下車徒歩約13分",
+      "car": "岩泉小本駅から車約45分、盛岡市から車約80分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "565",
+    "name": "田野畑村民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "museum",
+    "address": "岩手県下閉伊郡田野畑村田野畑128-9",
+    "lat": 39.931374,
+    "lng": 141.886551,
+    "hours": "10:00-15:30",
+    "closed": "月・祝翌日・年末年始",
+    "copy": "土偶と大木式土器の変遷を学ぶ資料館",
+    "description": "三閉伊一揆などの地域史・民俗資料に加え、来館者の口コミや考古解説ブログによれば縄文時代の土偶や土器に関する展示が設けられている。なかでも縄文時代中期の大木8b式期における文様変化を解説した展示パネルが参考資料として紹介されており、沿岸地域の縄文土器文化への理解を深められる。",
+    "url": "https://www.vill.tanohata.iwate.jp/",
+    "tags": [
+      "土偶",
+      "土器"
+    ],
+    "thumbnail": "/images/survivor-icons/dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "566",
+    "name": "龍泉新洞科学館",
+    "region": "Tohoku",
+    "prefecture": "岩手県",
+    "facilityType": "museum",
+    "address": "岩手県下閉伊郡岩泉町岩泉字神成1-1",
+    "lat": 39.860188,
+    "lng": 141.79657,
+    "hours": "5-9月 8:30-18:00 ／ 10-4月 8:30-17:00",
+    "closed": "無休",
+    "copy": "鍾乳洞から発見された土器・石器を展示",
+    "description": "龍泉洞入口の向かい側に位置する自然洞穴科学館で、昭和42年（1967年）の発見時に鍾乳洞内から見つかった多数の土器・石器を中心に展示している。洞穴学・地学・生物学・考古学の知見を融合した希少な洞穴展示である一方、参照した県博物館協議会資料には出土土器・石器の細かな時期区分（縄文期の内訳）の明記がないため、詳細は現地確認が望ましい。",
+    "url": "http://www.iwate-ryusendo.jp/",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "盛岡から国道455号経由で車約110分",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "567",
+    "name": "湯沢市郷土学習資料展示施設",
+    "region": "Tohoku",
+    "prefecture": "秋田県",
+    "facilityType": "both",
+    "address": "秋田県湯沢市高松字上地6-2",
+    "lat": 39.020618,
+    "lng": 140.569931,
+    "hours": "9:30-16:30",
+    "closed": "年末年始",
+    "copy": "長蓮寺遺跡に建つ土偶と縄文遺物の拠点",
+    "description": "約3500年前の縄文時代後期〜晩期を中心とする集落跡「長蓮寺遺跡」の遺跡内に建つ展示施設（愛称：ジオスタ☆ゆざわ）で、埋蔵文化財資料室に市内出土の土器・土偶を常設展示している。長蓮寺遺跡出土の土製品や磨製石斧・石棒・石刀などの石製品に加え、個人見学記によれば地元ゆかりの結髪土偶レプリカも展示されている。",
+    "url": "https://www.city-yuzawa.jp/soshiki/86/1201.html",
+    "tags": [
+      "土偶",
+      "石器"
+    ],
+    "thumbnail": "/images/survivor-icons/dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "568",
+    "name": "男鹿市若美ふるさと資料館",
+    "region": "Tohoku",
+    "prefecture": "秋田県",
+    "facilityType": "museum",
+    "address": "秋田県男鹿市野石字大場沢下1-41",
+    "lat": 40.027897,
+    "lng": 139.923096,
+    "hours": "9:00-16:00（要予約）",
+    "closed": "月・祝・年末年始",
+    "copy": "角間崎貝塚など男鹿の縄文・考古資料",
+    "description": "旧若美町エリアの歴史や民俗を伝える資料館で、考古資料コーナーにて縄文時代の角間崎貝塚から出土した貝類などを常設展示している。弥生時代の横長根A遺跡出土土器・炭化米や平安時代の須恵器もあわせて公開されており、地域の先史・古代の歩みをたどることができる。",
+    "url": "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/1527.html",
+    "tags": [
+      "貝塚",
+      "考古資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
   }
 ]
