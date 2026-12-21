@@ -81,15 +81,15 @@ export default function DoguPage() {
       <header className={styles.hero}>
         <span className={styles.heroBadge}>
           <img
-            src="/images/survivor-icons/dogu_shakoki.png"
+            src="/images/survivor-icons/dogu_shakoki_v2.png"
             alt=""
             width={16}
             height={16}
             style={{ width: 16, height: 16, objectFit: 'contain', verticalAlign: '-3px', marginRight: 5 }}
           />
-          国宝土偶5体完全収録＋全国を代表する縄文土偶・土製品 全{DOGU_COUNT}種
+          全国を代表する縄文土偶・土製品 全{DOGU_COUNT}種
         </span>
-        <h1 className={styles.h1}>土偶アイコンから、会いに行ける縄文遺跡・博物館を探す</h1>
+        <h1 className={styles.h1}>土偶に会いに行く</h1>
       </header>
 
       <DoguExplorer entries={DOGU_ENTRIES} facilitiesById={facilitiesById} />
