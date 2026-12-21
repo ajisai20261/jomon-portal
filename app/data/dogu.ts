@@ -494,7 +494,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '福島県・福島市',
     areaGroup: 'hokkaido_tohoku',
     isImportantCulturalProperty: true,
-    icon: '/images/survivor-icons/unique_fukushima_shagamu_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_fukushima_shagamu_dogu_v3.png',
     tagline: '膝を立てて胸の前で腕を組む、福島県唯一の単独国重文土偶',
     description:
       '福島市の上岡遺跡から出土した高さ21.3cmの大型土偶。膝を立ててしゃがみ込み、胸の前で両腕を組む特異な姿勢と、横から見ると妊婦のように膨らんだ腹部が特徴です。愛称「ぴ〜ぐ〜」で親しまれ、座産や祈りの姿とも考えられています。',
@@ -597,7 +597,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期前葉（約4,000年前）',
     regionLabel: '秋田県・大館市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_odate_asphalt_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_odate_asphalt_dogu_v3.png',
     tagline: '両眼に漆黒の天然アスファルトが輝く秋田県指定の大型立像',
     description:
       '秋田県大館市の塚ノ下遺跡から出土した身長約24cmの大型立像土偶。全国的にも極めてまれな「両眼への真っ黒な天然アスファルト充填」が施されており、シンプルな2本脚の立ち姿と鋭い目元のコントラストが忘れられない逸品です。',
@@ -614,7 +614,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期後半（約4,500年前）',
     regionLabel: '秋田県・湯沢市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_yuzawa_murakami_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_yuzawa_murakami_dogu_v3.png',
     tagline: '眉間のしわと3本指の足先まで残る、ほぼ完形の秋田県指定土偶',
     description:
       '秋田県湯沢市の東福寺村上遺跡から出土した高さ19.6cmの薄手板状土偶。粘土貼り付けの眉・鼻・口と刺突の目で「眉間にしわが寄ったような」表情をつくり、足先には3本の指まで丁寧に刻まれています。',
@@ -631,7 +631,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期前葉（約4,000年前）',
     regionLabel: '北海道・根室市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_nemuro_hattaushi_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_nemuro_hattaushi_dogu_v3.png',
     tagline: '日本本土最東端で見つかった、両手足が大きく反る北海道指定土偶',
     description:
       '北海道根室市の初田牛20遺跡の墓坑から出土した高さ20cm超の大型板状土偶。扁平な体から両手・両足が大きく外へ反り返るユーモラスなシルエットが特徴で、根室のキャラクター「初田しぅ」のモデルにもなっています。',
@@ -665,7 +665,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期（約5,000年前）',
     regionLabel: '長野県・川上村',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_kawakami_ultraman_doki_v2.png',
+    icon: '/images/survivor-icons/unique_kawakami_ultraman_doki_v3.png',
     tagline: '透かし造形が神秘的な仮面にみえる、通称「ウルトラマン土器」',
     description:
       '長野県川上村の大深山遺跡から出土した高さ28.5cmの香炉形・釣手土器（長野県宝）。椀状の受け皿を覆うドーム状の透かし造形が、眉や大きな目をもつ神秘的な人面・仮面に見えることから「ウルトラマン土器」の愛称で大人気です。',
@@ -678,20 +678,173 @@ export const DOGU_ENTRIES: DoguEntry[] = [
   },
   {
     id: 'hiraide_jinmen_doki',
-    name: '人面装飾付有孔鍔付土器',
+    name: '顔面様装飾把手付土器（平出遺跡）',
     era: '縄文中期（約5,000年前）',
     regionLabel: '長野県・塩尻市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_hiraide_jinmen_doki_v2.png',
-    tagline: '細い目の人面と蛇体文様が踊る、平出遺跡の長野県宝土器',
+    icon: '/images/survivor-icons/unique_hiraide_jinmen_doki_v3.png',
+    tagline: '渦巻目と耳状把手がつくる、平出遺跡の長野県宝・顔面様装飾把手付土器',
     description:
-      '国史跡・平出遺跡から出土した長野県宝の有孔鍔付土器。口縁下に小孔が並び、鍔（つば）状の隆起が巡る胴部に、細い目のユーモラスな人面と蛇のような立体隆帯が施された中部高地ならではの祭祀土器です。',
+      '国史跡・平出遺跡から出土した長野県宝の顔面様装飾把手付深鉢形土器。深鉢の上半部いっぱいに大きな渦巻きの目・鼻・突き出た口が立体的に表され、両脇の環状耳把手とあわせて強烈な存在感を放つ中部高地の名品です。',
     whereToSeeReal:
       '実物（長野県宝）は「塩尻市立平出博物館」（長野県塩尻市）で常設展示されています。',
-    highlights: ['長野県宝「信州の特色ある縄文土器」指定の名品', '酒造具や太鼓ともいわれる謎めいた有孔鍔付土器', '隣接する平出遺跡公園の復元集落とセットで楽しめる'],
+    highlights: ['長野県宝「顔面様装飾把手付土器」の名品', '大きな渦巻目・突き出た口・環状耳把手がつくる大胆な造形', '隣接する平出遺跡公園の復元集落とセットで楽しめる'],
     facilities: [
-      { id: '366', status: 'original', note: '長野県宝「人面装飾付有孔鍔付土器」実物を常設展示' },
+      { id: '366', status: 'original', note: '長野県宝「顔面様装飾把手付土器」実物を常設展示' },
       { id: '019', status: 'site_only', note: '出土元の国史跡・平出遺跡公園（ガイダンス棟は無料）' },
+    ],
+  },
+  {
+    id: 'miharu_nishikatamae',
+    name: '西方前遺跡の微笑み土偶',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '福島県・三春町',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_miharu_nishikatamae_dogu_v3.png',
+    tagline: 'カエル座りのしゃがみ姿と穏やかな微笑みが愛らしい三春の土偶',
+    description:
+      '福島県三春町の西方前（にしかたまえ）遺跡から出土した個性的なしゃがみ姿の土偶。頭頂の分かれた髪飾りや耳の貫通孔、穏やかな微笑みを浮かべる顔立ちと、無数の刺突文（点々模様）で飾られた丸く張り出した太ももが忘れられない愛嬌を放ちます。',
+    whereToSeeReal:
+      '実物は「三春町歴史民俗資料館」（福島県三春町）で展示・収蔵されています。',
+    highlights: ['カエルのように大きく膝を広げた愛らしいしゃがみポーズ', '太もも一面に施された細やかな刺突文（点々模様）', '穏やかな微笑みと耳飾り孔が残る写実的な表情'],
+    facilities: [
+      { id: '583', status: 'original', note: '西方前遺跡出土「微笑み土偶」を展示・収蔵' },
+    ],
+  },
+  {
+    id: 'hachimantai_early_shakoki',
+    name: '初期遮光器土偶（松尾遺跡ほか）',
+    era: '縄文後期〜晩期初頭（約3,000年前）',
+    regionLabel: '岩手県・八幡平市',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_hachimantai_early_shakoki_v3.png',
+    tagline: 'ずんぐり愛らしい体型に渦巻文が踊る、遮光器土偶の初期様式',
+    description:
+      '岩手県八幡平市で出土した、縄文晩期の大型遮光器土偶へと発展する過渡期・初期の遮光器土偶。大きな丸頭と横に広い目、ずんぐりとした豊かな腰回りに亀ヶ岡系へと繋がる繊細な曲線文様が刻まれています。',
+    whereToSeeReal:
+      '実物は「八幡平市博物館」（岩手県八幡平市）の常設展示室で鑑賞できます。',
+    highlights: ['遮光器土偶の成立・発展過程を伝える貴重な初期様式', '大きな丸頭とずんぐりした下半身の愛嬌あるプロポーション', '北東北の亀ヶ岡文化圏ならではの流麗な文様表現'],
+    facilities: [
+      { id: '280', status: 'original', note: '初期遮光器土偶など八幡平市内の縄文出土品を展示' },
+    ],
+  },
+  {
+    id: 'kashima_kataoka_dogu',
+    name: '片岡遺跡の土偶（鹿嶋）',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '茨城県・鹿嶋市',
+    areaGroup: 'kanto_koshin',
+    icon: '/images/survivor-icons/unique_kashima_kataoka_dogu_v3.png',
+    tagline: '額の渦巻文と少し傾いた面長顔がユニークな茨城の名品土偶',
+    description:
+      '茨城県鹿嶋市の片岡遺跡から出土した淡褐色の土偶上半身。少し傾いた非対称の面長顔、額に刻まれた印象的な渦巻き文様、ぽかんと開いた小さな口、そして背面いっぱいに広がる緻密な渦巻装飾が縄文人の豊かな造形感覚を伝えます。',
+    whereToSeeReal:
+      '実物は「鹿嶋市どきどきセンター」（茨城県鹿嶋市・入館無料）で常設公開されています。',
+    highlights: ['額の渦巻文ととぼけた表情が親しみやすい造形', '背面にもびっしりと施された精巧な渦巻文様', '入館無料の鹿嶋市どきどきセンターで間近に鑑賞可能'],
+    facilities: [
+      { id: '306', status: 'original', note: '片岡遺跡出土土偶を無料展示' },
+    ],
+  },
+  {
+    id: 'itoku_giant_dogu',
+    name: '居徳遺跡の大型土偶',
+    era: '縄文晩期（約2,800年前）',
+    regionLabel: '高知県・土佐市',
+    areaGroup: 'west_tokai',
+    icon: '/images/survivor-icons/unique_itoku_giant_dogu_v3.png',
+    tagline: '四国の低湿地遺跡から出土した、西日本屈指の個性派大型土偶',
+    description:
+      '高知県土佐市の居徳（いとく）遺跡群から出土した西日本最大級の大型土偶破片。切れ長の穏やかな目と高く通った鼻梁が淡い土肌の板状造形に浮かび上がり、四国における縄文晩期祭祀の広がりを今に伝えます。',
+    whereToSeeReal:
+      '出土品は高知県立埋蔵文化財センターや土佐市内の関連展示で公開されています。',
+    highlights: ['四国・西日本でも極めて珍しい大型土偶の出土例', '穏やかな切れ長の目と立体的な鼻梁の表現', '縄文晩期の低湿地遺跡・居徳遺跡群を象徴する遺物'],
+    facilities: [
+      { id: '137', status: 'site_only', note: '出土元の居徳遺跡群（関連資料は高知県立埋蔵文化財センター等で公開）' },
+    ],
+  },
+  {
+    id: 'hirakawa_ishigo_dogu',
+    name: '石郷遺跡の朱彩土偶',
+    era: '縄文晩期前半（約2,800年前）',
+    regionLabel: '青森県・平川市',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_hirakawa_ishigo_dogu_v3.png',
+    tagline: '四角い仮面顔の額に鮮やかな朱彩が残る、亀ヶ岡文化圏の個性派',
+    description:
+      '青森県平川市の石郷遺跡から出土したとされる縄文晩期の土偶。四角い仮面のような顔立ちの額に鮮やかな赤色顔料（朱彩）が帯状に残り、耳飾り孔や首元の珠文、点々模様で覆われた上半身など亀ヶ岡文化の多彩さを物語ります。',
+    whereToSeeReal:
+      '石郷遺跡の出土遺物群は「平川市郷土資料館」（青森県平川市）で紹介されています。',
+    highlights: ['額にくっきり残る鮮やかな朱彩（赤色顔料）の帯', '四角い仮面顔・3つの頭頂突起・耳穴・首の珠文', '遮光器土偶からの様式変化を示す貴重な津軽の作例'],
+    facilities: [
+      { id: '275', status: 'related', note: '石郷遺跡の出土品や平川市の縄文文化を紹介・展示' },
+    ],
+  },
+  {
+    id: 'agano_dobashi_heart',
+    name: '土橋遺跡のハート形土偶',
+    era: '縄文後期初頭（約4,000年前）',
+    regionLabel: '新潟県・阿賀野市',
+    areaGroup: 'kanto_koshin',
+    icon: '/images/survivor-icons/unique_agano_dobashi_heart_dogu_v2.png',
+    tagline: '令和2年発掘で出土した新潟県内最大級のハート形土偶頭部',
+    description:
+      '新潟県阿賀野市の土橋遺跡から2020年の発掘調査で見つかった、幅約9cmを測る新潟県内最大級のハート形土偶の頭部。群馬・郷原遺跡などの名品にも通じる端正なハート形の輪郭に、くっきりとした丸目とT字の鼻梁が刻まれています。',
+    whereToSeeReal:
+      '「阿賀野市歴史民俗資料館」（新潟県阿賀野市）で企画展・常設展示の目玉として公開されています。',
+    highlights: ['2020年出土・新潟県内最大級のハート形土偶頭部', 'くっきり整ったハート形輪郭と愛らしい丸目・鼻孔', '関東・東北圏との広域な縄文文化交流を示す新発見'],
+    facilities: [
+      { id: '385', status: 'original', note: '土橋遺跡出土「ハート形土偶」を公開・収蔵' },
+    ],
+  },
+  {
+    id: 'nagaizumi_ganmen_totte',
+    name: '桜畑上遺跡の人面把手',
+    era: '縄文中期（約4,500年前）',
+    regionLabel: '静岡県・長泉町',
+    areaGroup: 'west_tokai',
+    icon: '/images/survivor-icons/unique_nagaizumi_ganmen_doki_v2.png',
+    tagline: '富士山の麓から出土した、つり目とフード状隆帯がキュートな人面把手',
+    description:
+      '静岡県長泉町の桜畑上遺跡などから出土した縄文中期の人面把手（土器の縁を飾る人面パーツ）。丸い顔につり上がったアーモンド形の目と小さな鼻孔、幾重にも重なるフード状の粘土隆帯が独特の愛嬌を生み出しています。',
+    whereToSeeReal:
+      '長泉町内の顔面把手付土器などの出土品は「長泉町文化財展示館」（下土狩駅前・無料）で間近に鑑賞できます。',
+    highlights: ['富士山麓・愛鷹山麓の豊かな縄文中期文化を象徴する人面把手', 'つり上がったアーモンド目と重なるフード状隆帯の造形', '駅前の長泉町文化財展示館で無料鑑賞できる'],
+    facilities: [
+      { id: '399', status: 'original', note: '長泉町内出土の顔面把手付土器・縄文土器を無料展示' },
+    ],
+  },
+  {
+    id: 'hanamaki_tateishi_crouching',
+    name: '立石遺跡の屈折像土偶',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '岩手県・花巻市',
+    areaGroup: 'hokkaido_tohoku',
+    icon: '/images/survivor-icons/unique_hanamaki_tateishi_dogu_v2.png',
+    tagline: '丸底でゆらりゆらり揺れる、腕組みしゃがみ姿のユニークな土偶',
+    description:
+      '300点以上の土偶が出土した岩手県花巻市・立石遺跡の代表作のひとつ。頭部を欠損しながらも、両腕で立てた膝を抱え込むポーズが大きな中抜きループを描き、丸い底面で「ゆらりゆらり」と揺れる姿が祈りやお産の表現として注目されています。',
+    whereToSeeReal:
+      '立石遺跡の出土品は「花巻市総合文化財センター」（岩手県花巻市）で収蔵・展示されています。',
+    highlights: ['300点超の土偶が出土した立石遺跡の象徴的な屈折像土偶', '腕と膝がつくる大きな透かしループと丸底のシルエット', '祈りや出産のポーズを表現したとされる縄文後期の傑作'],
+    facilities: [
+      { id: '561', status: 'original', note: '立石遺跡出土の屈折像土偶や多数の土偶を収蔵・展示' },
+    ],
+  },
+  {
+    id: 'osaka_takashima_yamagata',
+    name: '高島コレクションの山形土偶',
+    era: '縄文後期（約3,500年前）',
+    regionLabel: '大阪府・大阪市（茨城県出土）',
+    areaGroup: 'west_tokai',
+    icon: '/images/survivor-icons/unique_osaka_yamagata_dogu_v2.png',
+    tagline: '明治の蒐集家・高島唯峰が遺した、大阪歴史博物館の山形土偶',
+    description:
+      '明治期の歯科医にして考古蒐集家・高島唯峰（多米治）が関東の貝塚から収集し、現在は大阪歴史博物館が所蔵する「下郷コレクション」の名品山形土偶。広い三角山形の頭と首の円文、どっしりした体躯が縄文後期の造形美を伝えます。',
+    whereToSeeReal:
+      '「大阪歴史博物館」（大阪市中央区）が所蔵し、特集展示や常設関連企画で公開されています。',
+    highlights: ['大阪歴史博物館が所蔵する東日本の名品山形土偶', '広い山形の頭部と首元の連点文が特徴的', '3Dアーカイブ（路上博物館）でも公開される人気資料'],
+    facilities: [
+      { id: '416', status: 'original', note: '高島コレクション（下郷コレクション）の山形土偶を所蔵' },
     ],
   },
 ];
