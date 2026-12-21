@@ -563,7 +563,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期初頭（約5,000年前）',
     regionLabel: '山梨県・笛吹市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_fuefuki_misakappa_dogu.png',
+    icon: '/images/survivor-icons/unique_fuefuki_misakappa_dogu_v2.png',
     tagline: '平らな河童頭とやわらかな微笑みで自立する愛嬌土偶',
     description:
       '山梨県笛吹市の桂野遺跡から出土した甲府盆地周辺を代表するカッパ型土偶。河童のお皿のように平らな頭頂部とピアス孔のある耳、やさしい微笑みが特徴で、地元小学生の投票で「みさかっぱ」と名付けられました。',
