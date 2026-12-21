@@ -563,7 +563,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期初頭（約5,000年前）',
     regionLabel: '山梨県・笛吹市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_fuefuki_misakappa_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_fuefuki_misakappa_dogu_v3.png',
     tagline: '平らな河童頭とやわらかな微笑みで自立する愛嬌土偶',
     description:
       '山梨県笛吹市の桂野遺跡から出土した甲府盆地周辺を代表するカッパ型土偶。河童のお皿のように平らな頭頂部とピアス孔のある耳、やさしい微笑みが特徴で、地元小学生の投票で「みさかっぱ」と名付けられました。',
@@ -580,7 +580,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文晩期（約3,000〜2,500年前）',
     regionLabel: '山梨県・都留市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_tsuru_nakaya_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_tsuru_nakaya_dogu_v3.png',
     tagline: '巨大な滑車形耳飾りと全身の赤彩が目を引く山梨県指定土偶',
     description:
       '山梨県都留市の中谷遺跡の配石遺構から出土した県指定有形文化財。横に張り出したハート形の顔の両脇に、全国的にも極めて珍しい大型の滑車形耳飾りが表現され、全身を赤い顔料が覆っています。',
@@ -785,7 +785,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期初頭（約4,000年前）',
     regionLabel: '新潟県・阿賀野市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_agano_dobashi_heart_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_agano_dobashi_heart_dogu_v3.png',
     tagline: '令和2年発掘で出土した新潟県内最大級のハート形土偶頭部',
     description:
       '新潟県阿賀野市の土橋遺跡から2020年の発掘調査で見つかった、幅約9cmを測る新潟県内最大級のハート形土偶の頭部。群馬・郷原遺跡などの名品にも通じる端正なハート形の輪郭に、くっきりとした丸目とT字の鼻梁が刻まれています。',
@@ -802,7 +802,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期（約4,500年前）',
     regionLabel: '静岡県・長泉町',
     areaGroup: 'west_tokai',
-    icon: '/images/survivor-icons/unique_nagaizumi_ganmen_doki_v2.png',
+    icon: '/images/survivor-icons/unique_nagaizumi_ganmen_doki_v3.png',
     tagline: '富士山の麓から出土した、つり目とフード状隆帯がキュートな人面把手',
     description:
       '静岡県長泉町の桜畑上遺跡などから出土した縄文中期の人面把手（土器の縁を飾る人面パーツ）。丸い顔につり上がったアーモンド形の目と小さな鼻孔、幾重にも重なるフード状の粘土隆帯が独特の愛嬌を生み出しています。',
@@ -819,7 +819,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期（約3,500年前）',
     regionLabel: '岩手県・花巻市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_hanamaki_tateishi_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_hanamaki_tateishi_dogu_v3.png',
     tagline: '丸底でゆらりゆらり揺れる、腕組みしゃがみ姿のユニークな土偶',
     description:
       '300点以上の土偶が出土した岩手県花巻市・立石遺跡の代表作のひとつ。頭部を欠損しながらも、両腕で立てた膝を抱え込むポーズが大きな中抜きループを描き、丸い底面で「ゆらりゆらり」と揺れる姿が祈りやお産の表現として注目されています。',
@@ -836,7 +836,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期（約3,500年前）',
     regionLabel: '大阪府・大阪市（茨城県出土）',
     areaGroup: 'west_tokai',
-    icon: '/images/survivor-icons/unique_osaka_yamagata_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_osaka_yamagata_dogu_v3.png',
     tagline: '明治の蒐集家・高島唯峰が遺した、大阪歴史博物館の山形土偶',
     description:
       '明治期の歯科医にして考古蒐集家・高島唯峰（多米治）が関東の貝塚から収集し、現在は大阪歴史博物館が所蔵する「下郷コレクション」の名品山形土偶。広い三角山形の頭と首の円文、どっしりした体躯が縄文後期の造形美を伝えます。',
