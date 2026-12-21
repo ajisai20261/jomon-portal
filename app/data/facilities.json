@@ -17214,7 +17214,7 @@
       "石器",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "thumbnail": "/images/survivor-icons/unique_shiriuchi_yunosato.png",
     "access": {
       "train": "",
       "bus": "JR木古内駅からバス約15分",
@@ -18254,7 +18254,7 @@
       "土器",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "thumbnail": "/images/survivor-icons/unique_yubetsu_naumann.png",
     "access": {
       "train": "",
       "bus": "",
@@ -18462,7 +18462,7 @@
       "土器",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "thumbnail": "/images/survivor-icons/unique_nakashibetsu_frog_doki.png",
     "access": {
       "train": "bunacent.host.jp",
       "bus": "",
@@ -18488,7 +18488,7 @@
       "土器",
       "重要文化財"
     ],
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_hachinohe_kushibiki.png",
     "access": {
       "train": "",
       "bus": "JR八戸駅から市営・南部バス約12〜15分「根城（博物館前）」下車徒歩約1分",
@@ -18592,7 +18592,7 @@
       "土器",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "thumbnail": "/images/survivor-icons/unique_yokohama_jumen_doki.png",
     "access": {
       "train": "",
       "bus": "",
@@ -18904,7 +18904,7 @@
       "土偶",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_tono_tasogare_dogu.png",
     "access": {
       "train": "JR遠野駅から徒歩約10〜13分",
       "bus": "",
@@ -18982,7 +18982,7 @@
       "土器",
       "石器"
     ],
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/unique_ryusendo_cave.png",
     "access": {
       "train": "",
       "bus": "",
@@ -19087,7 +19087,7 @@
       "土偶",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_so_sakon_jomon.png",
     "access": {
       "train": "",
       "bus": "",
@@ -19298,7 +19298,7 @@
       "土器",
       "土偶"
     ],
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_takahata_hinata.png",
     "access": {
       "train": "",
       "bus": "",
