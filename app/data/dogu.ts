@@ -126,7 +126,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '青森県・東北一帯',
     areaGroup: 'hokkaido_tohoku',
     isImportantCulturalProperty: true,
-    icon: '/images/survivor-icons/dogu_shakoki.png',
+    icon: '/images/survivor-icons/dogu_shakoki_v2.png',
     tagline: '大きな目と華麗な装飾で最も有名な縄文土偶',
     description:
       '北方民族の雪中サングラス（遮光器）に似た大きな目が特徴的な、縄文晩期・亀ヶ岡文化を代表する土偶。大型品を中心に精巧な中空構造をもち、亀ヶ岡石器時代遺跡（高さ34.2cm）・岩手県手代森遺跡・宮城県恵比須田遺跡の出土品などが国の重要文化財に指定されています。',
@@ -331,7 +331,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文晩期（約3,000〜2,500年前）',
     regionLabel: '山形県・秋田県など東北日本海側',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_yamagata_keppatu_dogu.png',
+    icon: '/images/survivor-icons/unique_yamagata_keppatu_dogu_v2.png',
     tagline: 'アーチ状に結い上げた髪型が象徴的な東北のオシャレ土偶',
     description:
       '頭頂部にアーチ状の髷（まげ）を結い上げたような華やかな髪型表現が特徴の縄文晩期土偶。山形県寒河江市出土の個体（高さ15cm・山形大学附属博物館蔵）や、秋田県湯沢市の鐙田遺跡出土の結髪土偶（秋田県立博物館展示）が名品として知られます。',
@@ -455,7 +455,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期〜晩期（約4,500〜2,500年前）',
     regionLabel: '栃木県・茨城県',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_tochigi_tomozo_dogu.png',
+    icon: '/images/survivor-icons/unique_tochigi_tomozo_dogu_v2.png',
     tagline: '東北と南関東の文化が交差する北関東の個性派土偶',
     description:
       '栃木県・茨城県の北関東エリアは、南関東の山形・みみずく土偶文化と東北の亀ヶ岡・大木文化が交差する豊かな縄文地帯。栃木県埋蔵文化財センターの友蔵遺跡出土土偶をはじめ、ひたちなか市・茨城県内の埋文センターで多彩な実物土偶に出会えます。',

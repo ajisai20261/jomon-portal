@@ -5940,7 +5940,7 @@
     "address": "東京都台東区上野公園13-9",
     "description": "平成館1階の考古展示室で旧石器から江戸時代までの名品を体系的に公開。青森県亀ヶ岡出土「遮光器土偶」、埼玉県真福寺貝塚出土「みみずく土偶」、群馬県郷原出土「ハート形土偶」（いずれも国重要文化財）など教科書でおなじみの縄文実物資料を所蔵するが、保存のため定期的な展示替がある。",
     "url": "https://www.tnm.jp/",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki_v2.png",
     "tags": [
       "博物館",
       "国立博物館",
@@ -6087,7 +6087,7 @@
     "address": "岩手県盛岡市上田字松屋敷34",
     "description": "土偶出土数日本一（7,000点超）を誇る岩手県の考古・歴史資料を網羅する総合博物館。実際の人間とほぼ同大の顔面（高さ23cm）をもつ国内最大級の盛岡市萪内遺跡「大型土偶頭部」や盛岡市手代森遺跡「大型遮光器土偶」（いずれも国重要文化財・文化庁蔵、同館保管）など亀ヶ岡文化の実物名品を公開（貸出時変更あり）。",
     "url": "https://www2.pref.iwate.jp/~hp0910/",
-    "thumbnail": "/images/survivor-icons/dogu_shakoki.png",
+    "thumbnail": "/images/survivor-icons/dogu_shakoki_v2.png",
     "tags": [
       "博物館",
       "土偶",
@@ -7033,7 +7033,7 @@
     "address": "栃木県下野市紫474",
     "description": "天平の丘公園周辺に建つ栃木県の発掘公開拠点。常設展示室ではパリ展にも出品された愛嬌たっぷりの土偶（通称「ともぞう」）をはじめ、人面付き壺形土器、犬型土製品、火焔系土器、水煙文風突起、土製耳飾りなど個性豊かな縄文遺物が並ぶ。月1回の勾玉づくり体験や日曜開催のバックヤードツアーも実施。",
     "url": "https://tochigimaibun.jp/",
-    "thumbnail": "/images/survivor-icons/unique_tochigi_tomozo_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_tochigi_tomozo_dogu_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "土偶",
@@ -10346,7 +10346,7 @@
     "address": "山形県山形市小白川町1-4-12",
     "description": "山形市内で最も長い歴史を持つ大学博物館。生物・岩石標本や古文書とともに土器・土偶を常設展示しており、アーチ状に結い上げた髪型が象徴的な寒河江市出土の縄文晩期「結髪土偶」の所蔵で知られる（※公開日程・貸出状況は公式サイトをご確認ください）。",
     "url": "https://www.lib.yamagata-u.ac.jp/museum/",
-    "thumbnail": "/images/survivor-icons/unique_yamagata_keppatu_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_yamagata_keppatu_dogu_v2.png",
     "tags": [
       "博物館",
       "土偶",
@@ -12527,7 +12527,7 @@
     "address": "山梨県南アルプス市野牛島2727",
     "description": "日本遺産「星降る中部高地の縄文世界」構成施設。国指定重要文化財・鋳物師屋遺跡出土の円錐形土偶「子宝の女神 ラヴィ」と「人体文様付有孔鍔付土器（ぴーす）」を独立ケースで多方向から鑑賞できます。本物の縄文土器に触れて拓本カードを作る体験も人気です。",
     "url": "https://www.city.minami-alps.yamanashi.jp/sisetsu/shisetsu/bunkazai-densyokan/",
-    "thumbnail": "/images/survivor-icons/unique_minamialps_ravi_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_minamialps_ravi_dogu_v2.png",
     "tags": [
       "博物館",
       "重要文化財",
@@ -18904,7 +18904,7 @@
       "土偶",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/unique_tono_tasogare_dogu.png",
+    "thumbnail": "/images/survivor-icons/unique_tono_tasogare_dogu_v2.png",
     "access": {
       "train": "JR遠野駅から徒歩約10〜13分",
       "bus": "",
