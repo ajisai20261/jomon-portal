@@ -615,7 +615,7 @@
     "address": "長野県塩尻市宗賀388-2",
     "description": "国の史跡。縄文から平安まで続く日本有数の複合遺跡を整備した史跡公園とガイダンス棟です。復元住居群が並ぶ公園は散策自由で、縄文中期の華やかな土器など出土品の実物展示は近隣の「塩尻市立平出博物館」で鑑賞できます。",
     "url": "https://hiraide.shiojiri.com/",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
       "遺跡公園",
       "入館無料"
@@ -1192,7 +1192,7 @@
     "address": "神奈川県相模原市南区磯部1780番ほか",
     "description": "縄文中期の関東を代表する「勝坂式土器」の標式遺跡です。ダイナミックで立体的な装飾を持つ土器の数々は、当時の圧倒的なエネルギーを伝えています。公園内には竪穴住居が復元されており、出土品や詳細な解説は近隣の相模原市立博物館でも充実した展示が行われています。",
     "url": "https://www.city.sagamihara.kanagawa.jp/kurashi/shisetsu/kouen_kankou/kouen_ryokuchi/1003090.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
       "土器"
     ],
@@ -1257,7 +1257,7 @@
     "address": "広島県庄原市東城町帝釈未渡1909",
     "description": "名勝・帝釈峡の岩陰に位置し、旧石器から縄文時代にわたる長期の居住痕跡を残す遺跡群。帝釈峡博物展示施設「時悠館」では、酸性土壌ではない洞窟環境ゆえに美しく残った人骨や動物骨、土器を展示し、山間部での高度な狩猟採集生活と数万年に及ぶ人類の歩みを今に伝えています。",
     "url": "https://www.city.shobara.hiroshima.jp/main/education/shisetsu/cat01/cat/post_1456.html",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
       "博物館"
     ],
@@ -2392,7 +2392,7 @@
     "copy": "大中遺跡に隣接！",
     "name_en": "Hyogo Prefectural Museum of Archaeology",
     "description_en": "Located next to the national historic site 'Oonaka Ruins,' this museum allows visitors to learn about the archaeology of Hyogo Prefecture through hands-on exhibits. It houses and displays a diverse collection of artifacts from the Jomon period to modern times.",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "userApproved": true,
     "location_en": "",
     "address_en": "",
@@ -2457,7 +2457,7 @@
     "name_en": "Ozakai Cave Dwelling Site",
     "description_en": "A nationally designated historic site, this cave complex was inhabited from the Middle Jomon period to early modern times. It holds archaeological significance as the first cave site in Japan to undergo full-scale investigation.",
     "userApproved": true,
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "location_en": "",
     "address_en": "",
     "access_public_en": "",
@@ -2525,7 +2525,7 @@
       "rank": "B"
     },
     "copy": "北海道の縄文の鼓動を感じよう",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -2751,7 +2751,7 @@
       "rank": "A"
     },
     "copy": "多摩丘陵に甦る縄文の暮らし",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "userApproved": true,
     "name_en": "",
     "description_en": "",
@@ -3737,7 +3737,7 @@
     "address": "岩手県気仙郡住田町上有住葉山64-1",
     "description": "北上山地南部の石灰岩地帯に位置する洞穴遺跡（幅約10m・奥行約4m・高さ約2m）。縄文時代早期〜晩期の押型文土器・蛇王洞Ⅱ式土器をはじめ、早期の女性埋葬人骨や獣骨・貝類・石器が出土し、東北地方の洞窟利用と埋葬風習の研究上極めて重要です。国道沿いに標柱と案内板があり、出土資料は東北大学・岩手県立博物館・大船渡市立博物館等に保管されています。",
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/148318",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
       "土器"
     ],
@@ -3937,7 +3937,7 @@
     "address": "栃木県宇都宮市大谷町1198",
     "description": "国特別史跡・重要文化財「大谷磨崖仏」を安置する大谷寺の岩窟境内に所在する、縄文時代から弥生時代にかけての洞穴住居・埋葬遺跡。お堂の下からは縄文最古級の人骨が発見され、日本遺産「大谷石文化が息づくまち宇都宮」の構成文化財にも認定されています。",
     "url": "https://www.ooyaji.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
       "土器"
     ],
@@ -4415,7 +4415,7 @@
     "address": "岐阜県山県市美山町谷合",
     "description": "石灰岩層が河川に削られてできた東海地方でも極めて珍しい鍾乳洞住居跡。入口幅約15m・奥行約30m・高さ約5mの洞窟内から縄文〜弥生時代の土器や石器が多数出土し、数千年にわたり住居として使われていたことが判明しています。※危険なため洞窟内への立ち入りは禁止されています（外観見学のみ。ジオラマや復元土器・石器は岐阜県博物館等で展示）。",
     "url": "https://www.city.yamagata.gifu.jp/site/yamanavi/1128.html",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
       "土器"
     ],
@@ -4536,7 +4536,7 @@
     "address": "兵庫県神戸市垂水区西舞子4丁目",
     "description": "明石海峡と淡路島を一望する標高約30mの高台に立地する複合遺跡（2012年神戸市指定史跡）。1922年に直良信夫博士によって発見された縄文時代前期の爪形文土器は「大歳山（おおとしやま）式土器」の標式となり、西日本の編年基準となっています。現在は大歳山遺跡公園として整備され、弥生時代後期の復元竪穴住居や前方後円墳も見学できます（※駐車場なし）。",
     "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/spots/tarumi/ootosi.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
       "土器"
     ],
@@ -4693,7 +4693,7 @@
     "address": "高知県高岡郡佐川町西山（西山1237-8付近）",
     "description": "佐川町西山の聖嶽（ひじりだけ）中腹に開口する石灰岩洞窟遺跡（国指定史跡）。洞内に不動尊像が祀られていることからこの名があり、縄文時代草創期（約1万2,000〜1万年前）の国内最古級の一群に属する土器をはじめ、石器・骨角器・装身具が出土しました。高知県・四国の縄文時代草創期を代表する重要拠点です。細隆起線文土器や石器・貝製垂飾品などの出土品は、高知県立歴史民俗資料館に収蔵・展示されています。",
     "url": "https://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=859",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
       "土器"
     ],
@@ -8544,7 +8544,7 @@
     "address": "北海道小樽市手宮1-3-4",
     "description": "フゴッペ洞窟と並ぶ続縄文時代の岩面刻画（国指定史跡）の現地保存公開施設。慶応2年（1866年）の発見以来、北海道先史考古学研究の象徴となってきた岸壁彫刻をガラス越しに実物見学できる（小樽市総合博物館本館に隣接）。",
     "url": "https://www.city.otaru.lg.jp/docs/2020101500047/",
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
       "博物館",
       "先史文化"
@@ -9671,7 +9671,7 @@
     "address": "青森県上北郡六ヶ所村大字尾駮字野附535",
     "description": "大規模発掘調査で見つかった縄文時代草創期（約12,000年前）から晩期に至る豊富な遺跡・遺物を保護・公開する郷土館。時代別の縄文土器展示に加え、狩猟風景や原寸大の竪穴住居での暮らしをジオラマで復元している。",
     "url": "https://www.r-kk.com/",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -10382,7 +10382,7 @@
     "address": "山形県長井市草岡2768-1",
     "description": "大朝日岳の麓「古代の丘」の中核をなす考古資料館。隣接する縄文集落・長者屋敷遺跡をはじめ長井市内出土の縄文土器・石器を常設展示し、復元住居や全国土偶レプリカも並ぶ。屋外の長者屋敷遺跡公園・土偶広場・縄文そばの館と一体で楽しめる。",
     "url": "https://www.city.nagai.yamagata.jp/soshiki/kankobunka/104/b2/6178.html",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "竪穴住居",
@@ -11089,7 +11089,7 @@
     "address": "栃木県那須郡那珂川町小川3789",
     "description": "「甦る那須古代文化の軌跡」をテーマに、縄文時代から奈良・平安時代までの那珂川流域の出土品や復元竪穴住居を紹介する資料館です。縄文土器づくり・火おこし・勾玉づくりなどの体験講座も充実しています。",
     "url": "http://www.nasufudoki.com/",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -12700,7 +12700,7 @@
     "address": "山梨県北杜市明野町浅尾6315",
     "description": "標高770〜800mの茅ヶ岳西麓に営まれた約5,000年前の国指定史跡「梅之木遺跡」のガイダンス施設です。約150か所の竪穴住居跡や敷石住居、道跡が見つかった遺跡から出土した縄文土器や石器を展示し、屋外公園では市民ボランティアが復元した住居も見学できます（公園は年中無休）。",
     "url": "https://hokuto-maibun.com/?page_id=10",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "遺跡公園",
       "土器",
@@ -12835,7 +12835,7 @@
     "address": "長野県塩尻市大字宗賀1011-3",
     "description": "日本三大遺跡の一つ・国指定史跡「平出遺跡」から徒歩約8分に建つ考古博物館です。「平出遺跡展示室」と「塩尻の原始展示室」で旧石器・縄文・弥生資料を豊富に常設展示し、長野県宝「信州の特色ある縄文土器」をはじめ優品が並びます。本物の縄文土器に触れるコーナーや3D鑑賞も魅力。近隣の「平出遺跡公園・ガイダンス棟」とあわせて見学できます。",
     "url": "https://www.city.shiojiri.lg.jp/soshiki/78/3795.html",
-    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
       "博物館",
       "土偶",
@@ -12936,7 +12936,7 @@
     "address": "長野県南佐久郡川上村大字大深山348-9",
     "description": "日本遺産構成拠点。標高約1,300mという日本最高所に営まれた縄文時代中期の大規模環状集落・国指定史跡「大深山遺跡」（竪穴住居跡50か所余り）の出土品を保存・展示しています。神秘的な造形美で知られる「人面香炉形土器」が代表品で、現在も研究が続く遺跡の成果に触れられます。",
     "url": "https://www.vill.kawakami.nagano.jp/www/contents/1001000000005/index.html",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -13071,7 +13071,7 @@
     "address": "長野県千曲市羽尾247-1",
     "description": "千曲川流域最大級の復元縄文集落（約4,500年前・縄文時代中期の竪穴住居など）を擁する1.2haの歴史公園に併設された資料館です。円光房遺跡から出土した土器・土製品・石器を中心に暮らしを紹介し、飾り玉・土器づくりや火おこし体験も充実しています。",
     "url": "https://www.city.chikuma.lg.jp/soshiki/rekishibunkazaicenter/sarashinanosato_rekishi/2270.html",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -13137,7 +13137,7 @@
     "address": "長野県佐久市望月247",
     "description": "中山道望月宿本陣跡地に建つ資料館です。第1展示室「郷土の歴史と文化」では発掘調査で出土した縄文土器・石器を展示するほか、日本で初めて発見された石積みのある柄鏡形敷石住居跡の復元住居を公開しており、中部高地の縄文住居構造を学ぶ上で必見です。",
     "url": "https://www.city.saku.nagano.jp/bunka/sakubun/rekishishiryokan/index.html",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器"
@@ -14133,7 +14133,7 @@
     "address": "岐阜県下呂市森1808-37",
     "description": "復元竪穴住居が並ぶ縄文公園（峰一合遺跡公園）内に立地する資料館です。2階第1展示室では縄文集落・峰一合遺跡や上ヶ平遺跡、下呂石原産地・大林遺跡の出土品を常設展示し、勾玉や本格縄文土器づくり体験も楽しめます。",
     "url": "https://www.city.gero.lg.jp/soshiki/54/27876.html",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -14167,7 +14167,7 @@
     "address": "岐阜県各務原市那加門前町3丁目1-3",
     "description": "各務原台地に営まれた縄文時代中期〜晩期の集落跡で、竪穴住居跡10軒と多量の遺物が出土した岐阜県指定史跡「炉畑遺跡」の深鉢形土器をはじめ、市内の発掘調査遺物を収蔵・公開しています。体験学習ができる炉畑遺跡公園とあわせて美濃地域の縄文集落像を学べます。",
     "url": "https://www.city.kakamigahara.lg.jp/kankobunka/1010039/maibun/index.html",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "埋蔵文化財センター",
       "指定文化財",
@@ -14905,7 +14905,7 @@
     "address": "奈良県山辺郡山添村大字春日1770番地",
     "description": "縄文時代早期の押型文土器（大川式）の標識遺跡である大川遺跡や、桐山和田遺跡など山添村内の著名な縄文遺跡から出土した土器・石器を中心に常設展示しています。近隣の大川遺跡公園とあわせて近畿の縄文早期文化を現地体感できる第一級の拠点です。",
     "url": "https://www.vill.yamazoe.nara.jp/life/shisetsu/rekimin",
-    "thumbnail": "/images/survivor-icons/hut.png",
+    "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "博物館",
       "土器",
@@ -18931,7 +18931,7 @@
       "貝塚",
       "入館無料"
     ],
-    "thumbnail": "/images/survivor-icons/landmark_rock_shelter.png",
+    "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "train": "",
       "bus": "JR盛岡駅からJRバス早坂高原線約110分「小川中学校前」下車徒歩約13分",
