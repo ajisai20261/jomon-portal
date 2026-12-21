@@ -631,7 +631,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期前葉（約4,000年前）',
     regionLabel: '北海道・根室市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_nemuro_hattaushi_dogu.png',
+    icon: '/images/survivor-icons/unique_nemuro_hattaushi_dogu_v2.png',
     tagline: '日本本土最東端で見つかった、両手足が大きく反る北海道指定土偶',
     description:
       '北海道根室市の初田牛20遺跡の墓坑から出土した高さ20cm超の大型板状土偶。扁平な体から両手・両足が大きく外へ反り返るユーモラスなシルエットが特徴で、根室のキャラクター「初田しぅ」のモデルにもなっています。',
@@ -665,7 +665,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期（約5,000年前）',
     regionLabel: '長野県・川上村',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_kawakami_ultraman_doki.png',
+    icon: '/images/survivor-icons/unique_kawakami_ultraman_doki_v2.png',
     tagline: '透かし造形が神秘的な仮面にみえる、通称「ウルトラマン土器」',
     description:
       '長野県川上村の大深山遺跡から出土した高さ28.5cmの香炉形・釣手土器（長野県宝）。椀状の受け皿を覆うドーム状の透かし造形が、眉や大きな目をもつ神秘的な人面・仮面に見えることから「ウルトラマン土器」の愛称で大人気です。',
@@ -682,7 +682,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期（約5,000年前）',
     regionLabel: '長野県・塩尻市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_hiraide_jinmen_doki.png',
+    icon: '/images/survivor-icons/unique_hiraide_jinmen_doki_v2.png',
     tagline: '細い目の人面と蛇体文様が踊る、平出遺跡の長野県宝土器',
     description:
       '国史跡・平出遺跡から出土した長野県宝の有孔鍔付土器。口縁下に小孔が並び、鍔（つば）状の隆起が巡る胴部に、細い目のユーモラスな人面と蛇のような立体隆帯が施された中部高地ならではの祭祀土器です。',
