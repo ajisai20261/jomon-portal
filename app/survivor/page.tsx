@@ -55,10 +55,11 @@ export default async function SurvivorPage({
 }) {
   const sp = searchParams ? await searchParams : {};
   const iframeParams = new URLSearchParams();
+  iframeParams.set('v', '20261221a');
   if (typeof sp.demo === 'string' && sp.demo.trim()) iframeParams.set('demo', sp.demo.trim());
   if (typeof sp.hud === 'string' && sp.hud.trim()) iframeParams.set('hud', sp.hud.trim());
   const qs = iframeParams.toString();
-  const iframeSrc = qs ? `/survivor-game/index.html?${qs}` : '/survivor-game/index.html';
+  const iframeSrc = `/survivor-game/index.html?${qs}`;
 
   return (
     <main

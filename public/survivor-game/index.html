@@ -572,6 +572,99 @@
     text-align: center;
   }
   .result-cell b { display: block; font-size: 16px; color: #fde68a; margin-top: 2px; }
+  /* 縄文ポータル誘導リンク（スタート・タイトル・クリア画面） */
+  .portal-promo-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 10px;
+    padding: 7px 12px;
+    border-radius: 9px;
+    background: rgba(251, 191, 36, 0.10);
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    color: #fde68a;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 11.5px;
+    font-weight: bold;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .portal-promo-bar:hover {
+    background: rgba(251, 191, 36, 0.20);
+    border-color: rgba(251, 191, 36, 0.65);
+  }
+  .title-portal-row {
+    display: flex;
+    gap: 6px;
+    margin-top: 7px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(251, 191, 36, 0.25);
+  }
+  .title-portal-link {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: rgba(180, 83, 9, 0.22);
+    border: 1px solid rgba(251, 191, 36, 0.38);
+    color: #fef3c7;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .title-portal-link:hover {
+    background: rgba(217, 119, 6, 0.36);
+    border-color: rgba(251, 191, 36, 0.72);
+  }
+  .result-portal-box {
+    margin: 10px 0 12px;
+    padding: 10px 11px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(120, 53, 15, 0.35), rgba(28, 25, 23, 0.88));
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    text-align: center;
+    font-family: sans-serif;
+  }
+  .result-portal-title {
+    font-size: 11.5px;
+    font-weight: bold;
+    color: #fde68a;
+    margin-bottom: 7px;
+  }
+  .result-portal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+  }
+  .result-portal-btn {
+    flex: 1 1 115px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 7px 9px;
+    border-radius: 8px;
+    background: rgba(251, 191, 36, 0.14);
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    color: #fffbeb;
+    text-decoration: none;
+    font-size: 11.5px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .result-portal-btn:hover {
+    background: rgba(251, 191, 36, 0.28);
+    border-color: rgba(251, 191, 36, 0.8);
+  }
 </style>
 </head>
 <body>
@@ -625,6 +718,9 @@
     </div>
     <p id="openingStoryText" class="prologue-text"></p>
     <button type="button" class="btn-primary" id="startJourneyBtn">▶ タイトル画面へ進む</button>
+    <a href="https://www.jomon-portal.jp/" target="_blank" rel="noopener noreferrer" class="portal-promo-bar">
+      🏺 全国の縄文遺跡＆土偶図鑑「縄文ポータル」を見る ↗
+    </a>
   </div>
 </div>
 
@@ -673,6 +769,14 @@
       <button type="button" class="btn-secondary" id="openRankingBtn">🏆 ランキング</button>
       <button type="button" class="btn-secondary" id="openHowToBtn">遊び方</button>
       <button type="button" class="btn-secondary" id="openDataMgrBtn">データ管理</button>
+    </div>
+    <div class="title-portal-row">
+      <a href="https://www.jomon-portal.jp/" target="_blank" rel="noopener noreferrer" class="title-portal-link">
+        🏺 縄文ポータル（全国490+遺跡）↗
+      </a>
+      <a href="https://www.jomon-portal.jp/dogu" target="_blank" rel="noopener noreferrer" class="title-portal-link">
+        🗿 土偶図鑑 ↗
+      </a>
     </div>
   </div>
 </div>
@@ -848,6 +952,20 @@
         <button type="button" class="btn-primary" id="submitRankBtn" style="margin:0;padding:7px 12px;font-size:12.5px;white-space:nowrap;">登録する</button>
       </div>
       <div id="rankSubmitMsg" style="font-size:11px;color:#a8a29e;margin-top:5px;"></div>
+    </div>
+    <div class="result-portal-box">
+      <div class="result-portal-title">🏺 ゲームの舞台になった実在の遺跡・土偶を見に行こう！</div>
+      <div class="result-portal-links">
+        <a href="https://www.jomon-portal.jp/" target="_blank" rel="noopener noreferrer" class="result-portal-btn">
+          🗺 全国の縄文遺跡を探す ↗
+        </a>
+        <a href="https://www.jomon-portal.jp/dogu" target="_blank" rel="noopener noreferrer" class="result-portal-btn">
+          🗿 土偶アイコン図鑑 ↗
+        </a>
+        <a href="https://www.jomon-portal.jp/events" target="_blank" rel="noopener noreferrer" class="result-portal-btn">
+          🔥 開催中イベント ↗
+        </a>
+      </div>
     </div>
     <button type="button" class="btn-primary hidden" id="retryOnogoroBtn" style="background:linear-gradient(135deg,#dc2626,#991b1b);border:1px solid #fca5a5;margin-bottom:8px;">オノゴロ戦に再挑戦する</button>
     <button type="button" class="btn-primary" id="backTitleBtn">タイトルへ戻る</button>
