@@ -858,9 +858,9 @@
     "name": "里浜貝塚",
     "region": "Tohoku",
     "prefecture": "宮城県",
-    "address": "宮城県東松島市宮戸字里",
+    "address": "宮城県東松島市宮戸字里81-18",
     "description": "国内最大級の規模を誇る貝塚。奥松島の豊かな海洋資源を活用した定住生活が数千年にわたり継続しました。遺跡は「奥松島縄文村歴史資料館」と一体的に整備されており、断面観察施設や、精巧な骨角器などの出土品を通じて、縄文の海辺の暮らしをリアルに体感できます。",
-    "url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/bunkazai/nationalsites.html",
+    "url": "http://www.satohama-jomon.jp/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚"
@@ -19039,6 +19039,505 @@
       "train": "",
       "bus": "",
       "car": "参照一次情報に公共交通・車所要時間の記載なし",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "569",
+    "name": "栗原市山王考古館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県栗原市一迫真坂字山王47",
+    "lat": 38.744144,
+    "lng": 140.9422,
+    "hours": "9:30-16:30（要連絡）",
+    "closed": "月・祝・年末年始",
+    "copy": "山王囲遺跡の晩期縄文遺物を常設展示",
+    "description": "国指定史跡「山王囲遺跡」から出土した貴重な遺物を中心に常設展示しており、特に出土量の多かった縄文時代晩期の土器や石器、装身具類が見どころである。これらの出土資料をもとに当時の人々の暮らしをわかりやすく解説したパネルも併設されており、縄文晩期の生活文化を身近に学べる。",
+    "url": "https://visit-kurihara.travel/spots/",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "JR東北新幹線くりこま高原駅から車で約25分、東北自動車道築館ICから車で約20分（※観覧時は近隣の栗原市一迫埋蔵文化財センターへ要連絡）",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "570",
+    "name": "宗左近記念縄文芸術室",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県加美郡加美町大門176",
+    "lat": 38.5756,
+    "lng": 140.855469,
+    "hours": "火-金 10:00-18:00 ／ 土日祝 9:00-17:00",
+    "closed": "月・祝翌日・館内整理日・年末年始",
+    "copy": "詩人・宗左近が愛した縄文の造形美",
+    "description": "閉館した旧「宗左近記念縄文芸術館」のコレクションの一部を引き継ぎ、加美町中新田図書館内に開設された常設展示室である。詩人・宗左近氏が収集した縄文土器や土偶（約30〜50点）が氏の著書とともに展示されており、詩人のまなざしを通じて縄文造形の魅力に触れられる。",
+    "url": "https://www.town.kami.miyagi.jp/soshikikarasagasu/nakaniidatoshokan/3359.html",
+    "tags": [
+      "土器",
+      "土偶",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "加美町中新田図書館内に所在",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "571",
+    "name": "角田市郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県角田市角田字町17",
+    "lat": 37.971378,
+    "lng": 140.785019,
+    "hours": "9:00-16:30",
+    "closed": "月・祝・年末年始",
+    "copy": "土浮貝塚や梁瀬浦遺跡の土器・土偶",
+    "description": "明治・大正期の旧大地主邸宅を活用した資料館で、角田市内の遺跡から出土した考古資料を写真やパネルとともに常設展示している。縄文時代の展示では、南光院遺跡・土浮貝塚・梁瀬浦遺跡から出土した縄文土器や土偶が見どころとなっている。弥生時代の人面土器や古墳・奈良時代の遺物と併せて、角田市域の原始・古代文化の変遷をたどれる。",
+    "url": "https://www.city.kakuda.lg.jp/soshiki/24/589.html",
+    "tags": [
+      "土器",
+      "土偶",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "train": "阿武隈急行線角田駅から徒歩約15分",
+      "bus": "",
+      "car": "東北自動車道白石ICから車で約35分",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "572",
+    "name": "まるもりふるさと館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県伊具郡丸森町字鳥屋83-1",
+    "lat": 37.912853,
+    "lng": 140.764404,
+    "hours": "10:00-16:00",
+    "closed": "月・年末年始",
+    "copy": "阿武隈川沿いの縄文土器・石器を紹介",
+    "description": "阿武隈川の豊かな流れとともに歩んできた丸森町の歴史を伝える資料館で、町内各遺跡から出土した縄文時代の土器や石器を常設展示している。時代ごとの歩みを映した解説パネルや弥生時代以降の資料とあわせて、丸森エリアにおける原始からの営みを体系的に学べる。",
+    "url": "https://www.town.marumori.miyagi.jp/education/detail.php?content=54",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "train": "",
+      "bus": "阿武隈急行線丸森駅からバスまたはタクシーで約10分",
+      "car": "東北自動車道白石ICから車で約40分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "573",
+    "name": "利府町郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県宮城郡利府町中央二丁目11-2",
+    "lat": 38.329922,
+    "lng": 140.980927,
+    "hours": "9:00-17:00",
+    "closed": "第2・4日・祝・年末年始",
+    "copy": "町内約100遺跡の土器・石器を展示",
+    "description": "利府町中央児童センター「ぺあくる」3階に設けられた資料館で、常設展示の第1部では縄文時代から近世にかけて町内遺跡から出土した土器や石器などの考古資料を紹介している。町内には約100か所の遺跡が点在し、宮城県内でも少ない貴重な遺物も見つかっており、利府町域の縄文時代以来の歴史を身近に観察できる。",
+    "url": "https://www.town.rifu.miyagi.jp/gyosei/soshikikarasagasu/syougai/bunka/3549.html",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "利府町中央児童センター「ぺあくる」3階に所在",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "574",
+    "name": "蔵王町ふるさと文化会館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県刈田郡蔵王町大字円田字西浦5",
+    "lat": 38.095978,
+    "lng": 140.657547,
+    "hours": "8:30-22:00",
+    "closed": "第1月・年末年始",
+    "copy": "蔵王山麓の谷地遺跡を常設紹介",
+    "description": "「ございんホール」の愛称で親しまれる文化会館の2階ラウンジに、「谷地遺跡〜蔵王山麓に営まれた縄文ムラ」と題した常設展示コーナーが設けられている。蔵王山麓に展開した縄文集落の姿を地域の遺跡資料を通じて紹介しており、公共文化施設の一角で気軽に郷土の縄文史に触れられる（※最新の展示状況は来館前に要確認）。",
+    "url": "https://www.town.zao.miyagi.jp/kurashi_guide/koukyoushisetsu/gozain/gozain.html",
+    "tags": [
+      "入館無料",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "蔵王町円田地区に所在",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "575",
+    "name": "山元町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県亘理郡山元町浅生原字日向13-5",
+    "lat": 37.960026,
+    "lng": 140.878311,
+    "hours": "9:00-16:30",
+    "closed": "月・年末年始",
+    "copy": "縄文から現代まで辿る山元の通史",
+    "description": "5つのテーマ（「原始・古代」「中世・近世」「近代・現代」「民俗」「自然」）で構成される常設展示の冒頭で、縄文時代から始まる山元町の歴史と収蔵資料を紹介している。自然や民俗の展示ともあわせて、縄文時代から現代へと連綿と続く地域の歩みを体系的に学べる構成となっている。",
+    "url": "https://www.town.yamamoto.miyagi.jp/site/museum/",
+    "tags": [
+      "考古資料",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "train": "JR常磐線山下駅から徒歩約15分",
+      "bus": "",
+      "car": "常磐自動車道山元ICから車で約5分（山元南スマートICから車で約15分）",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "576",
+    "name": "亘理町立郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県亘理郡亘理町字西郷140",
+    "lat": 38.040375,
+    "lng": 140.861481,
+    "hours": "9:00-16:30",
+    "closed": "月・祝・毎月末金・年末年始",
+    "copy": "駅隣接の城風館で原始の亘理を学ぶ",
+    "description": "JR亘理駅に隣接する城風の建物「悠里館」1階にあり、常設展示の「考古コーナー」で原始・古墳時代の町内遺跡の資料や出土品を紹介している。数万年前から人が暮らしてきた亘理地域の歴史の移り変わりを、映像や図版、実物資料によって現代の生活と比較しながら学べる構成となっている（※縄文遺物の個別展示内容は来館前に要確認）。",
+    "url": "https://www.town.watari.miyagi.jp/museum/",
+    "tags": [
+      "考古資料",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "train": "JR常磐線亘理駅から徒歩約3分",
+      "bus": "",
+      "car": "仙台東部道路亘理ICから車で約10分",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "577",
+    "name": "村田町歴史みらい館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "facilityType": "museum",
+    "address": "宮城県柴田郡村田町大字村田字迫85",
+    "lat": 38.119102,
+    "lng": 140.718918,
+    "hours": "9:00-17:00",
+    "closed": "月・年末年始",
+    "copy": "原始から現代の村田を実物で辿る",
+    "description": "生涯学習を基盤とする歴史資料館で、常設展示室では原始から現代に至る村田町の歴史や伝承を実物資料とパネルで紹介している。江戸時代の村田商人の活躍や郷土芸能に関する展示とあわせて、原始以来の地域の歩みを通史的に見学できる（※縄文遺物の個別展示内容は来館前に要確認）。",
+    "url": "https://murata-kankou.com/spot/376.html",
+    "tags": [
+      "考古資料",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "train": "",
+      "bus": "JR東北本線大河原駅から宮城交通バス（村田・川崎行き）で約20分",
+      "car": "東北自動車道村田ICから車で約1分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "578",
+    "name": "高畠町郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "facilityType": "museum",
+    "address": "山形県東置賜郡高畠町大字安久津2011",
+    "lat": 38.007805,
+    "lng": 140.219803,
+    "hours": "9:30-16:30",
+    "closed": "4-7月・12-3月 土日祝・年末年始 ／ 8-11月 月・祝",
+    "copy": "縄文草創期から続くまほろばの至宝",
+    "description": "国指定史跡の日向洞窟など1万年以上前の縄文草創期遺跡を擁する高畠町の文化遺産を、時代順に紹介する資料館である。特産の高畠石を用いた高床式建造物風の館内に、町内出土の土器・石器・土偶などの考古資料が常設展示されており、近隣の県立うきたむ風土記の丘考古資料館とあわせて置賜の縄文文化を深く学べる。",
+    "url": "https://www.town.takahata.yamagata.jp/site/kyodo/",
+    "tags": [
+      "土器",
+      "土偶"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "JR山形新幹線高畠駅から車で約15〜20分",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "579",
+    "name": "ほたるの里郷土資料館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "facilityType": "museum",
+    "address": "山形県尾花沢市大字牛房野635",
+    "lat": 38.666519,
+    "lng": 140.466156,
+    "hours": "4-11月 9:00-16:00",
+    "closed": "火・水・毎月末木・お盆・冬期(12-3月)",
+    "copy": "旧校舎に並ぶ尾花沢の注口土器と石器",
+    "description": "旧牛房野小学校の校舎を活用した資料館の2階に考古展示室があり、森岡北遺跡（縄文早期）や漆坊遺跡（縄文晩期）など尾花沢市内遺跡の発掘資料を常設展示している。注口土器や甕・鉢・土偶をはじめ、石鏃・石皿・耳飾り・石棒といった多彩な縄文遺物が揃い、尾花沢市域で育まれた縄文時代の生活や造形の一端を伝えている。",
+    "url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/rekishi-bunka/hotaru-sato/",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "尾花沢市牛房野地区に所在",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "580",
+    "name": "山形県埋蔵文化財センター",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "facilityType": "maibun",
+    "address": "山形県上山市中山字壁屋敷5608",
+    "lat": 38.116104,
+    "lng": 140.217377,
+    "hours": "9:00-17:00（要事前連絡）",
+    "closed": "土日祝・年末年始",
+    "copy": "県内遺跡出土の縄文資料を無料公開",
+    "description": "山形県内の発掘調査を担う埋蔵文化財センターの展示室で、思い川A遺跡出土の縄文土器など上山市周辺をはじめ県内各地の遺跡から出土した縄文時代〜中近世の遺物を展示している。過去の調査成果を振り返る企画展も所内で開催され、発掘調査機関ならではの貴重な考古資料を間近に見学できる。",
+    "url": "https://yamagatamaibun.or.jp/",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "上山市中山地区に所在",
+      "rank": "C"
+    }
+  },
+  {
+    "id": "581",
+    "name": "中山町立歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "facilityType": "museum",
+    "address": "山形県東村山郡中山町長崎6005",
+    "lat": 38.336769,
+    "lng": 140.276093,
+    "hours": "10:00-16:00",
+    "closed": "月・年末年始",
+    "copy": "町内出土の縄文土器と復元竪穴住居",
+    "description": "中央公民館に併設された資料館で、常設展示「郷土のあゆみ」などにおいて中山町内から出土した化石や縄文時代の土器などの考古資料を紹介している。屋外には町内で復元された古代の竪穴式住居が展示されており、最上川舟運資料や農耕文化資料とあわせて地域の歴史を体感できる。",
+    "url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/98.html",
+    "tags": [
+      "土器",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "train": "JR左沢線羽前長崎駅から徒歩約5分",
+      "bus": "",
+      "car": "",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "582",
+    "name": "致道博物館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "facilityType": "museum",
+    "address": "山形県鶴岡市家中新町10-18",
+    "lat": 38.727932,
+    "lng": 139.821213,
+    "hours": "3-11月 9:00-17:00 ／ 12-2月 9:00-16:30",
+    "closed": "水・年末年始",
+    "copy": "庄内地方の考古展示と吹浦の深鉢土器",
+    "description": "旧庄内藩主酒井家ゆかりの博物館で、歴史・民俗・美術工芸に加えて原始・古代を扱う考古資料の常設展示を行っている。常設展示には遊佐町吹浦遺跡出土の縄文土器深鉢などの遺物が公開されており（令和4年度事業報告書に基づく）、庄内地方における縄文文化の一端に触れることができる。",
+    "url": "https://www.chido.jp/",
+    "tags": [
+      "土器",
+      "考古資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "train": "",
+      "bus": "JR羽越本線鶴岡駅から湯野浜温泉方面バスで約10分「致道博物館前」下車",
+      "car": "山形自動車道鶴岡ICから車で約10分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "583",
+    "name": "三春町歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "facilityType": "museum",
+    "address": "福島県田村郡三春町字桜谷5",
+    "lat": 37.440193,
+    "lng": 140.492249,
+    "hours": "9:00-16:30",
+    "closed": "月・祝翌日・年末年始",
+    "copy": "堂平・西方前遺跡の土器・土偶・石棒",
+    "description": "常設展「はるかな三春」において、敷石住居跡や配石墓が見つかった堂平遺跡・西方前遺跡・柴原A遺跡など町内遺跡の縄文遺物を豊富に展示している。土器や石斧・矢じり・土錘といった生活・狩猟の道具に加え、イヤリングなどの装身具や土偶・石棒など信仰にかかわる出土品も充実しており、音声ガイドで理解を深められる。",
+    "url": "https://www.town.miharu.fukushima.jp/soshiki/19/",
+    "tags": [
+      "土器",
+      "土偶"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "train": "JR磐越東線三春駅から徒歩約20分",
+      "bus": "JR郡山駅から福島交通バス「三春町役場前」下車徒歩約5分",
+      "car": "磐越自動車道郡山東ICまたは船引三春ICから車で約10分",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "584",
+    "name": "白河市歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "facilityType": "museum",
+    "address": "福島県白河市中田7-1",
+    "lat": 37.120823,
+    "lng": 140.228424,
+    "hours": "9:00-16:00",
+    "closed": "月・祝翌日・年末年始",
+    "copy": "白河地方の縄文土器・石器を無料公開",
+    "description": "平常展示「白河の歴史と文化」で、白河市内や周辺から出土した縄文土器や一里段A遺跡出土石器などの原始〜古代の考古資料を常設展示している。土師器・須恵器や中世・近世の資料とあわせて、縄文時代から連綿と続く白河地方の歴史と文化の歩みを豊富な実物資料で辿ることができる。",
+    "url": "https://www.city.shirakawa.fukushima.jp/page/page000394.html",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "train": "",
+      "bus": "JR東北新幹線新白河駅から福島交通バス「石川」行きで約20分「中田」下車すぐ（白河市循環バス「こみねっと」利用も可）、JR東北本線白河駅から同バスで約10分",
+      "car": "",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "585",
+    "name": "相馬市歴史資料収蔵館",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "facilityType": "museum",
+    "address": "福島県相馬市中村字北町51-1",
+    "lat": 37.799458,
+    "lng": 140.918823,
+    "hours": "9:00-16:00",
+    "closed": "月・年末年始",
+    "copy": "縄文から辿る浜通り・相馬の通史展示",
+    "description": "相馬中村城跡の東隣、市民会館の東側に建つ蔵風の展示施設で、縄文時代から近世・近代にかけての相馬市の歴史資料約250点を常設展示している。2021年・2022年の地震被害からの修復を経て2023年7月にリニューアルオープンした館内で、原始・縄文時代からの地域の歩みをコンパクトに学べる。",
+    "url": "https://www.city.soma.fukushima.jp/digital/syuuzoukan/index.html",
+    "tags": [
+      "考古資料",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "train": "JR常磐線相馬駅から徒歩約15分",
+      "bus": "",
+      "car": "常磐自動車道相馬ICから車で約10分",
+      "rank": "A"
+    }
+  },
+  {
+    "id": "586",
+    "name": "須賀川市立博物館",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "facilityType": "museum",
+    "address": "福島県須賀川市池上町6",
+    "lat": 37.291458,
+    "lng": 140.379242,
+    "hours": "9:00-17:00",
+    "closed": "月・火・年末年始",
+    "copy": "県内最古の公立館で見る土器と石器",
+    "description": "1970年に福島県内最古の公立博物館として翠ヶ丘公園内に開館し、須賀川市の歴史と文化を常設展示している。館内では遺跡から出土した土器や石器が公開されており、地域の原始・古代からの生活文化に触れられる（※縄文遺物の個別展示内容は来館前に要確認）。",
+    "url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/bunka_geijyutsu/hakubutsukan/info/1004440.html",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "train": "",
+      "bus": "JR東北本線須賀川駅からバスで約10分",
+      "car": "",
+      "rank": "B"
+    }
+  },
+  {
+    "id": "587",
+    "name": "石川町立歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "福島県",
+    "facilityType": "museum",
+    "address": "福島県石川郡石川町字長久保96",
+    "lat": 37.153614,
+    "lng": 140.447388,
+    "hours": "9:00-17:00",
+    "closed": "月・年末年始",
+    "copy": "原始から近代と鉱物標本を体感展示",
+    "description": "愛称「イシニクル」として2024年4月にリニューアルされた資料館で、石川町の原始・古代から近代までの歴史や民俗資料、国内外の鉱物標本を常設展示している。映像シアターやハンズオンコーナー、VRによる体験展示も備え、地域の自然環境と原始以来の人々の営みを立体的に学べる（※縄文遺物の個別展示内容は来館前に要確認）。",
+    "url": "https://www.town.ishikawa.fukushima.jp/admin/material/",
+    "tags": [
+      "考古資料",
+      "遺跡資料"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "train": "",
+      "bus": "",
+      "car": "石川町長久保地区に所在",
       "rank": "C"
     }
   }
