@@ -178,11 +178,15 @@ export default function PageContent({
     hasRestoredFiltersRef.current = true;
   }, []);
 
-  // イベント情報を処理（開催中・今後のイベントからランダムに最大5件選出）
+  // イベント情報を処理（募集終了・締切済みを除外し、開催中の企画展・予約不要イベントを優先選出）
   useEffect(() => {
     if (facilitiesData.length > 0) {
       const today = new Date();
       today.setHours(0, 0, 0, 0);
+
+      const closedRe = /募集終了|募集は締め切|締め切りました|締切済み|受付終了|申込終了|申し込み終了|定員に達|満員|開催終了|終了しました/;
+      const exhibitOrNoReserveRe = /企画展|特別展|特別陳列|テーマ展|ミニ展示|展覧会|展示|予約不要|申込不要/;
+      const needsReserveRe = /要申込|要予約|事前申込|定員|募集|ワークショップ|講座/;
 
       const activeAndUpcoming = eventsData.filter((e) => {
         const endDate = new Date(e.date_end || e.date_start);
@@ -190,15 +194,46 @@ export default function PageContent({
         return endDate >= today;
       });
 
-      // Fisher-Yates シャッフルでランダムに5件選出
-      const shuffled = [...activeAndUpcoming];
-      for (let i = shuffled.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+      const openEvents = activeAndUpcoming.filter((e) => {
+        const text = `${e.title || ""} ${e.description || ""}`;
+        return !closedRe.test(text);
+      });
+
+      const pool = openEvents.length > 0 ? openEvents : activeAndUpcoming;
+
+      const shuffle = <T,>(arr: T[]): T[] => {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      };
+
+      const tier1: JomonEvent[] = []; // 現在開催中 × 企画展・展示・予約不要
+      const tier2: JomonEvent[] = []; // 現在開催中のその他 or 今後の企画展・展示
+      const tier3: JomonEvent[] = []; // その他今後のイベント
+
+      for (const e of pool) {
+        const startDate = new Date(e.date_start);
+        startDate.setHours(0, 0, 0, 0);
+        const isOngoing = startDate <= today;
+        const text = `${e.title || ""} ${e.description || ""}`;
+        const isExhibitOrWalkIn = exhibitOrNoReserveRe.test(text) && !needsReserveRe.test(e.title || "");
+
+        if (isOngoing && isExhibitOrWalkIn) {
+          tier1.push(e);
+        } else if (isOngoing || isExhibitOrWalkIn) {
+          tier2.push(e);
+        } else {
+          tier3.push(e);
+        }
       }
 
-      setUpcomingEventCount(activeAndUpcoming.length);
-      setUpcomingEvents(shuffled.slice(0, 2));
+      const prioritized = [...shuffle(tier1), ...shuffle(tier2), ...shuffle(tier3)];
+
+      setUpcomingEventCount(pool.length);
+      setUpcomingEvents(prioritized.slice(0, 2));
       setCurrentEventIndex(0);
     }
   }, [facilitiesData, eventsData]);
