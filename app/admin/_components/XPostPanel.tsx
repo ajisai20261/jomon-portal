@@ -7,12 +7,14 @@ import { DOGU_ENTRIES, type DoguEntry } from "@/app/data/dogu";
 interface EventItem {
   id: string;
   title: string;
+  description?: string;
   date_start: string;
   date_end?: string;
   facility_name?: string;
   prefecture?: string;
   url?: string;
   category?: string;
+  priorityTier?: 1 | 2 | 3;
 }
 
 interface FacilityItem {
@@ -138,7 +140,7 @@ function buildFeaturePostPresets(facilityCount: number): FeaturePostPreset[] {
       text: [
         "🏺 気になる土偶から遺跡を探せる「土偶に会う」図鑑！",
         "",
-        "国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ全14種を収録。",
+        `国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ全${DOGU_ENTRIES.length}種を収録。`,
         "「実物展示／レプリカ」の区別もひと目でわかります👇",
         "https://www.jomon-portal.jp/dogu",
         "#縄文 #土偶 #国宝 #博物館巡り",
@@ -252,15 +254,55 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
     try {
       const res = await fetch("/api/events", { cache: "no-store" });
       const data = await res.json();
-      const todayStr = new Date().toISOString().slice(0, 10);
-      const list: EventItem[] = Array.isArray(data)
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const todayStr = today.toISOString().slice(0, 10);
+
+      const closedRe = /募集終了|募集は締め切|締め切りました|締切済み|受付終了|申込終了|申し込み終了|定員に達|満員|開催終了|終了しました/;
+      const exhibitOrNoReserveRe = /企画展|特別展|特別陳列|テーマ展|ミニ展示|展覧会|展示|予約不要|申込不要/;
+      const needsReserveRe = /要申込|要予約|事前申込|定員|募集|ワークショップ|講座/;
+
+      const activeList: EventItem[] = Array.isArray(data)
         ? data.filter((e: EventItem) => (e.date_end || e.date_start || "") >= todayStr)
         : [];
+
+      const openList = activeList.filter((e) => {
+        const text = `${e.title || ""} ${e.description || ""}`;
+        return !closedRe.test(text);
+      });
+      const pool = openList.length > 0 ? openList : activeList;
+
+      const shuffle = <T,>(arr: T[]): T[] => {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      };
+
+      const tier1: EventItem[] = [];
+      const tier2: EventItem[] = [];
+      const tier3: EventItem[] = [];
+
+      for (const e of pool) {
+        const isOngoing = (e.date_start || "") <= todayStr;
+        const text = `${e.title || ""} ${e.description || ""}`;
+        const isExhibitOrWalkIn = exhibitOrNoReserveRe.test(text) && !needsReserveRe.test(e.title || "");
+        if (isOngoing && isExhibitOrWalkIn) {
+          tier1.push({ ...e, priorityTier: 1 });
+        } else if (isOngoing || isExhibitOrWalkIn) {
+          tier2.push({ ...e, priorityTier: 2 });
+        } else {
+          tier3.push({ ...e, priorityTier: 3 });
+        }
+      }
+
+      const list = [...shuffle(tier1), ...shuffle(tier2), ...shuffle(tier3)];
       setEvents(list);
       if (list.length > 0) {
-        const randIdx = Math.floor(Math.random() * list.length);
-        setSelectedEventIdx(randIdx);
-        setCustomEventText(buildEventPostText(list[randIdx]));
+        setSelectedEventIdx(0);
+        setCustomEventText(buildEventPostText(list[0]));
       }
     } catch {
       setEvents([]);
@@ -288,7 +330,13 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
 
   const handleShuffleEvent = () => {
     if (events.length === 0) return;
-    const next = Math.floor(Math.random() * events.length);
+    // 最優先枠（開催中の企画展・展示等）が2件以上あればそこから優先シャッフル
+    const tier1Count = events.filter((e) => e.priorityTier === 1).length;
+    const maxRange = tier1Count >= 2 ? tier1Count : events.length;
+    let next = Math.floor(Math.random() * maxRange);
+    if (maxRange > 1 && next === selectedEventIdx) {
+      next = (next + 1) % maxRange;
+    }
     handleSelectEvent(next);
   };
 
