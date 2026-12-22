@@ -816,6 +816,9 @@ export default function PageContent({
                 <Link href="/courses" className={styles.mapGuideLink}>
                   🚃 モデルコース
                 </Link>
+                <Link href="/guide#beginner-qa" className={styles.mapGuideLink}>
+                  🌱 初めての方へ
+                </Link>
               </div>
             </div>
 
