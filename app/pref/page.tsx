@@ -57,6 +57,9 @@ export default function PrefIndexPage() {
           北海道から沖縄まで、各都道府県の縄文遺跡・博物館・貝塚・環状列石をエリア別にまとめました。旅先の都道府県を選んで周辺スポットをチェックできます。
         </p>
         <div className={styles.heroActions}>
+          <Link href="/list" className={styles.ctaGhost}>
+            📋 全{facilities.length}施設を1ページで見る
+          </Link>
           <Link href="/map" className={styles.ctaGhost}>
             🗺 日本地図で見る
           </Link>

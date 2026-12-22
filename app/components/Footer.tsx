@@ -10,6 +10,11 @@ export default function Footer() {
             <h2 className={styles.colTitle}>🔍 探す・巡る</h2>
             <ul className={styles.colList}>
               <li>
+                <Link href="/list" className={styles.linkBtn}>
+                  全国 縄文遺跡・博物館一覧
+                </Link>
+              </li>
+              <li>
                 <Link href="/pref" className={styles.linkBtn}>
                   47都道府県から探す
                 </Link>

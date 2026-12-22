@@ -1,0 +1,306 @@
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px 16px 72px;
+  color: #2b1f12;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  margin-bottom: 14px;
+  color: #78716c;
+}
+
+.breadcrumb a {
+  color: #b8401a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  border-radius: 18px;
+  padding: clamp(18px, 3.5vw, 28px);
+  background: linear-gradient(135deg, #21150c 0%, #3d2412 58%, #26160c 100%);
+  border: 1px solid rgba(217, 119, 6, 0.45);
+  box-shadow: 0 10px 26px rgba(28, 16, 8, 0.18);
+  color: #fef3c7;
+  margin-bottom: 20px;
+}
+
+.heroBadge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fde68a;
+  background: rgba(217, 119, 6, 0.25);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.h1 {
+  margin: 0 0 8px;
+  font-size: clamp(20px, 4.2vw, 28px);
+  font-weight: 800;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.lead {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: rgba(254, 243, 199, 0.9);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.actionBtn {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #fef3c7;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  padding: 6px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.actionBtn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* TOC */
+.toc {
+  background: #fffdf9;
+  border: 1px solid #e6dbc8;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 28px;
+}
+
+.tocTitle {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #4a2f15;
+}
+
+.tocGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tocGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #ece2d0;
+}
+
+.tocGroup:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.tocRegion {
+  font-size: 12px;
+  font-weight: 800;
+  color: #8a5314;
+  min-width: 96px;
+}
+
+.tocLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  flex: 1;
+}
+
+.tocLink {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2b1f12;
+  text-decoration: none;
+}
+
+.tocLink:hover {
+  color: #b8401a;
+  text-decoration: underline;
+}
+
+.tocCount {
+  font-size: 11.5px;
+  color: #78716c;
+  margin-left: 2px;
+}
+
+/* Sections */
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.prefSection {
+  scroll-margin-top: 72px;
+}
+
+.prefHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid #c99a5b;
+}
+
+.prefTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #3d2412;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.prefBadge {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8a5314;
+  background: #fdf3e3;
+  border: 1px solid #ebd1a7;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.prefMoreLink {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #b8401a;
+  text-decoration: none;
+}
+
+.prefMoreLink:hover {
+  text-decoration: underline;
+}
+
+/* Lightweight Facility List */
+.facilityList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #eae0cf;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.facilityRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 14px;
+  border-bottom: 1px solid #f2ebe0;
+}
+
+.facilityRow:last-child {
+  border-bottom: none;
+}
+
+.facilityRow:hover {
+  background: #fcf9f2;
+}
+
+.facilityName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #214e7a;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.facilityName:hover {
+  color: #b8401a;
+  text-decoration: underline;
+}
+
+.rowMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.muni {
+  font-size: 12px;
+  color: #6b5d4d;
+  white-space: nowrap;
+}
+
+.typePill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid;
+  white-space: nowrap;
+}
+
+.backTopWrap {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.backTopBtn {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #4a2f15;
+  background: #fdf3e3;
+  border: 1px solid #dfc496;
+  padding: 8px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.backTopBtn:hover {
+  background: #f8e5c4;
+}
+
+@media (max-width: 640px) {
+  .facilityRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 9px 12px;
+  }
+
+  .facilityName {
+    font-size: 13.5px;
+  }
+
+  .tocRegion {
+    min-width: 100%;
+    margin-bottom: -2px;
+  }
+}

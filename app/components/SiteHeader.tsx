@@ -28,6 +28,7 @@ const DRAWER_SECTIONS = [
     items: [
       { href: '/dogu', label: '🏺 土偶に会う（国宝・重文図鑑）' },
       { href: '/map', label: '🗺 日本列島 縄文遺跡マップ' },
+      { href: '/list', label: '📋 全国 縄文遺跡・博物館一覧（全件）' },
       { href: '/pref', label: '🗾 47都道府県から探す' },
       { href: '/courses', label: '🚃 モデルコース・駅チカ特集' },
       { href: '/stamps', label: '📒 私の縄文スタンプ帳' },

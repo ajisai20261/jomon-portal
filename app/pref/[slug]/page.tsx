@@ -50,7 +50,7 @@ export async function generateMetadata({
     .map((f) => f.name)
     .join('・');
 
-  const title = `【${pref.name}】縄文遺跡・博物館おすすめ${facilities.length}選｜アクセス・見どころまとめ | Jomon Portal`;
+  const title = `【${pref.name}】縄文遺跡・博物館一覧（${facilities.length}カ所）｜アクセス・見どころ | JOMON PORTAL`;
   const description = `${pref.name}（${pref.regionLabel}エリア）にある実在の縄文遺跡・博物館（${sampleNames}など全${facilities.length}施設）の見どころ・公式サイト・アクセス情報をまとめて紹介。`;
 
   return {
