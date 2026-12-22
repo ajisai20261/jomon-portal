@@ -10,7 +10,7 @@ interface FacilityBrief {
   name: string;
   prefecture: string;
   address?: string;
-  facility_type?: string;
+  facilityType?: string;
 }
 
 const facilities = facilitiesRaw as FacilityBrief[];
@@ -158,7 +158,7 @@ export default function AllFacilitiesListPage() {
 
               <ul className={styles.facilityList}>
                 {list.map((f) => {
-                  const typeMeta = getFacilityTypeMeta(f.facility_type);
+                  const typeMeta = getFacilityTypeMeta(f.facilityType);
                   const muni = extractMunicipality(f.address, f.prefecture);
                   return (
                     <li key={f.id} className={styles.facilityRow}>
