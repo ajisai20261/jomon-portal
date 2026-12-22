@@ -263,6 +263,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-3bbba83ab1b7",
+    "title": "花巻市総合文化財センター 令和8年度 企画展「遺跡のモノがたり展 ‐花巻・石鳥谷地域の遺跡‐」（令和8年12月12日から令和9年2月14日）を開催します",
+    "date_start": "2026-12-12",
+    "date_end": "2027-02-14",
+    "location_id": "561",
+    "facility_name": "花巻市総合文化財センター",
+    "prefecture": "岩手県",
+    "region": "Tohoku",
+    "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sogobunkazai/1008065/1026312.html",
+    "category": "企画展",
+    "description": "花巻市総合文化財センター 令和8年度 企画展「遺跡のモノがたり展 ‐花巻・石鳥谷地域の遺跡‐」（令和8年12月12日から令和9年2月14日）を開催します",
+    "source": "official"
+  },
+  {
     "id": "evt-web-bb9087669f9c",
     "title": "ミニ展示 市原歴史博物館連携展「縄文の華ー市原市出土の土製耳飾りー」",
     "date_start": "2026-12-15",
@@ -382,6 +396,20 @@
     "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e4%bd%8f%e5%b1%85%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
     "category": "イベント",
     "description": "縄文時代の住居に関するイベント募集中！",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-223b7a281829",
+    "title": "令和8年度 花巻市埋蔵文化財講演会「花巻の遺跡を学ぶ会」を開催します（令和9年1月23日）",
+    "date_start": "2027-01-23",
+    "date_end": "2027-01-23",
+    "location_id": "561",
+    "facility_name": "花巻市総合文化財センター",
+    "prefecture": "岩手県",
+    "region": "Tohoku",
+    "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sogobunkazai/1008003/1026361.html",
+    "category": "講演会",
+    "description": "令和8年度 花巻市埋蔵文化財講演会「花巻の遺跡を学ぶ会」を開催します（令和9年1月23日）",
     "source": "official"
   },
   {
