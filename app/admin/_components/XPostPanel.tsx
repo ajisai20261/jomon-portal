@@ -23,6 +23,7 @@ interface FacilityItem {
   prefecture: string;
   copy?: string;
   description?: string;
+  facilityType?: string;
 }
 
 function formatShortDate(iso?: string): string {
@@ -238,6 +239,7 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
   const featurePresets = buildFeaturePostPresets(facilities.length);
 
   const [events, setEvents] = useState<EventItem[]>([]);
+  const [zeroPvIds, setZeroPvIds] = useState<Set<string> | null>(null);
   const [loading, setLoading] = useState(true);
   const [selectedEventIdx, setSelectedEventIdx] = useState(0);
   const [selectedFacilityIdx, setSelectedFacilityIdx] = useState(0);
@@ -315,13 +317,48 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
     loadEvents();
   }, [loadEvents]);
 
+  // 過去30日間 0 PV の施設IDリストを取得（1クリック投稿の自動選出用）
   useEffect(() => {
-    if (facilities.length > 0 && !customFacilityText) {
-      const randIdx = Math.floor(Math.random() * facilities.length);
-      setSelectedFacilityIdx(randIdx);
-      setCustomFacilityText(buildFacilityPostText(facilities[randIdx]));
+    let active = true;
+    fetch("/api/stats?days=30", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data) => {
+        if (!active) return;
+        const ids = Array.isArray(data?.zeroView?.ids) ? (data.zeroView.ids as string[]) : [];
+        setZeroPvIds(new Set(ids));
+      })
+      .catch(() => {
+        if (active) setZeroPvIds(new Set());
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  // 30日 0 PV かつ 看板のみ(marker)を除外した候補インデックス配列
+  const candidateFacilityIndices = (() => {
+    if (facilities.length === 0) return [] as number[];
+    const nonMarker = facilities
+      .map((f, idx) => ({ f, idx }))
+      .filter(({ f }) => f.facilityType !== "marker");
+    if (zeroPvIds && zeroPvIds.size > 0) {
+      const zeroNonMarker = nonMarker.filter(({ f }) => zeroPvIds.has(f.id));
+      if (zeroNonMarker.length > 0) return zeroNonMarker.map((x) => x.idx);
     }
-  }, [facilities, customFacilityText]);
+    return nonMarker.length > 0 ? nonMarker.map((x) => x.idx) : facilities.map((_, i) => i);
+  })();
+
+  const [didInitZeroPvPick, setDidInitZeroPvPick] = useState(false);
+
+  useEffect(() => {
+    if (facilities.length === 0 || zeroPvIds === null || didInitZeroPvPick) return;
+    const pool = candidateFacilityIndices;
+    if (pool.length === 0) return;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    setSelectedFacilityIdx(pick);
+    setCustomFacilityText(buildFacilityPostText(facilities[pick]));
+    setDidInitZeroPvPick(true);
+  }, [facilities, zeroPvIds, didInitZeroPvPick, candidateFacilityIndices]);
 
   const handleSelectEvent = (idx: number) => {
     setSelectedEventIdx(idx);
@@ -341,8 +378,13 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
   };
 
   const handleShuffleFacility = () => {
-    if (facilities.length === 0) return;
-    const next = Math.floor(Math.random() * facilities.length);
+    const pool = candidateFacilityIndices;
+    if (pool.length === 0) return;
+    let next = pool[Math.floor(Math.random() * pool.length)];
+    if (pool.length > 1 && next === selectedFacilityIdx) {
+      const curPos = pool.indexOf(selectedFacilityIdx);
+      next = pool[(curPos + 1) % pool.length];
+    }
     setSelectedFacilityIdx(next);
     setCustomFacilityText(buildFacilityPostText(facilities[next]));
   };
@@ -451,7 +493,9 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
         {/* カード2: 今日のピックアップ遺跡投稿 */}
         <div style={boxStyle}>
           <div style={headerRowStyle}>
-            <h3 style={titleStyle}>🏺 今日のピックアップ遺跡（全{facilities.length}件）</h3>
+            <h3 style={titleStyle}>
+              🏺 今日のピックアップ遺跡（30日0PV・看板除外: {candidateFacilityIndices.length}件）
+            </h3>
             <button type="button" onClick={handleShuffleFacility} style={subBtnStyle}>
               🎲 別の遺跡にする
             </button>

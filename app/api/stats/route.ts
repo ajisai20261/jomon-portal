@@ -341,6 +341,7 @@ export async function GET(request: NextRequest) {
       zeroView: {
         count: zeroViewFacilities.length,
         totalFacilities: facilities.length,
+        ids: zeroViewFacilities.map((f: any) => f.id),
         sample: zeroViewSample,
       },
       siteMetrics: {
