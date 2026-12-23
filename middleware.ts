@@ -15,12 +15,8 @@ export function middleware(request: NextRequest) {
 
   const response = NextResponse.next();
 
-  // 全キャッシュ層を完全に無効化
-  response.headers.set('Cache-Control', 'no-cache, no-store, max-age=0, must-revalidate, proxy-revalidate');
-  response.headers.set('Pragma', 'no-cache');
-  response.headers.set('Expires', '-1');
-  response.headers.set('Surrogate-Control', 'no-store');
-  response.headers.set('Vary', '*');
+  // HTML は常に最新を確認しつつ、スマホブラウザの bfcache や RSC プリフェッチと衝突する Vary:* / no-store を避ける
+  response.headers.set('Cache-Control', 'no-cache, must-revalidate');
 
   return response;
 }

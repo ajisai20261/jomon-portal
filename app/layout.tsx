@@ -4,6 +4,7 @@ import type { Metadata, Viewport } from "next";
 import Footer from "./components/Footer";
 import SiteHeader from "./components/SiteHeader";
 import PageViewTracker from "./components/PageViewTracker";
+import ChunkRecovery from "./components/ChunkRecovery";
 import facilitiesRaw from "./data/facilities.json";
 import "./globals.css";
 
@@ -157,6 +158,7 @@ export default function RootLayout({
         ) : null}
       </head>
       <body>
+        <ChunkRecovery />
         <PageViewTracker />
         <SiteHeader />
         {children}

@@ -60,7 +60,8 @@ function loadDataSync() {
     tags: f.tags,
     thumbnail: f.thumbnail,
     copy: f.copy,
-    description: f.description,
+    // トップHTMLの肥大化を防ぐため、検索用の短い抜粋のみを転送（全文は詳細ページで表示）
+    description: f.description ? f.description.slice(0, 120) : undefined,
     facilityType: f.facilityType,
   }));
   const events = getActiveEventsCached<JomonEvent>();
