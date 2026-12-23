@@ -88,7 +88,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '北海道・函館',
     areaGroup: 'hokkaido_tohoku',
     isNationalTreasure: true,
-    icon: '/images/survivor-icons/unique_chuku_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_chuku_dogu_v3.png',
     tagline: '国内最大の中空構造を誇る北海道初の国宝',
     description:
       '北海道函館市の著保内野（ちょぼないの）遺跡から出土した高さ41.5cmの中空土偶。内部が空洞で薄く精巧に作られており、繊細な縄文と眉・鼻・口の優美な造形は高度な焼成技術の結晶です。2007年に北海道初の国宝に指定されました（北海道唯一の縄文国宝）。',
@@ -126,7 +126,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '青森県・東北一帯',
     areaGroup: 'hokkaido_tohoku',
     isImportantCulturalProperty: true,
-    icon: '/images/survivor-icons/dogu_shakoki_v2.png',
+    icon: '/images/survivor-icons/dogu_shakoki_v3.png',
     tagline: '大きな目と華麗な装飾で最も有名な縄文土偶',
     description:
       '北方民族の雪中サングラス（遮光器）に似た大きな目が特徴的な、縄文晩期・亀ヶ岡文化を代表する土偶。大型品を中心に精巧な中空構造をもち、亀ヶ岡石器時代遺跡（高さ34.2cm）・岩手県手代森遺跡・宮城県恵比須田遺跡の出土品などが国の重要文化財に指定されています。',
@@ -455,7 +455,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文中期〜晩期（約4,500〜2,500年前）',
     regionLabel: '栃木県・茨城県',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_tochigi_tomozo_dogu_v2.png',
+    icon: '/images/survivor-icons/unique_tochigi_tomozo_dogu_v3.png',
     tagline: '東北と南関東の文化が交差する北関東の個性派土偶',
     description:
       '栃木県・茨城県の北関東エリアは、南関東の山形・みみずく土偶文化と東北の亀ヶ岡・大木文化が交差する豊かな縄文地帯。栃木県埋蔵文化財センターの友蔵遺跡出土土偶をはじめ、ひたちなか市・茨城県内の埋文センターで多彩な実物土偶に出会えます。',
@@ -474,7 +474,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期〜晩期（約3,500〜2,500年前）',
     regionLabel: '千葉県・長野県・岩手県ほか',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_chiba_jinmen_doban.png',
+    icon: '/images/survivor-icons/unique_chiba_jinmen_doban_v2.png',
     tagline: '顔が刻まれたお守り「土版」と祭祀の仮面「土面」',
     description:
       '土偶と密接な関係にあるのが、粘土板に顔や幾何学文様を刻んだ「人面付土版」と、人の顔をかたどった「土面」です。千葉県の貝塚群や岩手県軽米町の大日向2遺跡の人面付土版、長野県の土面など、縄文人の祈りと護符文化を伝える重要な遺物群です。',
@@ -546,7 +546,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期前半（約4,000〜3,500年前）',
     regionLabel: '山梨県・韮崎市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_nirasaki_ura_dogu.png',
+    icon: '/images/survivor-icons/unique_nirasaki_ura_dogu_v2.png',
     tagline: '黒く艶やかな肌と逆三角形の仮面をもつ「縄文の仮面小町」',
     description:
       '山梨県韮崎市の後田遺跡から出土し、大英博物館への貸出歴も誇る名品土偶。逆三角形のにこやかな仮面をつけ、黒みを帯びた滑らかな磨き肌に刺青のような襷状・渦巻き文様が全身に刻まれています。',
