@@ -19141,7 +19141,7 @@
     "address": "茨城県猿島郡境町大字西泉田1326-1",
     "description": "近世の河岸町の歴史と並び、縄文・弥生・古墳時代の境町の人々の暮らしを伝える考古資料を展示している。注目の資料は一ノ谷の青木遺跡から出土した「岩偶」で、軟質の石につぶらな瞳をもつ人面が刻まれている。そのほか法花塚遺跡などの縄文式土器や石斧、石棒、発火石、貝塚資料など、利根川中流域の縄文人の精神文化と生業を伝える遺物が並ぶ。",
     "url": "https://www.town.ibaraki-sakai.lg.jp/page/page000738.html",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "thumbnail": "/images/survivor-icons/kanto_592_sakai_gangu.png",
     "tags": [
       "土器",
       "石棒",
@@ -19303,7 +19303,7 @@
     "address": "栃木県栃木市藤岡町藤岡812",
     "description": "旧藤岡町エリアの資料を収蔵し、展示室の壁一面を縄文コーナーに充てている。篠山貝塚や全国有数の耳飾り出土地として知られる藤岡神社遺跡、後藤遺跡などの出土品を展示。藤岡神社遺跡から出土した縄文時代の犬「藤丸」の頭骨および復元模型のほか、独特の造形をもつ異形台付土器や動物形土製品が見どころである。",
     "url": "https://www.city.tochigi.lg.jp/site/culture/1797.html",
-    "thumbnail": "/images/survivor-icons/kanto_599_fujioka_fujimaru.png",
+    "thumbnail": "/images/survivor-icons/kanto_599_fujioka_fujimaru_v2.png",
     "tags": [
       "土製品",
       "貝塚",
@@ -19606,7 +19606,7 @@
     "address": "群馬県吾妻郡嬬恋村鎌原494",
     "description": "天明3年の浅間山大噴火で埋没した鎌原村の出土品展示で広く知られる一方、嬬恋村内の縄文時代遺跡から出土した土器類も常設・企画展示している。なかでも今井の東平遺跡から出土した群馬県指定重要文化財「黒色磨研注口土器」や「赤色塗彩土器」は、浅間山麓の嬬恋地域で高度な土器製作技術が育まれていたことを伝える珠玉の縄文遺物である。",
     "url": "https://www.vill.tsumagoi.gunma.jp/www/genre/1000100000006/index.html",
-    "thumbnail": "/images/survivor-icons/doki_v2.png",
+    "thumbnail": "/images/survivor-icons/kanto_612_tsumagoi_chuko.png",
     "tags": [
       "土器"
     ],
@@ -20083,7 +20083,7 @@
     "address": "埼玉県草加市住吉1-11-29",
     "description": "江戸時代の草加宿など郷土の歴史資料・民俗資料を幅広く紹介する市立資料館です。原始・古代の注目資料として、地域で出土した縄文時代前期の丸木船を収蔵・展示しているほか、古墳時代の土器や鎌倉時代の板碑などもあわせて公開しています。現在の内陸市街地にかつて広がった水辺環境を今に伝える丸木船から、縄文人の水上移動と暮らしを偲べます。",
     "url": "https://www.city.soka.saitama.jp/cont/s2105/030/010/010/PAGE000000000000028926.html",
-    "thumbnail": "/images/survivor-icons/doki_v2.png",
+    "thumbnail": "/images/survivor-icons/kanto_633_soka_marukibune.png",
     "tags": [
       "木製品",
       "入館無料"
@@ -20850,7 +20850,7 @@
     "address": "東京都東村山市諏訪町1-6-3",
     "description": "「みち」を基本テーマに原始から現代までの東村山の歩みを常設展示する市立博物館の本館である。国指定重要文化財392点を擁する下宅部遺跡の漆製品や水辺の木の施設などに関わる出土資料を分館（八国山たいけんの里）と連携して紹介し、狩猟儀礼や木材加工に迫る特別展も開催する。",
     "url": "https://www.city.higashimurayama.tokyo.jp/tanoshimi/rekishi/furusato/index.html",
-    "thumbnail": "/images/survivor-icons/doki_v2.png",
+    "thumbnail": "/images/survivor-icons/kanto_669_shimoyakebe_urushi.png",
     "tags": [
       "重要文化財",
       "漆器"
@@ -20873,7 +20873,7 @@
     "address": "東京都国立市谷保6231",
     "description": "常設展示「原始・古代の国立」では、旧石器時代から奈良・平安時代までの市内出土遺物や遺構写真・模型を体系的に解説している。最大の見どころは緑川東遺跡から出土した国指定重要文化財の「石棒」であり、さらに南養寺遺跡出土の顔面把手付土器や仮屋上遺跡出土の紡錘車（いずれも国立市指定文化財）など逸品が揃う。",
     "url": "https://kuzaidan.or.jp/province/",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "thumbnail": "/images/survivor-icons/kanto_670_kunitachi_sekibo.png",
     "tags": [
       "重要文化財",
       "石棒"
@@ -21214,7 +21214,7 @@
     "address": "神奈川県伊勢原市三ノ宮1472",
     "description": "相模国三之宮・比々多神社の境内に設けられた博物館で、本殿裏には近隣から発掘された縄文時代中期の環状配石（祭祀遺跡）が移築保存されている。館内には比々多遺跡出土の縄文中期「顔面把手」の原品をはじめ、縄文土器・土偶・勾玉などが収蔵展示されており、周辺が縄文時代からの聖地であった歴史を今に伝える。",
     "url": "https://hibita.jp/museum/",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/kanto_685_hibita_ganmen.png",
     "tags": [
       "土偶",
       "環状列石"
