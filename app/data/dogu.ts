@@ -474,7 +474,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期〜晩期（約3,500〜2,500年前）',
     regionLabel: '千葉県・長野県・岩手県ほか',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_chiba_jinmen_doban_v2.png',
+    icon: '/images/survivor-icons/unique_chiba_jinmen_doban_v3.png',
     tagline: '顔が刻まれたお守り「土版」と祭祀の仮面「土面」',
     description:
       '土偶と密接な関係にあるのが、粘土板に顔や幾何学文様を刻んだ「人面付土版」と、人の顔をかたどった「土面」です。千葉県の貝塚群や岩手県軽米町の大日向2遺跡の人面付土版、長野県の土面など、縄文人の祈りと護符文化を伝える重要な遺物群です。',
@@ -529,7 +529,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期（約4,000年前）',
     regionLabel: '岩手県・遠野市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_tono_tasogare_dogu_v4.png',
+    icon: '/images/survivor-icons/unique_tono_tasogare_dogu_v5.png',
     tagline: '体育座りで背中を丸めて物思いにふける、遠野の人気者',
     description:
       '岩手県遠野市の夫婦石袖高野遺跡から出土した高さ約4〜5cmの小ぶりな土偶。模様のないなめらかな粘土肌で、体育座りのように背中を丸め、右手を前へ差し出して首を少し傾げる哀愁たっぷりの姿から「たそがれ土偶」の愛称で大人気です。',
@@ -751,7 +751,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文晩期（約2,800年前）',
     regionLabel: '高知県・土佐市',
     areaGroup: 'west_tokai',
-    icon: '/images/survivor-icons/unique_itoku_giant_dogu_v3.png',
+    icon: '/images/survivor-icons/unique_itoku_giant_dogu_v4.png',
     tagline: '四国の低湿地遺跡から出土した、西日本屈指の個性派大型土偶',
     description:
       '高知県土佐市の居徳（いとく）遺跡群から出土した西日本最大級の大型土偶破片。切れ長の穏やかな目と高く通った鼻梁が淡い土肌の板状造形に浮かび上がり、四国における縄文晩期祭祀の広がりを今に伝えます。',
