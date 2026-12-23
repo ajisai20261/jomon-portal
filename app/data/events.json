@@ -209,6 +209,19 @@
     "source": "official"
   },
   {
+    "id": "evt-rss-92eaba91d6a5",
+    "title": "パークホテル東京、松山賢展「土器土偶怪人の絵画と彫刻」展示風景 ｜ POSTS【ユーザー投稿】",
+    "date_start": "2026-12-05",
+    "date_end": "2027-01-04",
+    "facility_name": "東京都内 関連施設",
+    "prefecture": "東京都",
+    "region": "Kanto",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yZVdfblFMcUtiZGNQa1ZZR05ERTlmdWktMUhnTUJ2V2ZaWllDZXpkMVlib1N3ZHJ5T1F0UFpBRjUyTU53TDdtZS1rN0h4Mk9meHFWWF9oVGFHVU41YXprVTdZUWEwbzg?oc=5",
+    "category": "企画展",
+    "description": "パークホテル東京、松山賢展「土器土偶怪人の絵画と彫刻」展示風景 ｜ POSTS【ユーザー投稿】（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
+    "source": "rss"
+  },
+  {
     "id": "evt-rss-e23b601b49f2",
     "title": "学芸員ミニ講座「南山城地域の石器ー旧石器から縄文時代までー」",
     "date_start": "2026-12-06",
@@ -261,6 +274,20 @@
     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sogobunkazai/1008065/1026312.html",
     "category": "企画展",
     "description": "花巻市総合文化財センター 令和8年度 企画展「遺跡のモノがたり展 ‐花巻・石鳥谷地域の遺跡‐」（令和8年12月12日から令和9年2月14日）を開催します",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-b247786d0f79",
+    "title": "沖縄市立郷土博物館 市民講座第5回 縄文土器作り",
+    "date_start": "2026-12-12",
+    "date_end": "2027-01-16",
+    "location_id": "478",
+    "facility_name": "沖縄市立郷土博物館",
+    "prefecture": "沖縄県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.city.okinawa.okinawa.jp/k063/event/p00039.html",
+    "category": "体験イベント",
+    "description": "沖縄市立郷土博物館　市民講座第5回　縄文土器作り | 沖縄市役所",
     "source": "official"
   },
   {

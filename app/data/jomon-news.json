@@ -1,5 +1,27 @@
 [
   {
+    "id": "news-375f5a373e48",
+    "title": "青森で縄文文化が栄えたのは温暖だったから",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzX1RVa3FYVFVXc3oyNU9kWF9TWURTVG9uV0hrN056MzZhb3ZUWndHcGZIYWhkYmhzMzkyck5pQXFWLWhOMzAtZW1Ld2RlZTZRdWZzOXkxUXR1QQ?oc=5",
+    "source_name": "キヤノングローバル戦略研究所",
+    "published_at": "2026-12-22",
+    "category": "研究・分析",
+    "prefecture": "青森県",
+    "region": "Tohoku"
+  },
+  {
+    "id": "news-464b70f946e4",
+    "title": "富山で出土の縄文石器 北海道産黒曜石と発表 南山大など",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hNWxqU3RzZXNQTW84UGo1aFkyYjVQZEtKdEt5YzE5WElFaUt6T3JCTkZvVjRxRmlERW0xbS1BQldYRko4QzVscVFETVh4bHVtOWw3bjVZX3NmdGRxUy1MdXppNElkVzZYeXd0UFprU1hTanc?oc=5",
+    "source_name": "www.chukei-news.co.jp",
+    "published_at": "2026-12-22",
+    "category": "発掘・新発見",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
+  },
+  {
     "id": "news-7f5806322964",
     "title": "縄文の編み籠700点超出土…日本有数の遺跡で続く試み 国史跡指定10周年、佐賀・東名遺跡（西日本新聞me）",
     "summary": "",
@@ -884,10 +906,10 @@
     "category": "発掘・新発見"
   },
   {
-    "id": "news-f8385d54b50a",
+    "id": "news-dab9b7175cf7",
     "title": "【相模原市】縄文時代の暮らしを体験できる首都圏屈指のイベント「勝坂遺跡縄文まつり」を１１月８日（日）に開催します！",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JWmFzLWx3bzJPNGFIMEVXak11QmttV2hYYVNveUJ0RUNLbWZvdGUxSWVCdTJoblZtMWFJR2xia0FvS3R0UW1Nakh1SEFJS3ZlbHgxNWxia0FyQ1RwdkRuTTBLN1ZlamlWVUE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwQy1OZnZxTmVYWV9sLWQzT1p0a3lSbHZ0NFJIREltVTNjNGxZM2VaX3NMT1dFMFdpYmFlMC1MVVg1LVk3M0RjZDhaYktWMUhreHZDNERjeWlQUkJuWkcyclNpZHNPVEZ3M2ZIaA?oc=5",
     "source_name": "PR TIMES",
     "published_at": "2026-10-20",
     "category": "トピック"
@@ -1522,6 +1544,15 @@
     "region": "Tohoku"
   },
   {
+    "id": "news-672b153d6709",
+    "title": "縄文人は寒さに強い。最終氷期を生き延びた祖先の遺伝子を持っていた",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZmg5T2JqM0pUYWtiYWp6SUhydmY4ZzhXNFZyeDVMbVo1UXBwRzVUWXB6cG5LeE1vMS00VENXaWZ2TVBLSk9nbFg1YU1nb1lLTGtmXw?oc=5",
+    "source_name": "ニコニコニュース",
+    "published_at": "2026-08-19",
+    "category": "トピック"
+  },
+  {
     "id": "news-da51c38d747e",
     "title": "原出口遺跡から出土した筒形土偶",
     "summary": "",
@@ -1573,38 +1604,5 @@
     "category": "文化財・指定",
     "prefecture": "青森県",
     "region": "Tohoku"
-  },
-  {
-    "id": "news-957da025dc7e",
-    "title": "小企画展「堀之内貝塚の地上と地下～縄文から現代へ～」",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UQjN4M1lQcXV4cGRLXzFOMF8ya0h5bVdrUTAtcEFoUGdXYlh2VDF2U0FVWmQ4RkJMWk1KSk02WUxXaHE1YjdYZTkwSnBZdi11ZTV3VkFBMG85VWVXTzRUT0JRTQ?oc=5",
-    "source_name": "市川市公式Webサイト",
-    "published_at": "2026-08-08",
-    "category": "トピック",
-    "prefecture": "千葉県",
-    "region": "Kanto",
-    "facility_id": "039",
-    "facility_name": "市川考古博物館・堀之内貝塚"
-  },
-  {
-    "id": "news-ec9e11c9eef8",
-    "title": "年縞、縄文遺物で 三方五湖を解明 ２博物館で企画展：日刊県民福井Web",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrZ0dXOTJWNjc5NjUycG1iWkJ3YkpzZjBzeEMzWEZoeVlxbWZnS0txQUw5czlPMkhmTlN1a2FYSV96d2l0UkFseWJ3NnFfa2dRX250YQ?oc=5",
-    "source_name": "中日新聞Web",
-    "published_at": "2026-08-07",
-    "category": "研究・分析",
-    "prefecture": "福井県",
-    "region": "Chubu"
-  },
-  {
-    "id": "news-b34137a4994d",
-    "title": "縄文玉づくり（勾玉づくり）",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82LXN3aV81dW5xOUdaeVNkelVENVJSR2tBNFl2aFQtemJlMFNnTTNtdGpXaTFUbW5rSW45RFVEOUFEWE1HcnA5ZVlNcTg2cjJIYTJydXA2OA?oc=5",
-    "source_name": "札幌市",
-    "published_at": "2026-08-06",
-    "category": "トピック"
   }
 ]
