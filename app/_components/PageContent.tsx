@@ -681,7 +681,12 @@ export default function PageContent({
 
         {/* ── 2. 遺跡一覧 ── */}
         <section ref={listTopRef} className={`${styles.section} container`}>
-          <h2 className={styles.filterSectionHeading}>縄文を訪ねる</h2>
+          <div className={styles.filterSectionHeaderRow}>
+            <h2 className={styles.filterSectionHeading}>縄文を訪ねる</h2>
+            <Link href="/guide#beginner-spots" className={styles.beginnerHeadingLink}>
+              🌱 はじめての方へ
+            </Link>
+          </div>
           {/* スマホ最適化 統合検索・絞り込みパネル */}
           <div className={styles.filterPanel}>
             {/* 1段目: 検索ボックス ＋ 都道府県 ＆ 種類（PCは横1列・スマホは検索1行＋2プルダウン1行） */}
@@ -815,9 +820,6 @@ export default function PageContent({
                 </Link>
                 <Link href="/courses" className={styles.mapGuideLink}>
                   🚃 モデルコース
-                </Link>
-                <Link href="/guide#beginner-qa" className={styles.mapGuideLink}>
-                  🌱 初めての方へ
                 </Link>
               </div>
             </div>

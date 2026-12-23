@@ -464,19 +464,17 @@ export default function SiteGuidePage() {
         <h2 className={styles.h2}>👨‍👩‍👧‍👦 初心者・子連れにもおすすめ！はじめの1歩スポット6選</h2>
         <div className={styles.featureGrid}>
           {BEGINNER_SPOTS.map((spot) => (
-            <article key={spot.id} className={styles.featureCard}>
+            <article key={spot.id} className={styles.beginnerSpotCard}>
               <div className={styles.featureSub}>
                 📍 {spot.pref}｜{spot.badge}
               </div>
-              <h3 className={styles.featureTitle} style={{ marginTop: '4px', marginBottom: '6px' }}>
-                {spot.name}
-              </h3>
-              <p className={styles.featureDesc}>{spot.point}</p>
-              <div className={styles.featureActions}>
-                <Link href={`/facility/${spot.id}`} className={styles.btnPrimary}>
-                  見どころ・アクセスを見る →
+              <div className={styles.beginnerSpotHead}>
+                <h3 className={styles.featureTitle}>{spot.name}</h3>
+                <Link href={`/facility/${spot.id}`} className={styles.beginnerDetailBtn}>
+                  詳しくはコチラ
                 </Link>
               </div>
+              <p className={styles.featureDesc}>{spot.point}</p>
             </article>
           ))}
         </div>
