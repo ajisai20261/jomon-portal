@@ -529,7 +529,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期（約4,000年前）',
     regionLabel: '岩手県・遠野市',
     areaGroup: 'hokkaido_tohoku',
-    icon: '/images/survivor-icons/unique_tono_tasogare_dogu_v3.png',
+    icon: '/images/survivor-icons/unique_tono_tasogare_dogu_v4.png',
     tagline: '体育座りで背中を丸めて物思いにふける、遠野の人気者',
     description:
       '岩手県遠野市の夫婦石袖高野遺跡から出土した高さ約4〜5cmの小ぶりな土偶。模様のないなめらかな粘土肌で、体育座りのように背中を丸め、右手を前へ差し出して首を少し傾げる哀愁たっぷりの姿から「たそがれ土偶」の愛称で大人気です。',
