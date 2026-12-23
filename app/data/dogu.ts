@@ -494,7 +494,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     regionLabel: '福島県・福島市',
     areaGroup: 'hokkaido_tohoku',
     isImportantCulturalProperty: true,
-    icon: '/images/survivor-icons/unique_fukushima_shagamu_dogu_v3.png',
+    icon: '/images/survivor-icons/unique_fukushima_shagamu_dogu_v4.png',
     tagline: '膝を立てて胸の前で腕を組む、福島県唯一の単独国重文土偶',
     description:
       '福島市の上岡遺跡から出土した高さ21.3cmの大型土偶。膝を立ててしゃがみ込み、胸の前で両腕を組む特異な姿勢と、横から見ると妊婦のように膨らんだ腹部が特徴です。愛称「ぴ〜ぐ〜」で親しまれ、座産や祈りの姿とも考えられています。',
@@ -580,7 +580,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文晩期（約3,000〜2,500年前）',
     regionLabel: '山梨県・都留市',
     areaGroup: 'kanto_koshin',
-    icon: '/images/survivor-icons/unique_tsuru_nakaya_dogu_v3.png',
+    icon: '/images/survivor-icons/unique_tsuru_nakaya_dogu_v4.png',
     tagline: '巨大な滑車形耳飾りと全身の赤彩が目を引く山梨県指定土偶',
     description:
       '山梨県都留市の中谷遺跡の配石遺構から出土した県指定有形文化財。横に張り出したハート形の顔の両脇に、全国的にも極めて珍しい大型の滑車形耳飾りが表現され、全身を赤い顔料が覆っています。',
@@ -836,7 +836,7 @@ export const DOGU_ENTRIES: DoguEntry[] = [
     era: '縄文後期（約3,500年前）',
     regionLabel: '大阪府・大阪市（茨城県出土）',
     areaGroup: 'west_tokai',
-    icon: '/images/survivor-icons/unique_osaka_yamagata_dogu_v3.png',
+    icon: '/images/survivor-icons/unique_osaka_yamagata_dogu_v4.png',
     tagline: '明治の蒐集家・高島唯峰が遺した、大阪歴史博物館の山形土偶',
     description:
       '明治期の歯科医にして考古蒐集家・高島唯峰（多米治）が関東の貝塚から収集し、現在は大阪歴史博物館が所蔵する「下郷コレクション」の名品山形土偶。広い三角山形の頭と首の円文、どっしりした体躯が縄文後期の造形美を伝えます。',
