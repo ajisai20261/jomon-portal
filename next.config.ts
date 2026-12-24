@@ -2,7 +2,6 @@ import type { NextConfig } from "next";
 
 // v1.0.1 - Cloudflare Pages optimized
 const nextConfig: NextConfig = {
-  distDir: process.env.NEXT_DIST_DIR || ".next",
   trailingSlash: true,
   turbopack: {},
   images: {
