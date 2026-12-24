@@ -3,7 +3,9 @@ import Link from 'next/link';
 import facilitiesRaw from '@/app/data/facilities.json';
 import styles from './page.module.css';
 
-const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
+const facilitiesList = facilitiesRaw as Array<{ id: string; thumbnail?: string }>;
+const TOTAL_SITES = facilitiesList.length;
+const FACILITY_THUMB_BY_ID = new Map(facilitiesList.map((f) => [f.id, f.thumbnail]));
 const PAGE_URL = 'https://www.jomon-portal.jp/guide';
 const PAGE_TITLE = `🧭 Jomon Portal の楽しみ方・総合ガイド（全国${TOTAL_SITES}遺跡・埋文センター・ニュース・土偶・スタンプ帳・ゲーム） | Jomon Portal`;
 const PAGE_DESCRIPTION =
@@ -479,20 +481,38 @@ export default function SiteGuidePage() {
       <section className={styles.section} id="beginner-spots">
         <h2 className={styles.h2}>👨‍👩‍👧‍👦 初心者・子連れにもおすすめ！はじめの1歩スポット6選</h2>
         <div className={styles.featureGrid}>
-          {BEGINNER_SPOTS.map((spot) => (
-            <article key={spot.id} className={styles.beginnerSpotCard}>
-              <div className={styles.featureSub}>
-                📍 {spot.pref}｜{spot.badge}
-              </div>
-              <div className={styles.beginnerSpotHead}>
-                <h3 className={styles.featureTitle}>{spot.name}</h3>
-                <Link href={`/facility/${spot.id}`} className={styles.beginnerDetailBtn}>
-                  詳しくはコチラ
+          {BEGINNER_SPOTS.map((spot) => {
+            const thumb =
+              FACILITY_THUMB_BY_ID.get(spot.id) || '/images/survivor-icons/landmark_village.png';
+            return (
+              <article key={spot.id} className={styles.beginnerSpotCard}>
+                <Link
+                  href={`/facility/${spot.id}`}
+                  className={styles.beginnerSpotIconBox}
+                  aria-label={`${spot.name}の詳細を見る`}
+                >
+                  <img
+                    src={thumb}
+                    alt={`${spot.name}のアイコン`}
+                    className={styles.beginnerSpotIcon}
+                    loading="lazy"
+                  />
                 </Link>
-              </div>
-              <p className={styles.featureDesc}>{spot.point}</p>
-            </article>
-          ))}
+                <div className={styles.beginnerSpotBody}>
+                  <div className={styles.featureSub}>
+                    📍 {spot.pref}｜{spot.badge}
+                  </div>
+                  <div className={styles.beginnerSpotHead}>
+                    <h3 className={styles.featureTitle}>{spot.name}</h3>
+                    <Link href={`/facility/${spot.id}`} className={styles.beginnerDetailBtn}>
+                      詳しくはコチラ
+                    </Link>
+                  </div>
+                  <p className={styles.featureDesc}>{spot.point}</p>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
 
