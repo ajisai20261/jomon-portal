@@ -2,7 +2,9 @@ import fs from 'fs';
 import path from 'path';
 
 const mode = process.argv[2];
-const nextStatic = path.join(process.cwd(), '.next', 'static');
+const liveStatic = path.join(process.cwd(), '.next', 'static');
+const targetDistDir = process.env.NEXT_DIST_DIR || '.next';
+const targetStatic = path.join(process.cwd(), targetDistDir, 'static');
 const backupDir = path.join(process.cwd(), '.next-prev-static');
 
 function copyDirNoClobber(src, dest) {
@@ -22,12 +24,12 @@ function copyDirNoClobber(src, dest) {
 if (mode === 'save') {
   fs.rmSync(backupDir, { recursive: true, force: true });
   for (const sub of ['chunks', 'css']) {
-    copyDirNoClobber(path.join(nextStatic, sub), path.join(backupDir, sub));
+    copyDirNoClobber(path.join(liveStatic, sub), path.join(backupDir, sub));
   }
 } else if (mode === 'restore') {
   if (fs.existsSync(backupDir)) {
     for (const sub of ['chunks', 'css']) {
-      copyDirNoClobber(path.join(backupDir, sub), path.join(nextStatic, sub));
+      copyDirNoClobber(path.join(backupDir, sub), path.join(targetStatic, sub));
     }
     fs.rmSync(backupDir, { recursive: true, force: true });
   }

@@ -4,9 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "node load-env.js next dev",
-    "prebuild": "node scripts/preserve-chunks.mjs save",
-    "build": "next build",
-    "postbuild": "node scripts/preserve-chunks.mjs restore",
+    "build": "node scripts/atomic-build.mjs",
     "start": "next start",
     "lint": "eslint"
   },
