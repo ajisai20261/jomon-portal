@@ -479,7 +479,7 @@ export default function SiteGuidePage() {
 
       {/* 初心者・ファミリーにおすすめの体験・見学スポット */}
       <section className={styles.section} id="beginner-spots">
-        <h2 className={styles.h2}>👨‍👩‍👧‍👦 初心者・子連れにもおすすめ！はじめの1歩スポット6選</h2>
+        <h2 className={styles.h2}>🌱 初心者におすすめ！はじめての縄文スポット6選</h2>
         <div className={styles.featureGrid}>
           {BEGINNER_SPOTS.map((spot) => {
             const thumb =
