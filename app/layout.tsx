@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     description: DEFAULT_DESC,
     images: [
       {
-        url: "/images/ogp_jomon_portal.jpg",
+        url: `/images/ogp_jomon_portal.jpg?v=${FACILITY_COUNT}`,
         width: 1200,
         height: 630,
         alt: "JOMON PORTAL 縄文遺跡・博物館ポータル",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     creator: "@Jomon_Portal",
     title: DEFAULT_TITLE,
     description: DEFAULT_DESC,
-    images: ["/images/ogp_jomon_portal.jpg"],
+    images: [`/images/ogp_jomon_portal.jpg?v=${FACILITY_COUNT}`],
   },
   robots: {
     index: true,

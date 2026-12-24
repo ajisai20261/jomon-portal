@@ -8,21 +8,71 @@ import EventsClient, { type JomonEvent } from './_components/EventsClient';
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-export const metadata: Metadata = {
-  title: '縄文イベント情報・企画展カレンダー',
-  description:
-    '日本全国の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。全国の公式サイトから毎日自動更新しています。',
-  alternates: {
-    canonical: '/events',
-  },
-  openGraph: {
-    title: '縄文イベント情報・企画展カレンダー｜JOMON PORTAL',
-    description:
-      '日本全国の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。',
-    url: 'https://www.jomon-portal.jp/events',
-    type: 'website',
-  },
-};
+function formatShortEventDate(iso?: string): string {
+  const m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return iso || '';
+  return `${Number(m[2])}/${Number(m[3])}`;
+}
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<{ e?: string }>;
+}): Promise<Metadata> {
+  const { e } = await searchParams;
+  const facilitiesMap = loadFacilitiesMapSync();
+  const facilityCount = facilitiesMap.size || 730;
+  const ogImage = `/images/ogp_jomon_portal.jpg?v=${facilityCount}`;
+
+  let cardTitle = '縄文イベント情報・企画展カレンダー｜JOMON PORTAL';
+  let cardDesc = `全国${facilityCount}カ所の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。全国の公式サイトから毎日自動更新しています。`;
+
+  if (e) {
+    const events = loadEventsSync();
+    const matched = events.find((ev) => ev.id === e);
+    if (matched) {
+      const dateRange =
+        matched.date_end && matched.date_end !== matched.date_start
+          ? `${formatShortEventDate(matched.date_start)}〜${formatShortEventDate(matched.date_end)}`
+          : formatShortEventDate(matched.date_start);
+      const placePrefix = matched.facility_name ? `【${matched.facility_name}】` : '';
+      cardTitle = `${matched.title}｜縄文イベント情報｜JOMON PORTAL`;
+      cardDesc = `${placePrefix}${dateRange ? `${dateRange}開催。` : ''}全国${facilityCount}カ所の縄文遺跡・博物館の企画展・イベント情報を毎日更新中！`;
+    }
+  }
+
+  return {
+    title: '縄文イベント情報・企画展カレンダー',
+    description: `全国${facilityCount}カ所の縄文遺跡・博物館・資料館で開催される企画展・特別展・講演会・体験イベントの最新情報一覧。全国の公式サイトから毎日自動更新しています。`,
+    alternates: {
+      canonical: '/events',
+    },
+    openGraph: {
+      title: cardTitle,
+      description: cardDesc,
+      url: e ? `https://www.jomon-portal.jp/events?e=${encodeURIComponent(e)}` : 'https://www.jomon-portal.jp/events',
+      type: 'website',
+      siteName: 'JOMON PORTAL（縄文ポータル）',
+      locale: 'ja_JP',
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: '縄文イベント情報・企画展カレンダー｜JOMON PORTAL',
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: '@Jomon_Portal',
+      creator: '@Jomon_Portal',
+      title: cardTitle,
+      description: cardDesc,
+      images: [ogImage],
+    },
+  };
+}
 
 function resolveDataPath(filename: string): string {
   const prodPath = `/root/jomon-portal/app/data/${filename}`;

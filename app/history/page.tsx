@@ -5,12 +5,14 @@ import fs from 'fs';
 import path from 'path';
 import styles from './page.module.css';
 import HistoryMatrix, { type MatrixEraData } from './_components/HistoryMatrix';
+import facilitiesRaw from '@/app/data/facilities.json';
 
+const FACILITY_COUNT = (facilitiesRaw as unknown[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/history';
 const PAGE_TITLE =
   '縄文時代とは？「時代 × 地域差」で一目でわかる日本列島1万年の歴史 | Jomon Portal';
 const PAGE_DESCRIPTION =
-  '草創期から晩期まで約1万数千年続いた縄文時代は、地域ごとに異なる進化を遂げました。東日本・西日本の森と食料・貯蔵法の違い、鬼界アカホヤ大噴火や縄文海進、4.2ka寒冷化への適応、弥生移行の時間差、北海道・沖縄の独自編年まで「時代×地域マトリクス」でわかりやすく解説。全国490カ所以上の遺跡・博物館や無料ゲーム『縄文サバイバー』とも連動。';
+  `草創期から晩期まで約1万数千年続いた縄文時代は、地域ごとに異なる進化を遂げました。東日本・西日本の森と食料・貯蔵法の違い、鬼界アカホヤ大噴火や縄文海進、4.2ka寒冷化への適応、弥生移行の時間差、北海道・沖縄の独自編年まで「時代×地域マトリクス」でわかりやすく解説。全国${FACILITY_COUNT}カ所の遺跡・博物館や無料ゲーム『縄文サバイバー』とも連動。`;
 
 export const metadata: Metadata = {
   title: {
@@ -44,7 +46,7 @@ export const metadata: Metadata = {
     locale: 'ja_JP',
     images: [
       {
-        url: '/images/ogp_jomon_portal.jpg',
+        url: `/images/ogp_jomon_portal.jpg?v=${FACILITY_COUNT}`,
         width: 1200,
         height: 630,
         alt: '時代 × 地域で一目でわかる「縄文時代」 | Jomon Portal',
@@ -56,7 +58,7 @@ export const metadata: Metadata = {
     site: '@Jomon_Portal',
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: ['/images/ogp_jomon_portal.jpg'],
+    images: [`/images/ogp_jomon_portal.jpg?v=${FACILITY_COUNT}`],
   },
 };
 

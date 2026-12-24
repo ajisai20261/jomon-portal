@@ -61,7 +61,7 @@ function buildEventPostText(ev: EventItem): string {
     "",
     "詳細・全国の縄文イベントはこちら👇",
     ev.id
-      ? `https://www.jomon-portal.jp/events#event-${ev.id}`
+      ? `https://www.jomon-portal.jp/events?e=${ev.id}#event-${ev.id}`
       : "https://www.jomon-portal.jp/events",
     `#縄文${facilityTag}`,
   ]

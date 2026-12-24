@@ -64,6 +64,22 @@ export async function generateMetadata({
       type: 'website',
       siteName: 'JOMON PORTAL（縄文ポータル）',
       locale: 'ja_JP',
+      images: [
+        {
+          url: `/images/ogp_jomon_portal.jpg?v=${facilities.length}`,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: '@Jomon_Portal',
+      creator: '@Jomon_Portal',
+      title,
+      description,
+      images: [`/images/ogp_jomon_portal.jpg?v=${facilities.length}`],
     },
   };
 }
