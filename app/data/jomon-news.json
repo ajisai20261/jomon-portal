@@ -1,5 +1,25 @@
 [
   {
+    "id": "news-b5cae24659d5",
+    "title": "＜回顧２０２６＞考古学海辺の縄文遺跡に注目",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yOE5sV1FKdWJuamhybzI3aThqTUJrZUhCeDNKcGlncW9ubWhIcm9ncXJaS2c0WDF4cjJHVTgwcnV0UVhmU0tBVTVzQQ?oc=5",
+    "source_name": "北日本新聞webunプラス",
+    "published_at": "2026-12-24",
+    "category": "トピック"
+  },
+  {
+    "id": "news-ccf64a672dbf",
+    "title": "富山出土の縄文石器は北海道産 国内最長級９８０キロ移動 黒曜石分析し判明",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mamNHekpnQjVWTHc0MlBYN2JRcEgyU25tTkVCN242cFE5b09aQWU2Q053aGh3Qm9mczlGcEtLb1kzVU55QkVueGxsWnVGUk1kenNXR0ZVRlI1cTQ?oc=5",
+    "source_name": "山陰中央新報デジタル",
+    "published_at": "2026-12-24",
+    "category": "発掘・新発見",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
+  },
+  {
     "id": "news-375f5a373e48",
     "title": "青森で縄文文化が栄えたのは温暖だったから",
     "summary": "",
@@ -20,6 +40,19 @@
     "category": "発掘・新発見",
     "prefecture": "北海道",
     "region": "Hokkaido"
+  },
+  {
+    "id": "news-f38ac3689bb0",
+    "title": "縄文の夕日、山頂まぶしく 大森勝山遺跡（青森県弘前市）で冬至のツアー",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BQ2VGSkFtWDlDRk1HZVpYUkRieUdSbkgzeG40TkpLaUZWRjZuV1BudC1adzRHWUlsLV9NMGkyN1FoRDQ5c2Y1Q1JpY2J3ZXhlejFrN3dvTzN2eEhPZ2k2U1FDcW1VVVNBZk5NZjhB?oc=5",
+    "source_name": "au Webポータル",
+    "published_at": "2026-12-22",
+    "category": "トピック",
+    "prefecture": "青森県",
+    "region": "Tohoku",
+    "facility_id": "086",
+    "facility_name": "大森勝山遺跡（ガイダンス施設 おおもりん）"
   },
   {
     "id": "news-7f5806322964",
@@ -123,11 +156,11 @@
     "region": "Hokkaido"
   },
   {
-    "id": "news-0f5dfef744f8",
-    "title": "北海道産の縄文石器、富山で出土 国内最長級９８０キロ移動",
+    "id": "news-69d401450900",
+    "title": "北海道産の縄文石器、富山で出土",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91TmhEVWR5ZUlMOWZoZkttOURUc1psNWt6cS1XWGk2YzZOQ2xVajdSU3pBczRfc1NLSTJ4OFJHN0p1ODU4bUdvcTBvbnFjQ3I5cFdiNFhWU2l1aUM1ZWc?oc=5",
-    "source_name": "新潟日報",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lWEsxVzZJalFWNWlMMGk5bHJvTF94WTFGV3NZTlVOZnZ3UVE2VE1aSW9POUpmaHZwU0stTHhzeTlBVG9LVTFKRVFEenRIYmNkWXhVTDBnNA?oc=5",
+    "source_name": "埼玉新聞",
     "published_at": "2026-12-16",
     "category": "発掘・新発見",
     "prefecture": "北海道",
@@ -776,6 +809,15 @@
     "category": "発掘・新発見"
   },
   {
+    "id": "news-be8d24e09ed4",
+    "title": "縄文時代で遊ぼう 11月８日 勝坂遺跡",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tbEJIVXQtam9QSG9OeXVwSUVXcGNVX0R3UDVEaTdzai1yLVRXRWwyRVJvc3FwN1dtWlhDU0ZPdFZxZHNJR0tYa0RsWENZMWJYcWlnZHVhWk1nWE5QYS0tTTAzUUo?oc=5",
+    "source_name": "タウンニュース",
+    "published_at": "2026-10-30",
+    "category": "トピック"
+  },
+  {
     "id": "news-fddc125a9258",
     "title": "水中の貝塚が明かす古代沿岸コミュニティの暮らし",
     "summary": "",
@@ -842,11 +884,11 @@
     "facility_name": "特別史跡 加曽利貝塚"
   },
   {
-    "id": "news-1ffed150b48d",
+    "id": "news-1bec67ac41d2",
     "title": "縄文透かし彫りの土製耳飾り発見 埼玉の貝塚、地域間交流存在か",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QSEZTSW5oSXB6NUlZbDNMbWhWZnd5VGcxV3RtVlhIZnN4NkZJS01aRFNKVkdzMmRVQWVKZHQ5aGloUXo3Q0Y2a1JLaw?oc=5",
-    "source_name": "47NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd0hNYWgtVkw1WUZYeU8wYVIxX2x3QlQzZkh5SmtQSzVxaVFZVi00dnNPMFJRRlgtcWVkakJSVUJWLXNsYm5hZ3FFc1Jfb0RuZkdiR3M5enZiS3VRektXbjdSWkF0UEo5SkZOdEtaN2dTaVB0bWVmUGJ4dlZVRTc5T3FZZW9zMWxOT1E?oc=5",
+    "source_name": "山陽新聞",
     "published_at": "2026-10-22",
     "category": "発掘・新発見",
     "prefecture": "埼玉県",
@@ -895,6 +937,15 @@
     "region": "Kanto",
     "facility_id": "350",
     "facility_name": "相模原市立博物館"
+  },
+  {
+    "id": "news-20fb295c75d5",
+    "title": "火おこしや弓矢で縄文時代へタイムスリップ！相模原で発見100周年の縄文まつり開催",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5naG8yS0hxN1BPS2ZIeERLdllDeUg5VU9XVE1DLVdleUdwd0tzaEphVWYyVG5FaVVJdWZTLWVPalRocEdYVGpJWklLZVhBdTh1aHc?oc=5",
+    "source_name": "いこーよニュース",
+    "published_at": "2026-10-20",
+    "category": "発掘・新発見"
   },
   {
     "id": "news-5aea34aa8434",
@@ -1259,7 +1310,11 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wLUl1RngtTGpGVVR5SUNDSHY5eWNUY3AxMEFsWU5zUU1uVHJIczV0Vlk1T0ZGM08tTk84ZXhrRzk5TVl3ek1XSHk5SG9LZVlqTmQtd21EaGtkMnM?oc=5",
     "source_name": "共同通信PRワイヤー",
     "published_at": "2026-09-16",
-    "category": "発掘・新発見"
+    "category": "発掘・新発見",
+    "prefecture": "埼玉県",
+    "region": "Kanto",
+    "facility_id": "640",
+    "facility_name": "立正大学博物館"
   },
   {
     "id": "news-6b5c028bb91d",
@@ -1551,58 +1606,5 @@
     "source_name": "ニコニコニュース",
     "published_at": "2026-08-19",
     "category": "トピック"
-  },
-  {
-    "id": "news-da51c38d747e",
-    "title": "原出口遺跡から出土した筒形土偶",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSMDFwMlhfTmdieEZhZ1A2OEdBVmJJOENVT3ZWelo4Q0NkdTRLeDdXd1NTWnVVSjNVS0R6SV81a2dXdjZEQTg3UUNISkJCSnNydkI2Rw?oc=5",
-    "source_name": "港北経済新聞",
-    "published_at": "2026-08-19",
-    "category": "発掘・新発見"
-  },
-  {
-    "id": "news-335aa6e4311e",
-    "title": "【終了】夏休み縄文ウィークを開催します",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lak85N2N1LWstaF8tU2RMN2d4UGswWXdndzYxTS14cE5HRnRfbTZxaEhDOXc4VW9zS0x1akR4Tk90S0c2TmtMaWN3dWlYOGJEbWFybWljRUJqRVRxS0NlUGpfNktMNHF0a2c?oc=5",
-    "source_name": "千葉市",
-    "published_at": "2026-08-18",
-    "category": "トピック",
-    "prefecture": "千葉県",
-    "region": "Kanto"
-  },
-  {
-    "id": "news-a1e3e858fc30",
-    "title": "縄文人ゲノムから見えてきた氷期を生きた東ユーラシア狩猟採集民の寒冷適応",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Gczd6T0tpd2RZWmJhT2dhVHY5MFI5cUR2OE96TEo2ZGhqWVZsYWdGM1pYNkQzZzBPNV9Xc3pQX2YwZmM0cS14TkpCNDRwajZrWUx0YWwwcmpmOWFqa0xUXw?oc=5",
-    "source_name": "九州大学",
-    "published_at": "2026-08-18",
-    "category": "研究・分析"
-  },
-  {
-    "id": "news-84b62b9f6298",
-    "title": "「人類の歴史が分かるところが好き」 特別展『北の縄文とアジア 』入場者1万人達成／三内丸山遺跡センター（青森市）",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KN21uYkxFMGt0d01FekRwMUFZMlh2TDFyVnRrNmJhVTNvVTZBUFl1SUdWQjVZbUVmN2ZsTHZqbVRwME9vSmp2VXdJaTFOUjE2dmJlVUhBakk?oc=5",
-    "source_name": "ABA青森朝日放送",
-    "published_at": "2026-08-13",
-    "category": "トピック",
-    "prefecture": "青森県",
-    "region": "Tohoku",
-    "facility_id": "001",
-    "facility_name": "特別史跡 三内丸山遺跡"
-  },
-  {
-    "id": "news-baba86904b20",
-    "title": "激化する観光客争奪戦、続く模索 北の縄文遺跡群が世界遺産登録5年 [青森県]",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1faEh0Yk9rTzNvamRYeWt4eE1UNjYzY211Y0htOExUb2g4czFsNFNPb1ptSEx0R3lOVVY2QWlqbTVURVA1UFowUkJzdm1CRFNIcHV2ZlRIeFNmbkxTWVYxVHl6REFsbUU?oc=5",
-    "source_name": "朝日新聞",
-    "published_at": "2026-08-12",
-    "category": "文化財・指定",
-    "prefecture": "青森県",
-    "region": "Tohoku"
   }
 ]

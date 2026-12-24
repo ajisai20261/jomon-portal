@@ -112,6 +112,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-c3cbcb3cf4d8",
+    "title": "金沢縄文ワールド 企画展示",
+    "date_start": "2026-10-10",
+    "date_end": "2027-03-07",
+    "location_id": "710",
+    "facility_name": "金沢市埋蔵文化財センター",
+    "prefecture": "石川県",
+    "region": "Chubu",
+    "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/3/1/3/9164.html",
+    "category": "企画展",
+    "description": "開催中の企画展 【かねの聲を聞く～出土品と道具から探る金工の技～】",
+    "source": "official"
+  },
+  {
     "id": "evt-web-fd4b58d255f0",
     "title": "令和8年度企画展「加曽利B式展（県南部編）－加曽利の名を持つもうひとつの土器－」",
     "date_start": "2026-10-20",
@@ -318,6 +332,20 @@
     "source": "x"
   },
   {
+    "id": "evt-web-161a1172ea3d",
+    "title": "令和8年度 子ども考古学講座「縄文人はいつも鍋料理をしているの? 生活者として普段の暮らし（日常）をみてみよう」（令和9年2月開催）",
+    "date_start": "2026-12-16",
+    "date_end": "2027-02-13",
+    "location_id": "663",
+    "facility_name": "武蔵野ふるさと歴史館",
+    "prefecture": "東京都",
+    "region": "Kanto",
+    "url": "https://www.city.musashino.lg.jp/heiwa_bunka_sports/furusatorekishikan/1055356.html",
+    "category": "講演会",
+    "description": "[令和9年2月13日] 縄文土器の煮炊きの方法を実験で検証した結果をご紹介します。",
+    "source": "official"
+  },
+  {
     "id": "evt-web-92d4314d5efc",
     "title": "原始古代の技に学ぶ第8回「縄文土器作り」",
     "date_start": "2026-12-19",
@@ -359,6 +387,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-612122701773",
+    "title": "令和８年度冬企画展「あなたのそばの遺跡たち 千歳市内の遺跡紹介～特別編 丸子山遺跡特集～」",
+    "date_start": "2026-12-23",
+    "date_end": "2027-03-24",
+    "location_id": "075",
+    "facility_name": "千歳市埋蔵文化財センター",
+    "prefecture": "北海道",
+    "region": "Hokkaido",
+    "url": "https://www.city.chitose.lg.jp/c40/1002692/1002693/1002695/1007117.html",
+    "category": "企画展",
+    "description": "千歳市では、市街地から市郊外の大規模農地に至るまで、広い範囲で遺跡が見つかって言います。",
+    "source": "official"
+  },
+  {
     "id": "evt-web-fad55c9091b8",
     "title": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり １万５千年前の暮らしを知ろう！」を開催します！",
     "date_start": "2026-12-26",
@@ -370,6 +412,34 @@
     "url": "https://sannaimaruyama.pref.aomori.jp/news/news-11159/",
     "category": "体験イベント",
     "description": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり　１万５千年前の暮らしを知ろう！」を開催します！ | 特別史跡「三内丸山遺跡」",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-c1e8a34cd43a",
+    "title": "石岡市立ふるさと歴史館 第47回企画展 白久台遺跡アソート",
+    "date_start": "2027-01-07",
+    "date_end": "2027-04-04",
+    "location_id": "591",
+    "facility_name": "石岡市立ふるさと歴史館",
+    "prefecture": "茨城県",
+    "region": "Kanto",
+    "url": "https://www.city.ishioka.lg.jp/kosodate_kyoiku_sports/rekishi_bunka/shiryokan/ishiokashiritsuhurusatorekishikan/page013340.html",
+    "category": "企画展",
+    "description": "白久台遺跡は現在の石岡駅東側、山王川を臨む台地上に位置しています。昭和51年に初めての発掘調査が実施され、平成20年代まで5次にわたる調査が行われました。縄紋中期を中心とした遺構が確認されており、石岡市を代表する遺跡の一つとなっています。概報や資料紹介などにより、白久台遺跡の実態は断片的に語られてきましたが、近年の整理",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-1cbd82679b65",
+    "title": "企画展「縄文・かたちの美－風張１遺跡の注口土器－」",
+    "date_start": "2027-01-09",
+    "date_end": "2027-03-28",
+    "location_id": "004",
+    "facility_name": "八戸市埋蔵文化財センター 是川縄文館",
+    "prefecture": "青森県",
+    "region": "Tohoku",
+    "url": "https://www.korekawa-jomon.jp/events/event/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e7%b8%84%e6%96%87%e3%83%bb%e3%81%8b%e3%81%9f%e3%81%a1%e3%81%ae%e7%be%8e%ef%bc%8d%e9%a2%a8%e5%bc%b5%ef%bc%91%e9%81%ba%e8%b7%a1%e3%81%ae%e6%b3%a8%e5%8f%a3%e5%9c%9f/",
+    "category": "企画展",
+    "description": "是川縄文館 > イベント > 企画展「縄文・かたちの美－風張１遺跡の注口土器－」",
     "source": "official"
   },
   {
@@ -535,6 +605,20 @@
     "url": "https://hitachinaka-maibun.jp/event/%e7%ac%ac19%e5%9b%9e%e5%85%ac%e9%96%8b%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e5%9c%9f%e5%81%b6%e3%80%8d/",
     "category": "講演会",
     "description": "第19回公開講座「縄文時代の土偶」 令和９年２月１３日（土）～令和９年３月６日（土）",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-29f06b3ce728",
+    "title": "【満席御礼】歴史講座 「発掘された宮代の縄文時代」",
+    "date_start": "2027-02-14",
+    "date_end": "2027-03-24",
+    "location_id": "637",
+    "facility_name": "宮代町郷土資料館",
+    "prefecture": "埼玉県",
+    "region": "Kanto",
+    "url": "https://www.town.miyashiro.lg.jp/0000022756.html",
+    "category": "講演会",
+    "description": "【満席御礼】歴史講座 「発掘された宮代の縄文時代」 | 埼玉県宮代町～首都圏でいちばん人が輝く町～",
     "source": "official"
   },
   {
