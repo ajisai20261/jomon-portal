@@ -151,7 +151,13 @@ const ARCHAEOLOGY_CONTEXT_RE =
   /縄文|土偶|土器|石器|貝塚|環状列石|遺跡|考古|埋蔵文化財|史跡|竪穴|火焔|黒曜石|勾玉|土鈴|耳飾り|博物館|資料館|歴史館|JOMON/i;
 
 const EXCLUDE_TITLE_RE =
-  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|開催しました|開催いたしました|行いました|実施しました|開催報告|実施報告|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
+  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|開催しました|開催いたしました|行いました|実施しました|開催報告|実施報告|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|展示風景|ユーザー投稿|POSTS【|行ってきた|観てきた|見てきた|訪問記|鑑賞記|フォトレポ|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
+
+// 手動除外リスト（終了済みの誤収集・ユーザー投稿レポート等が翌日の自動収集で復活するのを防止）
+const BLOCKED_EVENT_IDS = new Set([
+  'evt-rss-92eaba91d6a5', // パークホテル東京、松山賢展 展示風景（終了済みユーザー投稿）
+]);
+const BLOCKED_URL_RE = /artagenda\.jp\/moromoro\/artblogs\//i;
 
 function loadJsonSafe(filePath, fallback) {
   try {
@@ -636,7 +642,7 @@ async function collectFromGoogleNewsRss(facilities, todayStr) {
         const pubMs = Date.parse(pubDateRaw);
         const nowMs = Date.now();
         const ageDays = Number.isNaN(pubMs) ? 999 : (nowMs - pubMs) / (1000 * 60 * 60 * 24);
-        const isPastReport = /終了|閉幕|盛況|振り返|行われた|開催された|開かれた|幕を閉じ|に[0-9０-９一二三四五六七八九十百千万]+人|を体験$|挑戦/.test(rawTitle);
+        const isPastReport = /終了|閉幕|盛況|振り返|行われた|開催された|開かれた|幕を閉じ|展示風景|ユーザー投稿|POSTS【|行ってきた|訪問記|鑑賞記|に[0-9０-９一二三四五六七八九十百千万]+人|を体験$|挑戦/.test(rawTitle);
         const isStrongEventTitle =
           JOMON_TEXT_RE.test(rawTitle) &&
           /(?:企画展|特別展|展覧会|テーマ展|速報展|開催へ|開催決定|開幕|始まる|参加者募集|申込受付|スタンプラリー)/.test(rawTitle);
@@ -664,11 +670,13 @@ async function collectFromGoogleNewsRss(facilities, todayStr) {
       const pref = matched?.prefecture || detectPrefecture(combined);
 
       const rssHash = crypto.createHash('sha256').update(cleanTitle).digest('hex').slice(0, 12);
+      const rssEventId = `evt-rss-${rssHash}`;
+      if (BLOCKED_EVENT_IDS.has(rssEventId) || BLOCKED_URL_RE.test(link)) continue;
       const finalDesc = isEstimatedDate
         ? `${cleanTitle}（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）`
         : (desc.slice(0, 180) || cleanTitle);
       events.push({
-        id: `evt-rss-${rssHash}`,
+        id: rssEventId,
         title: cleanTitle,
         date_start: dateStart,
         date_end: dateEnd,
