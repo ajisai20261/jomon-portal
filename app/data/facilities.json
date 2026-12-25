@@ -24553,5 +24553,650 @@
     },
     "lat": 33.990372,
     "lng": 131.176041
+  },
+  {
+    "id": "799",
+    "name": "東みよし町立歴史民俗資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県三好郡東みよし町中庄1189",
+    "hours": "9:00〜16:30（最終入館16:00）",
+    "closed": "毎週月曜日・土曜日・祝日・年末年始（12月25日〜1月5日）",
+    "description": "県指定史跡「加茂谷川岩陰遺跡群」から系統的に出土した縄文時代早期の押型文土器をはじめ、各種縄文土器・石器・骨角器・動物骨・貝類を常設展示しています。西日本有数の岩陰遺跡群の成果をJR三加茂駅から徒歩1〜2分の好立地で学べるため、周辺の岩陰遺跡散策の拠点としても最適です。",
+    "copy": "加茂谷川岩陰の縄文を駅徒歩1分で",
+    "url": "https://www.town.higashimiyoshi.lg.jp/docs/839.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "骨角器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR徳島線「三加茂」駅から徒歩約1〜2分（八幡神社東側）",
+      "bus": "",
+      "car": "徳島自動車道「吉野川スマートIC」から約10分、「美馬IC」から約15分 / 駐車場あり（10台）",
+      "rank": "S"
+    },
+    "lat": 33.988014,
+    "lng": 133.972366
+  },
+  {
+    "id": "800",
+    "name": "阿波市立土成歴史館",
+    "region": "ChugokuShikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県阿波市土成町土成字丸山46-1",
+    "hours": "10:00〜16:30",
+    "closed": "毎週月曜日・祝日（月曜祝日の場合は翌日）・毎月末資料整理日・年末年始（12月28日〜1月4日）",
+    "description": "阿波市土成町地域における旧石器時代から中世までの出土遺物や民俗資料を展示する入館無料の地域史拠点です。土成町内で出土した石器をはじめ、弥生土器、土成丸山古墳の埴輪、宮川内谷川産出の化石などを展示しています。土成ICから車で約3分と立ち寄りやすい先史・古代資料館です。",
+    "copy": "土成IC3分、旧石器からの石器に出会う",
+    "url": "https://www.city.awa.lg.jp/docs/2011040100016/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "石器",
+      "旧石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "車での来館推奨（※公共交通詳細は公式未掲載）",
+      "bus": "",
+      "car": "徳島自動車道「土成IC」から車で約3分（阿波市役所土成支所南隣）",
+      "rank": "C"
+    },
+    "lat": 34.1199,
+    "lng": 134.333862
+  },
+  {
+    "id": "801",
+    "name": "阿波市立市場歴史民俗資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県阿波市市場町市場字上野段212-2（市場図書館2階）",
+    "hours": "10:00〜16:30",
+    "closed": "毎週月曜日・祝日（月曜祝日の場合は翌日）・毎月末資料整理日・年末年始（12月28日〜1月4日）",
+    "description": "市場図書館の2階に併設された入館無料の郷土資料館で、阿波市市場町地域から出土した石器や須恵器、八坂神社古墳出土の切り子玉などの考古資料を常設展示しています。吉野川北岸地域の先史・古代の遺物や近世の古文書・農具・民具を併せて静かに学べる地域拠点です。",
+    "copy": "市場町出土の石器と古代遺物を無料公開",
+    "url": "https://www.city.awa.lg.jp/docs/2011033100269/",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "車での来館推奨（※公共交通詳細は公式未掲載）",
+      "bus": "",
+      "car": "市場図書館併設（※最寄りIC所要時間・駐車場詳細は事前確認推奨）",
+      "rank": "C"
+    },
+    "lat": 34.091869,
+    "lng": 134.282425
+  },
+  {
+    "id": "802",
+    "name": "三豊市詫間町民俗資料館・考古館（詫間町考古館）",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県三豊市詫間町詫間1328-10",
+    "hours": "公式サイトまたは電話にて事前確認推奨",
+    "closed": "公式サイトまたは電話にて事前確認推奨",
+    "description": "三豊地域の考古資料を体系的に展示する施設です。縄文時代の代表的な常設展示資料として「蟻の首遺跡」から出土した壺形土器を公開しているほか、紫雲出山遺跡や大浜・船越遺跡出土の弥生土器・石器、古墳時代の装身具や馬具まで時代順に紹介しています。",
+    "copy": "蟻の首遺跡の縄文土器と三豊の考古館",
+    "url": "https://www.city.mitoyo.lg.jp/kakuka/kyouikuiinkai/shogai/3_1/mitoyoshitakumatyouminnzokusiryoukannkoukokann/6120.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "装身具"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からのアクセス詳細は公式要確認",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "B"
+    },
+    "lat": 34.220165,
+    "lng": 133.675201
+  },
+  {
+    "id": "803",
+    "name": "善通寺市立郷土館",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県善通寺市文京町2-1-4（ZENキューブ2階）",
+    "hours": "10:00〜16:00",
+    "closed": "毎週月曜日・年末年始（※臨時休館あり）",
+    "description": "2023年に複合施設「ZENキューブ」2階へ移転リニューアルオープンした入館無料の郷土館です。考古展示室では旧石器時代・縄文時代・弥生時代・古墳時代を中心とする約200点の実物資料を分かりやすく構成し、多度郡の縄文から古代への変遷を学べます。国指定重要文化財「割竹形石棺」も展示しています。",
+    "copy": "刷新された館内で讃岐の旧石器・縄文へ",
+    "url": "https://www.city.zentsuji.kagawa.jp/soshiki/50/kyoudokan.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "重要文化財",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR土讃線「善通寺」駅周辺エリア（※ZENキューブへの最新経路は公式要確認）",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "B"
+    },
+    "lat": 34.226688,
+    "lng": 133.788513
+  },
+  {
+    "id": "804",
+    "name": "公益財団法人鎌田共済会 郷土博物館（鎌田共済会郷土博物館）",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県坂出市本町1-1-24",
+    "hours": "公式サイトにて事前確認推奨",
+    "closed": "毎週月曜日（祝日の場合は開館・翌火曜休）・年末年始",
+    "description": "大正14年（1925年）開館の歴史を誇る博物館で、香川県内を中心に収集した考古遺物・鉱物・化石・古文書など約3万点を収蔵し、常時約300点を展示しています。西日本の縄文石器石材「サヌカイト」の主要産地・坂出市の中心駅至近に立地し、サヌカイト風鈴づくりや縄文土器づくり体験講座も実施しています。",
+    "copy": "坂出駅5分、サヌカイト文化息づく名館",
+    "url": "https://kamahaku.jp/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "体験可",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予讃線「坂出」駅から徒歩約5分",
+      "bus": "",
+      "car": "駐車場あり（15台・最寄りIC所要時間は公式要確認）",
+      "rank": "S"
+    },
+    "lat": 34.313198,
+    "lng": 133.851776
+  },
+  {
+    "id": "805",
+    "name": "瀬戸内海国立公園 五色台ビジターセンター",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市生島町423（五色台山上）",
+    "hours": "9:00〜17:00（※最新開館時間は公式要確認）",
+    "closed": "毎週月曜日（※最新休館日は公式要確認）",
+    "description": "縄文時代から弥生時代にかけて中四国・近畿へ広く流通した石器石材「サヌカイト（讃岐岩）」の主要原産地・五色台山上に建つ入館無料の施設です。常設展示では五色台一望のジオラマとともに、澄んだ音色を響かせるサヌカイトや地形の成り立ちを見て触れて学べます。",
+    "copy": "サヌカイト原産地・五色台で原石に触れる",
+    "url": "https://goshikivc.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "石器",
+      "ジオラマ",
+      "体験可",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "山上立地のため車での来館推奨",
+      "bus": "",
+      "car": "JR高松駅から車で約25分、高松自動車道「高松檀紙IC」・瀬戸中央自動車道「坂出北IC」から約30分",
+      "rank": "C"
+    },
+    "lat": 34.356052,
+    "lng": 133.956985
+  },
+  {
+    "id": "806",
+    "name": "瀬戸内海歴史民俗資料館（香川県立ミュージアム分館）",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市亀水町1412-2（五色台山上）",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週月曜日（祝日の場合は翌火曜）・年末年始（12月29日〜1月3日）",
+    "description": "五色台山上に建つ香川県立ミュージアムの分館で、瀬戸内地方の民俗・歴史・考古資料約12万点を収蔵する入館無料の施設です。木造船や漁撈用具など海民文化の展示が主軸ですが、坂出市・沙弥島ナカンダ浜出土の縄文土器の調査研究など考古分野の蓄積も有し、五色台ビジターセンターとの併訪に好適です。",
+    "copy": "五色台から瀬戸内の海民史と考古を望む",
+    "url": "https://www.pref.kagawa.lg.jp/kmuseum/setorekishi/visitor/kfvn.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "五色台山上につき車またはタクシー利用が基本（JR高松駅から車で約25分）",
+      "bus": "",
+      "car": "高松自動車道「高松檀紙IC」・瀬戸中央自動車道「坂出北IC」から約30分 / 無料駐車場あり（30台）",
+      "rank": "C"
+    },
+    "lat": 34.378826,
+    "lng": 133.930542
+  },
+  {
+    "id": "807",
+    "name": "観音寺市郷土資料館（展示館・本館）",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県観音寺市有明町3-35",
+    "hours": "公式サイトまたは電話にて事前確認推奨",
+    "closed": "公式サイトまたは電話にて事前確認推奨",
+    "description": "旧三豊郡農会農事試験場の歴史的建造物を活用した郷土資料館で、西讃（観音寺市域）の考古・歴史資料を収蔵・公開しています。市公式資料でも市内発掘で確認された縄文時代後期前半の土器・石器・獣骨・二枚貝堆積層が報告されており、西讃の古代史を辿ることができます。",
+    "copy": "文化財洋館で辿る西讃の縄文・古代遺跡",
+    "url": "https://www.city.kanonji.kagawa.jp/uploaded/life/54774_118070_misc.pdf",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からのアクセス詳細は公式要確認",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "B"
+    },
+    "lat": 34.130856,
+    "lng": 133.643936
+  },
+  {
+    "id": "808",
+    "name": "丸亀市立資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県丸亀市一番丁（丸亀城内）",
+    "hours": "9:30〜16:30",
+    "closed": "毎週月曜日・祝日・年末年始",
+    "description": "昭和47年（1972年）に丸亀城内西麓に開館した入館無料の市立資料館です。丸亀城や歴代藩主・京極家ゆかりの歴史資料が展示の中核ですが、市内に約500カ所確認されている遺跡に関わる考古資料も収集・展示しており、出土文化財を紹介する企画展なども開催しています。",
+    "copy": "丸亀城麓で地域の考古遺物と歴史を学ぶ",
+    "url": "https://www.city.marugame.lg.jp/page/2857.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "丸亀城内西麓に立地（※最寄り駅からの徒歩分数・バス詳細は公式要確認）",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "B"
+    },
+    "lat": 34.286327,
+    "lng": 133.800171
+  },
+  {
+    "id": "809",
+    "name": "西予市城川歴史民俗資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県西予市城川町下相568",
+    "hours": "公式サイトにて事前確認推奨",
+    "closed": "毎週月曜日・火曜日・年末年始（※最新休館日は事前確認推奨）",
+    "description": "城川地区の2大洞穴遺跡「穴神洞遺跡」（県指定文化財・縄文草創期〜）と「中津川洞遺跡」（市史跡）から出土した土器・石器・装身具・獣骨・貝殻を豊富に展示する南予屈指の縄文拠点です。中津川洞遺跡出土の約8,000年前の縄文女性人骨や縄文生活ジオラマ、尖底無文土器など見応え抜群の実物資料が揃います。",
+    "copy": "洞穴出土の8000年前縄文人骨に迫る",
+    "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shiryokan/sirokawarekimin/18404.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "ジオラマ",
+      "装身具"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "宇和島自動車バス利用",
+      "bus": "宇和島自動車バス「城川支所」下車徒歩約5分",
+      "car": "松山自動車道「西予宇和IC」から国道197号経由で車で約40分",
+      "rank": "C"
+    },
+    "lat": 33.365585,
+    "lng": 132.740662
+  },
+  {
+    "id": "810",
+    "name": "穴神鍾乳洞（愛媛県指定文化財 穴神洞遺跡）",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県西予市城川町川津南",
+    "hours": "9:00〜16:00（17:00までに退洞・要事前予約）",
+    "closed": "毎週木曜日・年末年始・臨時休業あり",
+    "description": "石灰岩に形成された観光公開鍾乳洞で、標高約290mの上部自然洞口付近が愛媛県指定文化財「穴神洞遺跡」です。約1万2,000年前の縄文時代草創期から約3,000年前までの土器・装身具・獣骨・貝殻が出土しており、照明や通路が整った洞窟内で太古の居住環境を体感できます。出土品は城川歴史民俗資料館で公開中です。",
+    "copy": "縄文草創期から人が暮らした鍾乳洞遺跡",
+    "url": "https://seiyo-geo.jp/c/geopoint/g4-anagami_limestone_cave/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "要予約"
+    ],
+    "facilityType": "park",
+    "access": {
+      "train": "山間部につき車での来館推奨",
+      "bus": "",
+      "car": "西予市城川町川津南エリアへ車利用（※入洞受付・駐車場は予約時に確認）",
+      "rank": "C"
+    },
+    "lat": 33.386337,
+    "lng": 132.828217
+  },
+  {
+    "id": "811",
+    "name": "大洲市埋蔵文化財センター",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県大洲市大洲848-1（お殿様公園内）",
+    "hours": "9:00〜17:00",
+    "closed": "日曜日・月曜日・祝日・年末年始（12月29日〜1月3日）",
+    "description": "お殿様公園内に立地し、大洲市内の遺跡から出土した縄文時代から近世までの考古資料を常設展示する入館無料の埋蔵文化財センターです。なかでも市内の「村島遺跡」で発見された数多くの石斧をはじめとする縄文時代の遺物は見応えがあり、肱川流域の先史時代からの暮らしをじっくり観察できます。",
+    "copy": "村島遺跡の石斧群など肱川流域の縄文へ",
+    "url": "https://www.city.ozu.ehime.jp/site/kosodate/19739.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "お殿様公園内に立地（※最寄り駅からのアクセス詳細は公式要確認）",
+      "bus": "",
+      "car": "お殿様公園内に乗用車数台分の駐車場あり",
+      "rank": "B"
+    },
+    "lat": 33.50555,
+    "lng": 132.542618
+  },
+  {
+    "id": "812",
+    "name": "宇和島市立歴史資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県宇和島市住吉町2-4-36",
+    "hours": "9:00〜17:00",
+    "closed": "毎週火曜日（※祝日振替・年末年始は公式要確認）",
+    "description": "1996年に愛媛県初の国登録有形文化財に指定された擬洋風建築を活用した市立資料館です。2階の第2展示室「宇和島の歴史のあらまし」では、縄文時代の「伊吹町遺跡」から出土した考古資料をはじめ、弥生時代の拝鷹山貝塚や近世の宇和島城跡の出土品を時代順に展示しています。",
+    "copy": "明治の洋館で辿る伊吹町遺跡と宇和島史",
+    "url": "https://www.city.uwajima.ehime.jp/site/siryoukan/jousetu.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予讃線「宇和島」駅より市内バス利用",
+      "bus": "宇和島駅から宇和島市内バス（大浦・赤松行き）利用",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "B"
+    },
+    "lat": 33.226574,
+    "lng": 132.554443
+  },
+  {
+    "id": "813",
+    "name": "四国中央市歴史考古博物館（高原ミュージアム）",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県四国中央市川之江町2217-83",
+    "hours": "9:00〜17:00",
+    "closed": "毎週月曜日（祝日の場合は開館）・年末年始・館内整理日",
+    "description": "2020年開館の入館無料博物館で、「ホンモノにであえる場所」を掲げ宇摩地方の考古・歴史資料を実物公開しています。展示室では地域の石器・土器や銅剣・銅鐸などの考古資料を展示し、無料の土器パズルや銅鐸鋳造体験（要材料費）も備えています。",
+    "copy": "宇摩の考古遺物と体験学習が揃う新館",
+    "url": "https://www.kaminomachi.or.jp/exhibit/museum/rekihaku/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器",
+      "体験可",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予讃線「川之江」駅から徒歩約15分（車で約5分）",
+      "bus": "",
+      "car": "松山自動車道「三島川之江IC」から車で約10分 / 無料駐車場あり",
+      "rank": "A"
+    },
+    "lat": 34.008423,
+    "lng": 133.579544
+  },
+  {
+    "id": "814",
+    "name": "西条市考古歴史館",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県西条市福武乙27-6",
+    "hours": "9:00〜17:00",
+    "closed": "毎週月曜日・祝日の翌日・年末年始（12月29日〜1月3日）",
+    "description": "弥生時代後期の高地性集落跡「八堂山」の中腹に建つ入館無料の考古歴史館です。弥生文化の常設展示が主軸ですが、西条市域から出土した原始・古代の考古資料や最新の発掘調査成果を取り上げる企画展・考古学講座を継続的に展開しています。",
+    "copy": "八堂山の中腹で学ぶ東予の原始・古代史",
+    "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/koukorekisi-index.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予讃線「伊予西条」駅から車で約10分",
+      "bus": "路線バス「福武沢（福武）」下車徒歩約20分",
+      "car": "松山自動車道「いよ西条IC」から車で約10分 / 無料駐車場あり（約16〜20台）",
+      "rank": "C"
+    },
+    "lat": 33.898083,
+    "lng": 133.197113
+  },
+  {
+    "id": "815",
+    "name": "今治市波方歴史民俗資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県今治市波方町樋口乙730-1",
+    "hours": "9:00〜17:00（※開館日限定の場合あり・事前確認推奨）",
+    "closed": "毎週月曜日（祝日の場合は翌日）・年末年始（12月29日〜1月3日）",
+    "description": "茅葺屋根の古民家と白壁2階建ての蔵の2棟からなり、波方町内の遺跡出土品や民具など約800点を展示する資料館です。白壁の蔵では波方町の遺跡から出土した縄文時代とみられる人骨を公開しているほか、旧波方町域の縄文土器・石器資料の収蔵拠点にもなっており、瀬戸内海沿岸の縄文文化を間近に感じられます。",
+    "copy": "白壁の蔵に眠る波方出土の縄文人骨資料",
+    "url": "https://www.city.imabari.ehime.jp/museum/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からのアクセス詳細は公式要確認",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "C"
+    },
+    "lat": 34.094391,
+    "lng": 132.945526
+  },
+  {
+    "id": "816",
+    "name": "魚島開発総合センター 魚島郷土資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県越智郡上島町魚島",
+    "hours": "離島施設のため来館前に上島町役場へ事前確認推奨",
+    "closed": "来館前に上島町役場へ事前確認推奨",
+    "description": "瀬戸内海に浮かぶ離島、上島町魚島の歴史と漁業文化を伝える郷土資料館です。昔の農具・民具や漁業に関する資料と並び、近隣の「高井神島」にある浦遺跡から出土した縄文時代後期の土器や隕石を展示しています。瀬戸内海の島嶼部にも縄文人が往来し暮らしていた証しを実物土器で確かめられる希少な施設です。",
+    "copy": "燧灘の離島で出会う高井神島の縄文土器",
+    "url": "https://www.iyokannet.jp/spot/3509",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "離島（上島町魚島）につき航路利用が必要（運航ダイヤは上島町公式にて要確認）",
+      "bus": "",
+      "car": "離島航路経由（※車両積載可否・港駐車場は航路案内を要確認）",
+      "rank": "C"
+    },
+    "lat": 34.177055,
+    "lng": 133.320114
+  },
+  {
+    "id": "817",
+    "name": "四万十町郷土資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県高岡郡四万十町大正32-1（轟公園隣接）",
+    "hours": "10:00〜15:00",
+    "closed": "月曜日・水曜日・木曜日・年末年始（12月29日〜1月3日）",
+    "description": "四万十川ほとりの轟公園に隣接する入館無料の資料館です。町指定有形文化財である「森駄場遺跡」出土の約1万年前の縄文草創期「小型有舌尖頭器」や、「木屋ヶ内遺跡」出土の縄文早期作製とみられる県下最大級「大型磨製石斧」（長さ23.6cm・重さ840g）をはじめ縄文土器片・石器を実物公開しています。",
+    "copy": "土佐大正駅5分、県下最大級の縄文石斧",
+    "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12542",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予土線「土佐大正」駅から徒歩約5分",
+      "bus": "",
+      "car": "高知自動車道「四万十町中央IC」から車で約25〜30分（道の駅四万十大正の向かい）",
+      "rank": "S"
+    },
+    "lat": 33.17458,
+    "lng": 132.960281
+  },
+  {
+    "id": "818",
+    "name": "高知市春野郷土資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県高知市春野町西分340",
+    "hours": "10:00〜18:00（土日は17:00まで）",
+    "closed": "毎週月曜日・毎月第3金曜日（8月除く）・祝日・年末年始（12月29日〜1月4日）",
+    "description": "高知市春野町の歴史と文化を伝える入館無料の資料館です。市内の「西分増井遺跡群」から出土した縄文時代の深鉢形縄文土器やサヌカイト製石鏃をはじめとする縄文石器・土器類を収蔵・公開しており、弥生土器や中世城跡資料とあわせて春野地域の縄文からの連続した歴史を実物資料で辿れます。",
+    "copy": "西分増井遺跡の縄文深鉢とサヌカイト鏃",
+    "url": "https://www.city.kochi.kochi.jp/site/kanko/haruokyodosiryokan.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からの路線バス詳細は公式要確認",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "C"
+    },
+    "lat": 33.500862,
+    "lng": 133.489136
+  },
+  {
+    "id": "819",
+    "name": "梼原町立歴史民俗資料館（梼原千百年物語り）",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県高岡郡梼原町梼原1428-1",
+    "hours": "9:00〜17:00（冬季12月〜3月中旬は10:00〜16:00）",
+    "closed": "年末年始",
+    "description": "四国山地の山間に息づく「津野山文化」を伝える歴史民俗資料館です。館内には縄文時代前期から各時代に至る町内出土の遺物や遺品、神楽をはじめとする信仰文化用具、生活民具など約6,000点が展示されています。標高の高い内陸部において縄文時代前期から連綿と営まれてきた人々の暮らしを一望できます。",
+    "copy": "雲の上の町に伝わる縄文前期からの遺物",
+    "url": "https://yusuhara-kumonoue-kanko.jp/spot/rekishiminzokushiryokan/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "山間部につき車での来館推奨",
+      "bus": "",
+      "car": "高知自動車道「須崎中央IC」から車で約60分",
+      "rank": "C"
+    },
+    "lat": 33.394676,
+    "lng": 132.931107
+  },
+  {
+    "id": "820",
+    "name": "越知町立横倉山自然の森博物館",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県高岡郡越知町越知丙737-12",
+    "hours": "公式サイトまたは電話にて事前確認推奨",
+    "closed": "公式サイトまたは電話にて事前確認推奨",
+    "description": "仁淀川中流域の横倉山エリアの自然と歴史を扱う博物館です。収蔵資料では旧石器・縄文・弥生・古墳時代から近現代に至る資料区分を体系的に整備しており、周辺岩陰遺跡の石材（蛇紋岩等）に関する考古学的な学術協力の実績も有します（※縄文実物の常設展示状況は来館前確認推奨）。",
+    "copy": "仁淀川流域の縄文遺物と自然史を収蔵",
+    "url": "https://www.yokogurayama-museum.jp/collection",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からの路線バス詳細は公式要確認",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "C"
+    },
+    "lat": 33.533382,
+    "lng": 133.242264
+  },
+  {
+    "id": "821",
+    "name": "四万十市郷土博物館",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県四万十市中村桜町2-1",
+    "hours": "公式サイトにて事前確認推奨",
+    "closed": "公式サイトにて事前確認推奨（※媒体により記載ゆれあり）",
+    "description": "四万十川下流域の歴史と自然を紹介する郷土博物館です。館内では四万十市内から出土した縄文時代・弥生時代の土器や石器をはじめ、約2,500年前に始まった稲作の痕跡から現代に至る地域史を展示しています。幡多地域の先史文化を宿毛エリアと併せて学べる拠点です。",
+    "copy": "四万十川下流域の縄文・弥生から現代へ",
+    "url": "https://kochi-tabi.jp/search_spot.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からのアクセス詳細は公式要確認",
+      "bus": "",
+      "car": "最寄りIC所要時間・駐車場詳細は公式要確認",
+      "rank": "B"
+    },
+    "lat": 32.995655,
+    "lng": 132.932816
+  },
+  {
+    "id": "822",
+    "name": "唐人駄場遺跡（唐人駄場遺跡 巨石群）",
+    "region": "ChugokuShikoku",
+    "prefecture": "高知県",
+    "address": "高知県土佐清水市松尾977",
+    "hours": "散策自由（見学無料）",
+    "closed": "無休",
+    "description": "足摺半島先端近くの標高の高い平坦地（駄場）に、高さ6〜7mに達する巨石群が林立する遺跡スポットです。周辺一帯では縄文時代早期から弥生時代にかけての石器や土器片が数多く出土しており、太古の人々が活動した痕跡が確認されています。散策自由で古代ロマンを体感できる整備済み現地です。",
+    "copy": "足摺の山上に広がる巨石群と縄文遺物地",
+    "url": "https://kochi-tabi.jp/kanko-campaign/interview/04/",
+    "thumbnail": "/images/survivor-icons/landmark_shrine.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "park",
+    "access": {
+      "train": "土佐くろしお鉄道「中村」駅よりバス利用",
+      "bus": "中村駅から高知西南交通バス（足摺岬行き）「唐人駄場入口」下車徒歩約30分",
+      "car": "高知自動車道「四万十町中央IC」から車で約2時間 / 駐車場あり（3台）",
+      "rank": "C"
+    },
+    "lat": 32.733238,
+    "lng": 132.984283
   }
 ]
