@@ -25177,5 +25177,715 @@
     },
     "lat": 32.733238,
     "lng": 132.984283
+  },
+  {
+    "id": "823",
+    "name": "小郡市埋蔵文化財調査センター（古代体験館おごおり）",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県小郡市三沢5147-3",
+    "hours": "9:00〜16:30",
+    "closed": "毎月第3日曜日・第3月曜日・年末年始（12月28日〜1月4日）",
+    "description": "丘陵団地開発に伴う発掘調査等で出土した小郡市内の考古資料を収蔵・公開する入館無料の埋蔵文化財センターです。展示室では市内の遺跡から発掘された土器などの遺物をもとに地域の歴史を紹介し、企画展や特別展も開催。体験学習室を備え、近隣の九州歴史資料館との併訪にも適します。",
+    "copy": "小郡の出土土器と古代を体験する拠点",
+    "url": "https://kodaitaiken-ogori.jp/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "体験可",
+      "駅チカ"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "西鉄天神大牟田線「三国が丘」駅から徒歩約10分",
+      "bus": "",
+      "car": "駐車場あり（久留米方面から車で約30分）",
+      "rank": "S"
+    },
+    "lat": 33.434696,
+    "lng": 130.557343
+  },
+  {
+    "id": "824",
+    "name": "久留米市埋蔵文化財センター",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県久留米市諏訪野町1830-6",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "土曜日・日曜日・祝日・年末年始",
+    "description": "久留米市内の発掘調査で出土した代表的な考古資料を、旧石器・縄文時代から昭和期まで時代順に紹介する常設展示室を備えています。縄文時代から江戸時代までの久留米の歴史を土器・石器などの実物遺物と解説パネルで通覧できるほか、久保遺跡の擬朝鮮系無文土器なども収蔵しています。",
+    "copy": "実物考古資料でたどる久留米の縄文",
+    "url": "https://www.city.kurume.fukuoka.jp/1080kankou/2015bunkazai/3020maibuncenter/2013-0620-0955-551.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ",
+      "平日のみ"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "西鉄天神大牟田線「西鉄久留米」駅から徒歩約10分",
+      "bus": "JR久留米駅・西鉄久留米駅から西鉄バス「税務署前」下車徒歩約3分",
+      "car": "九州自動車道「久留米IC」から国道322号・3号経由 / 隣接えーるピア駐車場利用可",
+      "rank": "C"
+    },
+    "lat": 33.306896,
+    "lng": 130.521423
+  },
+  {
+    "id": "825",
+    "name": "筑紫野市歴史博物館（ふるさと館ちくしの）",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県筑紫野市二日市南1-9-1（パープルプラザ内）",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週月曜日（祝日の場合は開館）・年末年始（12月28日〜1月4日）",
+    "description": "「交易と旅」を主題とする常設展示室で、旧石器時代から近世に至る筑紫野市内の出土遺物を時代別に公開しています。縄文展示コーナーでは縄文時代早期の土器や石鏃・石槍などの縄文石器が展示され、内陸交通の要衝として古くから人々が往来した地域の成り立ちを学べます。",
+    "copy": "筑紫野の縄文と交易を駅チカで学ぶ",
+    "url": "https://www.city.chikushino.fukuoka.jp/soshiki/48/3550.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR鹿児島本線「二日市」駅から徒歩約10分（西鉄「紫」駅も最寄り）",
+      "bus": "西鉄二日市駅からバス「パープルプラザ前」下車すぐ",
+      "car": "九州自動車道「筑紫野IC」から約5分 / 駐車場あり（パープルプラザ300台）",
+      "rank": "S"
+    },
+    "lat": 33.490829,
+    "lng": 130.519791
+  },
+  {
+    "id": "826",
+    "name": "飯塚市歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県飯塚市柏の森959-1",
+    "hours": "9:30〜17:00（入館は16:30まで）",
+    "closed": "毎週水曜日（祝日除く）・年末年始（12月29日〜1月3日）",
+    "description": "遠賀川流域・飯塚地方の考古資料と歴史文化を伝える市立資料館です。市指定有形文化財である「川島・殿ヶ浦出土縄文土器」をはじめ、地域の縄文時代から弥生時代（国指定重要文化財・立岩遺跡出土品等）へ連なる出土資料を収蔵・公開しており、筑豊エリアの先史文化を知る中核拠点です。",
+    "copy": "遠賀川流域の縄文土器と弥生の名品",
+    "url": "https://www.city.iizuka.lg.jp/site/rekishi/2842.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "重要文化財",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR福北ゆたか線「新飯塚」駅東口から徒歩約5分",
+      "bus": "西鉄バス「柏の森」下車徒歩約2分",
+      "car": "駐車場あり（普通車40台）",
+      "rank": "S"
+    },
+    "lat": 33.643051,
+    "lng": 130.697021
+  },
+  {
+    "id": "827",
+    "name": "海の道むなかた館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県宗像市深田588",
+    "hours": "9:00〜18:00",
+    "closed": "毎週月曜日（祝日の場合は翌平日）・年末年始（12月29日〜1月3日）",
+    "description": "宗像大社辺津宮に隣接し、世界遺産「『神宿る島』宗像・沖ノ島と関連遺産群」のガイダンス機能と宗像通史展示を兼ねる入館無料の施設です。常設展では「海の道」をテーマに宗像市内出土の縄文土器や弥生土器を公開しており、鐘崎貝塚を擁する宗像の海民史を学べます。勾玉づくり等の体験企画も実施。",
+    "copy": "海の民が育んだ宗像の縄文土器を体感",
+    "url": "https://www.city.munakata.lg.jp/searoad/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器",
+      "世界遺産",
+      "入館無料",
+      "体験可"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR鹿児島本線「東郷」駅よりバス利用",
+      "bus": "東郷駅宗像大社口より西鉄バス約11〜20分「宗像大社前」下車すぐ",
+      "car": "九州自動車道「若宮IC」から約20分、「古賀IC」から約25分 / 無料駐車場あり（114台）",
+      "rank": "B"
+    },
+    "lat": 33.833443,
+    "lng": 130.510941
+  },
+  {
+    "id": "828",
+    "name": "甘木歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県朝倉市甘木216-2",
+    "hours": "9:30〜16:30",
+    "closed": "毎週月曜日（祝日の場合は翌平日）・年末年始（12月28日〜1月4日）",
+    "description": "白壁土蔵風の意匠が特徴的な朝倉市立の入館無料資料館で、第2展示室に考古・歴史資料の常設展を設けています。甘木・朝倉地域の先史時代資料を展示しており、縄文時代の「畑田遺跡」で発見された支石墓をはじめ、立野遺跡の箱式石棺墓など地域の墓制や生活の変遷を学ぶことができます。",
+    "copy": "縄文の畑田遺跡を伝える朝倉の拠点",
+    "url": "https://www.city.asakura.lg.jp/site/amagihistory/3520.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅・バス詳細は公式サイトにて要確認",
+      "bus": "",
+      "car": "近隣に無料駐車場あり（※最寄りIC所要時間は要確認）",
+      "rank": "B"
+    },
+    "lat": 33.414879,
+    "lng": 130.659576
+  },
+  {
+    "id": "829",
+    "name": "鞍手町歴史民俗博物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県鞍手郡鞍手町大字小牧2097",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週月曜日・第3日曜日・祝日・年末年始（12月29日〜1月3日）",
+    "description": "考古・民俗・石炭を3本柱とする入館無料の総合博物館です。本館では縄文時代から江戸時代までの通史コーナーを設けて町内の縄文時代の遺跡・土器などを紹介しており、別館の炭鉱ジオラマや民俗展示とあわせ、遠賀川流域の暮らしの変遷を通覧できます。",
+    "copy": "縄文から炭鉱まで辿る鞍手の総合館",
+    "url": "https://www.town.kurate.lg.jp/syoukai/tyousya/rekisi.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "ジオラマ",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR筑豊本線「鞍手」駅から徒歩約15分",
+      "bus": "JR鞍手駅からコミュニティバス「スマイルバス」で約4分",
+      "car": "九州自動車道「鞍手IC」から約5分 / 駐車場あり",
+      "rank": "A"
+    },
+    "lat": 33.796379,
+    "lng": 130.697052
+  },
+  {
+    "id": "830",
+    "name": "中間市歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県中間市大字垣生660-1（中間市地域交流センター1階）",
+    "hours": "9:00〜18:00",
+    "closed": "毎週火曜日（祝日の場合は翌水曜）・年末年始（12月29日〜1月3日）",
+    "description": "中間市地域交流センター1階に併設され、市域の歴史を通史的に紹介する入館無料の資料館です。常設展示では中間市内で発見された化石や、縄文時代・弥生時代・古墳時代の出土品を多数公開しています。世界遺産「遠賀川水源地ポンプ室」の紹介展示も併設し、駅近で立ち寄りやすい拠点です。",
+    "copy": "駅徒歩5分で出会う中間市の縄文遺物",
+    "url": "https://www.city.nakama.lg.jp/site/education/1886.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR筑豊本線「筑前垣生」駅から徒歩約5分",
+      "bus": "",
+      "car": "駐車場あり（※最寄りIC所要時間は要確認）",
+      "rank": "S"
+    },
+    "lat": 33.817787,
+    "lng": 130.699615
+  },
+  {
+    "id": "831",
+    "name": "古賀市立歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県古賀市中央2-13-1（リーパスプラザこが2階）",
+    "hours": "10:00〜18:00（入館は17:30まで）",
+    "closed": "毎週月曜日（祝日の場合は翌平日）・年末年始（12月28日〜1月4日）",
+    "description": "複合文化施設「リーパスプラザこが」2階に位置し、古賀市内で発掘された埋蔵文化財や民俗資料を保存・公開する入館無料の資料館です。歴史コーナーでは旧石器・縄文時代から近現代に至る古賀の歩みを考古遺物や映像で分かりやすく紹介。JR古賀駅から徒歩8分とアクセスも良好です。",
+    "copy": "旧石器・縄文から辿る古賀の歴史拠点",
+    "url": "https://www.city.koga.fukuoka.jp/cityhall/work/bunka/bunkazai/001.php",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "旧石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR鹿児島本線「古賀」駅から徒歩約8分",
+      "bus": "",
+      "car": "リーパスプラザこが共用無料駐車場あり（80台）",
+      "rank": "S"
+    },
+    "lat": 33.732227,
+    "lng": 130.471375
+  },
+  {
+    "id": "832",
+    "name": "嘉麻市碓井郷土館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県嘉麻市上臼井767",
+    "hours": "9:30〜17:30（入館は17:00まで）",
+    "closed": "毎週月曜日（※祝日振替・年末年始は事前確認推奨）",
+    "description": "織田廣喜美術館との複合施設として開館した嘉麻市の入館無料資料館です。館内は歴史コーナーと民俗コーナーに分かれ、歴史コーナーでは縄文時代から近代にいたる嘉麻市の主要な歴史資料を見学できます。民俗コーナーでは珍しい「皿屋敷伝説」も映像で紹介しています。",
+    "copy": "嘉麻の縄文から近代を無料で学ぶ郷土館",
+    "url": "https://www.city.kama.lg.jp/soshiki/27/2935.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "内陸部立地のため車推奨（※公共交通詳細は要確認）",
+      "bus": "",
+      "car": "車でのアクセス推奨（※最寄りIC・駐車場詳細は要確認）",
+      "rank": "C"
+    },
+    "lat": 33.560463,
+    "lng": 130.708603
+  },
+  {
+    "id": "833",
+    "name": "小城市立歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県小城市小城町158-4（桜城館2階）",
+    "hours": "9:00〜17:00",
+    "closed": "毎週月曜日・祝日（一部祝日開館）・年末年始（12月29日〜1月4日）",
+    "description": "小城公園近くの複合施設「桜城館」2階にあり、旧石器・縄文時代から現代までの小城の歴史と文化を実物資料・模型・パネルで年代順に常設展示する入館無料の資料館です。冒頭の「小城の夜明け」コーナーで原始・古代の足跡を学べるほか、企画展示室では最新の発掘調査成果も紹介されます。",
+    "copy": "縄文から現代まで辿る小城の歴史拠点",
+    "url": "https://www.city.ogi.lg.jp/main.php/4989.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "旧石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR唐津線「小城」駅から徒歩約5分",
+      "bus": "",
+      "car": "長崎自動車道「小城スマートIC」から約10分 / 駐車場あり（30台）",
+      "rank": "S"
+    },
+    "lat": 33.287807,
+    "lng": 130.197754
+  },
+  {
+    "id": "834",
+    "name": "多久市郷土資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県多久市多久町1975（西渓公園内）",
+    "hours": "9:00〜16:00",
+    "closed": "毎週月曜日（祝日の場合は翌日）・年末年始（12月25日〜1月5日）",
+    "description": "西渓公園内に先覚者資料館・歴史民俗資料館と棟続きで建つ入館無料の資料館です。第1号展示室では約3000万年前の化石とともに石器時代から近代に至る多久の考古資料を常設展示しており、甕棺などの弥生資料のほか先史時代の歩みを無料で学べます。",
+    "copy": "西渓公園で石器時代からの多久を学ぶ",
+    "url": "https://www.city.taku.lg.jp/soshiki/20/2207.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR唐津線「多久」駅からバスまたはタクシーで約10分",
+      "bus": "",
+      "car": "長崎自動車道「多久IC」利用（※所要時間・駐車場台数は要確認）",
+      "rank": "B"
+    },
+    "lat": 33.257065,
+    "lng": 130.087662
+  },
+  {
+    "id": "835",
+    "name": "有田町歴史民俗資料館 西館",
+    "region": "KyushuOkinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県西松浦郡有田町立部乙2208-4",
+    "hours": "常時閉館中・見学は要事前予約（有田町歴史民俗資料館東館 0955-43-2678 へ予約）",
+    "closed": "常時閉館中（要事前予約）",
+    "description": "九州有数の黒曜石原産地「腰岳」を擁する有田町の考古・民俗資料を収蔵・展示する分館です。旧石器時代から縄文時代の黒曜石製石器や、縄文時代のカシノキの実が出土した「坂ノ下遺跡」の出土品を収蔵・展示しています。常時閉館中で東館への事前予約が必須です。",
+    "copy": "腰岳黒曜石と坂ノ下遺跡を伝える収蔵館",
+    "url": "https://www.town.arita.lg.jp/rekishi/list00659.html",
+    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
+    "tags": [
+      "石器",
+      "黒曜石",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "松浦鉄道西九州線「西有田」駅が最寄り（※徒歩分数要確認）",
+      "bus": "",
+      "car": "西九州自動車道「波佐見・有田IC」から車で約15分（JR有田駅から車で約10分） / 駐車場あり",
+      "rank": "C"
+    },
+    "lat": 33.211121,
+    "lng": 129.84903
+  },
+  {
+    "id": "836",
+    "name": "佐世保市岩下洞穴（岩下洞穴遺跡）",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県佐世保市松瀬町1385-5",
+    "hours": "見学自由（洞穴内部は保護柵のため立入不可）",
+    "closed": "無休",
+    "description": "相浦川左岸・石盛岳南斜面の標高約200mに開口する長崎県指定史跡の砂岩洞穴遺跡です。縄文草創期末の条痕文土器から前期の曽畑式土器までの土器変遷が解明され、20体超〜29体の埋葬人骨と炉跡が出土。洞穴内を居住区と墓域に使い分けていた縄文人の暮らしを現地で感じられます。",
+    "copy": "29体の人骨が眠った砂岩洞窟の聖地",
+    "url": "https://www.pref.nagasaki.jp/bunkadb/index.php/view/225",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "入館無料"
+    ],
+    "facilityType": "park",
+    "access": {
+      "train": "JR佐世保線「佐世保」駅よりバス利用",
+      "bus": "佐世保駅から西肥バス「天久保」行き等に乗車、「天久保」下車徒歩約5分",
+      "car": "車でのアクセス可（※最寄りIC・駐車場詳細は要確認）",
+      "rank": "B"
+    },
+    "lat": 33.217579,
+    "lng": 129.732773
+  },
+  {
+    "id": "837",
+    "name": "長崎市深堀貝塚遺跡資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市深堀町5-165",
+    "hours": "9:00〜17:00",
+    "closed": "年末年始（12月29日〜1月4日）",
+    "description": "長崎半島西海岸を代表する砂丘遺跡「深堀貝塚（深堀遺跡）」の入館無料現地資料館です。館内では縄文時代や弥生時代の土器・石器をはじめとする出土品を展示するほか、遺跡調査や発掘方法も解説。屋外には古墳時代の箱式石棺も公開されています。",
+    "copy": "西海岸砂丘の貝塚遺物を伝える現地館",
+    "url": "https://nagasaki-bunkanet.jp/institution/%E9%95%B7%E5%B4%8E%E5%B8%82%E6%B7%B1%E5%A0%80%E8%B2%9D%E5%A1%9A%E9%81%BA%E8%B7%A1%E8%B3%87%E6%96%99%E9%A4%A8/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "JR「長崎」駅よりバス利用",
+      "bus": "長崎駅前南口より長崎バス「深堀」または「恵里」行き約35分「深堀」下車徒歩約3分",
+      "car": "駐車場の有無・大型車進入可否は事前確認推奨",
+      "rank": "B"
+    },
+    "lat": 32.683128,
+    "lng": 129.799896
+  },
+  {
+    "id": "838",
+    "name": "長崎市歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市平野町7-8（長崎市平和会館内）",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週月曜日・年末年始（12月29日〜1月3日）",
+    "description": "長崎市平和会館内に開設され、市内の考古資料と民俗資料を収蔵・公開する入館無料の体験配慮型資料館です。近世・昭和の暮らしや出島模型とともに、長崎の遺跡から発掘された旧石器時代から近世に至る土器・石器を展示。資料に触れて学べる体験学習室も備えています。",
+    "copy": "触れて学ぶ長崎の考古資料と暮らし",
+    "url": "https://www.city.nagasaki.lg.jp/page/2482.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "体験可",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "長崎電気軌道（路面電車）「原爆資料館」電停下車徒歩約5分",
+      "bus": "長崎駅前から長崎バス約7分「原爆資料館」下車徒歩約6分",
+      "car": "平和会館有料駐車場あり（普通車71台）",
+      "rank": "S"
+    },
+    "lat": 32.77227,
+    "lng": 129.864166
+  },
+  {
+    "id": "839",
+    "name": "諫早市美術・歴史館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県諫早市東小路町2-33",
+    "hours": "10:00〜18:00（最終入場17:30）",
+    "closed": "毎週火曜日（祝日の場合は翌日）・年末年始（12月29日〜1月3日）・特別整理期間",
+    "description": "美術館と博物館の機能を併せ持つ諫早市のミュージアムです。常設展示「諫早の歴史」の考古資料コーナーでは、大村湾の伊木力遺跡（轟式・曽畑式土器、骨角器等）や橘湾の有喜貝塚、有明海の西常盤貝塚など3つの海を介した諫早の縄文・古代文化をデジタル年表や出土品で紹介しています。",
+    "copy": "3つの海を望む諫早の縄文文化を紹介",
+    "url": "https://www.city.isahaya.nagasaki.jp/site/bireki/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "石器",
+      "貝塚",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "島原鉄道「本諫早」駅から徒歩約5分（JR「諫早」駅から徒歩約20分）",
+      "bus": "長崎県営バス「諫早公園」下車徒歩約5分",
+      "car": "長崎自動車道「諫早IC」から車で約10分 / 無料駐車場あり（30台）",
+      "rank": "S"
+    },
+    "lat": 32.84351,
+    "lng": 130.049957
+  },
+  {
+    "id": "840",
+    "name": "深江埋蔵文化財・噴火災害資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県南島原市深江町戊2102",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週火曜日・年末年始（12月29日〜1月3日）",
+    "description": "水無川上流の旧大野木場小学校被災校舎に隣接する南島原市の資料館です。雲仙普賢岳の噴火災害に関する展示とあわせ、深江町内で出土した縄文・弥生時代の土器などの考古資料を常設展示し、火山とともに生きた島原半島の先史時代の暮らしを伝えています。",
+    "copy": "雲仙麓の縄文・弥生と火山災害を学ぶ",
+    "url": "https://www.city.minamishimabara.lg.jp/kiji0036501/index.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "島鉄バス利用または車推奨",
+      "bus": "島鉄バス「記念碑前」下車徒歩約15〜20分",
+      "car": "島原駅から車で約15分 / 無料駐車場あり（5台）",
+      "rank": "C"
+    },
+    "lat": 32.738842,
+    "lng": 130.331787
+  },
+  {
+    "id": "841",
+    "name": "波佐見町歴史文化交流館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県東彼杵郡波佐見町湯無田郷1010-1",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週火曜日（祝日の場合は翌平日）・年末年始（12月29日〜1月3日）",
+    "description": "波佐見焼製造で栄えた旧橋本家住宅を再生し、庭園やカフェを併設する入館無料の歴史文化拠点です。常設展示ではやきもの文化の原点に先立つ原始・古代の歩みを取り上げ、平野郷栗林遺跡のナイフ形石器類とともに「稗木場郷山角遺跡」出土の縄文土器を展示しています。",
+    "copy": "山角遺跡の縄文土器と波佐見の原点",
+    "url": "https://www.town.hasami.lg.jp/rekishi/default.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "車でのアクセス推奨（※公共交通詳細は要確認）",
+      "bus": "",
+      "car": "西九州自動車道「波佐見・有田IC」から車で約10分 / 駐車場あり（17台）",
+      "rank": "B"
+    },
+    "lat": 33.148411,
+    "lng": 129.915741
+  },
+  {
+    "id": "842",
+    "name": "東彼杵町歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県東彼杵郡東彼杵町彼杵宿郷437-1",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週火曜日・年末年始（12月29日〜1月3日）",
+    "description": "大村湾東岸・東彼杵町の歴史を2階常設展示室の7つのコーナーで紐解く入館無料の資料館です。冒頭の「ふるさとのあけぼの」では、1万年以上前の旧石器時代から縄文・弥生時代に至る石匙などの石器類や大村湾周辺の立体模型を通じて古代彼杵の暮らしを学べます。",
+    "copy": "旧石器・縄文の石匙から辿る彼杵の原点",
+    "url": "https://rekishi-higashisonogi.jp/rekisikan.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "石器",
+      "旧石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR大村線「彼杵」駅から徒歩約10分",
+      "bus": "",
+      "car": "長崎自動車道「東彼杵IC」から国道205号線経由約200m",
+      "rank": "S"
+    },
+    "lat": 33.034931,
+    "lng": 129.928406
+  },
+  {
+    "id": "843",
+    "name": "宇久島資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県佐世保市宇久町平2386",
+    "hours": "9:00〜17:00（※平日の観覧は宇久地区コミュニティセンターへ要事前申込・土日祝は開館）",
+    "closed": "お盆（8月13日〜15日）・年末年始（※平日は要事前申込）",
+    "description": "五島列島最北端・宇久島の歴史と伝統文化を継承する佐世保市立の資料館です。島内各地の遺跡から出土した縄文時代や弥生時代の埋蔵文化財を保存展示しており、旧石器時代の細石刀や弥生時代の甕棺、倭寇時代の青磁・白磁など離島ならではの考古資料を通覧できます。",
+    "copy": "五島最北端・宇久島の縄文文化を継承",
+    "url": "https://www.city.sasebo.lg.jp/benrimap/shisetsu/kyoiku/263.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "離島につき佐世保港または博多港よりフェリー・高速船で「宇久平港」下船",
+      "bus": "",
+      "car": "宇久島内車移動 / 駐車場あり",
+      "rank": "C"
+    },
+    "lat": 33.264362,
+    "lng": 129.128876
+  },
+  {
+    "id": "844",
+    "name": "大分県立歴史博物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県宇佐市大字高森字京塚（宇佐風土記の丘内）",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週月曜日（祝日の場合は翌平日）・年末年始（12月28日〜1月4日）",
+    "description": "国指定史跡・川部高森古墳群を含む「宇佐風土記の丘」に建つ県立博物館です。常設展「豊の国・おおいたの歴史と文化」の「生・死・いのり」コーナーでは、大分から発掘された縄文時代の資料や古代人の祭祀・埋葬の変遷を紹介。富貴寺大堂の実物大模型も見どころです。",
+    "copy": "生・死・祈りで紐解く大分の縄文世界",
+    "url": "https://www.pref.oita.jp/site/rekishihakubutsukan/",
+    "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「柳ヶ浦」駅・豊前長洲駅から車で約5分、「宇佐」駅から車で約10分",
+      "bus": "",
+      "car": "東九州自動車道「宇佐IC」から約12分 / 無料駐車場あり（150台）",
+      "rank": "B"
+    },
+    "lat": 33.544495,
+    "lng": 131.370758
+  },
+  {
+    "id": "845",
+    "name": "日本遺産センター 耶馬渓風物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県中津市本耶馬渓町曽木2193-1（道の駅「耶馬トピア」内）",
+    "hours": "9:00〜17:00",
+    "closed": "年末年始（12月29日〜1月3日）",
+    "description": "青の洞門や競秀峰に近い道の駅「耶馬トピア」内に位置する入館無料の資料館兼日本遺産センターです。館内では縄文時代の洞穴遺跡「枌洞穴」から発見された埋葬人骨出土状況のレプリカや土器・石器が紹介され、耶馬渓の歴史と渓谷文化を学べます。",
+    "copy": "枌洞穴の縄文人骨展示と渓谷の記憶",
+    "url": "https://www.city-nakatsu.jp/doc/2015032000841/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「中津」駅よりバス利用（車で約20分）",
+      "bus": "中津駅からバス「中学校前」下車すぐ",
+      "car": "東九州自動車道「宇佐IC」から車で約40分 / 道の駅「耶馬トピア」駐車場利用可",
+      "rank": "C"
+    },
+    "lat": 33.498856,
+    "lng": 131.159592
+  },
+  {
+    "id": "846",
+    "name": "佐伯市歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県佐伯市大手町1-2-25",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "毎週月曜日（祝日の場合は翌日）・年末年始（12月29日〜1月3日）",
+    "description": "佐伯市の歴史資料を保存・公開する市立歴史資料館です。エントランスホールを活用した「原始・古代のさいき」展示では、旧石器〜縄文時代、弥生時代、古墳時代、古代の4区分で大分県南部の歴史のあけぼのを紹介。中世以降の通史展示とあわせ地域の文化財を体系的に学べます。",
+    "copy": "旧石器・縄文から始まる佐伯の通史",
+    "url": "https://www.city.saiki.oita.jp/rekishi/kiji0032888/index.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「佐伯」駅から車で約5分",
+      "bus": "",
+      "car": "東九州自動車道「佐伯IC」から車で約15分 / 駐車場あり（大手町駐車場135台）",
+      "rank": "B"
+    },
+    "lat": 32.9566,
+    "lng": 131.8927
+  },
+  {
+    "id": "847",
+    "name": "日田市埋蔵文化財センター",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県日田市大字友田2893-44",
+    "hours": "9:00〜16:00",
+    "closed": "土曜日・日曜日・祝日・年末年始（12月29日〜1月3日）",
+    "description": "旧石器時代から江戸時代に至る約380か所の遺跡が確認されている日田盆地の発掘調査・資料保管を担う入館無料の市立センターです。展示室では市内遺跡の出土遺物を用いた通史常設展や速報展を公開し、火おこしや発掘調査の体験教室も積極的に展開しています。",
+    "copy": "日田盆地380遺跡の歩みを伝える拠点",
+    "url": "https://www.city.hita.oita.jp/soshiki/29/3010.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "体験可",
+      "平日のみ"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR久大本線「日田」駅から徒歩約15分（※平日のみ開館）",
+      "bus": "",
+      "car": "駐車場あり（萩尾公園駐車場上）",
+      "rank": "C"
+    },
+    "lat": 33.328533,
+    "lng": 130.892075
+  },
+  {
+    "id": "848",
+    "name": "別府大学附属博物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県別府市桜ケ丘5-2（別府大学33号館）",
+    "hours": "9:00〜16:00",
+    "closed": "土曜日・日曜日・祝日・年末年始・大学休業日",
+    "description": "別府大学の教員と学生が大分県内をはじめ九州各地で発掘・収集してきた考古資料を常設展示する入館無料の大学博物館です。本館では九州の歴史を俯瞰する土器・石器・甕棺などを学術研究成果とあわせて公開しています（※専用駐車場がないため公共交通利用必須）。",
+    "copy": "大分・九州の考古学を支える大学博物館",
+    "url": "https://www.beppu-u.ac.jp/research/institutions/museum/",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "駅チカ",
+      "平日のみ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「別府大学」駅から徒歩約10分（※平日のみ開館）",
+      "bus": "",
+      "car": "専用駐車場・駐輪場なし（公共交通機関利用必須）",
+      "rank": "C"
+    },
+    "lat": 33.31152,
+    "lng": 131.486862
   }
 ]
