@@ -28,6 +28,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-e5cb872f78a7",
+    "title": "遺跡の学び館 冬休み!古代体験ひろば (盛岡市遺跡の学び館)",
+    "date_start": "2026-08-29",
+    "date_end": "2027-03-31",
+    "location_id": "027",
+    "facility_name": "阿久遺跡",
+    "prefecture": "長野県",
+    "region": "Chubu",
+    "url": "https://online.bunka.go.jp/museums/detail/13581#event",
+    "category": "体験イベント",
+    "description": "遺跡の学び館　冬休み!古代体験ひろば",
+    "source": "official"
+  },
+  {
     "id": "evt-web-1cfb7bbeb8dd",
     "title": "館長講座第3回「山梨県における縄文時代の歴史と文化」",
     "date_start": "2026-08-30",
@@ -385,6 +399,34 @@
     "url": "https://www.city.chitose.lg.jp/c40/1002692/1002693/1002695/1007117.html",
     "category": "企画展",
     "description": "千歳市では、市街地から市郊外の大規模農地に至るまで、広い範囲で遺跡が見つかって言います。",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-49d5386e9dc0",
+    "title": "2027年1月17日(日)開催 【埋文講座】カタチを録（と）る～調査員の遺跡計測略史～",
+    "date_start": "2026-12-24",
+    "date_end": "2027-01-17",
+    "location_id": "229",
+    "facility_name": "宮崎県埋蔵文化財センター 分館",
+    "prefecture": "宮崎県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.miyazaki-archive.jp/maibun/wn/11150.html/2026%e5%b9%b46%e6%9c%8821%e6%97%a5%e6%97%a5%e9%96%8b%e5%82%ac%e3%80%80%e3%80%90%e5%9f%8b%e6%96%87%e8%ac%9b%e5%ba%a7%e3%80%91%e6%9d%b1%e7%95%a6%e5%8e%9f%e7%ac%ac%ef%bc%91%e9%81%ba%e8%b7%a1%ef%bc%88/",
+    "category": "講演会",
+    "description": "2027年1月17日(日)開催　【埋文講座】カタチを録（と）る～調査員の遺跡計測略史～のお知らせ / 宮崎県埋蔵文化財センター",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-f65c54f9ff9d",
+    "title": "令和8年度まいぶん講演会 岩地遺跡が語る古代各務郡",
+    "date_start": "2026-12-24",
+    "date_end": "2027-02-13",
+    "location_id": "405",
+    "facility_name": "各務原市埋蔵文化財調査センター",
+    "prefecture": "岐阜県",
+    "region": "Chubu",
+    "url": "https://www.city.kakamigahara.lg.jp/kankobunka/1010039/maibun/1005284/1026277.html",
+    "category": "講演会",
+    "description": "岩地遺跡は、各務原市那加土山町から岩地町にかけて広がる遺跡です。令和7年度に発掘調査を行い、この遺跡で初めて奈良・平安時代の集落跡が見つかりました。岩地遺跡の調査成果と、前後する時期の芥見町屋遺跡や美濃須衛古窯址群の一つである老洞古窯跡の調査成果から、古代の各務郡について考えます。発掘調査に従事した長屋氏の臨場感あふれ",
     "source": "official"
   },
   {
