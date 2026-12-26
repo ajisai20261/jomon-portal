@@ -472,6 +472,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-76de270b23b5",
+    "title": "予告 企画展示 トピックス展 「酒々井南部地区の遺跡展」縄文の華・古代の謎 日程 2027年01月09日（土）～2027年02月14日（日）",
+    "date_start": "2027-01-09",
+    "date_end": "2027-02-14",
+    "location_id": "327",
+    "facility_name": "千葉県立中央博物館",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "url": "https://www.chiba-muse.or.jp/NATURAL/exhibition/events/event-20331/",
+    "category": "企画展",
+    "description": "予告 企画展示 トピックス展 「酒々井南部地区の遺跡展」縄文の華・古代の謎 日程 2027年01月09日（土）～2027年02月14日（日）",
+    "source": "official"
+  },
+  {
     "id": "evt-x-2128778998163673178",
     "title": "門沢橋出土品整理室見学会",
     "date_start": "2027-01-23",
@@ -662,6 +676,20 @@
     "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%96%99%e7%90%86%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8f%82%e5%8a%a0%e8%80%85%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
     "category": "イベント",
     "description": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
+    "source": "official"
+  },
+  {
+    "id": "evt-web-9160edbcff74",
+    "title": "「下原洞穴遺跡シンポジウム」開催について",
+    "date_start": "2027-03-01",
+    "date_end": "2027-03-01",
+    "location_id": "861",
+    "facility_name": "天城町歴史文化産業科学資料センター「ユイの館」",
+    "prefecture": "鹿児島県",
+    "region": "KyushuOkinawa",
+    "url": "https://www.town.amagi.lg.jp/docs/5073.html",
+    "category": "講演会",
+    "description": "3月1日(日)14時より、天城町防災センターにて 『下原洞穴遺跡シンポジウム』 を開催します！",
     "source": "official"
   },
   {
