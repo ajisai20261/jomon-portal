@@ -199,11 +199,18 @@ async function main() {
     pickedId = nextEvent.id;
     tweetText = buildEventTweet(nextEvent);
   } else if (facilities.length > 0) {
-    // 未投稿イベントがなければ全国106カ所から未投稿の遺跡をピックアップ
-    let unpostedFacilities = facilities.filter((f) => !postedFacilityIds.has(f.id));
+    // 未投稿イベントがなければ見学可能な主要施設から未投稿の遺跡をピックアップ（archive / marker / 閉館・休館中は除外）
+    const pickupPool = facilities.filter(
+      (f) =>
+        f.facilityType !== 'archive' &&
+        f.facilityType !== 'marker' &&
+        !(Array.isArray(f.tags) && (f.tags.includes('閉館') || f.tags.includes('休館中')))
+    );
+    const basePool = pickupPool.length > 0 ? pickupPool : facilities;
+    let unpostedFacilities = basePool.filter((f) => !postedFacilityIds.has(f.id));
     if (unpostedFacilities.length === 0) {
       postedFacilityIds.clear();
-      unpostedFacilities = facilities;
+      unpostedFacilities = basePool;
     }
     const picked = unpostedFacilities[Math.floor(Math.random() * unpostedFacilities.length)];
     pickedType = 'facility';
