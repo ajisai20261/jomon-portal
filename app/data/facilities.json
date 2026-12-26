@@ -27617,5 +27617,576 @@
     },
     "lat": 26.709902,
     "lng": 127.770721
+  },
+  {
+    "id": "912",
+    "name": "黒部市歴史民俗資料館（うなづき友学館）",
+    "region": "Chubu",
+    "prefecture": "富山県",
+    "address": "富山県黒部市宇奈月町下立682番地",
+    "hours": "9:00〜18:00（最終入館17:30）",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日の翌日、毎月最終木曜、年末年始（12/29〜1/4）",
+    "description": "図書館を併設する黒部市の歴史民俗拠点です。常設展示では縄文時代中期〜晩期の段丘上遺跡である愛本新遺跡出土の土器・石器を展示するほか、数千点に及ぶ縄文資料「佐度コレクション」を収蔵し、黒部川流域のジオサイト資料も併せて鑑賞できます。",
+    "copy": "黒部川の段丘に息づく愛本新遺跡の縄文",
+    "url": "https://www.city.kurobe.toyama.jp/contents/yuugakukan/",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "富山地方鉄道本線「下立駅」から徒歩約5分",
+      "bus": "",
+      "car": "北陸自動車道「黒部IC」から車で約5分（無料駐車場あり）",
+      "rank": "S"
+    },
+    "lat": 36.860863,
+    "lng": 137.541351
+  },
+  {
+    "id": "913",
+    "name": "ふるさと創修館",
+    "region": "Chubu",
+    "prefecture": "石川県",
+    "address": "石川県鹿島郡中能登町一青こ部19番地1",
+    "hours": "9:00〜22:00（※夜間利用がない場合は19:00まで）",
+    "closed": "毎週火曜、祝日、年末年始（12/28〜1/4）",
+    "description": "中能登町の曳山祭事や生活文化を伝える郷土資料館です。1階の曳山・郷土資料展示室では、迫力ある本物の曳山や農機具・民具とともに、中能登町内から出土した縄文式土器や弥生式土器が常設展示され、町の古代からの歩みを辿れます。",
+    "copy": "曳山と能登の縄文・弥生土器に出会う館",
+    "url": "https://www.town.nakanoto.ishikawa.jp/soshiki/shougaigakushuu/3/1_1/1_1/1377.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR七尾線「能登二宮駅」または「良川駅」から車で約5分",
+      "bus": "",
+      "car": "駐車場20台無料（大型車可）",
+      "rank": "B"
+    },
+    "lat": 36.986633,
+    "lng": 136.904205
+  },
+  {
+    "id": "914",
+    "name": "白山市立博物館",
+    "region": "Chubu",
+    "prefecture": "石川県",
+    "address": "石川県白山市西新町168番地1",
+    "hours": "9:00〜16:30（最終入館16:00）",
+    "closed": "毎週月曜（祝休日は翌平日）、年末年始、特別整理期間",
+    "description": "白山市の歴史文化と白山手取川ジオパークを紹介する総合博物館です。2階常設展では市史跡・吉野ノミタニ遺跡（縄文中期後半〜後期前半）や旭遺跡出土の縄文土器を展示するほか、松任海岸沖合で発見された約8,000年前の「松任沖海底林の樹幹」を公開しています。",
+    "copy": "海底林と吉野ノミタニ土器が語る縄文",
+    "url": "https://www.hakusan-museum.jp/hakubutukan/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_jade_coast.png",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "IRいしかわ鉄道「松任駅」から徒歩約5分",
+      "bus": "",
+      "car": "北陸自動車道「白山IC」から国道157号線経由で約10分（駐車場50台）",
+      "rank": "S"
+    },
+    "lat": 36.524601,
+    "lng": 136.563461
+  },
+  {
+    "id": "915",
+    "name": "内灘町歴史民俗資料館「風と砂の館」",
+    "region": "Chubu",
+    "prefecture": "石川県",
+    "address": "石川県河北郡内灘町字宮坂に455番地",
+    "hours": "10:00〜17:00（最終入館16:30）",
+    "closed": "毎週火曜（祝日の場合は翌日）、年末年始（12/29〜1/3）",
+    "description": "内灘砂丘と河北潟が育んだ風土と歴史を4つの展示室で紹介する資料館です。「内灘の民俗と歴史」コーナーでは町内出土の縄文土器・弥生土器も地域通史の一部として展示され、砂丘と潟に育まれた地域の歩みを辿ることができます。",
+    "copy": "砂丘と潟の歩みを縄文土器から辿る館",
+    "url": "https://www.town.uchinada.lg.jp/soshiki/rekimin/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "北陸鉄道浅野川線「内灘駅」から北鉄バス約20分「内灘町福祉センター」下車すぐ",
+      "bus": "",
+      "car": "北陸自動車道「金沢東IC」から車で約20分（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 36.66243,
+    "lng": 136.654022
+  },
+  {
+    "id": "916",
+    "name": "かほくふるさと展示室",
+    "region": "Chubu",
+    "prefecture": "石川県",
+    "address": "石川県かほく市白尾ム1-3（うみっこらんど七塚「海と渚の博物館」内）",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝祭日の場合は翌平日）、年末年始等",
+    "description": "「海と渚の博物館」に併設された市の郷土・考古展示室です。日本海沿いの古砂丘・新砂丘の形成と縄文前期〜後期の土器包含層を示す地層資料とともに、縄文時代中期中葉〜弥生・古墳時代の土器などの出土品を常設展示しています。",
+    "copy": "砂丘の地層と縄文土器で学ぶ海辺の歴史",
+    "url": "https://www.city.kahoku.lg.jp/shisetu/070/d000586.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR七尾線「宇野気駅」等よりタクシー・車利用（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "のと里山海道「白尾IC」周辺（駐車場あり・詳細は公式サイト要確認）",
+      "rank": "B"
+    },
+    "lat": 36.71204,
+    "lng": 136.681427
+  },
+  {
+    "id": "917",
+    "name": "穴水町歴史民俗資料館",
+    "region": "Chubu",
+    "prefecture": "石川県",
+    "address": "石川県鳳珠郡穴水町字川島ラの197の15",
+    "hours": "【現在休館中】（再開時期は町公式サイト要確認／通常時10:00〜16:00）",
+    "closed": "現在休館中（通常時は毎週月曜・祝日・年末年始休）",
+    "description": "1974年完成、能登半島内浦に位置する穴水町の歴史・文化を伝える資料館（長家史料館併設）です。縄文時代から近代に至る歴史資料を常設展示し、町内各地から出土した縄文時代の土器をはじめとする考古資料を収蔵・展示していましたが、現在休館中です。",
+    "copy": "能登内浦の縄文土器を伝える歴史館",
+    "url": "https://www.town.anamizu.lg.jp/page/100476.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "のと鉄道七尾線「穴水駅」から徒歩約15〜20分",
+      "bus": "",
+      "car": "のと鉄道穴水駅から車で約4分",
+      "rank": "B"
+    },
+    "lat": 37.22892,
+    "lng": 136.913788
+  },
+  {
+    "id": "918",
+    "name": "坂井市龍翔博物館",
+    "region": "Chubu",
+    "prefecture": "福井県",
+    "address": "福井県坂井市三国町緑ケ丘4-2-1",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週水曜（祝日の場合は翌日）、年末年始（12/29〜1/3）、展示替期間",
+    "description": "明治期の五層八角形洋風校舎「龍翔小学校」の外観を模した総合博物館（2023年リニューアル）です。2階常設展示室の通史コーナーでは縄文時代から現代までの坂井市の変遷を辿り、市内出土の縄文土器やミニチュア模型を展示しています。",
+    "copy": "八角洋館で辿る坂井の縄文と湊町の歴史",
+    "url": "https://ryusho-museum.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "えちぜん鉄道三国芦原線「三国駅」等よりアクセス（詳細は公式HP要確認）",
+      "bus": "",
+      "car": "専用無料駐車場140台・バス専用駐車場あり",
+      "rank": "B"
+    },
+    "lat": 36.2197,
+    "lng": 136.152252
+  },
+  {
+    "id": "919",
+    "name": "鯖江市まなべの館",
+    "region": "Chubu",
+    "prefecture": "福井県",
+    "address": "福井県鯖江市長泉寺町1丁目9-20",
+    "hours": "開館時間・観覧料の最新詳細は公式サイト要確認",
+    "closed": "最新休館日は公式サイト要確認",
+    "description": "日本の歴史公園百選「西山公園」の一角に建つ歴史・美術博物館です。2階常設展示室の考古コーナーでは、1万年以上前に遡る鯖江の原始時代から近世までの考古資料として周辺の縄文遺跡出土土器や古墳・墳墓群出土品を紹介しています。",
+    "copy": "1万年の時を遡る鯖江の縄文・古代資料",
+    "url": "https://www.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/josetsuten/manabe-josetsuten.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "福井鉄道福武線「西山公園駅」等よりアクセス（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "無料駐車場（普通車30台）あり",
+      "rank": "B"
+    },
+    "lat": 35.953541,
+    "lng": 136.183746
+  },
+  {
+    "id": "920",
+    "name": "高浜町郷土資料館",
+    "region": "Chubu",
+    "prefecture": "福井県",
+    "address": "福井県大飯郡高浜町南団地1-14-1",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週火曜（祝日の場合は直後の平日）、年末年始（12/28〜1/4）",
+    "description": "若狭高浜の歴史と文化を紹介する資料館です。第2展示室では縄文時代から奈良・平安時代までの町内遺跡出土の実物資料を通史的に常設展示しており、土器製塩ジオラマや古墳石室模型と併せて若狭湾岸の古代史を体感できます。",
+    "copy": "若狭高浜の縄文から古代海人文化を体感",
+    "url": "https://www.town.takahama.fukui.jp/page/kyouiku/siryoukan.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR小浜線「若狭高浜駅」から徒歩約8分",
+      "bus": "",
+      "car": "舞鶴若狭自動車道「大飯高浜IC」から車で約15分（駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 35.485195,
+    "lng": 135.545135
+  },
+  {
+    "id": "921",
+    "name": "美浜町歴史文化館",
+    "region": "Chubu",
+    "prefecture": "福井県",
+    "address": "福井県三方郡美浜町河原市8-8",
+    "hours": "9:00〜17:00（最終入室16:30）",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日の翌日、年末年始（12/29〜1/3）",
+    "description": "若狭路・三方五湖エリアの美浜町に2016年開館した歴史・考古資料館です。縄文時代まで遡る文化財や町内古代遺跡から出土した豊富な考古資料、生活民具を常設公開し、縄文時代から現代までの町の歩みを紹介しています。",
+    "copy": "三方五湖の風土と縄文からの歩みを学ぶ",
+    "url": "https://www.town.fukui-mihama.lg.jp/soshiki/29/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_lake.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR小浜線「美浜駅」から徒歩約25分、または福井鉄道バス「美浜農協前」下車徒歩約7分",
+      "bus": "",
+      "car": "舞鶴若狭自動車道「若狭美浜IC」から車で約5〜10分（駐車場10台）",
+      "rank": "B"
+    },
+    "lat": 35.605213,
+    "lng": 135.943039
+  },
+  {
+    "id": "922",
+    "name": "敦賀市立博物館",
+    "region": "Chubu",
+    "prefecture": "福井県",
+    "address": "福井県敦賀市相生町7-8",
+    "hours": "開館時間・休館日の詳細は公式サイト要確認",
+    "closed": "最新休館日は公式サイト要確認",
+    "description": "1927年竣工の旧大和田銀行本店（市指定文化財）を活用した歴史・美術博物館です。2階常設展「みなと敦賀を彩る歴史と文化」では野坂岳出土の旧石器時代ナイフ形石器や縄文・弥生・古墳時代の土器などを通史の一部として展示しています。",
+    "copy": "旧銀行建築で辿る敦賀の原始・縄文と港",
+    "url": "https://tsuruga-municipal-museum.jp/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「敦賀駅」より路線バス等利用（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "北陸自動車道「敦賀IC」より車アクセス（詳細は公式サイト要確認）",
+      "rank": "B"
+    },
+    "lat": 35.656494,
+    "lng": 136.068817
+  },
+  {
+    "id": "923",
+    "name": "柏崎市立博物館",
+    "region": "Chubu",
+    "prefecture": "新潟県",
+    "address": "新潟県柏崎市緑町8-35（赤坂山公園内）",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "最新休館日は公式サイト要確認",
+    "description": "赤坂山公園内に位置する総合博物館です。人文展示室（考古展示室）では約1万年前の縄文時代へと遡る柏崎の歴史を縄文土器などで紹介しており、2025年3月に新潟県有形文化財に指定された縄文前期「鍋屋町遺跡出土品（鍋屋町式土器）」の収蔵・発信拠点です。",
+    "copy": "1万年の時空を遡る鍋屋町式土器の拠点",
+    "url": "https://www.city.kashiwazaki.lg.jp/k_museum/index.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR信越本線「柏崎駅」より路線バス等利用（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "北陸自動車道「柏崎IC」より車アクセス（赤坂山公園駐車場利用）",
+      "rank": "B"
+    },
+    "lat": 37.359055,
+    "lng": 138.542023
+  },
+  {
+    "id": "924",
+    "name": "甲府市藤村記念館",
+    "region": "Chubu",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市北口2-2-1（アシストエンジニアリング よっちゃばれ広場内）",
+    "hours": "9:00〜17:00（入館無料）",
+    "closed": "毎週月曜（祝日の場合は翌日）、年末年始",
+    "description": "明治8年建築の擬洋風校舎（旧睦沢学校）を移築復元した歴史・考古資料館です。日本遺産「星降る中部高地の縄文世界」構成文化財であり「三十三番土偶札所巡り」の対象でもある「人面装飾付深鉢形土器」を、甲府駅北口広場直結の好立地で無料鑑賞できます。",
+    "copy": "駅前洋館で会える日本遺産の人面土器",
+    "url": "https://www.city.kofu.lg.jp/k096/p003017.html",
+    "thumbnail": "/images/survivor-icons/landmark_togariishi.png",
+    "tags": [
+      "土器",
+      "土偶",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR中央本線・身延線「甲府駅」北口駅前広場内（駅直結・すぐ）",
+      "bus": "",
+      "car": "周辺コインパーキング利用（専用駐車場なし）",
+      "rank": "S"
+    },
+    "lat": 35.667709,
+    "lng": 138.570145
+  },
+  {
+    "id": "925",
+    "name": "津金学校（旧須玉歴史資料館）",
+    "region": "Chubu",
+    "prefecture": "山梨県",
+    "address": "山梨県北杜市須玉町下津金2963",
+    "hours": "9:30〜17:00（最終入館16:30）",
+    "closed": "毎週水曜、年末年始",
+    "description": "明治8年建築の擬洋風校舎を活用した歴史・教育資料館です。常設展示室に「縄文時代」コーナーを設け、遺跡が集中する津金・須玉地区から発掘された多数の縄文土器を展示しており、南側の津金御所前遺跡など地域の縄文文化を身近に体感できます。",
+    "copy": "明治校舎で学ぶ津金の縄文土器と遺跡群",
+    "url": "https://www.tsugane.jp/meiji/tenji/index.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR中央本線「長坂駅」からタクシー約20分、JR小海線「清里駅」からタクシー約15分",
+      "bus": "",
+      "car": "中央自動車道「長坂IC」から車で約15分",
+      "rank": "C"
+    },
+    "lat": 35.852257,
+    "lng": 138.461441
+  },
+  {
+    "id": "926",
+    "name": "市川三郷町 歌舞伎文化公園 ふるさと会館（考古資料室）",
+    "region": "Chubu",
+    "prefecture": "山梨県",
+    "address": "山梨県西八代郡市川三郷町上野3158",
+    "hours": "【考古資料室休止中】（2024年10月〜特別展示に伴い休止／会館自体は金土日9:00〜17:00）",
+    "closed": "月〜木曜、年末年始（※考古資料室は特別展示に伴い2024年10月1日より休止中）",
+    "description": "歌舞伎文化公園ふるさと会館内の考古資料室では、旧三珠町の縄文・弥生・古墳時代〜中世の土器等の常設展示を行ってきました。町内には宮の前遺跡や水呑場遺跡などの縄文遺跡が所在しますが、特別展示に伴い2024年10月より考古資料室は休止中です。",
+    "copy": "旧三珠町の縄文資料を収蔵（※休止中）",
+    "url": "https://www.town.ichikawamisato.yamanashi.jp/50sightsee/50guide/kabukibunkakouen.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR身延線「芦川駅」等より車・タクシー利用（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "駐車場あり（詳細は公式サイト要確認）",
+      "rank": "C"
+    },
+    "lat": 35.567425,
+    "lng": 138.522049
+  },
+  {
+    "id": "927",
+    "name": "長野市立博物館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県長野市小島田町1414（川中島古戦場史跡公園内）",
+    "hours": "開館時間・観覧料の詳細は公式サイト要確認",
+    "closed": "毎週月曜、祝休日の翌日ほか",
+    "description": "川中島古戦場史跡公園内に位置し、1階に長野市埋蔵文化財センターを併設する総合博物館です。1階常設展「狩りと採集の時代」コーナーでは、竪穴住居による定住へと移行した長野盆地・山間部の縄文文化を、市埋文センター所蔵の縄文土器などで紹介しています。",
+    "copy": "川中島古戦場で学ぶ長野盆地の縄文世界",
+    "url": "https://www.city.nagano.nagano.jp/museum/josetsu/jyousetsu1f.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "土器",
+      "竪穴住居"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「長野駅」善光寺口3番のりばからバス約25分「川中島古戦場」下車徒歩約3分",
+      "bus": "",
+      "car": "上信越自動車道「長野IC」より車アクセス（公園駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 36.591465,
+    "lng": 138.188095
+  },
+  {
+    "id": "928",
+    "name": "中野市立博物館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県中野市大字片塩1221番地",
+    "hours": "3〜11月 9:00〜17:00、12〜2月 10:00〜16:00",
+    "closed": "毎週火曜（祝日は開館）、年末年始（12/29〜1/3）",
+    "description": "旧石器時代から現代までの北信濃の歴史・自然を伝える総合博物館です。1階常設展示室では大英博物館「土偶展」に出品された姥ヶ沢遺跡の縄文中期土偶（通称「姥ヶ沢ヴィーナス」）をはじめ、千田遺跡の膨大な石器・土偶や栗林遺跡の資料を公開しています。",
+    "copy": "大英博物館出品の姥ヶ沢土偶と千田遺跡",
+    "url": "https://www.city.nakano.nagano.jp/hakubutukan/2022060200044/",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "tags": [
+      "土器",
+      "石器",
+      "土偶",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "長野電鉄長野線「信州中野駅」よりバス・タクシー利用（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "上信越自動車道「信州中野IC」より車アクセス（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 36.748493,
+    "lng": 138.342453
+  },
+  {
+    "id": "929",
+    "name": "安曇野市豊科郷土博物館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県安曇野市豊科4289-8",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜ほか（最新休館日は公式HP要確認）",
+    "description": "安曇野の自然・歴史・民俗を扱う市立総合博物館（2026年9月常設展リニューアル）です。犀川を挟んだ東西の台地の遺跡から出土した縄文土器の違いを比較できる常設展示実績を持ち、明科北村遺跡の縄文人骨企画展や土偶入門講座も展開しています。",
+    "copy": "犀川東西の台地が育んだ安曇野の縄文土器",
+    "url": "https://www.city.azumino.nagano.jp/site/museum/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR大糸線「豊科駅」よりアクセス（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "長野自動車道「安曇野IC」より車アクセス（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 36.299492,
+    "lng": 137.906754
+  },
+  {
+    "id": "930",
+    "name": "松本市立博物館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県松本市大手3丁目2番21号",
+    "hours": "9:00〜17:00（最終入室16:30）",
+    "closed": "毎週火曜（祝日の場合は翌平日）、年末年始",
+    "description": "2023年に松本城南側へ移転開館した中核博物館です。3階常設展示では城下町や民俗を中心に原始から現代までを紹介し、本物の縄文土器片に触れられる展示も備えています（※市内の本格的な縄文・土偶コレクションは分館「松本市立考古博物館」に常設）。",
+    "copy": "松本城下で本物の縄文土器片に触れる",
+    "url": "https://matsumoto-city-museum.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「松本駅」より徒歩・周遊バス等（松本城至近の中心市街地）",
+      "bus": "",
+      "car": "長野自動車道「松本IC」より車アクセス（周辺駐車場利用）",
+      "rank": "A"
+    },
+    "lat": 36.23518,
+    "lng": 137.969543
+  },
+  {
+    "id": "931",
+    "name": "喬木村歴史民俗資料館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県下伊那郡喬木村小川6698-2",
+    "hours": "9:00〜16:00（火・木・日曜のみ開館／入館無料）",
+    "closed": "月・水・金・土曜、年末年始",
+    "description": "喬木村役場そばに位置する入館無料の郷土資料館です。村内出土の縄文・弥生・古墳時代の土器を常設展示しており、伊久間原遺跡出土の縄文中期後半・勝坂式深鉢や埋甕など下伊那の縄文土器が見どころで、敷地内には復元された縄文時代の炉もあります。",
+    "copy": "伊久間原の勝坂式土器に出会う無料資料館",
+    "url": "https://www.vill.takagi.lg.jp/doc/2024052200032/",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR飯田線「元善光寺駅」から車で約10分（徒歩約30分）",
+      "bus": "",
+      "car": "中央自動車道「飯田IC」から車で約20分（無料駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 35.497677,
+    "lng": 137.897156
+  },
+  {
+    "id": "932",
+    "name": "野尻湖ナウマンゾウ博物館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県上水内郡信濃町大字野尻287-5",
+    "hours": "3/20〜11/30 9:00〜17:00、冬期 平日9:00〜17:00・土日祝9:30〜15:45",
+    "closed": "5・6・9・10・11月の月末等（最新休館日は公式HP要確認）",
+    "description": "野尻湖発掘の成果をもとに、実物大のナウマンゾウ復元像と約4万年前の氷河期を伝える専門博物館です。旧石器時代から連続する常設展示で野尻湖周辺出土の約1.5万年前の縄文草創期〜早期石器群（局部磨製石斧・尖頭器等）を紹介し、縄文関連の体験も展開しています。",
+    "copy": "氷河期から縄文草創期へ続く石器の系譜",
+    "url": "https://nojiriko-museum.com/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "しなの鉄道北しなの線「黒姫駅」からバス利用",
+      "bus": "",
+      "car": "上信越自動車道「信濃町IC」から車アクセス（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 36.831257,
+    "lng": 138.20578
+  },
+  {
+    "id": "933",
+    "name": "南牧村美術民俗資料館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県南佐久郡南牧村野辺山79-3",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌日）",
+    "description": "JR小海線野辺山駅そばに位置する資料館です。日本で初めて細石器が発見された矢出川遺跡群の細石刃に加え、志なの入り遺跡の1号女性人骨と縄文土器・石鏃、さらに人骨から復元された約5,600年前の縄文女性模型「志なの」さんを常設展示しています。",
+    "copy": "5600年前の縄文女性「志なの」に会う",
+    "url": "https://minamimaki-art.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR小海線「野辺山駅」から徒歩すぐ（約100m）",
+      "bus": "",
+      "car": "中央自動車道「長坂IC」等より車アクセス（駐車場あり）",
+      "rank": "S"
+    },
+    "lat": 35.948509,
+    "lng": 138.466583
   }
 ]
