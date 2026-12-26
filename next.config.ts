@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 // v1.0.1 - Cloudflare Pages optimized
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  serverExternalPackages: ['better-sqlite3'],
   turbopack: {},
   images: {
     localPatterns: [

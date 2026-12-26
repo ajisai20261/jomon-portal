@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { getAllFacilitiesFromDb, isSqliteEnabled, resolveDbPath } from './db';
 
 function resolveDataPath(filename: string): string {
   const prodPath = `/root/jomon-portal/app/data/${filename}`;
@@ -13,7 +14,8 @@ interface CacheEntry<T> {
 }
 
 const jsonCache = new Map<string, CacheEntry<unknown>>();
-let facilitiesIndexCache: { mtimeMs: number; byId: Map<string, number> } | null = null;
+let facilitiesIndexCache: { key: string; byId: Map<string, number> } | null = null;
+let sqliteFacilitiesCache: { key: string; data: unknown[] } | null = null;
 
 function readJsonCached<T>(filename: string, fallback: T): { data: T; mtimeMs: number } {
   const filePath = resolveDataPath(filename);
@@ -33,7 +35,41 @@ function readJsonCached<T>(filename: string, fallback: T): { data: T; mtimeMs: n
   }
 }
 
+function readFacilitiesFromSqliteCached<T>(): { data: T[]; key: string } | null {
+  try {
+    const dbPath = resolveDbPath();
+    if (!fs.existsSync(dbPath)) {
+      console.warn(`[serverData] SQLite DB not found at ${dbPath}, falling back to JSON`);
+      return null;
+    }
+    const stat = fs.statSync(dbPath);
+    const walPath = `${dbPath}-wal`;
+    const walMtime = fs.existsSync(walPath) ? fs.statSync(walPath).mtimeMs : 0;
+    const key = `sqlite:${stat.mtimeMs}:${stat.size}:${walMtime}`;
+
+    if (sqliteFacilitiesCache && sqliteFacilitiesCache.key === key) {
+      return { data: sqliteFacilitiesCache.data as T[], key };
+    }
+
+    const rows = getAllFacilitiesFromDb<T>();
+    if (!Array.isArray(rows) || rows.length === 0) {
+      console.warn('[serverData] SQLite returned 0 facilities, falling back to JSON');
+      return null;
+    }
+
+    sqliteFacilitiesCache = { key, data: rows };
+    return { data: rows, key };
+  } catch (err) {
+    console.error('[serverData] SQLite read error, falling back to JSON:', err);
+    return null;
+  }
+}
+
 export function getFacilitiesCached<T = Record<string, unknown>>(): T[] {
+  if (isSqliteEnabled()) {
+    const fromDb = readFacilitiesFromSqliteCached<T>();
+    if (fromDb) return fromDb.data;
+  }
   const { data } = readJsonCached<T[]>('facilities.json', []);
   return Array.isArray(data) ? data : [];
 }
@@ -41,15 +77,31 @@ export function getFacilitiesCached<T = Record<string, unknown>>(): T[] {
 export function getFacilityByIdCached<T extends { id: string } = { id: string }>(
   id: string
 ): { facilities: T[]; facility: T | undefined; index: number } {
-  const { data, mtimeMs } = readJsonCached<T[]>('facilities.json', []);
-  const facilities = Array.isArray(data) ? data : [];
+  let facilities: T[];
+  let cacheKey: string;
 
-  if (!facilitiesIndexCache || facilitiesIndexCache.mtimeMs !== mtimeMs) {
+  if (isSqliteEnabled()) {
+    const fromDb = readFacilitiesFromSqliteCached<T>();
+    if (fromDb) {
+      facilities = fromDb.data;
+      cacheKey = fromDb.key;
+    } else {
+      const { data, mtimeMs } = readJsonCached<T[]>('facilities.json', []);
+      facilities = Array.isArray(data) ? data : [];
+      cacheKey = `json:${mtimeMs}`;
+    }
+  } else {
+    const { data, mtimeMs } = readJsonCached<T[]>('facilities.json', []);
+    facilities = Array.isArray(data) ? data : [];
+    cacheKey = `json:${mtimeMs}`;
+  }
+
+  if (!facilitiesIndexCache || facilitiesIndexCache.key !== cacheKey) {
     const byId = new Map<string, number>();
     for (let i = 0; i < facilities.length; i++) {
       byId.set(facilities[i].id, i);
     }
-    facilitiesIndexCache = { mtimeMs, byId };
+    facilitiesIndexCache = { key: cacheKey, byId };
   }
 
   const index = facilitiesIndexCache.byId.get(id) ?? -1;
