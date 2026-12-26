@@ -225,6 +225,16 @@ if (!verifyOnly) {
       delTags.run(f.id);
       tags.forEach((tag, tIdx) => insTag.run(f.id, tag, tIdx));
     });
+
+    // facilities.json から削除された古いIDをSQLite側からも同期削除
+    const jsonIdSet = new Set(items.map((f) => f.id));
+    const existingRows = db.prepare('SELECT id FROM facilities').all();
+    const delFac = db.prepare('DELETE FROM facilities WHERE id = ?');
+    for (const row of existingRows) {
+      if (!jsonIdSet.has(row.id)) {
+        delFac.run(row.id);
+      }
+    }
   });
 
   const t0 = Date.now();
