@@ -1,4 +1,4 @@
-export type FacilityType = 'both' | 'museum' | 'maibun' | 'park' | 'marker';
+export type FacilityType = 'both' | 'museum' | 'maibun' | 'park' | 'marker' | 'archive';
 
 export interface FacilityTypeMeta {
   key: FacilityType;
@@ -62,9 +62,19 @@ export const FACILITY_TYPE_META: Record<FacilityType, FacilityTypeMeta> = {
     border: '#d8ccb8',
     description: '案内板・石碑・発掘現地など史跡本体がある場所（出土品は近隣の博物館・資料館等で展示）',
   },
+  archive: {
+    key: 'archive',
+    shortLabel: '遺跡アーカイブ',
+    label: '遺跡アーカイブ（現地非公開）',
+    icon: '📜',
+    bg: '#f1f5f9',
+    color: '#475569',
+    border: '#cbd5e1',
+    description: '宅地化・湖底・保存等のため現地見学は不可ですが、出土品が博物館・資料館等で公開されている重要遺跡の記録',
+  },
 };
 
-export const FACILITY_TYPE_ORDER: FacilityType[] = ['both', 'museum', 'maibun', 'park', 'marker'];
+export const FACILITY_TYPE_ORDER: FacilityType[] = ['both', 'museum', 'maibun', 'park', 'marker', 'archive'];
 
 export function getFacilityTypeMeta(type?: string): FacilityTypeMeta {
   if (type && type in FACILITY_TYPE_META) {

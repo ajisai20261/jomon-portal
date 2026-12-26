@@ -48,7 +48,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function MapPage() {
-  const facilities: MapFacility[] = getFacilitiesCached<MapFacility>().map((f) => ({
+  const facilities: MapFacility[] = getFacilitiesCached<MapFacility>()
+    .filter((f) => f.facilityType !== 'archive')
+    .map((f) => ({
     id: f.id,
     name: f.name,
     prefecture: f.prefecture,

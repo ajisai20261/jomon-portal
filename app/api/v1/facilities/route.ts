@@ -20,7 +20,7 @@ export async function GET(request: NextRequest) {
   const pref = sp.get('pref')?.trim() || '';
   const region = sp.get('region')?.trim() || '';
   const type = sp.get('type')?.trim() || '';
-  const includeMarkers = sp.get('include_markers') === '1' || type === 'marker';
+  const includeMarkers = sp.get('include_markers') === '1' || type === 'marker' || type === 'archive';
   const statusFilter = sp.get('status')?.trim() || 'all';
   const tag = sp.get('tag')?.trim() || '';
   const q = sp.get('q')?.trim().toLowerCase() || '';
@@ -48,7 +48,7 @@ export async function GET(request: NextRequest) {
   const matched: Array<{ facility: DbFacility; status: string; distanceKm?: number }> = [];
 
   for (const f of all) {
-    if (!includeMarkers && f.facilityType === 'marker') continue;
+    if (!includeMarkers && (f.facilityType === 'marker' || f.facilityType === 'archive')) continue;
     if (pref && f.prefecture !== pref) continue;
     if (region && f.region !== region) continue;
     if (type && f.facilityType !== type) continue;

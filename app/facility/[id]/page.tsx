@@ -385,6 +385,26 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         現在、改修工事・整備等のため休館中です。最新の再開予定は公式サイトをご確認ください。
                         {facility.closed ? `（${facility.closed}）` : ""}
                     </aside>
+                ) : facility.facilityType === "archive" ? (
+                    <aside
+                        aria-label="遺跡アーカイブ（現地非公開）のお知らせ"
+                        style={{
+                            margin: "0 0 18px",
+                            padding: "13px 16px",
+                            borderRadius: "12px",
+                            backgroundColor: "#f8fafc",
+                            border: "1px solid #cbd5e1",
+                            borderLeft: "4px solid #475569",
+                            color: "#334155",
+                            fontSize: "13.5px",
+                            lineHeight: 1.65,
+                        }}
+                    >
+                        <strong style={{ display: "block", marginBottom: "2px", fontSize: "14px" }}>
+                            📜 遺跡アーカイブ（現地見学不可・収蔵館にて展示）
+                        </strong>
+                        この遺跡は宅地化・湖底・保存等のため現地見学はできません。近隣へのご配慮のため現地訪問はお控えいただき、出土品・関連資料は解説内の収蔵館・博物館等でご覧ください。
+                    </aside>
                 ) : null}
 
                 {/* Thumbnail / Zukan Hero Section */}
@@ -498,7 +518,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
 
                             <div className={styles.heroAddressRow}>
                                 <span className={styles.heroAddressMain}>{facility.address}</span>
-                                {(facility.address || (facility.lat && facility.lng)) && (
+                                {facility.facilityType !== "archive" && (facility.address || (facility.lat && facility.lng)) && (
                                     <a
                                         href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
                                             facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`

@@ -2465,7 +2465,7 @@
     "address_en": "",
     "access_public_en": "",
     "access_car_en": "",
-    "facilityType": "marker",
+    "facilityType": "archive",
     "hours": "本体非公開",
     "closed": "",
     "exhibitFacilities": [
@@ -3626,7 +3626,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "marker",
+    "facilityType": "archive",
     "hours": "本体非公開",
     "closed": "",
     "exhibitFacilities": [
@@ -4004,7 +4004,7 @@
     "access_public_en": "",
     "access_car_en": "",
     "userApproved": true,
-    "facilityType": "marker",
+    "facilityType": "archive",
     "hours": "本体非公開",
     "closed": "",
     "exhibitFacilities": [

@@ -377,6 +377,7 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
       .filter(
         ({ f }) =>
           f.facilityType !== "marker" &&
+      f.facilityType !== "archive" &&
           !f.tags?.includes("休館中") &&
           !f.tags?.includes("閉館")
       );
