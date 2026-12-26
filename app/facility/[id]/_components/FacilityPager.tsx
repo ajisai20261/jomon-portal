@@ -47,6 +47,17 @@ export default function FacilityPager({
     label: '',
   });
 
+  // 別の遺跡ページへ切り替えた際は必ず画面最上部へスクロールする
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+    const raf = window.requestAnimationFrame(() => {
+      if (window.scrollY > 0) {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+      }
+    });
+    return () => window.cancelAnimationFrame(raf);
+  }, [currentId]);
+
   useEffect(() => {
     const ctx = loadBrowseContext();
     if (ctx && ctx.items.length > 0) {
@@ -104,9 +115,9 @@ export default function FacilityPager({
       if (Math.abs(dx) <= Math.abs(dy) * 1.6) return;
 
       if (dx < 0) {
-        router.push(`/facility/${pager.next.id}`);
+        router.push(`/facility/${pager.next.id}`, { scroll: true });
       } else {
-        router.push(`/facility/${pager.prev.id}`);
+        router.push(`/facility/${pager.prev.id}`, { scroll: true });
       }
     };
 
@@ -115,9 +126,9 @@ export default function FacilityPager({
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === 'ArrowLeft') {
-        router.push(`/facility/${pager.prev.id}`);
+        router.push(`/facility/${pager.prev.id}`, { scroll: true });
       } else if (e.key === 'ArrowRight') {
-        router.push(`/facility/${pager.next.id}`);
+        router.push(`/facility/${pager.next.id}`, { scroll: true });
       }
     };
 
