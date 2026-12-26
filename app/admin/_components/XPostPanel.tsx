@@ -94,7 +94,25 @@ interface CoursePostPreset {
 }
 
 function buildCoursePostPresets(): CoursePostPreset[] {
-  const coursePresets: CoursePostPreset[] = JOMON_COURSES.map((c: JomonCourse, idx: number) => ({
+  const specialPresets: CoursePostPreset[] = [
+    {
+      key: "special-new-year-2027",
+      label: "🎍 2027お正月特集：初縄文に行ける場所（三が日開館＆元日散歩OK）",
+      text: [
+        "🎍 初詣の次は、初縄文！",
+        "",
+        "2027年お正月・三が日に開館する全国の縄文博物館（東博・九博・三内丸山など）と、元日から散策自由の整備済み史跡公園（看板のみ除外）をまとめました🏺",
+        "",
+        "全国28スポットの詳細はこちら👇",
+        "https://www.jomon-portal.jp/special/new-year",
+        "#初縄文 #縄文 #縄文遺跡 #お正月お出かけ",
+      ].join("\n"),
+    },
+  ];
+
+  const coursePresets: CoursePostPreset[] = [
+    ...specialPresets,
+    ...JOMON_COURSES.map((c: JomonCourse, idx: number) => ({
     key: `course-${c.slug}`,
     label: `0${idx + 1} [${c.areaBadge.split("｜")[0]}] ${c.title}`,
     text: [
@@ -107,7 +125,8 @@ function buildCoursePostPresets(): CoursePostPreset[] {
       `https://www.jomon-portal.jp/courses#${c.slug}`,
       "#縄文 #縄文遺跡 #モデルコース #週末お出かけ",
     ].join("\n"),
-  }));
+    })),
+  ];
 
   coursePresets.push({
     key: "course-ekichika",

@@ -1,0 +1,426 @@
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px 16px 84px;
+  color: #2b1f12;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #7c6248;
+  margin-bottom: 16px;
+}
+
+.breadcrumb a {
+  color: #8c4a20;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* ヒーロー */
+.hero {
+  background-size: cover;
+  background-position: right center;
+  border-radius: 18px;
+  border: 2px solid #d9b677;
+  box-shadow: 0 10px 28px rgba(72, 42, 16, 0.14);
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.heroInner {
+  padding: clamp(24px, 5vw, 44px) clamp(20px, 4.5vw, 42px);
+  max-width: 600px;
+}
+
+.heroPill {
+  display: inline-block;
+  background: #a82622;
+  color: #fff8e8;
+  border: 1.5px solid #e4ba67;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+  letter-spacing: 0.04em;
+}
+
+.heroKicker {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #9e2d24;
+}
+
+.heroTitle {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 900;
+  line-height: 1.18;
+  color: #341e10;
+  letter-spacing: -0.01em;
+}
+
+.heroLead {
+  margin: 0 0 20px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #4b3522;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.jumpBtnPrimary,
+.jumpBtnSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.jumpBtnPrimary {
+  background: #a82622;
+  color: #fff8e8;
+  box-shadow: 0 4px 12px rgba(168, 38, 34, 0.28);
+}
+
+.jumpBtnSecondary {
+  background: rgba(255, 252, 245, 0.94);
+  color: #4a3018;
+  border: 1.5px solid #c9a466;
+}
+
+.jumpBtnPrimary:hover,
+.jumpBtnSecondary:hover {
+  transform: translateY(-1px);
+}
+
+/* 注意書き */
+.noticeBox {
+  background: #fff9eb;
+  border: 1px solid #e6c98a;
+  border-left: 4px solid #c58a24;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #5c4020;
+  margin-bottom: 32px;
+}
+
+/* セクション */
+.section {
+  margin-bottom: 48px;
+}
+
+.sectionHeader {
+  margin-bottom: 20px;
+}
+
+.sectionTag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #a82622;
+  margin-bottom: 4px;
+}
+
+.sectionTitle {
+  margin: 0 0 8px;
+  font-size: clamp(20px, 3.2vw, 26px);
+  font-weight: 800;
+  color: #2f1d10;
+  line-height: 1.3;
+}
+
+.sectionDesc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #5d4732;
+}
+
+.areaBlock {
+  margin-top: 26px;
+}
+
+.areaTitle {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #3d2817;
+  padding-left: 10px;
+  border-left: 4px solid #a82622;
+}
+
+.areaSub {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #745b42;
+}
+
+/* カードグリッド */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.spotCard {
+  background: #fffdf8;
+  border: 1px solid #e5d7be;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 3px 10px rgba(61, 40, 23, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.spotCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(61, 40, 23, 0.12);
+}
+
+.spotTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spotIconWrap {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: radial-gradient(circle at 50% 42%, #fffcf5 0%, #f1e3c6 100%);
+  border: 1px solid #e3cfa8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.spotIcon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.spotHead {
+  min-width: 0;
+  flex: 1;
+}
+
+.spotBadges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+
+.openBadge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badgeJan1 {
+  background: #a82622;
+  color: #fff8e8;
+}
+
+.badgeJan2 {
+  background: #b85d19;
+  color: #fffaf0;
+}
+
+.badgeJan3 {
+  background: #7a5c1e;
+  color: #fffaf0;
+}
+
+.badgePark {
+  background: #2e6b35;
+  color: #f4fbf5;
+}
+
+.prefBadge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f2ead9;
+  color: #5e4429;
+}
+
+.spotName {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.spotName a {
+  color: #2b1f12;
+  text-decoration: none;
+}
+
+.spotName a:hover {
+  color: #a82622;
+  text-decoration: underline;
+}
+
+.spotNote {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #543f2b;
+  flex: 1;
+}
+
+.spotFooter {
+  padding-top: 8px;
+  border-top: 1px dashed #e7dac2;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.detailLink {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #8c4a20;
+  text-decoration: none;
+}
+
+.detailLink:hover {
+  color: #a82622;
+  text-decoration: underline;
+}
+
+/* 楽しみ方3選 */
+.tipsSection {
+  background: linear-gradient(135deg, #fdf8ec 0%, #f6ead2 100%);
+  border: 1px solid #e2cca0;
+  border-radius: 16px;
+  padding: 24px 20px;
+  margin-bottom: 36px;
+}
+
+.tipsHeading {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 800;
+  color: #341e10;
+  text-align: center;
+}
+
+.tipsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.tipCard {
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid #e5d4b2;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.tipNum {
+  font-size: 12px;
+  font-weight: 900;
+  color: #a82622;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+
+.tipCard h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #2f1d10;
+}
+
+.tipCard p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #57412c;
+}
+
+/* フッターCTA */
+.footerCta {
+  text-align: center;
+  padding: 24px 16px;
+  background: #3a2616;
+  color: #fff8e8;
+  border-radius: 16px;
+}
+
+.footerLead {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.footerBtns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.xShareBtn,
+.backHomeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.xShareBtn {
+  background: #111827;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.backHomeBtn {
+  background: #fde6a8;
+  color: #341e10;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    background-position: 78% center;
+  }
+  .heroInner {
+    background: linear-gradient(180deg, rgba(252, 246, 232, 0.92) 0%, rgba(252, 246, 232, 0.85) 100%);
+  }
+}

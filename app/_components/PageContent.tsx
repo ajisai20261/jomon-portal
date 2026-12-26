@@ -508,6 +508,14 @@ export default function PageContent({
   const displayedFacilities = filteredAndSortedFacilities;
   const activeSlide = carouselSlides[currentEventIndex % carouselSlides.length];
 
+  // お正月「初縄文」バナーの期間限定表示（12月20日〜1月15日 JST）
+  const showNewYearBanner = useMemo(() => {
+    const jst = new Date(Date.now() + 9 * 60 * 60 * 1000);
+    const m = jst.getUTCMonth() + 1;
+    const d = jst.getUTCDate();
+    return (m === 12 && d >= 20) || (m === 1 && d <= 15);
+  }, []);
+
   return (
     <>
       <main className={styles.mainWithBar}>
@@ -539,6 +547,78 @@ export default function PageContent({
             </p>
           </div>
         </header>
+
+        {/* ── 1.25 期間限定：お正月「初縄文に行ける場所」特集バナー ── */}
+        {showNewYearBanner && (
+          <section
+            aria-label="2027 お正月特集 初縄文に行ける場所"
+            style={{ padding: "0 14px", maxWidth: "928px", margin: "14px auto 0" }}
+          >
+            <Link
+              href="/special/new-year"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "12px",
+                textDecoration: "none",
+                backgroundImage:
+                  "linear-gradient(90deg, rgba(252, 245, 229, 0.96) 0%, rgba(252, 245, 229, 0.90) 56%, rgba(252, 245, 229, 0.25) 100%), url('/images/special/newyear-2027-bg.jpg')",
+                backgroundSize: "cover",
+                backgroundPosition: "right center",
+                border: "1.5px solid #d4a654",
+                borderRadius: "14px",
+                padding: "clamp(12px, 2.5vw, 18px) clamp(16px, 3vw, 24px)",
+                boxShadow: "0 6px 18px rgba(110, 62, 20, 0.16)",
+                color: "#341e10",
+              }}
+            >
+              <div style={{ minWidth: 0, flex: 1 }}>
+                <div style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "6px 10px", marginBottom: "4px" }}>
+                  <span
+                    style={{
+                      display: "inline-block",
+                      background: "#a82622",
+                      color: "#fff8e8",
+                      fontSize: "11px",
+                      fontWeight: 800,
+                      padding: "2px 10px",
+                      borderRadius: "999px",
+                      border: "1px solid #e4ba67",
+                      whiteSpace: "nowrap",
+                    }}
+                  >
+                    🎍 2027 お正月・三が日特集
+                  </span>
+                  <span style={{ fontSize: "12px", fontWeight: 700, color: "#9e2d24" }}>
+                    初詣の次は、縄文へ。
+                  </span>
+                </div>
+                <div style={{ fontSize: "clamp(16px, 3.2vw, 21px)", fontWeight: 900, lineHeight: 1.3, color: "#341e10" }}>
+                  初縄文に行ける場所（全国28選）
+                </div>
+                <div style={{ fontSize: "12.5px", color: "#5c422a", marginTop: "3px", fontWeight: 600 }}>
+                  三が日に開館する博物館＆元日から歩ける整備済み史跡公園まとめ
+                </div>
+              </div>
+              <span
+                style={{
+                  flexShrink: 0,
+                  background: "#a82622",
+                  color: "#fff8e8",
+                  fontSize: "12.5px",
+                  fontWeight: 800,
+                  padding: "8px 14px",
+                  borderRadius: "999px",
+                  whiteSpace: "nowrap",
+                  boxShadow: "0 3px 10px rgba(168, 38, 34, 0.3)",
+                }}
+              >
+                特集を見る →
+              </span>
+            </Link>
+          </section>
+        )}
 
         {/* ── 1.5 直近イベント＆縄文ニュース＆縄文サバイバー スリムローテーションバナー ── */}
         {activeSlide && (
