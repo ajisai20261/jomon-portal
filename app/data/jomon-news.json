@@ -244,6 +244,19 @@
     "facility_name": "新潟県立歴史博物館"
   },
   {
+    "id": "news-7e8e9de1ca26",
+    "title": "ミニ展示 市原歴史博物館連携展「縄文の華ー市原市出土の土製耳飾りー」",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41VklQNWR5U3oxOW90b0l1MzRNbmJZUkV4N1VLWG1Wb2VyOWY0Y2ZvdExqWTU5VjR2QjZDSnI3YlUtVXUweWNCRXl3SFQyUWlyZ1A2aFdaNGpyWEl4c3VMOGJJbGN3SFV4?oc=5",
+    "source_name": "千葉市",
+    "published_at": "2026-12-15",
+    "category": "発掘・新発見",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "facility_id": "328",
+    "facility_name": "市原歴史博物館"
+  },
+  {
     "id": "news-91638d579f72",
     "title": "最新出土品展―東台遺跡の縄文時代―",
     "summary": "",
@@ -259,7 +272,11 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHV3Q0R3bVlHcVIwejF1TndCTy1ab3JRTXpEb3BTSE9qZ3JPRm9ZazJsbkJtN0tlQUtac3VpeW9nVHFrTDk2ZWdmTkt0X0R3RFRUaHJ6bmUycUM2dVJ0MTI3Wl9CRlZzaVM4TmQ2WVZaME0ydjl3aDF5RGJTVzBoVXpuMjdyN2tyU0s4U1FB?oc=5",
     "source_name": "Yahoo!ニュース",
     "published_at": "2026-12-14",
-    "category": "トピック"
+    "category": "トピック",
+    "prefecture": "宮城県",
+    "region": "Tohoku",
+    "facility_id": "868",
+    "facility_name": "向田文化財整理収蔵室（展示室）"
   },
   {
     "id": "news-5cc2c35fcad5",
@@ -611,19 +628,6 @@
     "category": "文化財・指定"
   },
   {
-    "id": "news-7e8e9de1ca26",
-    "title": "ミニ展示 市原歴史博物館連携展「縄文の華ー市原市出土の土製耳飾りー」",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41VklQNWR5U3oxOW90b0l1MzRNbmJZUkV4N1VLWG1Wb2VyOWY0Y2ZvdExqWTU5VjR2QjZDSnI3YlUtVXUweWNCRXl3SFQyUWlyZ1A2aFdaNGpyWEl4c3VMOGJJbGN3SFV4?oc=5",
-    "source_name": "千葉市",
-    "published_at": "2026-11-20",
-    "category": "発掘・新発見",
-    "prefecture": "千葉県",
-    "region": "Kanto",
-    "facility_id": "328",
-    "facility_name": "市原歴史博物館"
-  },
-  {
     "id": "news-30f8d8f9908f",
     "title": "【県総合博物館】色・形・文様に特徴のある縄文土器を展示します",
     "summary": "",
@@ -741,6 +745,15 @@
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OVVVJUmZrWmtkaVoxdlRrNlZWdEs2WDM5aEp2YUF2Mm90anRwTGtKd0xwYm9GdGRRVWQxejVxd3VEWlVJcmFxMVkxYWEwR3RIcXhIZ2JvSDBmQmNRVDl2SUczYWY?oc=5",
     "source_name": "カナロコ",
+    "published_at": "2026-11-05",
+    "category": "トピック"
+  },
+  {
+    "id": "news-4529891997f0",
+    "title": "「勝坂遺跡縄文まつり」の実行委員長を務める 田中 正史さん 緑区在住 70歳",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wWTRKeUZJWkFYZ3UwU2RVbUZFLW9kbG8walJCdExNUTFuZmZJYW1od0s4S19HMTZ1TGlEblY4MmVZZDVFQVlqWTZsWjFYdmhjNG1UUFlOYUoxRG5tcUpmUDQ2Mjk?oc=5",
+    "source_name": "タウンニュース",
     "published_at": "2026-11-05",
     "category": "トピック"
   },
@@ -914,7 +927,11 @@
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mNWZ3NEZJWkFhMXVpaXRJM3V3Ym5WUWJLekJYbWlpZnNJY2VKdmlQbnBFc0l0NGRYaFl4dl91NVdWVGI2WkpkelhyaVU3c0UzMHFoMmJRQQ?oc=5",
     "source_name": "札幌市",
     "published_at": "2026-10-26",
-    "category": "トピック"
+    "category": "トピック",
+    "prefecture": "宮城県",
+    "region": "Tohoku",
+    "facility_id": "868",
+    "facility_name": "向田文化財整理収蔵室（展示室）"
   },
   {
     "id": "news-13e4b47c89f5",
@@ -1121,7 +1138,9 @@
     "published_at": "2026-10-11",
     "category": "発掘・新発見",
     "prefecture": "山形県",
-    "region": "Tohoku"
+    "region": "Tohoku",
+    "facility_id": "1026",
+    "facility_name": "真室川町立歴史民俗資料館"
   },
   {
     "id": "news-26e38e6ab801",
@@ -1174,7 +1193,7 @@
   },
   {
     "id": "news-ae9c85f001a6",
-    "title": "縄文世界遺産の価値を解説 登録５周年記念講演会 | 2026/10/5 函館新聞社／函館地域ニュース",
+    "title": "縄文世界遺産の価値を解説 登録５周年記念講演会",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6WFNuMC1nblQwM2JGWVVfUnhMUmxfWjkzb3A0UW1EYmEyVDZnQ3NjN2dhZXFYUWNWSTRoZG83aV92UFFsTXhUSEJKUFVzMUdzUlItYUt6d0Z4VXJXMVo2b1pmZWpmbDhWRHc?oc=5",
     "source_name": "e-HAKODATE",
@@ -1599,18 +1618,5 @@
     "category": "研究・分析",
     "prefecture": "福岡県",
     "region": "KyushuOkinawa"
-  },
-  {
-    "id": "news-e0ce66815cf5",
-    "title": "縄文時代の奇跡的発見を紹介 「東名遺跡」国史跡指定10周年 佐賀市立図書館で企画展 9月9日まで",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Mck5YeG1LcDlZMGg2bnFzNlAxb0JIYVRLTGZOUXlSNzhjUU1mU2VNdmhVSGMxc2JLb09LNnp5VGtGb1U4S3NPdWdMbzhZTzV1Z2wzWmRB?oc=5",
-    "source_name": "佐賀新聞",
-    "published_at": "2026-08-23",
-    "category": "発掘・新発見",
-    "prefecture": "佐賀県",
-    "region": "KyushuOkinawa",
-    "facility_id": "052",
-    "facility_name": "国指定史跡 東名遺跡"
   }
 ]

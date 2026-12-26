@@ -94,6 +94,20 @@
     "source": "official"
   },
   {
+    "id": "evt-web-ef72549d9eee",
+    "title": "夏休み特別展示「ミミズク土偶」",
+    "date_start": "2026-09-13",
+    "date_end": "2026-12-26",
+    "location_id": "952",
+    "facility_name": "茂木町まちなか文化交流館「ふみの森もてぎ」",
+    "prefecture": "栃木県",
+    "region": "Kanto",
+    "url": "https://fuminomori.jp/index.php/gallery-guidance/1559-2026-08-19-03-12-56",
+    "category": "企画展",
+    "description": "９月１３日（日）まで、 夏休み特別展示「ミミズク土偶」 を開催します。",
+    "source": "official"
+  },
+  {
     "id": "evt-rss-419afd8050d8",
     "title": "特別展「縄文人はイノシシとともに - “恵み”と“おそれ”の1万年 - 」",
     "date_start": "2026-09-16",
@@ -526,6 +540,20 @@
     "source": "official",
     "ai_verified": true,
     "ai_verified_at": "2026-12-26"
+  },
+  {
+    "id": "evt-web-a3160615ba7f",
+    "title": "2026年度第10回土曜市民セミナー 「縄文文化はどのように始まったのか―北海道における1万年前の転換―」",
+    "date_start": "2027-01-09",
+    "date_end": "2027-01-09",
+    "location_id": "989",
+    "facility_name": "北海道大学総合博物館",
+    "prefecture": "北海道",
+    "region": "Hokkaido",
+    "url": "https://www.museum.hokudai.ac.jp/contents/calendar/event/22557/",
+    "category": "講演会",
+    "description": "【1月9日開催】2026年度第10回土曜市民セミナー 「縄文文化はどのように始まったのか―北海道における1万年前の転換―」",
+    "source": "official"
   },
   {
     "id": "evt-x-2128778998163673178",
