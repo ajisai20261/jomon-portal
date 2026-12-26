@@ -27040,5 +27040,582 @@
     },
     "lat": 33.421101,
     "lng": 130.526733
+  },
+  {
+    "id": "891",
+    "name": "新町遺跡展示館（新町支石墓群史跡公園内）",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県糸島市志摩新町71番地",
+    "hours": "9:00〜16:00（入館無料）",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始（12/28〜1/4）",
+    "description": "新町支石墓群史跡公園に併設する現地展示館です。2026年4月にリニューアル開館し、抜歯など縄文人の特徴を色濃く残す人骨や磨製石鏃が打ち込まれた人骨が出土した移行期の支石墓群について、24号墓埋葬状況模型や屋外復元表示で分かりやすく紹介しています。",
+    "copy": "縄文の面影宿す支石墓群と復元の史跡公園",
+    "url": "https://www.city.itoshima.lg.jp/s033/010/020/060/shinmachi-tennjikan.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "JR筑肥線「筑前前原駅」北口より昭和バス芥屋線約20分「新町」下車徒歩約3〜5分",
+      "bus": "",
+      "car": "JR筑前前原駅から車で約20分（駐車場15台）",
+      "rank": "B"
+    },
+    "lat": 33.570122,
+    "lng": 130.133636
+  },
+  {
+    "id": "892",
+    "name": "板付遺跡弥生館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区板付3丁目21-1",
+    "hours": "9:00〜17:00（最終入館16:30／入館無料）",
+    "closed": "年末年始（12/29〜1/3）",
+    "description": "板付遺跡の史跡公園に併設された展示館です。縄文時代晩期終末の「夜臼式土器」と弥生前期の「板付式土器」を並べて実物対比できるほか、1978年発見の縄文晩期水田跡や炭化米、石包丁、足跡の解説展示を備え、屋外には復元水田・環濠集落が広がります。",
+    "copy": "縄文晩期の夜臼式土器と最古級水田を体感",
+    "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/430",
+    "thumbnail": "/images/survivor-icons/landmark_rice_paddy.png",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "入館無料",
+      "体験可"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "JR「博多駅」より西鉄バス（40番等）約20分「板付団地第二」下車徒歩約3分",
+      "bus": "",
+      "car": "無料駐車場あり（普通車約30台・大型10台）",
+      "rank": "A"
+    },
+    "lat": 33.565445,
+    "lng": 130.451004
+  },
+  {
+    "id": "893",
+    "name": "糸島市立伊都国歴史博物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県糸島市井原916番地",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始（12/28〜1/4）",
+    "description": "国宝・平原遺跡出土品で知られる博物館ですが、常設展示室では縄文時代から現代までの地域通史を展示しています。玄界灘沿岸の狩猟採集から稲作受容への移り変わりを実物の土器・石器で学べ、最古級の稲作集落・曲り田遺跡関連など移行期資料が充実しています。",
+    "copy": "縄文から伊都国へ、玄界灘の移行期を辿る",
+    "url": "https://www.city.itoshima.lg.jp/m043/010/index.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR筑肥線「九大学研都市駅」「波多江駅」よりコミュニティバス約8〜10分「伊都国歴史博物館」下車すぐ",
+      "bus": "",
+      "car": "西九州自動車道「今宿東IC」より約8分（無料駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 33.536762,
+    "lng": 130.251465
+  },
+  {
+    "id": "894",
+    "name": "大野城心のふるさと館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県大野城市曙町3丁目8-3",
+    "hours": "9:00〜19:00（常設展入館無料）",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始（12/28〜1/4）",
+    "description": "2階常設展示「大野城タイムライン」では、旧石器時代から近現代に至る市内遺跡（仲島遺跡や御笠の森遺跡など）の出土遺物を通史的に公開し、タッチパネルで詳細解説を閲覧できます。壁面の収蔵展示でも土器や石器を随時紹介しています。",
+    "copy": "大野城の通史と縄文企画展が魅力の市民館",
+    "url": "https://www.onojo-occm.jp/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "西鉄天神大牟田線「春日原駅」より徒歩約7〜12分、JR「大野城駅」よりバス「まどかぴあ」下車すぐ",
+      "bus": "",
+      "car": "九州自動車道「太宰府IC」より約6分（隣接まどかぴあ駐車場利用）",
+      "rank": "S"
+    },
+    "lat": 33.534813,
+    "lng": 130.48024
+  },
+  {
+    "id": "895",
+    "name": "みやこ町歴史民俗博物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県京都郡みやこ町豊津1122番地13",
+    "hours": "9:30〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日の翌日、年末年始（12/29〜1/3）",
+    "description": "町内遺跡の出土品や豊前国府・豊津藩資料など1万点超を収蔵する博物館です。第一展示室「原始」では、旧石器時代から古墳時代に至る京都平野の主要遺跡出土遺物を展示しており、縄文土器をはじめ徳永川ノ上遺跡の模型などとあわせて地域の原始文化を通覧できます。",
+    "copy": "京都平野の縄文土器と古代豊前の遺産群",
+    "url": "https://www.town.miyako.lg.jp/rekisiminnzoku/kankou/spot/hakubutukan.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "平成筑豊鉄道田川線「新豊津駅」より徒歩約20〜25分",
+      "bus": "",
+      "car": "東九州自動車道「みやこ豊津IC」「今川スマートIC」より車で約10分",
+      "rank": "B"
+    },
+    "lat": 33.669834,
+    "lng": 130.970551
+  },
+  {
+    "id": "896",
+    "name": "行橋市歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県行橋市中央1-9-3（コスメイト行橋2階）",
+    "hours": "10:00〜18:00（最終入館17:45／入館無料）",
+    "closed": "毎週火曜（祝日の場合は翌平日）、年末年始、お盆、展示替期間",
+    "description": "京都平野の中心に位置する行橋市の歴史を、約3万年前の旧石器時代の石器から近現代まで実物資料と模型で通史展示する無料資料館です。京築地方の旧石器・縄文時代の暮らしをまとめた図録刊行や縄文関連企画も手がけ、地域の原始から古代への歩みを学べます。",
+    "copy": "3万年の記憶を辿る京都平野の無料資料館",
+    "url": "https://www.city.yukuhashi.fukuoka.jp/site/bunkazai/1535.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「行橋駅」より徒歩約15分（太陽交通バス「市役所前」下車徒歩5分）",
+      "bus": "",
+      "car": "東九州自動車道「行橋IC」より車で約10〜20分（駐車場約80台）",
+      "rank": "A"
+    },
+    "lat": 33.728271,
+    "lng": 130.981491
+  },
+  {
+    "id": "897",
+    "name": "苅田町歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県京都郡苅田町富久町1丁目19-1（苅田町役場敷地内）",
+    "hours": "【長期休館中】2025年4月1日〜新施設開館まで再整備のため休館",
+    "closed": "新施設再整備のため長期休館中（2025年4月〜）",
+    "description": "京築地域で最も歴史ある資料館として、旧石器時代の石器や町内遺跡出土の縄文土器、浄土院敷地出土の縄文土器甕棺、ナウマン象化石などを常設展示してきた施設です。2025年4月より既存建物解体および新施設再整備事業のため長期休館に入っています。",
+    "copy": "縄文甕棺など収蔵、新施設へ再整備休館中",
+    "url": "https://www.town.kanda.lg.jp/page/12072.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「苅田駅」より徒歩約15分（※再整備工事中のため立入不可）",
+      "bus": "",
+      "car": "JR苅田駅より車で約5分（※再整備工事中のため駐車不可）",
+      "rank": "A"
+    },
+    "lat": 33.775642,
+    "lng": 130.980484
+  },
+  {
+    "id": "898",
+    "name": "大村市歴史資料館（ミライon）",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県大村市東本町481番地（ミライon 1階）",
+    "hours": "10:00〜18:00（常設展入館無料）",
+    "closed": "毎週月曜（休日の場合は翌平日）、月末日、年末年始",
+    "description": "長崎県立・大村市立一体型図書館「ミライon」1階に併設された無料資料館です。常設展示「原始・古代」コーナーでは旧石器資料から大村湾沿岸の富の原遺跡出土品、縄文晩期土器の特徴である刻目突帯をめぐらせた甕棺などを紹介しています。",
+    "copy": "旧石器から縄文晩期・弥生へ、駅近無料館",
+    "url": "https://www.omura-dejihaku.jp/shiryou/index.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR大村線「大村駅」より徒歩圏（駅前そば）",
+      "bus": "",
+      "car": "駐車場205台完備（第1・第2駐車場計）",
+      "rank": "S"
+    },
+    "lat": 32.908916,
+    "lng": 129.961609
+  },
+  {
+    "id": "899",
+    "name": "長崎市外海歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県長崎市西出津町2800番地",
+    "hours": "9:00〜17:00",
+    "closed": "年末年始（12/29〜1/3）",
+    "description": "世界遺産・出津集落に建つ資料館です。民具やド・ロ神父・潜伏キリシタン資料に加え、3階展示室等には縄文時代から弥生時代にかけての外海地区の砂丘遺跡関連の復元展示や、縄文時代の道具・出土資料が展示され、地域の通史を学べます。",
+    "copy": "砂丘遺跡の縄文遺物と潜伏キリシタンの郷",
+    "url": "https://www.city.nagasaki.lg.jp/page/1359.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR長崎駅前より長崎バス（100番等）約65〜70分「出津文化村（前）」下車徒歩約3〜5分",
+      "bus": "",
+      "car": "JR長崎駅前から車で約50分（無料駐車場30台）",
+      "rank": "C"
+    },
+    "lat": 32.851925,
+    "lng": 129.699188
+  },
+  {
+    "id": "900",
+    "name": "小値賀町歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "長崎県",
+    "address": "長崎県北松浦郡小値賀町笛吹郷1931番地",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌日）、毎月25日（日曜除く）、年末年始（12/28〜1/3）",
+    "description": "江戸中期の捕鯨家・旧小田家屋敷に新館を併設した町営資料館です。町内の原始・古代遺跡から発掘された旧石器・縄文・弥生時代の土器や石器を常設展示しており、中世貿易陶磁や捕鯨道具とあわせて五島列島北部・小値賀諸島の長期的な海洋文化を辿れます。",
+    "copy": "海洋交流の島が育んだ原始の石器と土器",
+    "url": "https://www.town.ojika.lg.jp/soshiki/kyouikuiinkai/2/273.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "佐世保港より上五島航路（フェリー等）で小値賀港下船、港より徒歩約10分",
+      "bus": "",
+      "car": "専用駐車場なし（離島航路利用）",
+      "rank": "C"
+    },
+    "lat": 33.192348,
+    "lng": 129.053177
+  },
+  {
+    "id": "901",
+    "name": "時と自然の希跡ジオパーク 天一根（あまのひとつね）",
+    "region": "KyushuOkinawa",
+    "prefecture": "大分県",
+    "address": "大分県東国東郡姫島村1671-1",
+    "hours": "9:00〜17:00（入館無料）",
+    "closed": "年末年始",
+    "description": "おおいた姫島ジオパークの拠点展示施設です。国指定天然記念物「姫島の黒曜石産地」の乳灰色黒曜石を北海道白滝産や長野霧ヶ峰産など計9種と比較展示するほか、島内の縄文時代晩期「用作遺跡」で姫島産黒曜石から作られた石鏃などの出土品を公開しています。",
+    "copy": "西日本へ渡った姫島産黒曜石と縄文石器",
+    "url": "https://www.himeshima.jp/geopark/amano-hitotsune/",
+    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
+    "tags": [
+      "石器",
+      "黒曜石",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "姫島村営フェリーで姫島港へ、フェリー乗り場より徒歩約10分",
+      "bus": "",
+      "car": "駐車場あり（大型バス駐車可／フェリー航送）",
+      "rank": "C"
+    },
+    "lat": 33.724514,
+    "lng": 131.645157
+  },
+  {
+    "id": "902",
+    "name": "熊本県文化財資料室",
+    "region": "KyushuOkinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市南区城南町沈目1667",
+    "hours": "9:00〜17:00（見学無料・公開期間は県公式要確認）",
+    "closed": "土日祝、年末年始、展示替期間",
+    "description": "熊本県が発掘調査した埋蔵文化財を保存・公開する県立施設です。展示体験学習棟では縄文時代から江戸時代までの土器や祭祀の道具、装飾品等を公開してきた実績があり、半期ごとに県内の最新発掘成果展示を無料で開催し、発掘調査報告書の閲覧もできます。",
+    "copy": "熊本の縄文から近世を伝える県立埋文拠点",
+    "url": "https://www.pref.kumamoto.jp/soshiki/125/73467.html",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "装身具",
+      "入館無料",
+      "平日のみ"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "公共交通の直通路線案内なし（熊本市南区城南町・火の君文化センター付近）",
+      "bus": "",
+      "car": "熊本市南区城南町沈目へ車でアクセス推奨",
+      "rank": "C"
+    },
+    "lat": 32.702778,
+    "lng": 130.74791
+  },
+  {
+    "id": "903",
+    "name": "えびの市歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "宮崎県",
+    "address": "宮崎県えびの市大字大明司2146-2",
+    "hours": "火〜土曜 9:00〜18:00、日祝 9:00〜17:00（入館無料）",
+    "closed": "毎週月曜（祝日の場合は翌日）、毎月最終水曜、特別整理期間（6月）、年末年始",
+    "description": "図書館を併設する市立資料館で、市内で出土した旧石器時代から中世までの考古資料を展示しています。桑田遺跡や北岡松地区遺跡群などから出土した縄文土器・石鏃を保管・展示するほか、役所田遺跡の縄文後晩期土器圧痕調査の成果展示なども行っています。",
+    "copy": "霧島山麓の縄文土器と石鏃を無料で学ぶ",
+    "url": "https://ebino-shiryoukan.com/riyou_annai.php",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "最寄り駅からの定時バス案内なし（車アクセス推奨）",
+      "bus": "",
+      "car": "九州自動車道「えびのIC」より国道221号経由で約6分",
+      "rank": "C"
+    },
+    "lat": 32.049656,
+    "lng": 130.836319
+  },
+  {
+    "id": "904",
+    "name": "姶良市歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県姶良市東餅田498番地",
+    "hours": "9:00〜17:00（最終入館16:30／入館無料）",
+    "closed": "毎週月曜（祝日の場合は翌日）、毎月25日（土日除く）、年末年始（12/29〜1/3）",
+    "description": "南九州の縄文初期を知る上で屈指の拠点です。複数の火山灰層に挟まれた縄文時代草創期〜早期（約1万3,000〜7,300年前）の「前田遺跡」出土のほぼ完形の土器や磨石・石皿、希少な編組製品、建昌城跡出土の縄文早期土器などを無料で見学できます。",
+    "copy": "約1.3万年前、前田遺跡の縄文草創期遺産",
+    "url": "https://www.city.aira.lg.jp/bunkazai/shisetsu/kyoiku/shiryokan/20150623.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_volcano.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR日豊本線「帖佐駅」より徒歩約10分（バス「帖佐」停留所より徒歩5分）",
+      "bus": "",
+      "car": "九州自動車道「姶良IC」より車で約15分（駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 31.731552,
+    "lng": 130.631119
+  },
+  {
+    "id": "905",
+    "name": "薩摩川内市川内歴史資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県薩摩川内市中郷二丁目2番6号",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始（12/29〜1/3）",
+    "description": "薩摩国分寺跡史跡公園に隣接する資料館です。常設展示は奈良・平安時代の薩摩国分寺出土遺物や模型を中核としつつ、旧石器時代から近代にかけての市内遺跡出土品を通史的に紹介しており、川内川流域の原始から古代への移り変わりを学べます。",
+    "copy": "川内川流域の原始から薩摩国分寺まで一望",
+    "url": "https://www.city.satsumasendai.lg.jp/soshiki/1043/1/2/3164.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "土器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "「川内駅」よりくるくるバス約10分「歴史資料館前」下車すぐ",
+      "bus": "",
+      "car": "川内駅から車で約7分（無料駐車場約40台）",
+      "rank": "B"
+    },
+    "lat": 31.832581,
+    "lng": 130.309113
+  },
+  {
+    "id": "906",
+    "name": "鹿児島大学総合研究博物館 常設展示室",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市郡元1-21-30（鹿児島大学郡元キャンパス内）",
+    "hours": "10:00〜17:00（最終入館16:30／13:00〜14:00は昼休館／入館無料）",
+    "closed": "毎週日曜・月曜、祝日、年末年始、大学休業期の臨時休館",
+    "description": "1928年築の国登録有形文化財建築を活用した常設展示室です。郡元・桜ヶ丘両キャンパス内遺跡の発掘遺物に加え、「諏訪昭千代コレクション」による南薩地方の縄文石器や縄文後期土器など、大学博物館ならではの学術的価値の高い南九州縄文資料を無料公開しています。",
+    "copy": "南薩の縄文石器と学内発掘遺物を無料で鑑賞",
+    "url": "https://www.museum.kagoshima-u.ac.jp/front.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_sakurajima.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "鹿児島中央駅より鹿児島市電「郡元行き」乗車、「工学部前」電停下車徒歩約2分",
+      "bus": "",
+      "car": "大学構内駐車場あり",
+      "rank": "S"
+    },
+    "lat": 31.569878,
+    "lng": 130.546524
+  },
+  {
+    "id": "907",
+    "name": "龍郷町生涯学習センター「りゅうがく館」",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県大島郡龍郷町瀬留968-1",
+    "hours": "2階文化財展示室「島ミュージアム」9:00〜17:00",
+    "closed": "年末年始（台風時等臨時休館あり）",
+    "description": "奄美大島北部の生涯学習拠点「りゅうがく館」2階の文化財展示室「島ミュージアム」です。龍郷町内に分布する縄文時代から弥生時代にかけての貝塚遺跡から出土した土器や貝製品などの考古資料をはじめ、奄美の自然・歴史・民俗を分かりやすく展示しています。",
+    "copy": "奄美の貝塚文化を伝える2階島ミュージアム",
+    "url": "https://www.town.tatsugo.lg.jp/ryugakukan/chose/machinoshisetsu/idx-ryugakukan.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "土器",
+      "貝塚",
+      "装身具"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "奄美空港より路線バスで約30分",
+      "bus": "",
+      "car": "奄美空港から車で約20分、名瀬中心地から約30分（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 28.421967,
+    "lng": 129.59111
+  },
+  {
+    "id": "908",
+    "name": "瀬戸内町立図書館・郷土館",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県大島郡瀬戸内町古仁屋1283-17",
+    "hours": "火〜土曜 9:00〜18:00、日祝 9:00〜17:00（入館無料）",
+    "closed": "毎週月曜（祝祭日含む）、毎月25日、4/1、年末年始（12/28〜1/4）、整理期間",
+    "description": "1階図書館・2階郷土館の複合施設です。南西諸島の縄文時代後期の指標土器となった「嘉徳遺跡」出土の町指定有形文化財6点（嘉徳式土器など）をはじめ、約6,000年前の条痕文土器や石鏃が出土した安脚場遺跡など、南九州との海上交流を物語る先史資料を公開しています。",
+    "copy": "南西諸島の指標・嘉徳式土器に出会う郷土館",
+    "url": "http://www.setouchi-lib.jp/aboutsite.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "奄美大島南部・古仁屋所在（空港からの直通鉄道なし）",
+      "bus": "",
+      "car": "奄美空港から車で約1時間50分（駐車場28台）",
+      "rank": "C"
+    },
+    "lat": 28.149094,
+    "lng": 129.322876
+  },
+  {
+    "id": "909",
+    "name": "和泊町歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県大島郡和泊町根折1313-1",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週水曜、祝日、年末年始",
+    "description": "1997年開館の沖永良部島の総合資料館です。民俗資料に加え、考古コーナーでは縄文時代前期の土器や兼久式土器、石器、貝類、動物骨などの出土品を展示しています。屋外には茅葺きの高倉や古民家も復元保存され、離島の先史から近代の暮らしを体感できます。",
+    "copy": "沖永良部島の縄文前期土器と島文化を体感",
+    "url": "https://okinoerabujima.info/spot/1010",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "土器",
+      "石器",
+      "貝塚"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "沖永良部島所在（和泊港よりタクシー約10分）",
+      "bus": "",
+      "car": "和泊港から車で約13〜15分、沖永良部空港から約20〜25分（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 27.398026,
+    "lng": 128.620285
+  },
+  {
+    "id": "910",
+    "name": "本部町立博物館",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県国頭郡本部町字大浜874-1",
+    "hours": "9:00〜17:00（入館無料）",
+    "closed": "毎週月曜、祝祭日（月曜祝日の場合は翌火曜も休館）、年末年始（12/29〜1/3）",
+    "description": "「郷土の歴史・文化・自然」をテーマとする町立博物館です。第一展示室は土器・石器の展示から始まり、「アンチの上貝塚」の解説パネルや町内周辺の貝塚出土の土器・貝加工品を通して沖縄貝塚時代の人々の食生活や海との関わりを分かりやすく紹介しています。",
+    "copy": "アンチの上貝塚など本部半島の貝塚文化",
+    "url": "https://www.town.motobu.okinawa.jp/doc/2025011500026/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "石器",
+      "貝塚",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "名護バスターミナルより路線バス（65・66・70番線）約30分「第一大浜」下車徒歩約3分",
+      "bus": "",
+      "car": "沖縄自動車道「許田IC」より一般道で車で約40分",
+      "rank": "C"
+    },
+    "lat": 26.655947,
+    "lng": 127.884132
+  },
+  {
+    "id": "911",
+    "name": "伊江島はにくすに郷土・平和資料館（郷土資料室）",
+    "region": "KyushuOkinawa",
+    "prefecture": "沖縄県",
+    "address": "沖縄県国頭郡伊江村字川平519番地の3",
+    "hours": "9:00〜17:00",
+    "closed": "基本無休（※最新条件は伊江村教育委員会へ事前確認推奨）",
+    "description": "伊江港背後地「伊江はにくすに」内の郷土資料室です。縄文時代前期〜後晩期の九州産土器や多彩な貝製品（貝輪・貝皿・貝札等）、イモガイ集積遺構が出土した伊江島南岸の「具志原貝塚」ゆかりの展示施設として、島内遺跡出土の土器や化石などを紹介しています。",
+    "copy": "具志原貝塚ゆかりの土器と伊江島の原風景",
+    "url": "https://ie-kankou.jp/4212/",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "貝塚",
+      "装身具"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "伊江港フェリーターミナル背後地に隣接（伊江港下船後すぐ）",
+      "bus": "",
+      "car": "伊江港隣接（離島航路利用）",
+      "rank": "C"
+    },
+    "lat": 26.709902,
+    "lng": 127.770721
   }
 ]
