@@ -28188,5 +28188,429 @@
     },
     "lat": 35.948509,
     "lng": 138.466583
+  },
+  {
+    "id": "934",
+    "name": "朝来市和田山郷土歴史館",
+    "region": "Kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県朝来市和田山町寺内123番地",
+    "hours": "9:30〜16:30（最終入館16:00／入館無料／完全事前予約制）",
+    "closed": "見学3日前までに朝来市埋蔵文化財センターへ要電話予約（センター休館：月曜・祝日翌日・年末年始）",
+    "description": "江戸時代の糸井京極陣屋跡に建つ複合歴史施設です。町内遺跡から出土した縄文〜古墳時代の考古資料約1,000点や国重要文化財の城ノ山古墳出土品などを無料で見学できます（※見学には3日前までの事前電話予約が必要です）。",
+    "copy": "但馬の縄文から古墳まで千点を展示",
+    "url": "https://www.city.asago.hyogo.jp/site/kyoiku/1408.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR山陰本線・播但線「和田山駅」からバス約10分",
+      "bus": "",
+      "car": "北近畿豊岡自動車道・播但連絡道路「和田山IC」より車アクセス",
+      "rank": "C"
+    },
+    "lat": 35.36673,
+    "lng": 134.844879
+  },
+  {
+    "id": "935",
+    "name": "加古川総合文化センター 博物館",
+    "region": "Kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県加古川市平岡町新在家1224-7",
+    "hours": "10:00〜17:00（最終入館16:30／入館無料）",
+    "closed": "第2・第4月曜（祝日の場合は翌日）、年末年始（12/29〜1/3）、展示替期間",
+    "description": "常設展示面積約700㎡を有する無料博物館です。旧石器・縄文時代から近代に至る加古川市の通史展示や行者塚古墳の出土品・実物の横穴式石室を公開しており、市内の発掘成果を扱う特集展示も随時開催しています。",
+    "copy": "旧石器・縄文から辿る加古川通史",
+    "url": "https://www.kakogawa-sougoubunka.jp/museum/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "旧石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR神戸線「東加古川駅」圏内、バス停「東加古川病院前」から徒歩約5分",
+      "bus": "",
+      "car": "有料駐車場あり（閉場時間以降の出庫不可）",
+      "rank": "B"
+    },
+    "lat": 34.748554,
+    "lng": 134.87204
+  },
+  {
+    "id": "936",
+    "name": "芦屋市立美術博物館",
+    "region": "Kinki",
+    "prefecture": "兵庫県",
+    "address": "兵庫県芦屋市伊勢町12-25",
+    "hours": "10:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌火曜）、展示替期間、年末年始",
+    "description": "美術と歴史の2部門を備える総合ミュージアムです。1階の歴史資料展示室では縄文時代から昭和までの芦屋の歴史を紹介しており、朝日ヶ丘遺跡出土の打製石鏃や山芦屋遺跡出土の縄文土器片、打出小槌遺跡の旧石器資料などを展示しています。",
+    "copy": "六甲山麓の縄文遺物と美術の殿堂",
+    "url": "https://ashiya-museum.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "阪神「芦屋駅」から徒歩約15分、または阪急バス「緑町（美術博物館前）」下車徒歩2分",
+      "bus": "",
+      "car": "阪神高速3号神戸線「芦屋出入口」から約6分（駐車場20台）",
+      "rank": "A"
+    },
+    "lat": 34.722248,
+    "lng": 135.310989
+  },
+  {
+    "id": "937",
+    "name": "海南市歴史民俗資料館",
+    "region": "Kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県海南市木津233-23",
+    "hours": "【2025年3月30日閉館（アーカイブ記録）】",
+    "closed": "老朽化のため2025年3月30日をもって閉館（市民防災公園内体験学習館へ機能移転予定）",
+    "description": "1982年に開館し、海南市の埋蔵文化財や地場産業を伝えてきた旧資料館です。市内出土の縄文・弥生時代の土器片や黒江漆器・和傘などの民俗資料を無料公開していましたが、老朽化に伴い2025年3月末で閉館しました。",
+    "copy": "縄文土器片を伝えた海南の旧拠点",
+    "url": "https://www.city.kainan.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR紀勢本線「海南駅」から大十オレンジバス「沖野々」下車徒歩約20分",
+      "bus": "",
+      "car": "閉館前駐車場5台",
+      "rank": "C"
+    },
+    "lat": 34.154469,
+    "lng": 135.276169
+  },
+  {
+    "id": "938",
+    "name": "かつらぎ町歴史民俗資料館",
+    "region": "Kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県伊都郡かつらぎ町下天野935-1",
+    "hours": "9:00〜16:30（最終入場16:00／入館無料）",
+    "closed": "毎週月曜・火曜、年末年始",
+    "description": "世界遺産・丹生都比売神社近くの下天野地区に2025年11月開館した文化財拠点です。「信仰の織りなす文化拠点」をテーマとする常設展示では、西日本最大規模の縄文竪穴建物跡が知られる中飯降遺跡など町内出土の縄文土器・祭祀資料を紹介しています。",
+    "copy": "西日本最大級の縄文住居と祈りの里",
+    "url": "https://www.town.katsuragi.wakayama.jp/020/090/2025-1016-1257-44.html",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器",
+      "竪穴住居",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "かつらぎ町コミュニティバス「天野地域交流センター前」バス停向かい（丹生都比売神社から徒歩12分）",
+      "bus": "",
+      "car": "県道沿いに立地・駐車場あり",
+      "rank": "C"
+    },
+    "lat": 34.253765,
+    "lng": 135.513657
+  },
+  {
+    "id": "939",
+    "name": "明日香村埋蔵文化財展示室",
+    "region": "Kinki",
+    "prefecture": "奈良県",
+    "address": "奈良県高市郡明日香村大字飛鳥225-2",
+    "hours": "9:00〜17:00（最終入館16:45／入館無料）",
+    "closed": "年末年始（※最新開館状況は村公式要確認）",
+    "description": "明日香村文化財課の発掘調査成果を無料公開する展示室です。常設の第1展示「飛鳥前史コーナー」では、都が置かれる以前の飛鳥川流域で営まれた縄文〜古墳時代の狩猟石器や土器を紹介し、大官大寺下層出土の縄文土器を主要遺物として公開しています。",
+    "copy": "飛鳥前史を刻む大官大寺下層土器",
+    "url": "https://www.asukamura.jp/info_shisetsu_maizobunkatenji.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "近鉄「橿原神宮前駅」から奈良交通バス飛鳥方面行き「飛鳥大仏」下車徒歩約5分",
+      "bus": "",
+      "car": "無料駐車場あり（甘樫丘北東100m）",
+      "rank": "B"
+    },
+    "lat": 34.47974,
+    "lng": 135.823242
+  },
+  {
+    "id": "940",
+    "name": "守山市立埋蔵文化財センター",
+    "region": "Kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県守山市服部町2250番地",
+    "hours": "9:00〜16:00（入館無料）",
+    "closed": "毎週火曜、祝日の翌日、年末年始",
+    "description": "野洲川改修工事で発見された服部遺跡の調査資料を収蔵・研究するため開館した滋賀県下初の本格的埋文センターです。縄文時代から平安時代の遺構が層状に重なる服部遺跡の縄文晩期土器や下之郷遺跡・伊勢遺跡の出土品を無料公開しています。",
+    "copy": "服部遺跡の層位で辿る縄文の記憶",
+    "url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/bunka_bunkazai/1002772/1002802.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR琵琶湖線「守山駅」西口から近江鉄道バス約20分「市立埋蔵文化財センター」下車",
+      "bus": "",
+      "car": "名神高速道路「栗東IC」から約30分、琵琶湖大橋東詰から約15分（無料駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 35.108433,
+    "lng": 135.993378
+  },
+  {
+    "id": "941",
+    "name": "中江藤樹・たかしまミュージアム",
+    "region": "Kinki",
+    "prefecture": "滋賀県",
+    "address": "滋賀県高島市安曇川町上小川69",
+    "hours": "9:00〜16:30",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始（12/29〜1/3）",
+    "description": "旧3資料館を統合して2025年6月にリニューアル開館した高島市の文化財中核施設です。北仰西海道遺跡出土の縄文時代晩期の土器棺をはじめ市内各時代の出土品を展示するほか、高島市内の琵琶湖水中遺跡の関連展示も実施しています。",
+    "copy": "琵琶湖西岸の縄文土器棺と水中遺跡",
+    "url": "https://www.city.takashima.lg.jp/soshiki/kyoikusomubu/bunkazaika/3/1/1238.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_biwako.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR湖西線「安曇川駅」から徒歩約18分、またはコミュニティバス「藤樹記念館前」下車すぐ",
+      "bus": "",
+      "car": "無料駐車場あり（普通車6台）",
+      "rank": "B"
+    },
+    "lat": 35.324665,
+    "lng": 136.031403
+  },
+  {
+    "id": "942",
+    "name": "同志社大学歴史資料館",
+    "region": "Kinki",
+    "prefecture": "京都府",
+    "address": "京都府京田辺市多々羅都谷1-3（同志社大学京田辺キャンパス知真館2号館1階）",
+    "hours": "月〜金曜 10:00〜11:30、12:30〜16:00（昼休館あり／入館無料）",
+    "closed": "土日祝、夏期・冬期休暇、入試期間等（※平日のみ開館）",
+    "description": "文学部考古学資料室の研究成果とキャンパス発掘資料を基に常設展示を行う大学博物館です。低湿地遺跡として名高い福井県鳥浜貝塚の出土資料や奈良県大川遺跡の縄文土器など、西日本各地の縄文遺物を無料公開しています。",
+    "copy": "鳥浜貝塚や大川遺跡の縄文土器群",
+    "url": "https://hmuseum.doshisha.ac.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "土器",
+      "貝塚",
+      "入館無料",
+      "平日のみ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR学研都市線「同志社前駅」から徒歩約10分、近鉄京都線「興戸駅」から徒歩約15分",
+      "bus": "",
+      "car": "来館者用駐車場なし（公共交通機関利用推奨）",
+      "rank": "A"
+    },
+    "lat": 34.801334,
+    "lng": 135.770508
+  },
+  {
+    "id": "943",
+    "name": "福知山市夜久野町化石・郷土資料館",
+    "region": "Kinki",
+    "prefecture": "京都府",
+    "address": "京都府福知山市夜久野町平野2150（道の駅「農匠の郷やくの」内）",
+    "hours": "土日祝 13:00〜17:00（最終入館16:30／土日祝の午後のみ開館）",
+    "closed": "平日、年末年始（12/28〜1/4）",
+    "description": "道の駅「農匠の郷やくの」に併設された地質・考古資料館です。アンモナイトなどの化石や京都府唯一の火山・田倉山の火山弾と並び、夜久野地域で出土した縄文・弥生時代の土器や末窯跡群の須恵器を常設展示しています。",
+    "copy": "火山・化石と並ぶ夜久野の縄文土器",
+    "url": "https://www.city.fukuchiyama.lg.jp/soshiki/7/1163.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_volcano.png",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR山陰本線「上夜久野駅」から徒歩約10分（バス「農匠の郷」下車徒歩2分）",
+      "bus": "",
+      "car": "北近畿豊岡自動車道「山東IC」から約10分（道の駅駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 35.346416,
+    "lng": 134.932892
+  },
+  {
+    "id": "944",
+    "name": "坂倉遺跡（坂倉遺跡公園）",
+    "region": "Kinki",
+    "prefecture": "三重県",
+    "address": "三重県多気郡多気町東池上",
+    "hours": "常時開放・見学自由（入園無料）",
+    "closed": "無休",
+    "description": "約8,000年前の縄文時代早期の集落跡を保存した三重県指定史跡です。天井部を持つ全国的にも極めて珍しいU字形の煙道付炉穴19基や三重県初出土の押型文土器が確認され、公園内では炉跡の位置表示を見学できます。",
+    "copy": "8千年前の特殊炉跡と押型文の基準地",
+    "url": "https://www.town.taki.mie.jp/life/soshiki/kyoiku/bunka_sport/3/bunkzai/479.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "park",
+    "access": {
+      "train": "JR紀勢本線「多気駅」から徒歩約5分",
+      "bus": "",
+      "car": "伊勢自動車道「勢和多気IC」から約10分",
+      "rank": "S"
+    },
+    "lat": 34.508179,
+    "lng": 136.577942
+  },
+  {
+    "id": "945",
+    "name": "うつべ町かど博物館",
+    "region": "Kinki",
+    "prefecture": "三重県",
+    "address": "三重県四日市市采女町3473番地",
+    "hours": "毎週金曜・日曜 9:00〜12:00（※不定時開館あり／入館無料）",
+    "closed": "営業曜日以外休館（開館日時外は事前相談可）",
+    "description": "旧東海道・杖衝坂沿いの民家で地域の保存会が運営する手作り博物館です。四日市市所蔵の埋蔵文化財として内部地区出土の縄文時代晩期の甕をはじめとする縄文土器や古墳時代の土器を解説付きで無料公開しています。",
+    "copy": "旧東海道沿いで出会う縄文晩期の甕",
+    "url": "https://sites.google.com/view/machikado",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "四日市あすなろう鉄道「内部駅」から徒歩約15分、三重交通バス「采女」下車徒歩約2分",
+      "bus": "",
+      "car": "四日市市内から国道1号を南へ約20分（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 34.965118,
+    "lng": 136.624451
+  },
+  {
+    "id": "946",
+    "name": "廿日市市佐伯歴史民俗資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "広島県",
+    "address": "広島県廿日市市玖島4368番地",
+    "hours": "水・土・日曜 10:00〜16:00（入館無料／事前確認推奨）",
+    "closed": "月・火・木・金曜、年末年始（12/29〜1/3）",
+    "description": "旧佐伯町域の考古・歴史・民俗資料を伝える無料資料館です。佐伯地域内で出土した縄文・弥生土器や石器類、土師器・須恵器を展示し、旧石器時代から現代までの地域の歩みや伝統的な農耕具を紹介しています。",
+    "copy": "旧佐伯町の縄文土器・石器を保存",
+    "url": "https://www.city.hatsukaichi.hiroshima.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR山陽本線「宮内串戸駅」からバス「玖島」下車徒歩約2分",
+      "bus": "",
+      "car": "JR宮内串戸駅から車で約30分（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 34.403534,
+    "lng": 132.2379
+  },
+  {
+    "id": "947",
+    "name": "徳島県立鳥居龍蔵記念博物館",
+    "region": "ChugokuShikoku",
+    "prefecture": "徳島県",
+    "address": "徳島県徳島市八万町向寺山（徳島県文化の森総合公園内）",
+    "hours": "9:30〜17:00（※最新時間は公式サイト要確認）",
+    "closed": "毎週月曜（祝日の場合は翌日）、年末年始（12/29〜1/4）",
+    "description": "徳島出身の人類学・考古学・民族学の先駆者、鳥居龍蔵博士の業績を顕彰する博物館です。3つの常設展示室で構成され、博士が調査に関わった「城山貝塚出土品」（貝殻）など日本先史学の原点を辿る資料が展示されています。",
+    "copy": "鳥居龍蔵の足跡と城山貝塚の出土品",
+    "url": "https://torii-museum.bunmori.tokushima.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "貝塚"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「徳島駅」より徳島バス文化の森行き利用（徳島県文化の森総合公園内）",
+      "bus": "",
+      "car": "徳島県文化の森総合公園駐車場利用",
+      "rank": "B"
+    },
+    "lat": 34.040089,
+    "lng": 134.522202
+  },
+  {
+    "id": "948",
+    "name": "西予市歴史民俗資料館 明浜収蔵庫",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県西予市明浜町高山甲461番地1",
+    "hours": "【完全事前予約制】見学希望日の7日前までに西予市まなび推進課へ要連絡",
+    "closed": "予約制収蔵庫（2026年度より管理運営縮小に伴い事前予約制へ移行）",
+    "description": "宇和海沿岸の歴史と漁撈文化を伝える資料群を収蔵・公開する施設です。縄文時代の鹿角製釣針をはじめ、宇和海の漁撈用具や地域の民俗資料を通じて海と暮らしの長い歴史を紹介しています（※見学は7日前までの事前予約が必要です）。",
+    "copy": "宇和海沿岸を物語る縄文の鹿角釣針",
+    "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shiryokan/akehamasyuzouko/14693.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "宇和海沿岸の明浜町に所在（車利用推奨／詳細は予約時確認）",
+      "bus": "",
+      "car": "松山自動車道「西予宇和IC」方面より車アクセス",
+      "rank": "C"
+    },
+    "lat": 33.32222,
+    "lng": 132.434692
+  },
+  {
+    "id": "949",
+    "name": "新居浜市郷土資料室「ふるさとラボ」",
+    "region": "ChugokuShikoku",
+    "prefecture": "愛媛県",
+    "address": "愛媛県新居浜市繁本町8-65（新居浜市市民文化センター本館1階）",
+    "hours": "平日 9:00〜16:00（入館無料・予約不要／当日事務所へ声掛け開錠）",
+    "closed": "土日祝、年末年始（※平日のみ開館）",
+    "description": "愛媛大学ミュージアムの協力のもと開設された資料室です。「考古資料」エリアでは縄文時代から平安時代までの出土遺物を通じて新居浜の暮らしを辿れるほか、別子銅山の鉱石や愛媛県の石約250点も充実しています（2026年12月より予約不要化）。",
+    "copy": "縄文遺物と希少鉱石が並ぶ市民ラボ",
+    "url": "https://www.city.niihama.lg.jp/soshiki/bunka/furusatolabo.html",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "平日のみ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予讃線「新居浜駅」から徒歩約30分（タクシー約7分）、せとうちバス「市役所前」下車徒歩7分",
+      "bus": "",
+      "car": "松山自動車道「新居浜IC」から約15〜20分（市民文化センター駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 33.962486,
+    "lng": 133.282028
   }
 ]
