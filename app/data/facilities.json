@@ -30464,5 +30464,562 @@
     },
     "lat": 43.077892,
     "lng": 145.127106
+  },
+  {
+    "id": "1018",
+    "name": "海南市体験学習館",
+    "region": "Kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県海南市大野中831番地（海南市民防災公園「海南ハレアメ」内）",
+    "hours": "9:00〜17:30（展示観覧無料）",
+    "closed": "毎週月曜（祝日の場合はその日以降の最初の平日）、年末年始（12/29〜1/3）",
+    "description": "2025年3月閉館の海南市歴史民俗資料館の後継として2026年春に開館した新施設です。郷土資料展示コーナーでは海南市内で出土した縄文時代の土器や土偶、宝飾品を公開しており、漆器などの地場産業や防災体験エリアと併せて無料で学べます。",
+    "copy": "防災公園に誕生、海南の縄文と歴史を体感",
+    "url": "https://www.city.kainan.lg.jp/kakubusho/kyoikuiinkai/shogaigakusyuka/gakusyuu_dokusyokatsudou/8205.html",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "土偶",
+      "装身具",
+      "入館無料",
+      "体験可"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR紀勢本線「海南駅」方面よりアクセス（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "海南ハレアメ無料駐車場あり（体験学習館付近20台）",
+      "rank": "B"
+    },
+    "lat": 34.149731,
+    "lng": 135.224136
+  },
+  {
+    "id": "1019",
+    "name": "安曇野市穂高郷土資料館",
+    "region": "Chubu",
+    "prefecture": "長野県",
+    "address": "長野県安曇野市穂高有明7327番地72",
+    "hours": "9:00〜17:00（※冬期休館：12/28〜2月末日）",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日の翌日、冬期休館（12/28〜2月末日）",
+    "description": "離山遺跡出土の縄文中〜後期の石器・玉類・土偶や北アルプス山麓の牧地区出土品約800点を展示する資料館です。長野県宝「信州の特色ある縄文土器」指定の広耳把手付土器・蛇体把手付ワイングラス形土器・両耳把手付土器は必見です。",
+    "copy": "百円で出会う長野県宝の縄文土器と土偶",
+    "url": "https://www.city.azumino.nagano.jp/soshiki/43/1456.html",
+    "thumbnail": "/images/survivor-icons/landmark_togariishi.png",
+    "tags": [
+      "土器",
+      "石器",
+      "土偶",
+      "装身具"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR大糸線「穂高駅」よりタクシー約10分（夏季のみ安曇野周遊バス運行）",
+      "bus": "",
+      "car": "長野自動車道「安曇野IC」より車で約20分（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 36.374779,
+    "lng": 137.812531
+  },
+  {
+    "id": "1020",
+    "name": "箱根美術館",
+    "region": "Kanto",
+    "prefecture": "神奈川県",
+    "address": "神奈川県足柄下郡箱根町強羅1300",
+    "hours": "4〜11月 9:30〜16:30（最終16:00）、12〜3月 9:30〜16:00（最終15:30）",
+    "closed": "毎週木曜（祝休日・11月は開館）、年末年始、展示替日",
+    "description": "1952年開館の箱根最古の美術館で、2026年12月23日に本館展示室がリニューアル開館しました。日本陶磁史をたどる常設展示の核として、粘土紐の複雑な蛇行文様と大小の突起を持つ最大級の「縄文火焔形土器深鉢」を公開しています。",
+    "copy": "名勝庭園で鑑賞する最大級の縄文火焔土器",
+    "url": "https://moaart.or.jp/hakone/",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "箱根登山ケーブルカー「公園上駅」下車すぐ",
+      "bus": "",
+      "car": "無料駐車場100台あり",
+      "rank": "S"
+    },
+    "lat": 35.247044,
+    "lng": 139.037338
+  },
+  {
+    "id": "1021",
+    "name": "熊野速玉大社 熊野神宝館",
+    "region": "Kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県新宮市新宮1番地（熊野速玉大社境内）",
+    "hours": "9:00〜16:00",
+    "closed": "年中無休（※祭礼・催事により時間変更や休館の場合あり）",
+    "description": "世界遺産・熊野速玉大社の境内に建つ宝物館です。国宝・重要文化財の古神宝類とともに、熊野速玉大社境内から出土した縄文土器や摂社・神倉神社出土の銅鐸片などを展示しており、熊野信仰成立以前の縄文期からの歩みを辿れます。",
+    "copy": "熊野信仰の聖地から出土した縄文の記憶",
+    "url": "https://kumanohayatama.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_shrine.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR紀勢本線「新宮駅」より徒歩約15分、またはバス「権現前」「速玉大社前」下車すぐ",
+      "bus": "",
+      "car": "紀勢自動車道「熊野大泊IC」より約30分（無料駐車場20台）",
+      "rank": "A"
+    },
+    "lat": 33.732178,
+    "lng": 135.983673
+  },
+  {
+    "id": "1022",
+    "name": "瑞浪市陶磁資料館",
+    "region": "Chubu",
+    "prefecture": "岐阜県",
+    "address": "岐阜県瑞浪市明世町山野内1-6",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日の翌日、年末年始",
+    "description": "東濃・瑞浪市で美濃焼1300年の歴史を紹介する専門資料館です。常設展はやきものの原点である縄文土器から始まり、美濃桃山陶や近代の生産用具に至る変遷をわかりやすく展示しており、縄文土器と美濃窯業の流れを辿れます。",
+    "copy": "縄文土器から美濃焼へ続くやきもの史",
+    "url": "https://www.city.mizunami.lg.jp/kankou_bunka/1004960/touji_museum/index.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR中央本線「瑞浪駅」より徒歩約30分",
+      "bus": "",
+      "car": "中央自動車道「瑞浪IC」より車で約3分（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 35.374947,
+    "lng": 137.234848
+  },
+  {
+    "id": "1023",
+    "name": "可児郷土歴史館",
+    "region": "Chubu",
+    "prefecture": "岐阜県",
+    "address": "岐阜県可児市久々利1644-1",
+    "hours": "9:00〜16:30（最終入場16:00）",
+    "closed": "毎週月曜（祝日の場合は開館）、祝日の翌日、年末年始",
+    "description": "旗本千村氏の上屋敷跡に建つ総合博物館です。「可児の地質時代から現代まで」をテーマに市内遺跡の出土品や久々利古窯跡群の桃山陶を常設展示しており、縄文〜古墳テーマの展示実績もあります。",
+    "copy": "旗本屋敷跡でたどる可児の原始と美濃陶",
+    "url": "https://www.city.kani.lg.jp/2486.htm",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR太多線「可児駅」・名鉄「新可児駅」よりタクシー約14分、または電話予約バス利用",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "C"
+    },
+    "lat": 35.406879,
+    "lng": 137.112869
+  },
+  {
+    "id": "1024",
+    "name": "光ミュージアム",
+    "region": "Chubu",
+    "prefecture": "岐阜県",
+    "address": "岐阜県高山市中山町175",
+    "hours": "10:00〜17:00（最終入館16:00／冬期休館：12/28〜1/31予定）",
+    "closed": "毎週火曜・水曜（祝日の場合は開館）、冬期休館（12/28〜1/31予定）",
+    "description": "中部地区最大級の博物館・美術館複合施設です。自然史・地域史の常設展示では、飛騨産出の化石・岩石に地元の考古資料を加え、古生代から現代までの飛騨の歴史と環境との関わりをジオラマと共に紹介しています。",
+    "copy": "飛騨の化石と考古資料が集う大型複合館",
+    "url": "https://h-am.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR高山本線「高山駅」西口より土日祝無料シャトルバス約10分、または路線バス「光ミュージアム前」下車徒歩5分",
+      "bus": "",
+      "car": "中部縦貫自動車道「高山IC」より約3分（無料駐車場300台）",
+      "rank": "A"
+    },
+    "lat": 36.156174,
+    "lng": 137.234222
+  },
+  {
+    "id": "1025",
+    "name": "多治見市文化財保護センター",
+    "region": "Chubu",
+    "prefecture": "岐阜県",
+    "address": "岐阜県多治見市旭ケ丘10丁目6番地の26",
+    "hours": "開館時間・休館日の詳細は公式サイトまたは電話（0572-25-8633）要確認",
+    "closed": "最新休館日は公式サイト要確認",
+    "description": "東濃・多治見市の埋蔵文化財調査と平常展・企画展の公開を担う拠点です。市内で出土例が限られる中、全体の形がほぼ完全に残る極めて貴重な多治見市上山町・上山遺跡出土の縄文土器などを収蔵・紹介しています。",
+    "copy": "東濃の完形縄文土器を伝える発掘の拠点",
+    "url": "https://www.city.tajimi.lg.jp/kanko_bunka_sports/bunkazaihogocenter/1008905/1008907/1008919.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR中央本線「多治見駅」より車・バスアクセス（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "中央自動車道「多治見IC」方面より車アクセス",
+      "rank": "C"
+    },
+    "lat": 35.364983,
+    "lng": 137.110092
+  },
+  {
+    "id": "1026",
+    "name": "真室川町立歴史民俗資料館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県最上郡真室川町大字新町233-1",
+    "hours": "4〜10月 9:00〜16:30、11〜3月 10:00〜16:00",
+    "closed": "毎週月曜、祝祭日の翌日、毎月末日（日曜の場合は前日）、年末年始（12/29〜1/3）",
+    "description": "最上地方・真室川町の山林に関わる民具や仕事道具を中心に常設展示するほか、国重要文化財土偶が出土した町内の「釜淵遺跡」から発掘された縄文土器数点を展示しています。県埋文センターの発掘成果展の会場にもなっています。",
+    "copy": "山林の暮らしと釜淵遺跡の縄文土器を展示",
+    "url": "https://www.town.mamurogawa.yamagata.jp/soshiki/kyoiku/2/7/1457.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR奥羽本線「真室川駅」より徒歩約10分",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "A"
+    },
+    "lat": 38.857441,
+    "lng": 140.249771
+  },
+  {
+    "id": "1027",
+    "name": "東の杜（東根市歴史資料館）",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県東根市本丸東3-1",
+    "hours": "9:00〜17:00（入館無料）",
+    "closed": "毎週火曜（祝日の場合は翌平日）、年末年始（12/28〜1/4）",
+    "description": "村山地方・東根市に残る元酒造蔵を再生した複合文化施設内の歴史資料館です。館内では東根城跡や市内の主要遺跡から発掘された考古資料として縄文時代の土器を常設展示しており、明治〜昭和期の民具とあわせて無料で鑑賞できます。",
+    "copy": "元酒造蔵で無料鑑賞する東根の縄文土器",
+    "url": "https://www.higashine.com/higashi-no-mori",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR山形新幹線・奥羽本線「さくらんぼ東根駅」より車で約7〜11分",
+      "bus": "",
+      "car": "山形空港より約15分（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 38.441463,
+    "lng": 140.405228
+  },
+  {
+    "id": "1028",
+    "name": "熊野大社考古館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県南陽市宮内3476-1（熊野大社境内）",
+    "hours": "開館時間・拝観料・冬期公開状況は来館前に熊野大社へ要確認",
+    "closed": "最新休館日は熊野大社へ要確認",
+    "description": "置賜地方の「東北のお伊勢様」として信仰を集める日本三熊野の一つ・熊野大社境内に建つ資料館です。阿弥陀如来像や伊達政宗の安堵状など神社伝来の宝物とともに、地域の縄文土器や石器を収蔵・展示しています。",
+    "copy": "東北のお伊勢様の境内に伝わる縄文遺物",
+    "url": "https://kumano-taisha.or.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_shrine.png",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "山形鉄道フラワー長井線「宮内駅」より徒歩約10分",
+      "bus": "",
+      "car": "JR「赤湯駅」より車で約10分（無料駐車場約200台）",
+      "rank": "A"
+    },
+    "lat": 38.07753,
+    "lng": 140.137085
+  },
+  {
+    "id": "1029",
+    "name": "寒河江市郷土館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県寒河江市大字寒河江字長岡丙2707（寒河江公園内）",
+    "hours": "【冬期閉館中】春秋の指定日限定開館 10:00〜16:00（入館無料）",
+    "closed": "冬期閉館中（春秋の限定開館日のみ開館／最新日程は市公式要確認）",
+    "description": "山形県指定有形文化財の明治初期洋風建築「旧西村山郡役所」と「旧西村山郡会議事堂」を寒河江公園内に移築復元した郷土館です。館内では地域の考古資料、民具、古写真などを無料公開しています（春秋の限定開館日に注意）。",
+    "copy": "明治洋風建築で出会う西村山の考古と民具",
+    "url": "https://www.city.sagae.yamagata.jp/kurashi/shisetsu/bunkashogaigakusyu/kyoudokan.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR左沢線「西寒河江駅」より徒歩約15分",
+      "bus": "",
+      "car": "山形自動車道「寒河江IC」より車で約15分（駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 38.385384,
+    "lng": 140.269089
+  },
+  {
+    "id": "1030",
+    "name": "掛川埋蔵文化財センター",
+    "region": "Chubu",
+    "prefecture": "静岡県",
+    "address": "静岡県掛川市千羽986番地",
+    "hours": "平日 9:00〜16:00（入館無料／2026年4月より16時閉館へ変更）",
+    "closed": "土日祝、年末年始（12/28〜1/3）、臨時休館日（※平日のみ開館）",
+    "description": "静岡県西部の掛川市内で実施された発掘調査により出土した、旧石器時代から縄文・江戸時代にかけての遺物と調査時の写真を常設公開する埋文拠点です。展示内容は年に数回更新され、平日無料で学べます。",
+    "copy": "旧石器から江戸まで掛川の発掘成果を公開",
+    "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7928.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "入館無料",
+      "平日のみ"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR「掛川駅」より車で約15分",
+      "bus": "",
+      "car": "無料駐車場約10台あり",
+      "rank": "C"
+    },
+    "lat": 34.799706,
+    "lng": 138.050247
+  },
+  {
+    "id": "1031",
+    "name": "安城市歴史博物館",
+    "region": "Chubu",
+    "prefecture": "愛知県",
+    "address": "愛知県安城市安城町城堀30番地（安祥文化のさと内）",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "毎週月曜（祝日の場合は開館）、年末年始（12/28〜1/4）",
+    "description": "「安祥文化のさと」内に位置し、矢作川流域（西三河）の原始・古代から近現代までの歩みを常設展示する博物館です。縄文時代の堀内貝塚や亀塚遺跡、桜井古墳群などの出土品を公開しており、体験講座も開催しています。",
+    "copy": "堀内貝塚と矢作川流域の縄文文化を学ぶ",
+    "url": "https://ansyobunka.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "土器",
+      "貝塚",
+      "体験可"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "名鉄西尾線「南安城駅」よりアクセス（詳細は公式サイト要確認）",
+      "bus": "",
+      "car": "県道78号線沿い・無料駐車場230台あり",
+      "rank": "B"
+    },
+    "lat": 34.945572,
+    "lng": 137.098267
+  },
+  {
+    "id": "1032",
+    "name": "蒲郡市博物館",
+    "region": "Chubu",
+    "prefecture": "愛知県",
+    "address": "愛知県蒲郡市栄町10-22",
+    "hours": "10:00〜17:00（最終入館16:30／常設展入館無料）",
+    "closed": "毎週月曜、毎月第3火曜（祝日の場合は開館）、年末年始（12/28〜1/4）",
+    "description": "常設の歴史展示室で紀元前6500年頃から昭和に至る蒲郡市域の歴史を通史的に紹介する無料博物館です。縄文時代の形原遺跡をはじめ市内各遺跡の出土品を常設展示しており、JR・名鉄蒲郡駅から徒歩圏の好立地です。",
+    "copy": "形原遺跡など八千年超の歴史を無料公開",
+    "url": "https://www.city.gamagori.lg.jp/site/museum/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR東海道本線・名鉄蒲郡線「蒲郡駅」南口より徒歩約8〜10分",
+      "bus": "",
+      "car": "東名高速道路「音羽蒲郡IC」より車で約15分（駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 34.822136,
+    "lng": 137.219528
+  },
+  {
+    "id": "1033",
+    "name": "名古屋市博物館",
+    "region": "Chubu",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市瑞穂区瑞穂通1-27-1",
+    "hours": "【長期休館・再開状況要確認】（最新の常設展示再開状況は公式サイト要確認）",
+    "closed": "改修・リニューアル休館中（再開時期・開館時間は公式サイト要確認）",
+    "description": "見晴台考古資料館と並ぶ名古屋市の歴史中核施設です。従来の常設展では縄文時代から現代までの尾張の歴史を時代順に展示し、愛知県指定文化財「西浦の条痕文土器」などを収蔵しています（最新の再開状況は公式サイト要確認）。",
+    "copy": "西浦の条痕文土器など尾張の歴史を網羅",
+    "url": "https://www.museum.city.nagoya.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "名古屋市営地下鉄桜通線「桜山駅」4番出口より徒歩約5分",
+      "bus": "",
+      "car": "駐車場あり（休館中は利用不可の場合あり）",
+      "rank": "A"
+    },
+    "lat": 35.136417,
+    "lng": 136.934372
+  },
+  {
+    "id": "1034",
+    "name": "新潟大学旭町学術資料展示館",
+    "region": "Chubu",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市中央区旭町通2番町746",
+    "hours": "10:00〜12:00、13:00〜16:30（昼休館12:00〜13:00）",
+    "closed": "毎週月曜・火曜、夏季休業、年末年始（12/29〜1/3）、臨時休館あり",
+    "description": "2004年に設置された新潟大学の学術展示拠点です。県内初出土の壺形埴輪などの資料を中心に、旧石器時代から縄文・弥生・古墳時代に至る考古資料を常設展示しており、年間十数回の企画展も併催しています。",
+    "copy": "越後の旧石器・縄文を伝える大学展示館",
+    "url": "https://www.lib.niigata-u.ac.jp/tenjikan/",
+    "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「新潟駅」よりバス利用・新潟市中央区旭町通エリア",
+      "bus": "",
+      "car": "公共交通機関利用推奨（大学構内立地）",
+      "rank": "B"
+    },
+    "lat": 37.921963,
+    "lng": 139.035965
+  },
+  {
+    "id": "1035",
+    "name": "岡山大学埋蔵文化財調査研究センター",
+    "region": "ChugokuShikoku",
+    "prefecture": "岡山県",
+    "address": "岡山県岡山市北区津島中3丁目1-1（岡山大学津島キャンパス内）",
+    "hours": "開館曜日・時間・予約要否は来館前に公式サイト要確認",
+    "closed": "大学研究施設のため来館前に公式サイト要確認",
+    "description": "岡山大学構内の埋蔵文化財調査・研究を担う拠点で、常設展示室・考古資料展示室を備えています。縄文時代後期の土地利用や食糧獲得法を取り上げたキャンパス発掘成果展の実績を持ち、吉備地域の縄文研究に触れられます。",
+    "copy": "学内発掘が解き明かす吉備の縄文後期",
+    "url": "https://www.okayama-u.ac.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR「岡山駅」より岡電バス「岡大西門」方面利用",
+      "bus": "",
+      "car": "公共交通機関利用推奨（大学構内立地）",
+      "rank": "B"
+    },
+    "lat": 34.689598,
+    "lng": 133.922836
+  },
+  {
+    "id": "1036",
+    "name": "東北大学総合学術博物館（東北大学理学部自然史標本館）",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区荒巻字青葉6-3",
+    "hours": "10:00〜16:00（※最新時間は公式サイト要確認）",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始、お盆期間、電気設備点検日",
+    "description": "東北大学の自然史・学術標本を公開する総合博物館です。同大学は東北地方の考古学研究を牽引してきた歴史を持ち、豊富な学術コレクションとあわせて東北の自然史・先史研究の軌跡を体感できます。",
+    "copy": "東北大の学術標本と考古研究の軌跡を体感",
+    "url": "https://www.museum.tohoku.ac.jp/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "仙台市営地下鉄東西線「青葉山駅」より徒歩圏",
+      "bus": "",
+      "car": "駐車場あり（公共交通推奨）",
+      "rank": "B"
+    },
+    "lat": 38.253391,
+    "lng": 140.846085
+  },
+  {
+    "id": "1037",
+    "name": "東北学院大学博物館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市青葉区土樋1丁目3-1",
+    "hours": "9:30〜17:00（最終入館16:30）",
+    "closed": "毎週日曜、祝日・休日、大学休業日",
+    "description": "仙台市営地下鉄南北線・五橋駅から徒歩5分の都市型大学博物館です。常設展示に加え、宮城県内の復興発掘調査成果を集約した総合展示の会場となるなど、東北考古学の発信拠点として機能しています。",
+    "copy": "駅チカで学ぶ東北の考古学と地域史",
+    "url": "https://www.tohoku-gakuin.ac.jp/facilities/museum/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "仙台市営地下鉄南北線「五橋駅」より徒歩約5分",
+      "bus": "",
+      "car": "公共交通機関利用推奨",
+      "rank": "S"
+    },
+    "lat": 38.249531,
+    "lng": 140.877304
+  },
+  {
+    "id": "1038",
+    "name": "岡田美術館",
+    "region": "Kanto",
+    "prefecture": "神奈川県",
+    "address": "神奈川県足柄下郡箱根町小涌谷493-1",
+    "hours": "9:00〜17:00（最終入館16:30）",
+    "closed": "12/31・1/1、展示替期間",
+    "description": "箱根・小涌谷に建つ5フロア構成の大型美術館です。1階常設展示室で中国・韓国陶磁とともに「日本の縄文土器とはにわ」を常設公開しており、縄文時代後期土偶や顔面装飾付壺形土器など、東アジア古美術と縄文造形を比較鑑賞できます。",
+    "copy": "箱根の五層空間で縄文土器・土偶を鑑賞",
+    "url": "https://www.okada-museum.com/",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "tags": [
+      "土器",
+      "土偶"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "箱根登山鉄道「箱根湯本駅」よりバス約20分「小涌園」下車すぐ",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 35.238365,
+    "lng": 139.047836
   }
 ]
