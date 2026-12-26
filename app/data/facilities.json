@@ -26376,5 +26376,669 @@
     },
     "lat": 26.347359,
     "lng": 126.76973
+  },
+  {
+    "id": "867",
+    "name": "仙台市富沢遺跡保存館（地底の森ミュージアム）",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市太白区長町南4-3-1",
+    "hours": "【長期休館中：2026年8月31日〜2029年3月末予定（大規模改修工事）】",
+    "closed": "2026年8月31日〜2029年3月末（予定）大規模改修工事のため長期休館中",
+    "description": "約2万年前の旧石器時代の森林跡と人類の活動跡を現地保存する地下展示室が主役ですが、富沢遺跡の地層断面標本には縄文時代の倒木跡層も確認でき、市内出土の縄文土器を扱う企画展も開催してきた拠点です。分館の「仙台市縄文の森広場」は開館中です。",
+    "copy": "地層が語る旧石器から縄文への森の記憶",
+    "url": "https://www.sendai-chiteinomori.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "駅チカ",
+      "休館中"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "仙台市地下鉄南北線「長町南」駅西1・西2出口より徒歩約5分",
+      "bus": "",
+      "car": "東北自動車道「仙台南IC」より約20分 / 無料駐車場あり（約21台）",
+      "rank": "S"
+    },
+    "lat": 38.2229,
+    "lng": 140.872757
+  },
+  {
+    "id": "868",
+    "name": "向田文化財整理収蔵室（展示室）",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県仙台市宮城野区高砂2-22-1",
+    "hours": "平日のみ開館（要事前申込・入館無料）",
+    "closed": "土曜日・日曜日・祝日・年末年始（※見学は仙台市文化財課へ要事前申込）",
+    "description": "仙台市内の各遺跡発掘調査で出土した埋蔵文化財の復元・整理・収蔵を担う専門施設内に設けられた入館無料の展示室です。縄文時代から現代にかけての土器や石器類を、発掘整理拠点ならではの距離感でじっくり観察できます（平日のみ・事前申込制）。",
+    "copy": "発掘整理の現場で学ぶ仙台の縄文土器",
+    "url": "https://www.city.sendai.jp/sebikatsuyo/kurashi/manabu/kyoiku/inkai/bunkazai/tenjishisetsu/tenjishitsu.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "平日のみ",
+      "要予約",
+      "駅チカ"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR仙石線「陸前高砂」駅より徒歩約10分（※平日・要事前予約）",
+      "bus": "",
+      "car": "無料駐車場あり（約10台）",
+      "rank": "A"
+    },
+    "lat": 38.266926,
+    "lng": 140.972992
+  },
+  {
+    "id": "869",
+    "name": "宝ヶ峯縄文記念館",
+    "region": "Tohoku",
+    "prefecture": "宮城県",
+    "address": "宮城県石巻市前谷地字黒沢73-1（国指定名勝「齋藤氏庭園」内）",
+    "hours": "【休館中（※耐震診断・補強検討中。最新の開館状況は石巻市へ要確認）】",
+    "closed": "耐震診断・保存活用計画策定のため休館中（※再開時期未定）",
+    "description": "国指定名勝「齋藤氏庭園」内に位置し、近隣の「宝ヶ峯遺跡」から出土した縄文時代後期を中心とする土器群を展示・収蔵する記念館です。全国に先駆けて分層的発掘調査が行われた日本考古学史上の名跡を伝えています。",
+    "copy": "分層発掘の先駆け・宝ヶ峯遺跡の記憶",
+    "url": "https://www.miyagi-kankou.or.jp/theme/detail.php?id=11839",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "休館中"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "JR石巻線・気仙沼線「前谷地」駅より徒歩約10分",
+      "bus": "",
+      "car": "三陸自動車道「矢本IC」より車で約15分 / 駐車場あり（10台）",
+      "rank": "B"
+    },
+    "lat": 38.52169,
+    "lng": 141.19104
+  },
+  {
+    "id": "870",
+    "name": "みなかみ町水上歴史民俗資料館",
+    "region": "Kanto",
+    "prefecture": "群馬県",
+    "address": "群馬県利根郡みなかみ町湯原441",
+    "hours": "【休館中（再開時期未定・統合移転検討中）】",
+    "closed": "都合により休館中（再開時期未定）",
+    "description": "水上地区の歴史・文化・民俗を紹介してきた資料館で、縄文時代から奈良・平安時代にかけての土器や石器を収蔵・展示していました。雪国の農機具・生活用具も充実し、敷地内には国指定重要文化財「旧戸部家住宅」が移築保存されています。",
+    "copy": "利根川源流の縄文土器と雪国の暮らし",
+    "url": "https://www.town.minakami.gunma.jp/politics/13sisetu/bunkashisetsu/2023-0425-1544-71.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器",
+      "重要文化財",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR上越線「水上」駅より徒歩約15分",
+      "bus": "",
+      "car": "国道291号線沿い / 駐車場あり（6台）",
+      "rank": "B"
+    },
+    "lat": 36.770931,
+    "lng": 138.968231
+  },
+  {
+    "id": "871",
+    "name": "春日部市郷土資料館",
+    "region": "Kanto",
+    "prefecture": "埼玉県",
+    "address": "埼玉県春日部市粕壁東3-2-15（春日部市教育センター1階）",
+    "hours": "【長期休館中：2026年10月1日〜2028年3月（2028年4月再開予定）】",
+    "closed": "2026年10月1日〜2028年3月まで教育センター改修工事のため休館中（2028年4月再開予定）",
+    "description": "導入部に花積貝塚モデルの原寸大復元竪穴住居を配し、花積下層式土器の標式遺跡「花積貝塚」や国史跡「神明貝塚」の縄文土器・土偶・耳飾り等を展示してきた拠点です。休館中も神明貝塚の案内は大凧文化交流センター「ハルカイト」で行われています。",
+    "copy": "神明・花積二大貝塚と原寸大竪穴住居",
+    "url": "https://www.city.kasukabe.lg.jp/kosodate_kyoiku_bunka/kyoikuiinkai/bunkazai_rekishi/9140.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "土偶",
+      "装身具",
+      "竪穴住居",
+      "駅チカ",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "東武スカイツリーライン・アーバンパークライン「春日部」駅東口より徒歩約10分",
+      "bus": "朝日バス・春バス「教育センター前」下車徒歩約1分",
+      "car": "東北自動車道「岩槻IC」より国道16号経由 / 駐車場あり",
+      "rank": "S"
+    },
+    "lat": 35.979549,
+    "lng": 139.759079
+  },
+  {
+    "id": "872",
+    "name": "めぐろ歴史資料館",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都目黒区中目黒3-6-10",
+    "hours": "【休館中：2026年1月26日〜（機能移転準備・再開時期未定）】",
+    "closed": "2026年1月26日より機能移転準備のため休館中（再開時期未定）",
+    "description": "常設展示「目黒の歴史」で原始・古代から近現代までの暮らしを紹介してきた区立館です。目黒川を望む台地に営まれた区内を代表する縄文後期〜晩期遺跡「東山貝塚遺跡」や中目黒の遺跡から出土した早期夏島式などの縄文土器・石器類を展示・収蔵していました。",
+    "copy": "東山貝塚が伝える目黒川沿いの縄文史",
+    "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/shisetsu/bunkakouryuu/megurorekisisiryokan.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "駅チカ",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "東急東横線・東京メトロ日比谷線「中目黒」駅より徒歩約10分",
+      "bus": "",
+      "car": "専用駐車場なし",
+      "rank": "S"
+    },
+    "lat": 35.638985,
+    "lng": 139.703125
+  },
+  {
+    "id": "873",
+    "name": "大田区立郷土博物館",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大田区南馬込5-11-13",
+    "hours": "【休館中：2026年11月30日〜2027年3月31日予定（照明工事）】",
+    "closed": "2026年11月30日〜2027年3月31日（予定）館内照明工事のため休館中",
+    "description": "2階常設展「地中の歴史とモース」を中心に、日本考古学発祥の地「大森貝塚」出土の縄文土器や発掘史を詳解。さらに「馬込貝塚」の埋葬犬（縄文犬）の骨をはじめ、大田区内約240カ所の遺跡から出土した縄文土器・石器・木器を無料公開してきた重要館です。",
+    "copy": "大森貝塚と縄文犬が眠る馬込台地の館",
+    "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "木製品",
+      "入館無料",
+      "駅チカ",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "都営浅草線「西馬込」駅東口より徒歩約7分",
+      "bus": "JR大森駅北口より東急バス「万福寺前」下車徒歩約2分",
+      "car": "無料駐車スペース約6台（公共交通推奨）",
+      "rank": "S"
+    },
+    "lat": 35.588814,
+    "lng": 139.710571
+  },
+  {
+    "id": "874",
+    "name": "青梅市郷土博物館",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都青梅市駒木町1-684",
+    "hours": "【長期休館中：2025年4月1日〜（設備老朽化・再開時期未定）】",
+    "closed": "2025年4月1日より空調・照明等設備老朽化のため休館中（再開時期未定）",
+    "description": "多摩川岸に立地し、青梅の自然・歴史・民俗を紹介してきた博物館です。地元出土の縄文土器・石器を多数収蔵・展示し、住居跡38軒を確認した市内「駒木野遺跡」の紹介や親子縄文土器観察会・火おこし体験も実施してきました。",
+    "copy": "多摩川上流の縄文土器と青梅の民具",
+    "url": "https://www.city.ome.tokyo.jp/site/provincial-history-museum/14239.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "土器",
+      "石器",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR青梅線「青梅」駅より多摩川・鮎美橋方面へ徒歩圏",
+      "bus": "",
+      "car": "車アクセス詳細は公式サイト要確認",
+      "rank": "B"
+    },
+    "lat": 35.783783,
+    "lng": 139.257339
+  },
+  {
+    "id": "875",
+    "name": "東大阪市立郷土博物館",
+    "region": "Kinki",
+    "prefecture": "大阪府",
+    "address": "大阪府東大阪市上四条町18-12",
+    "hours": "【長期休館中：2023年3月31日〜（新博物館2031年度開館予定）】",
+    "closed": "2023年3月31日より休館中（2031年度に新博物館開館予定）",
+    "description": "昭和47年開館の東大阪市の歴史・考古博物館です。市内には河内湾沿岸の重要遺跡「日下貝塚遺跡」や「縄手遺跡」が所在し、調査報告や企画展を通じて東大阪の縄文文化の継承を担ってきました。新博物館整備事業が進行中です。",
+    "copy": "河内湾・日下貝塚と縄手遺跡の拠点",
+    "url": "https://www.city.higashiosaka.lg.jp/0000037729.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "近鉄奈良線「瓢箪山」駅より南東へ徒歩約20分",
+      "bus": "",
+      "car": "駐車場あり（10台）",
+      "rank": "B"
+    },
+    "lat": 34.66074,
+    "lng": 135.650986
+  },
+  {
+    "id": "876",
+    "name": "和歌山県立紀伊風土記の丘（資料館）",
+    "region": "Kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県和歌山市岩橋1411",
+    "hours": "【長期休館中：2026年3月末〜2028年度下期予定（新館建設）】",
+    "closed": "2026年3月末より新館建設・再編整備のため資料館休館中（2028年度下期再開予定）",
+    "description": "特別史跡「岩橋千塚古墳群」の公開施設であるとともに、資料館常設展「縄文時代の和歌山」では高山寺貝塚・鷹島遺跡の縄文土器、川辺遺跡の土偶・石鏃、鳴神貝塚の貝類、太田・黒田遺跡の石棒まで県下屈指の充実度を誇った殿堂です。",
+    "copy": "鳴神・高山寺貝塚など紀州縄文の殿堂",
+    "url": "https://www.kiifudoki.wakayama-c.ed.jp/",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "土偶",
+      "石棒",
+      "休館中"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "JR「和歌山」駅東口より和歌山バス利用",
+      "bus": "和歌山駅東口より和歌山バス「紀伊風土記の丘」終点下車徒歩約5分",
+      "car": "阪和自動車道「和歌山IC」より車で約5分 / 無料駐車場あり（87台）",
+      "rank": "A"
+    },
+    "lat": 34.228245,
+    "lng": 135.229492
+  },
+  {
+    "id": "877",
+    "name": "京都府立丹後郷土資料館（丹後天橋立ミュージアム）",
+    "region": "Kinki",
+    "prefecture": "京都府",
+    "address": "京都府宮津市字国分小字天王山611-1",
+    "hours": "【長期休館中：2024年7月22日〜2027年秋予定（リニューアル）】",
+    "closed": "2024年7月22日〜2027年秋（予定）新館建設・リニューアルのため臨時休館中",
+    "description": "天橋立を望む高台に建つ京都府北部の歴史文化拠点で、先土器・縄文時代から近現代の考古・歴史資料を公開してきました。丸木舟が出土した「浦入遺跡」や京都府内唯一の貝塚をもつ「浜詰遺跡」など日本海縄文の調査研究を担い、2027年秋に新館再開予定です。",
+    "copy": "天橋立を望む日本海縄文と丹後史の拠点",
+    "url": "https://www.kyoto-be.ne.jp/tango-m/cms/",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器",
+      "石器",
+      "貝塚",
+      "丸木舟",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "京都丹後鉄道「天橋立」駅または「岩滝口」駅より丹海バス利用",
+      "bus": "丹海バス「丹後郷土資料館」下車すぐ、または「国分」下車徒歩約5分",
+      "car": "京都縦貫自動車道「与謝天橋立IC」より車で約10分",
+      "rank": "B"
+    },
+    "lat": 35.577854,
+    "lng": 135.176498
+  },
+  {
+    "id": "878",
+    "name": "高松市歴史資料館",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県高松市昭和町1-2-20（サンクリスタル高松4階）",
+    "hours": "【長期休館中：2025年5月7日〜2027年秋頃予定（施設改修）】",
+    "closed": "2025年5月7日〜2027年秋頃（予定）サンクリスタル高松改修工事のため休館中",
+    "description": "高松市の歴史・民俗資料約5万5千点を収蔵し、原始・古代から近現代までを時代順に常設展示してきた市立資料館です。市内遺跡出土の縄文土器・石器や方形の縄文土器なども収蔵・公開しており、2027年秋頃の再開に向けて改修中です。",
+    "copy": "讃岐・高松の縄文土器から近現代を辿る",
+    "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/rekishi/index.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR高徳線「昭和町」駅より徒歩約3分",
+      "bus": "",
+      "car": "中心市街地複合施設（公共交通利用推奨）",
+      "rank": "S"
+    },
+    "lat": 34.344204,
+    "lng": 134.034241
+  },
+  {
+    "id": "879",
+    "name": "福岡市埋蔵文化財センター",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市博多区井相田2-1-94",
+    "hours": "【長期休館中：2024〜2028年度（大規模改修・展示室休止中）】",
+    "closed": "大規模改修工事（令和6〜10年度）に伴い展示室見学等を休止中",
+    "description": "福岡市内各地の発掘出土品を収蔵・研究・公開してきた埋蔵文化財の中核拠点です。有田遺跡出土の縄文晩期土器をはじめ多数の縄文土器を所蔵し、X線CTによる貝殻混入縄文土器や九州最古級のマメ類圧痕の発見など最先端の縄文研究で注目されています。",
+    "copy": "圧痕科学で挑む福岡・最先端の縄文研究",
+    "url": "https://bunkazai.city.fukuoka.lg.jp/maibun/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "休館中"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "西鉄天神大牟田線「雑餉隈」駅より徒歩約15分（または博多駅からバス）",
+      "bus": "博多バスターミナルより西鉄バス約30分「板付中学校前」下車すぐ",
+      "car": "駐車場あり（普通車30台）",
+      "rank": "A"
+    },
+    "lat": 33.555069,
+    "lng": 130.462189
+  },
+  {
+    "id": "880",
+    "name": "北九州市立埋蔵文化財センター",
+    "region": "KyushuOkinawa",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市小倉北区金田1-1-3（※旧八幡市民会館へ移転準備中）",
+    "hours": "【休館中：2026年11月4日〜2027年度上期予定（移転準備）】",
+    "closed": "2026年11月4日より旧八幡市民会館への移転準備のため展示室休館中（2027年度上期移転開館予定）",
+    "description": "北九州市内の発掘調査で出土した考古資料を無料公開してきた埋蔵文化財の展示拠点です。縄目文・押型文の縄文土器や海辺の暮らしを伝える資料、城野遺跡の方形周溝墓石棺などを展示しており、旧八幡市民会館での刷新開館が待たれます。",
+    "copy": "旧八幡市民会館へ移転準備中の北九州埋文",
+    "url": "https://www.city.kitakyushu.lg.jp/contents/265_00015.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "休館中"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR「西小倉」駅より徒歩約15〜20分（小倉駅からバス約10分）",
+      "bus": "小倉駅バスセンターより西鉄バス「ソレイユホール・ムーブ前」下車徒歩約3分",
+      "car": "現施設駐車場3台（周辺有料駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 33.877441,
+    "lng": 130.866623
+  },
+  {
+    "id": "881",
+    "name": "唐津市歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県唐津市海岸通7181",
+    "hours": "【長期休館中（老朽化・保存整備準備中／年1回秋頃に特別公開）】",
+    "closed": "平成15年（2003年）より老朽化のため長期休館中（通常は外観見学のみ）",
+    "description": "明治41年竣工の旧三菱合資会社唐津支店本館（佐賀県指定重要文化財）を活用した資料館です。近隣には縄文晩期水田稲作遺跡「菜畑遺跡」など唐津湾岸の重要遺跡群が広がり、保存整備に向けた準備が進められています。",
+    "copy": "明治の洋館に眠る唐津の郷土史アーカイブ",
+    "url": "https://www.city.karatsu.lg.jp/page/50164.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR唐津線「西唐津」駅より約1.1km",
+      "bus": "",
+      "car": "常設駐車場なし",
+      "rank": "B"
+    },
+    "lat": 33.469566,
+    "lng": 129.954971
+  },
+  {
+    "id": "882",
+    "name": "八代市立博物館未来の森ミュージアム",
+    "region": "KyushuOkinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県八代市西松江城町12-35",
+    "hours": "【臨時休館中：2026年7月29日〜（令和8年熊本地震被災・カフェのみ再開）】",
+    "closed": "2026年7月28日発生の令和8年熊本地震被災のため展示室臨時休館中（再開時期未定）",
+    "description": "建築家・伊東豊雄氏設計の博物館で、八代市内出土コンテナ約1万箱分の考古資料をもとに常設展示「大昔の暮らしをさぐろう」を構成。二見内野貝塚・田川内貝塚・西平貝塚・鐘楼堂貝塚の縄文土器・石器・土偶など不知火海沿岸の豊かな貝塚文化を紹介しています。",
+    "copy": "不知火海沿岸の貝塚群を伝える名建築館",
+    "url": "https://www.city.yatsushiro.kumamoto.jp/museum/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "土偶",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR鹿児島本線「八代」駅よりバス利用（新八代駅からタクシー約15分）",
+      "bus": "八代駅よりバス「検察庁・法務局・市博物館前」下車すぐ",
+      "car": "九州自動車道「八代IC」より約6km / 駐車場あり（50台）",
+      "rank": "A"
+    },
+    "lat": 32.508842,
+    "lng": 130.596619
+  },
+  {
+    "id": "883",
+    "name": "宇城市立郷土資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "熊本県",
+    "address": "熊本県宇城市豊野町糸石3818",
+    "hours": "【臨時休館中：2026年7月〜（令和8年熊本地震被災・再開時期未定）】",
+    "closed": "2026年7月28日発生の令和8年熊本地震の影響により臨時休館中（再開時期未定）",
+    "description": "宇城市内各地の遺跡から出土した考古遺物などを収蔵・公開する市立資料館です。宇城市小川町域の貝塚出土資料や縄文土器に加え、実際に手で触れられる「触れる石器」の展示や土器づくり体験講座を展開してきました。",
+    "copy": "触れる石器と宇城の貝塚・縄文土器",
+    "url": "https://www.city.uki.kumamoto.jp/kankobunka/bunka/kyodo/2020716",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "体験可",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "松橋方面より車でのアクセス推奨",
+      "bus": "",
+      "car": "豊野支所経由 / 駐車場あり（12台）",
+      "rank": "C"
+    },
+    "lat": 32.635307,
+    "lng": 130.761765
+  },
+  {
+    "id": "884",
+    "name": "のぼりべつ文化交流館カント・レラ",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道登別市登別温泉町123",
+    "hours": "【2025年9月30日閉館（アーカイブ記録）】",
+    "closed": "2025年9月30日をもって閉館（縄文展示・スタンプは登別市郷土資料館へ移設）",
+    "description": "旧登別温泉中学校校舎を活用した埋蔵文化財展示・体験施設（館名はアイヌ語で「天空の風」）でした。鷲別1遺跡など市内出土の縄文土器・石器を無料公開し、勾玉づくりや火おこしなど親しみやすい縄文体験を提供。2025年9月末に閉館し、展示・スタンプ機能は登別市郷土資料館へ継承されました。",
+    "copy": "温泉街の廃校で縄文を学んだ天空の風",
+    "url": "https://www.city.noboribetsu.lg.jp/docs/kantorera/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器",
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR室蘭本線「登別」駅より道南バス利用",
+      "bus": "道南バス温泉方面「紅葉谷入口」下車徒歩約15分",
+      "car": "道央自動車道「登別東IC」より車で約15分",
+      "rank": "B"
+    },
+    "lat": 42.481419,
+    "lng": 141.147797
+  },
+  {
+    "id": "885",
+    "name": "酒田市立資料館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県酒田市一番町8-16（※酒田市文化資料館光丘文庫へ統合移転）",
+    "hours": "【2023年9月30日閉館（酒田市文化資料館光丘文庫へ統合）】",
+    "closed": "2023年9月30日閉館（2024年5月に酒田市文化資料館光丘文庫へ統合移転）",
+    "description": "昭和53年の開館から45年間にわたり酒田市の考古・歴史・民俗資料を収集・公開してきた市立資料館です。2023年9月末に閉館し、2024年5月に酒田市総合文化センター内の「酒田市文化資料館光丘文庫」へ機能統合されました。",
+    "copy": "45年の歴史を光丘文庫へ繋いだ酒田の館",
+    "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/siryoukan/sakatashi_shiryoukan.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "統合先・光丘文庫はJR羽越本線「酒田」駅より徒歩約14分",
+      "bus": "",
+      "car": "統合先・光丘文庫は日本海東北自動車道「酒田IC」より車で約12分",
+      "rank": "B"
+    },
+    "lat": 38.915081,
+    "lng": 139.841675
+  },
+  {
+    "id": "886",
+    "name": "栃木市都賀歴史民俗資料館",
+    "region": "Kanto",
+    "prefecture": "栃木県",
+    "address": "栃木県栃木市都賀町原宿535（栃木市都賀図書館内）",
+    "hours": "【2024年9月末閉館（アーカイブ記録）】",
+    "closed": "2024年9月末日をもって閉館（収蔵品は新設の都賀地域複合施設で公開予定）",
+    "description": "栃木市都賀図書館内に併設され、都賀地域の考古・歴史・民俗資料を無料公開していた地域資料館です。赤石遺跡や観音堂遺跡から出土した土器・石器や地域の郷土資料を展示しており、2024年9月末に閉館。収蔵品は新設の都賀地域複合施設での公開が予定されています。",
+    "copy": "赤石・観音堂遺跡と野州大麻を伝えた館",
+    "url": "https://www.city.tochigi.lg.jp/site/culture/72199.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "東武日光線「家中」駅より徒歩約10分",
+      "bus": "",
+      "car": "栃木市都賀公民館共用駐車場あり",
+      "rank": "A"
+    },
+    "lat": 36.428864,
+    "lng": 139.73912
+  },
+  {
+    "id": "887",
+    "name": "安中市資料館",
+    "region": "Kanto",
+    "prefecture": "群馬県",
+    "address": "群馬県安中市東上秋間1533",
+    "hours": "【2024年2月29日閉館（アーカイブ記録）】",
+    "closed": "2024年2月29日をもって閉館（市内の現行拠点は安中市学習の森ふるさと学習館）",
+    "description": "昭和29年築の旧秋間小学校校舎を活用し、安中地域の郷土・歴史資料を公開していた市立資料館です。2024年2月末をもって閉館しました（市内の現行文化財展示拠点としては近隣の「安中市学習の森ふるさと学習館」が稼働しています）。",
+    "copy": "昭和の旧小学校で安中の郷土史を展示",
+    "url": "https://www.city.annaka.lg.jp/page/2128.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "車利用エリア（近隣の学習の森はJR安中駅よりタクシー約10分）",
+      "bus": "",
+      "car": "上信越自動車道「富岡IC」方面よりアクセス",
+      "rank": "C"
+    },
+    "lat": 36.353138,
+    "lng": 138.859848
+  },
+  {
+    "id": "888",
+    "name": "伊賀市上野歴史民俗資料館",
+    "region": "Kinki",
+    "prefecture": "三重県",
+    "address": "三重県伊賀市上野丸之内116-2",
+    "hours": "【2017年2月28日閉館（アーカイブ記録）】",
+    "closed": "2017年2月28日をもって閉館（収蔵品は市内保管・企画展等で活用）",
+    "description": "上野公園に隣接して建っていた地域資料館で、木津川上流域の市内出土考古資料や民俗資料約2,200点を収蔵・展示していました。2017年2月末をもって閉館し、収蔵品は市内で保管され企画展示等での活用が続けられています。",
+    "copy": "上野公園前で伊賀の考古・民俗を展示",
+    "url": "https://www.city.iga.lg.jp/faq/faq_detail.php?co=cat&frmId=312&frmCd=1-4-1-0-0",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "伊賀鉄道「上野市」駅より徒歩約5分",
+      "bus": "",
+      "car": "名阪国道「上野東IC」より中心市街地方面",
+      "rank": "S"
+    },
+    "lat": 34.76918,
+    "lng": 136.130005
+  },
+  {
+    "id": "889",
+    "name": "観音寺市郷土資料館（展示館・本館）",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県観音寺市有明町3-35",
+    "hours": "【2018年3月閉館（アーカイブ記録）】",
+    "closed": "2018年3月をもって閉館（本館建物は国登録有形文化財・豊浜分館は存続）",
+    "description": "道の駅ことひき周辺に立地し、大正3年築の国登録有形文化財（旧三豊郡農会農事試験場）の本館と展示館で、旧石器・縄文・弥生・古墳時代に至る観音寺市内の考古資料や民俗資料を無料公開していた資料館です。2018年3月に閉館しました。",
+    "copy": "大正の登録文化財で西讃の縄文を展示",
+    "url": "https://online.bunka.go.jp/heritages/detail/137981",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR予讃線「観音寺」駅よりのりあいバス等利用",
+      "bus": "",
+      "car": "高松自動車道「大野原IC」または「さぬき豊中IC」より車アクセス",
+      "rank": "B"
+    },
+    "lat": 34.130856,
+    "lng": 133.643936
+  },
+  {
+    "id": "890",
+    "name": "基山町立歴史民俗資料館",
+    "region": "KyushuOkinawa",
+    "prefecture": "佐賀県",
+    "address": "佐賀県三養基郡基山町大字宮浦350-6（※基山町立図書館へ移転統合）",
+    "hours": "【2016年4月1日閉館（基山町立図書館郷土資料コーナーへ移転）】",
+    "closed": "2016年4月1日をもって閉館（展示室は基山町立図書館郷土資料コーナーへ移転統合）",
+    "description": "佐賀県の東の玄関口・基山町の考古・歴史・民俗資料を旧図書館併設施設で収蔵・公開していた町立資料館です。千塔山遺跡出土品をはじめとする町内出土考古資料を展示しており、2016年4月に新設の基山町立図書館郷土資料コーナーへ機能を継承して閉館しました。",
+    "copy": "町立図書館へ考古展示を継承した基山の館",
+    "url": "https://www.town.kiyama.lg.jp/kiji0031219/index.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "移転先・基山町立図書館はJR鹿児島本線「基山」駅より徒歩約7分",
+      "bus": "",
+      "car": "九州新幹線「新鳥栖」駅より車で約15分 / 移転先図書館に駐車場あり",
+      "rank": "A"
+    },
+    "lat": 33.421101,
+    "lng": 130.526733
   }
 ]
