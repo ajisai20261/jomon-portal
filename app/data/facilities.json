@@ -29681,5 +29681,788 @@
     },
     "lat": 37.283455,
     "lng": 140.992691
+  },
+  {
+    "id": "989",
+    "name": "北海道大学総合博物館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道札幌市北区北10条西8丁目",
+    "hours": "10:00〜17:00（入館無料／最新時間は公式要確認）",
+    "closed": "毎週月曜（祝日の場合は翌平日）、年末年始（12/28〜1/4）、臨時休館あり",
+    "description": "北海道大学構内の無料博物館です。常設の考古展示室では構内出土品が標式となった続縄文時代終末期の「北大式土器」や擦文文化資料を中心に展示し、構内出土の約5,000年前の縄文土器や礼文島出土土器も公開しています。土器修復を見学できる「ミュージアムラボ」も併設。",
+    "copy": "「北大式土器」と北の考古学の殿堂",
+    "url": "https://www.museum.hokudai.ac.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「札幌駅」北口・地下鉄南北線「北12条駅」より徒歩圏（北海道大学構内）",
+      "bus": "",
+      "car": "公共交通機関利用推奨（大学構内立地）",
+      "rank": "S"
+    },
+    "lat": 43.072117,
+    "lng": 141.342041
+  },
+  {
+    "id": "990",
+    "name": "厚真町軽舞遺跡調査整理事務所",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道勇払郡厚真町字軽舞205-2",
+    "hours": "平日 9:00〜17:00（入館無料／町指定文化財見学等は要事前連絡 0145-28-2733）",
+    "closed": "土日祝、年末年始（※平日のみ・要事前連絡）",
+    "description": "旧軽舞小学校を活用した埋蔵文化財整理・公開拠点です。厚幌ダム関連の発掘成果を中心に、十勝溶結凝灰岩の石英を含む縄文の「キラキラ土器」や続縄文期のガラス玉、旧石器〜アイヌ期遺物を展示し、土器・石器に触れるハンズオン展示や勾玉づくり体験も実施しています。",
+    "copy": "触れて体感！キラキラ土器の交易路",
+    "url": "https://www.town.atsuma.lg.jp/site/maibun/",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "石器",
+      "装身具",
+      "旧石器",
+      "入館無料",
+      "体験可",
+      "平日のみ",
+      "要予約"
+    ],
+    "facilityType": "maibun",
+    "access": {
+      "train": "JR日高本線「浜厚真駅」等より町内公共交通利用",
+      "bus": "",
+      "car": "車アクセス推奨（旧軽舞小学校）",
+      "rank": "B"
+    },
+    "lat": 42.666698,
+    "lng": 141.916672
+  },
+  {
+    "id": "991",
+    "name": "早来郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道勇払郡安平町早来大町156-1",
+    "hours": "平日 9:00〜17:00（入館無料／見学は安平町教育委員会 0145-29-7036 へ要事前連絡）",
+    "closed": "土日祝、年末年始（※平日のみ・要事前連絡）",
+    "description": "北海道胆振総合振興局の公式「縄文文化」ポータルに関連施設として掲載される旧早来町の資料館です。開拓史を伝える農機具などを収蔵・展示しており、一時休館を経て再開が確認されています（縄文遺物の個別展示内容は事前連絡時に確認推奨）。",
+    "copy": "胆振内陸の記憶を伝える事前連絡館",
+    "url": "https://www.town.abira.lg.jp/midokoro/shisetsu/shiryokan/80",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "入館無料",
+      "平日のみ",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR室蘭本線「早来駅」エリア（詳細は公式要確認）",
+      "bus": "",
+      "car": "車アクセス推奨",
+      "rank": "B"
+    },
+    "lat": 42.766953,
+    "lng": 141.8255
+  },
+  {
+    "id": "992",
+    "name": "日高町立門別図書館郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道沙流郡日高町富川東1丁目3番1号",
+    "hours": "火〜金曜 10:00〜18:00、土日 10:00〜17:00（入館無料）",
+    "closed": "毎週月曜、祝日、月末図書整理日、年末年始、特別整理期間",
+    "description": "門別地区の図書館併設資料館で、道教委の出土文化財展示施設ガイドおよび北海道文化財年報に常設展示施設として掲載されています。移築民家等の地域史とあわせ通年無料で公開され、日高管内の出土文化財展示拠点を網羅する一角です。",
+    "copy": "日高管内を補完する門別の通年資料館",
+    "url": "https://www.town.hidaka.hokkaido.jp/culture/?content=1616",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR鵡川駅より道南バス静内行き「門別警察署前」下車約500m",
+      "bus": "",
+      "car": "日高自動車道「日高富川IC」より車で約10分（無料駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 42.512981,
+    "lng": 142.037018
+  },
+  {
+    "id": "993",
+    "name": "勝山館跡ガイダンス施設",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道檜山郡上ノ国町字勝山427",
+    "hours": "【冬期閉館中（11月中旬〜4月上中旬）】開館期 10:00〜16:00",
+    "closed": "冬期閉館（11月中旬〜4月上中旬）、開館期は毎週月曜（祝日の場合は翌日）・祝日翌日",
+    "description": "国指定史跡・上之国館跡（勝山館跡）の案内施設で、道教委の出土文化財展示施設ガイドに登録されています。戦国期の発掘品展示が中核ですが、縄文・続縄文・擦文時代も含む通史を扱い、郷土資料室で町内出土の縄文土器なども紹介しています。",
+    "copy": "縄文から戦国へ連なる檜山考古拠点",
+    "url": "https://donan-museums.jp/archives/2282",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "休館中"
+    ],
+    "facilityType": "both",
+    "access": {
+      "train": "函館バス「上ノ国」下車徒歩約30分",
+      "bus": "",
+      "car": "道の駅「上ノ国もんじゅ」より車で約4分（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 41.794559,
+    "lng": 140.10965
+  },
+  {
+    "id": "994",
+    "name": "せたな町立大成郷土館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道久遠郡せたな町大成区都386（せたな町大成図書館併設）",
+    "hours": "10:00〜17:00（入館無料）",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日の翌日、年末年始（12/30〜1/5）",
+    "description": "せたな町大成図書館に併設された旧大成町の資料館で道教委ガイド掲載施設です。町内遺跡で発掘された縄文時代の土器や石器の展示をはじめ、町指定有形文化財「久遠神楽」やアイヌ・民俗資料を通年無料で公開しています。",
+    "copy": "日本海沿岸の縄文土器と久遠の歴史",
+    "url": "https://donan-museums.jp/archives/2266",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "北檜山バスセンターより函館バス約50分「大成学校前」下車徒歩約3分",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 42.229137,
+    "lng": 139.821167
+  },
+  {
+    "id": "995",
+    "name": "稲穂ふれあい研修センター 歴史民俗資料展示室",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道奥尻郡奥尻町字稲穂162番地（旧稲穂小学校）",
+    "hours": "【令和8年度（2026年度）通年休館中】（建物老朽化等のため／通常時は入館無料）",
+    "closed": "令和8年度は建物老朽化等のため通年休館中（再開時期は町公式要確認）",
+    "description": "旧稲穂小学校を活用した奥尻島の資料展示室です。島内遺跡出土の縄文土器・石器や古民具を展示し、青苗遺跡出土の「丁字頭勾玉」づくり体験も実施してきましたが、2026年度は建物老朽化等のため通年休館中です。",
+    "copy": "離島の縄文土器と青苗勾玉（休館中）",
+    "url": "https://www.town.okushiri.lg.jp/hotnews/detail/00001479.html",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "石器",
+      "装身具",
+      "入館無料",
+      "体験可",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "奥尻島所在（フェリー・航空便利用）",
+      "bus": "",
+      "car": "奥尻港フェリーターミナルより車で約20分（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 42.230927,
+    "lng": 139.541199
+  },
+  {
+    "id": "996",
+    "name": "浦臼町郷土史料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道樺戸郡浦臼町字ウラウシナイ183番地21",
+    "hours": "【冬期閉館中（11/1〜4/25）】開館期 4/26〜10/31 9:30〜16:00（入館無料）",
+    "closed": "冬期閉館（11/1〜4/25）、開館期は毎週月曜・火曜（祝日の場合は翌日）",
+    "description": "道教委の出土文化財展示施設ガイドに掲載される浦臼町の史料館です。町内チャシ跡の発掘資料や開拓史料のほか、縄文土器展示コーナーや縄文時代の竪穴住居展示も備え、開館期は無料で観覧できます。",
+    "copy": "石狩川中流の縄文土器と竪穴住居",
+    "url": "https://www.town.urausu.hokkaido.jp/kankou/spot/spot02.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "土器",
+      "竪穴住居",
+      "入館無料",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "浦臼市街地エリア（車アクセス推奨）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.43037,
+    "lng": 141.818741
+  },
+  {
+    "id": "997",
+    "name": "奈井江町郷土館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道空知郡奈井江町字奈井江町152（社会教育センター内）",
+    "hours": "9:00〜17:00（入館無料／見学時は1階事務所へ申し出）",
+    "closed": "毎週月曜、年末年始（12/31〜1/5）",
+    "description": "図書館・公民館併設の社会教育センター内に設けられた道教委ガイド掲載施設です。開拓以前の土器から明治以降の開拓・炭鉱・商工業史までを原寸大ジオラマとイラストパネルを交えた4コーナーで展示し、通年無料で見学できます。",
+    "copy": "開拓以前の土器から炭鉱史まで網羅",
+    "url": "http://www.town.naie.hokkaido.jp/bunka/bunka/shakyo/kyodo/",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR函館本線「奈井江駅」市街地エリア（国道12号沿い）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.423855,
+    "lng": 141.893402
+  },
+  {
+    "id": "998",
+    "name": "秩父別町郷土館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道雨竜郡秩父別町1264（2条1丁目）",
+    "hours": "開館時間・休館日は秩父別町教育委員会（0164-33-2555）へ要確認（入館無料）",
+    "closed": "最新休館日は町教育委員会へ要確認",
+    "description": "道の駅「鐘のなるまち・ちっぷべつ」から徒歩1分、秩父別ICから車2分のレンガ造り資料館です。道教委の出土文化財展示施設ガイドに掲載され、屯田兵家屋や開拓時の生活再現展示とともに地域の歴史・出土文化財を無料で公開しています。",
+    "copy": "道の駅徒歩1分！北空知の郷土資料館",
+    "url": "https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=tourism&content=291",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "tags": [
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR留萌本線「秩父別駅」より徒歩約8分、道の駅「鐘のなるまち・ちっぷべつ」徒歩1分",
+      "bus": "",
+      "car": "深川留萌自動車道「秩父別IC」より車で約2分（駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 43.767014,
+    "lng": 141.957855
+  },
+  {
+    "id": "999",
+    "name": "東川町郷土館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道上川郡東川町東町1丁目16番2号",
+    "hours": "【冬期閉館中（11/4〜4/30）】開館期 10:00〜16:00（入館無料／月別変則開館あり）",
+    "closed": "冬期閉館（11/4〜4/30）、開館期は月別スケジュール要確認",
+    "description": "旧役場庁舎を活用した道教委ガイド掲載の資料館です。遺跡出土の土器・石器関連展示を備えるほか、2026年夏には北海道埋蔵文化財センターの協力で企画展「北の縄文と東川の縄文」を開催し、東川と道内各地の縄文文化を紹介しました。",
+    "copy": "大雪山麓・東川の縄文と企画展実績",
+    "url": "https://higashikawa-town.jp/portal/top/information/1636",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "土器",
+      "石器",
+      "入館無料",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR「旭川駅」よりバス約30分（道の駅ひがしかわ道草館エリア）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.698872,
+    "lng": 142.512115
+  },
+  {
+    "id": "1000",
+    "name": "上富良野町郷土館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道空知郡上富良野町富町1丁目3番30号",
+    "hours": "9:00〜16:00（4〜10月は火〜日、11〜3月は土日祝のみ開館／入館無料）",
+    "closed": "4〜10月は毎週月曜（祝日は開館）、11〜3月は平日休館（※訪問前確認推奨）",
+    "description": "大正8年築の旧上富良野村役場庁舎をモデルに開館した町立郷土館です。道教委の出土文化財展示施設ガイドおよび十勝岳ジオパーク構成地点に掲載されており、地域の出土文化財や十勝岳噴火・開拓史を無料で展示しています。",
+    "copy": "駅徒歩9分・十勝岳麓の歴史資料館",
+    "url": "https://www.town.kamifurano.hokkaido.jp/index.php?id=1107",
+    "thumbnail": "/images/survivor-icons/landmark_nat_volcano.png",
+    "tags": [
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR富良野線「上富良野駅」より徒歩約9分",
+      "bus": "",
+      "car": "無料駐車場あり",
+      "rank": "A"
+    },
+    "lat": 43.458778,
+    "lng": 142.46666
+  },
+  {
+    "id": "1001",
+    "name": "中富良野町郷土館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道空知郡中富良野町南町10番1号",
+    "hours": "9:30〜17:30（入館無料／最新開館状況は訪問前確認推奨）",
+    "closed": "毎週月曜、年末年始（12/29〜1/5）※日曜休館情報もあるため事前確認推奨",
+    "description": "JR中富良野駅の駅前通り沿いに位置する町立郷土館です。道教委の出土文化財展示施設ガイドに掲載され、富良野市博物館や上富良野町郷土館とともに富良野盆地中央部の出土文化財・地域史を補完する無料拠点です。",
+    "copy": "駅徒歩5分・富良野盆地の歴史拠点",
+    "url": "https://www.town.nakafurano.lg.jp/reiki_int/reiki_honbun/a112RG00000184.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "入館無料",
+      "駅チカ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR富良野線「中富良野駅」より徒歩約5分",
+      "bus": "",
+      "car": "道道705号沿い（市街地中心部）",
+      "rank": "A"
+    },
+    "lat": 43.404953,
+    "lng": 142.423264
+  },
+  {
+    "id": "1002",
+    "name": "上川町郷土資料館 ふる里たいせつ館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道上川郡上川町栄町49番地6",
+    "hours": "5〜10月 9:00〜16:00、11〜4月 10:00〜16:00（昼休館12:00〜13:00／入館無料）",
+    "closed": "毎週日曜・月曜、祝日、年末年始",
+    "description": "2017年開館の町立資料館で、道教委の出土文化財展示施設ガイドおよび日本遺産「上川アイヌ」公式サイトに掲載されています。7,000点余りの郷土資料・地域文化財を収蔵・展示し、通年で無料見学が可能です。",
+    "copy": "大雪山麓7千点超の郷土・考古館",
+    "url": "https://www.town.hokkaido-kamikawa.lg.jp/section/kyouiku/d57c9r0000006a51.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR石北本線「上川駅」エリア（北海道アイスパビリオン近郊）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.848408,
+    "lng": 142.758743
+  },
+  {
+    "id": "1003",
+    "name": "小平町観光交流センター（道の駅おびら鰊番屋）",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道留萌郡小平町字鬼鹿広富（国道232号沿い）",
+    "hours": "9:00〜17:00（12〜2月は9:00〜16:00、毎月末日16:00まで）",
+    "closed": "年末年始（12/30〜）",
+    "description": "道の駅「おびら鰊番屋」の中核施設で、道教委の出土文化財展示施設ガイドに掲載されています。国重要文化財・旧花田家番屋に隣接し、館内の歴史文化保存展示ホール等で小平町の続縄文文化などの埋蔵文化財や地域の歴史を紹介しています。",
+    "copy": "道の駅併設！続縄文文化の展示ホール",
+    "url": "https://www.town.obira.hokkaido.jp/kanko/detail/00001365.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "国道232号沿い・道の駅おびら鰊番屋内（車アクセス推奨）",
+      "bus": "",
+      "car": "深川留萌自動車道「留萌大和田IC」より国道233・232号経由（駐車場79台）",
+      "rank": "A"
+    },
+    "lat": 44.137955,
+    "lng": 141.67659
+  },
+  {
+    "id": "1004",
+    "name": "浜頓別町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道枝幸郡浜頓別町南2条1丁目2",
+    "hours": "平日 9:00〜17:00（入館無料／非常駐のため当日でも要事前連絡 01634-2-4666）",
+    "closed": "土日祝、年末年始（※平日のみ・要事前連絡）",
+    "description": "昭和5年建造の希少なレンガ建物を改修した町立資料館です。道教委ガイドに掲載され、町内「ブタウス遺跡」出土の土器や土壙墓出土遺物、琥珀製装飾品などの考古資料を収蔵・展示しており、琥珀磨きや勾玉づくり体験事業も実施しています。",
+    "copy": "ブタウス遺跡の土器と琥珀装飾品の館",
+    "url": "http://www.town.hamatonbetsu.hokkaido.jp/education/detail.php?content=352",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "tags": [
+      "土器",
+      "装身具",
+      "入館無料",
+      "体験可",
+      "平日のみ",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "浜頓別市街地（南2条1丁目2）",
+      "bus": "",
+      "car": "専用駐車場なし（周辺公共駐車場利用）",
+      "rank": "B"
+    },
+    "lat": 45.123127,
+    "lng": 142.362717
+  },
+  {
+    "id": "1005",
+    "name": "中頓別町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道枝幸郡中頓別町字中頓別37番地",
+    "hours": "10:00〜12:30、13:30〜17:00",
+    "closed": "毎週月曜（祝日の場合は翌日）、祝日、年末年始（12/30〜1/4）",
+    "description": "町立図書室を併設する宗谷内陸の資料館で、道教委の出土文化財展示施設ガイドに掲載される出土文化財公開拠点です。地域の考古資料のほか、アンモナイト化石や砂金塊レプリカ、開拓・林業の生活再現展示も通年公開しています。",
+    "copy": "道北内陸の出土資料と砂金・化石展示",
+    "url": "https://www.town.nakatombetsu.hokkaido.jp/bunya/27447/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "中頓別町バスターミナルより徒歩約5分",
+      "bus": "",
+      "car": "駐車場20台あり",
+      "rank": "B"
+    },
+    "lat": 44.972904,
+    "lng": 142.293915
+  },
+  {
+    "id": "1006",
+    "name": "豊富町郷土資料室（豊富資料室）",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道天塩郡豊富町字上サロベツ2010番地（豊富町民センター内）",
+    "hours": "9:00〜16:00（入館無料）",
+    "closed": "毎週月曜、年末年始",
+    "description": "2020年10月に豊富町民センター内へ移転した資料室で、道教委の出土文化財展示施設ガイドに掲載されています。「遺跡・化石」「自然・動植物」分野の展示を備え、豊富町の先史・開拓史やサロベツ原野の自然資料を無料公開しています。",
+    "copy": "サロベツ原野の歴史と遺跡資料を公開",
+    "url": "https://www.town.toyotomi.hokkaido.jp/section/kyouikuiinkai/a7cug600000003n7.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_lake.png",
+    "tags": [
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR宗谷本線「豊富駅」エリア（豊富町民センター内）",
+      "bus": "",
+      "car": "豊富町民センター駐車場あり",
+      "rank": "B"
+    },
+    "lat": 45.102856,
+    "lng": 141.777496
+  },
+  {
+    "id": "1007",
+    "name": "幌延町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道天塩郡幌延町字幌延102番地の1（農村環境改善センター内）",
+    "hours": "平日 8:30〜17:00（入館無料／農村環境改善センター窓口より入館）",
+    "closed": "土日祝、年末年始（12/30〜31、1/2〜5）※平日のみ開館",
+    "description": "農村環境改善センター内に併設された町立資料館です。道教委の出土文化財ガイドに掲載され、町公式ページにも「先史時代の遺物」の展示が明記されており、開拓生活用具やサロベツ自然映像とともに無料で観覧できます。",
+    "copy": "天塩川下流の先史遺物とサロベツ自然",
+    "url": "https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000001tzv.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "tags": [
+      "入館無料",
+      "平日のみ"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR宗谷本線「幌延駅」エリア（農村環境改善センター内）",
+      "bus": "",
+      "car": "農村環境改善センター駐車場あり",
+      "rank": "B"
+    },
+    "lat": 45.008324,
+    "lng": 141.811325
+  },
+  {
+    "id": "1008",
+    "name": "東京大学文学部常呂資料陳列館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道北見市常呂町字栄浦（ところ遺跡の森隣接・東京大学常呂実習施設内）",
+    "hours": "9:00〜17:00（入館無料）",
+    "closed": "毎週火曜（祝日の場合は開館）、年末年始（12/26〜1/7）",
+    "description": "「ところ遺跡の森」に隣接しつつ東京大学常呂実習施設が独立運営する無料の学術展示施設です。竪穴住居跡が密集する常呂遺跡群から、縄文早期の「トコロ14類土器」や擦文土器、オホーツク文化の「ラッコ牙偶」等を展示しています。",
+    "copy": "トコロ14類土器と東大発掘の学術館",
+    "url": "https://www.city.kitami.lg.jp/detail.php?content=4564",
+    "thumbnail": "/images/survivor-icons/landmark_village.png",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "北見市営バス「栄浦」バス停より徒歩約2分",
+      "bus": "",
+      "car": "女満別空港より約45km、JR網走駅より約40km（駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 44.130535,
+    "lng": 143.981598
+  },
+  {
+    "id": "1009",
+    "name": "置戸町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道常呂郡置戸町字置戸195番地",
+    "hours": "【冬期閉館中（11〜4月）】通常5〜10月開館（日程外は置戸町中央公民館 0157-52-3075 へ事前申込で開館可）",
+    "closed": "冬期閉館（11〜4月／次回通常開館2027年5月1日予定）",
+    "description": "約1万点を収蔵する置戸町の資料館で、道教委の出土文化財ガイドに掲載されています。黒曜石の産地・置戸ならではの約2万年前の旧石器時代からの黒曜石製石器群が充実しており、森林鉄道資料や山仕事ジオラマとともに展示しています。",
+    "copy": "約2万年前からの置戸産黒曜石石器群",
+    "url": "https://www.town.oketo.hokkaido.jp/kyouiku_bunka/kyodo/",
+    "thumbnail": "/images/survivor-icons/landmark_obsidian_mine.png",
+    "tags": [
+      "石器",
+      "黒曜石",
+      "旧石器",
+      "要予約",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "置戸市街地（車アクセス推奨）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "C"
+    },
+    "lat": 43.680531,
+    "lng": 143.60408
+  },
+  {
+    "id": "1010",
+    "name": "大空町 東藻琴生涯学習センター郷土資料室",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道網走郡大空町東藻琴360番地の1",
+    "hours": "平日 10:00〜17:00（施錠のため見学時は東藻琴図書館職員または教育委員会 0152-77-8061 へ連絡）",
+    "closed": "原則土日祝休室（※事前相談で対応可能な場合あり）",
+    "description": "町内3施設に分散していた郷土資料から厳選品を集約展示する道教委ガイド掲載施設です。2階「考古資料室」で旧東藻琴村など大空町内出土の石器・土器等の考古資料を展示し、1階民具資料室や図書館も併設しています。",
+    "copy": "大空町の土器・石器を集約した考古室",
+    "url": "https://www.town.ozora.hokkaido.jp/soshiki/1008/8/2/434.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "平日のみ",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "網走郡大空町東藻琴エリア（車アクセス推奨）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "C"
+    },
+    "lat": 43.819,
+    "lng": 144.31868
+  },
+  {
+    "id": "1011",
+    "name": "大空町 女満別研修会館郷土資料室",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道網走郡大空町女満別西3条3丁目1番4号",
+    "hours": "平日昼間（教育委員会事務所経由で見学対応・入館無料／最新展示状況は事前確認推奨）",
+    "closed": "研修会館休館日（火曜・祝日・年末年始）※資料室は平日昼間対応",
+    "description": "女満別市街中心部の研修会館2階にある道教委ガイド掲載の資料室です。別室の考古資料室では北海道指定有形文化財「女満別石刃鏃遺跡」出土の黒曜石製石刃・削器・石斧など女満別産石器群を紹介しています（※東藻琴への集約状況は事前確認推奨）。",
+    "copy": "道指定・女満別石刃鏃遺跡の黒曜石",
+    "url": "https://www.town.ozora.hokkaido.jp/soshiki/1008/8/2/985.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "石器",
+      "黒曜石",
+      "入館無料",
+      "駅チカ",
+      "平日のみ",
+      "要予約"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR石北本線「女満別駅」より徒歩約10分",
+      "bus": "",
+      "car": "女満別空港より車で約5分（駐車場あり）",
+      "rank": "A"
+    },
+    "lat": 43.912273,
+    "lng": 144.171356
+  },
+  {
+    "id": "1012",
+    "name": "小清水町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道斜里郡小清水町字東野37番地の1（旧旭野小学校）",
+    "hours": "【冬期閉館中（12月〜4月中旬）】年2回一般公開（6月・9月頃の土日10:00〜15:00／団体等は要事前申請・入館無料）",
+    "closed": "冬期閉館（12月〜4月中旬）、一般公開日以外は小清水町教育委員会（0152-62-2310）へ事前申請要",
+    "description": "廃校となった旧旭野小学校を改修し、地域の郷土資料を収蔵・展示する道教委ガイド掲載施設です。毎年6月・9月頃に無料一般公開が行われるほか、団体等の見学希望にも対応しています（12月〜4月中旬は冬期非公開）。",
+    "copy": "旧校舎で年2回公開する知床麓の館",
+    "url": "https://www.town.koshimizu.hokkaido.jp/hotnews/detail/00001304.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "入館無料",
+      "要予約",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "小清水町字東野エリア（車アクセス推奨）",
+      "bus": "",
+      "car": "小清水市街地から斜里方向へ約4.8km（駐車場あり）",
+      "rank": "C"
+    },
+    "lat": 43.849625,
+    "lng": 144.53334
+  },
+  {
+    "id": "1013",
+    "name": "清里町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道斜里郡清里町羽衣町32",
+    "hours": "【2025年閉館（アーカイブ記録）】※3Dデジタル保存へ移行",
+    "closed": "2025年に実施設としての役目を終え閉館（館内3Dデジタル保存へ移行）",
+    "description": "道教委の出土文化財展示施設ガイドに掲載され、地域の郷土資料を展示してきた町立資料館です。2025年に実施設としての役目を終えて閉館し、館内3Dスキャンやデジタル閲覧環境整備へ移行しました（閉館アーカイブ記録）。",
+    "copy": "閉館確認・3D保存へ移行した資料館",
+    "url": "https://www.town.kiyosato.hokkaido.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "閉館"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "清里町羽衣町32（※閉館につき現地入館不可）",
+      "bus": "",
+      "car": "閉館済み",
+      "rank": "C"
+    },
+    "lat": 43.831352,
+    "lng": 144.592941
+  },
+  {
+    "id": "1014",
+    "name": "池田町郷土資料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道中川郡池田町字高島81番地1（旧高島中学校）",
+    "hours": "【冬期閉館中（11〜4月）】開館期 5〜10月の日〜木曜 10:00〜16:00",
+    "closed": "冬期閉館（11〜4月）、開館期は毎週金曜・土曜・祝日休館",
+    "description": "旧高島中学校校舎を活用した町立資料館です。道教委の出土文化財展示施設ガイドに掲載され、町内の遺跡から発掘された土器や石器の展示をはじめ、開拓期の生活用具やふるさと銀河線・旧国鉄の鉄道資料も併設しています。",
+    "copy": "旧中学校で学ぶ利別川流域の土器石器",
+    "url": "https://www.town.hokkaido-ikeda.lg.jp/machi/shisetsu/bunkashisetsu/4293.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "休館中"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR根室本線「池田駅」より車で約20分",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.037819,
+    "lng": 143.41835
+  },
+  {
+    "id": "1015",
+    "name": "鹿追町郷土資料室",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道河東郡鹿追町東町1丁目38番地（鹿追町図書館2階）",
+    "hours": "10:00〜18:00（金曜19:00まで／入館無料／1階図書館事務室で受付）",
+    "closed": "毎週月曜（祝日の場合は翌火曜）、蔵書点検日、年末年始（12/29〜1/3）",
+    "description": "鹿追町図書館2階に設けられた道教委ガイド掲載の無料資料室です。十勝石（黒曜石）の産地に因む石器を中心に、縄文時代中期〜後期の「鹿追高校遺跡」出土遺物や縄文土器・石器など約1,230点を室内外ケースで公開しています。",
+    "copy": "十勝石の石器と鹿追高校遺跡の展示室",
+    "url": "https://www.city.obihiro.hokkaido.jp/bunka/shakaikyoiku/shisetsu/1007015/1007017.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "tags": [
+      "土器",
+      "石器",
+      "黒曜石",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "鹿追町東町1丁目38（バス・車アクセス利用）",
+      "bus": "",
+      "car": "駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.099342,
+    "lng": 142.989044
+  },
+  {
+    "id": "1016",
+    "name": "清水町郷土史料館",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道上川郡清水町南4条1丁目2番地（清水町図書館2階）",
+    "hours": "10:00〜18:00（入館無料／1階図書館で受付）",
+    "closed": "毎週火曜、祝日、月末図書整理日、蔵書点検期間、年末年始（12/29〜1/3）",
+    "description": "清水町図書館2階にある道教委ガイド掲載の無料資料館です。2室構成の展示室では、先住民が狩猟に使った矢じり（石鏃）や発掘品・アイヌ生活資料など原始の清水町を伝えるコーナーと、十勝開墾合資会社の開拓史を公開しています。",
+    "copy": "日勝峠麓の石鏃・発掘品と開拓年表",
+    "url": "https://www.city.obihiro.hokkaido.jp/bunka/shakaikyoiku/shisetsu/1007015/1018664.html",
+    "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
+    "tags": [
+      "石器",
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "JR根室本線「十勝清水駅」エリア（清水町図書館2階）",
+      "bus": "",
+      "car": "国道38号・274号経由（清水町役場付近・駐車場あり）",
+      "rank": "B"
+    },
+    "lat": 43.010551,
+    "lng": 142.883209
+  },
+  {
+    "id": "1017",
+    "name": "浜中町総合文化センター郷土資料展示室",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道厚岸郡浜中町霧多布西3条1丁目47番地",
+    "hours": "センター9:00〜22:00（展示室の閲覧時間は訪問前要確認／入館無料）",
+    "closed": "毎週月曜、祝祭日の翌日、年末年始（12/29〜1/3）",
+    "description": "浜中町総合文化センター内に設けられた道教委ガイド掲載の郷土資料展示室です。センター改修にあわせて郷土資料室のリニューアルも実施されており、厚岸町・根室市をつなぐ釧路管内沿岸部の文化財公開拠点となっています。",
+    "copy": "改修リニューアル済・霧多布の資料室",
+    "url": "https://www.townhamanaka.jp/kakuka/kyouikuiinkaisyougaigakusyuka/syakaikyouiku/files/R5_hamanakanosyakaikyouiku.pdf",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
+    "tags": [
+      "入館無料"
+    ],
+    "facilityType": "museum",
+    "access": {
+      "train": "厚岸郡浜中町霧多布西3条1丁目47（車・バスアクセス利用）",
+      "bus": "",
+      "car": "総合文化センター駐車場あり",
+      "rank": "B"
+    },
+    "lat": 43.077892,
+    "lng": 145.127106
   }
 ]
