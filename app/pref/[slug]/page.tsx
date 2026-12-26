@@ -12,6 +12,7 @@ interface FacilityItem {
   name: string;
   prefecture: string;
   region: string;
+  facilityType?: string;
   address?: string;
   description?: string;
   thumbnail?: string;
@@ -218,55 +219,112 @@ export default async function PrefecturePage({
         </section>
       )}
 
-      {/* 施設一覧 */}
-      <section className={styles.section}>
-        <h2 className={styles.h2}>🏛 {pref.name}の縄文遺跡・博物館（{facilities.length}件）</h2>
-        <div className={styles.facilityGrid}>
-          {(() => {
-            const prefNavItems = facilities.map((f) => ({
-              id: f.id,
-              name: f.name,
-              prefecture: f.prefecture || pref.name,
-            }));
-            return facilities.map((fac) => (
-              <PrefBrowseContextLink
-                key={fac.id}
-                href={`/facility/${fac.id}`}
-                className={styles.facilityCard}
-                label={pref.name}
-                items={prefNavItems}
-              >
-                <div className={styles.thumbWrap}>
-                  <img
-                    src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
-                    alt={fac.name}
-                    className={styles.thumbImg}
-                    loading="lazy"
-                  />
-                  {fac.access?.rank && (
-                    <span className={styles.rankPill}>アクセス {fac.access.rank}</span>
-                  )}
-                </div>
-                <div className={styles.cardBody}>
-                  <h3 className={styles.cardTitle}>{fac.name}</h3>
-                  {fac.tags && fac.tags.length > 0 && (
-                    <div className={styles.tagList}>
-                      {fac.tags.map((t) => (
-                        <span key={t} className={styles.tag}>
-                          {t}
-                        </span>
-                      ))}
+      {/* 施設一覧（見学可能スポットをメイン表示、現地非公開アーカイブは折りたたみ） */}
+      {(() => {
+        const visitableFacilities = facilities.filter((f) => f.facilityType !== 'archive');
+        const archiveFacilities = facilities.filter((f) => f.facilityType === 'archive');
+        const prefNavItems = visitableFacilities.map((f) => ({
+          id: f.id,
+          name: f.name,
+          prefecture: f.prefecture || pref.name,
+        }));
+        return (
+          <>
+            <section className={styles.section}>
+              <h2 className={styles.h2}>
+                🏛 {pref.name}の縄文遺跡・博物館（{visitableFacilities.length}件）
+              </h2>
+              <div className={styles.facilityGrid}>
+                {visitableFacilities.map((fac) => (
+                  <PrefBrowseContextLink
+                    key={fac.id}
+                    href={`/facility/${fac.id}`}
+                    className={styles.facilityCard}
+                    label={pref.name}
+                    items={prefNavItems}
+                  >
+                    <div className={styles.thumbWrap}>
+                      <img
+                        src={fac.thumbnail || '/images/survivor-icons/landmark_village.png'}
+                        alt={fac.name}
+                        className={styles.thumbImg}
+                        loading="lazy"
+                      />
+                      {fac.access?.rank && (
+                        <span className={styles.rankPill}>アクセス {fac.access.rank}</span>
+                      )}
                     </div>
-                  )}
-                  {fac.description && <p className={styles.cardDesc}>{fac.description}</p>}
-                  {fac.address && <p className={styles.cardAddr}>{fac.address}</p>}
-                  <span className={styles.cardMore}>詳細・アクセス・公式サイトを見る →</span>
-                </div>
-              </PrefBrowseContextLink>
-            ));
-          })()}
-        </div>
-      </section>
+                    <div className={styles.cardBody}>
+                      <h3 className={styles.cardTitle}>{fac.name}</h3>
+                      {fac.tags && fac.tags.length > 0 && (
+                        <div className={styles.tagList}>
+                          {fac.tags.map((t) => (
+                            <span key={t} className={styles.tag}>
+                              {t}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                      {fac.description && <p className={styles.cardDesc}>{fac.description}</p>}
+                      {fac.address && <p className={styles.cardAddr}>{fac.address}</p>}
+                      <span className={styles.cardMore}>詳細・アクセス・公式サイトを見る →</span>
+                    </div>
+                  </PrefBrowseContextLink>
+                ))}
+              </div>
+            </section>
+
+            {archiveFacilities.length > 0 && (
+              <section className={styles.section}>
+                <details
+                  style={{
+                    background: '#f8fafc',
+                    border: '1px solid #cbd5e1',
+                    borderRadius: '14px',
+                    padding: '14px 18px',
+                  }}
+                >
+                  <summary
+                    style={{
+                      cursor: 'pointer',
+                      fontWeight: 700,
+                      fontSize: '15px',
+                      color: '#334155',
+                      listStyle: 'none',
+                    }}
+                  >
+                    📜 {pref.name}の遺跡アーカイブ（現地非公開・収蔵館案内：{archiveFacilities.length}件） ▾
+                  </summary>
+                  <p style={{ margin: '10px 0 14px', fontSize: '13px', color: '#475569', lineHeight: 1.6 }}>
+                    宅地化・保存等のため現地見学はできませんが、出土品が博物館・資料館等で公開されている重要な遺跡の記録です（クリックで収蔵館・解説ページへ）。
+                  </p>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                    {archiveFacilities.map((fac) => (
+                      <Link
+                        key={fac.id}
+                        href={`/facility/${fac.id}`}
+                        style={{
+                          display: 'inline-block',
+                          padding: '6px 12px',
+                          borderRadius: '999px',
+                          background: '#ffffff',
+                          border: '1px solid #cbd5e1',
+                          color: '#334155',
+                          fontSize: '13px',
+                          fontWeight: 600,
+                          textDecoration: 'none',
+                        }}
+                      >
+                        📜 {fac.name}
+                      </Link>
+                    ))}
+                  </div>
+                </details>
+              </section>
+            )}
+          </>
+        );
+      })()}
 
       {/* 同じ地方の近隣都道府県 */}
       {neighborPrefs.length > 0 && (

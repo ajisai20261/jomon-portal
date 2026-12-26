@@ -394,7 +394,13 @@ export default function PageContent({
   };
 
   const filteredAndSortedFacilities = useMemo(() => {
+    const hasSearchQuery = searchQuery.trim().length > 0;
+    const isExplicitArchive = selectedType === "ftype:archive";
     let result = facilitiesData.filter((facility) => {
+      // 現地非公開アーカイブは通常一覧では非表示（キーワード検索時・アーカイブ指定時のみ表示）
+      if (facility.facilityType === "archive" && !isExplicitArchive && !hasSearchQuery) {
+        return false;
+      }
       const matchQuery =
         facility.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
         (facility.description?.toLowerCase().includes(searchQuery.toLowerCase()) ?? false) ||
