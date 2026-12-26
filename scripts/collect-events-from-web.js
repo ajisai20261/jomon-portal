@@ -17,6 +17,7 @@ const crypto = require('crypto');
 const DATA_DIR = path.join(__dirname, '..', 'app', 'data');
 const EVENTS_PATH = path.join(DATA_DIR, 'events.json');
 const FACILITIES_PATH = path.join(DATA_DIR, 'facilities.json');
+const BLOCKED_URLS_PATH = path.join(DATA_DIR, 'blocked-event-urls.json');
 
 const IS_DRY_RUN = process.argv.includes('--dry-run');
 const CONCURRENCY = 8;
@@ -151,13 +152,20 @@ const ARCHAEOLOGY_CONTEXT_RE =
   /縄文|土偶|土器|石器|貝塚|環状列石|遺跡|考古|埋蔵文化財|史跡|竪穴|火焔|黒曜石|勾玉|土鈴|耳飾り|博物館|資料館|歴史館|JOMON/i;
 
 const EXCLUDE_TITLE_RE =
-  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|終了しました|終了した|開催しました|開催いたしました|行いました|実施しました|開催報告|実施報告|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|展示風景|ユーザー投稿|POSTS【|行ってきた|観てきた|見てきた|訪問記|鑑賞記|フォトレポ|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4]年/;
+  /休館日|臨時休館|年末年始|開館時間|利用案内|アクセス|お問い合わせ|プライバシー|サイトマップ|入札|採用|募集要項|職員|アンケート|ボランティア募集|友の会|よくある質問|トップページ|トップ$|ホーム|メニュー|一覧|アーカイブ|過去の|【終了】|\[終了\]|終了しました|終了した|終了いたしました|開催終了|展示終了|会期終了|開催しました|開催いたしました|行いました|実施しました|開催報告|実施報告|これからの|カレンダー|年間予定|体験コーナー|体験メニュー|イベント情報|イベント案内|イベント・新着|イベント・教室|企画展情報|展示案内|催し物|調査室から|ブログ|だより|レポート|活動報告|展示風景|ユーザー投稿|POSTS【|行ってきた|観てきた|見てきた|訪問記|鑑賞記|フォトレポ|まちづくり|市民活動|イルミネーション|クリスマス|菜の花まつり|桜まつり|花まつり|紅葉まつり|花火大会|マラソン|物産展|事業承継|経営支援|PDF|ダウンロード|令和[0-5]年|202[0-4](?:年|[.\/\-]\d{1,2})/;
 
-// 手動除外リスト（終了済みの誤収集・ユーザー投稿レポート等が翌日の自動収集で復活するのを防止）
+// 手動＆AI自動除外リスト（終了済みの誤収集・ユーザー投稿レポート等が翌日の自動収集で復活するのを防止）
 const BLOCKED_EVENT_IDS = new Set([
   'evt-rss-92eaba91d6a5', // パークホテル東京、松山賢展 展示風景（終了済みユーザー投稿）
 ]);
-const BLOCKED_URL_RE = /artagenda\.jp\/moromoro\/artblogs\//i;
+const BLOCKED_URL_RE = /artagenda\.jp\/moromoro\/artblogs\/|\/(201\d|202[0-4])\/|article-back\.php/i;
+
+function loadBlockedSet() {
+  const data = loadJsonSafe(BLOCKED_URLS_PATH, { urls: [], ids: [] });
+  const urls = new Set(Array.isArray(data.urls) ? data.urls : Object.keys(data.urls || {}));
+  const ids = new Set([...BLOCKED_EVENT_IDS, ...(Array.isArray(data.ids) ? data.ids : [])]);
+  return { urls, ids };
+}
 
 function loadJsonSafe(filePath, fallback) {
   try {
@@ -213,8 +221,8 @@ function extractRawDates(text, refDate = new Date()) {
   const curYear = refDate.getFullYear();
   const curMonth = refDate.getMonth() + 1;
 
-  // 1. YYYY年M月D日 / YYYY/M/D / YYYY.M.D
-  const fullRe = /(202[5-9]|203\d)\s*[年\/.\-]\s*(\d{1,2})\s*[月\/.\-]\s*(\d{1,2})\s*日?/g;
+  // 1. YYYY年M月D日 / YYYY/M/D / YYYY.M.D（過去の西暦も正確に拾うことで、2023/2024年の日付が翌年扱いされるバグを防止）
+  const fullRe = /(19\d\d|20\d\d)\s*[年\/.\-]\s*(\d{1,2})\s*[月\/.\-]\s*(\d{1,2})\s*日?/g;
   let m;
   let lastYear = null;
   while ((m = fullRe.exec(clean)) !== null) {
@@ -371,6 +379,8 @@ function resolveUrl(base, href) {
 function cleanEventTitle(raw) {
   return String(raw || '')
     .replace(/\s+/g, ' ')
+    .replace(/^\s*202\d(?:\s*年\s*|[.\/\-])\d{1,2}(?:\s*月\s*|[.\/\-])\d{1,2}\s*日?(?:\s*(?:更新|公開|掲載))?\s*(?:-->|→|[-:：])?\s*/g, '')
+    .replace(/^(?:詳細はこちら|展覧会\s*開催中|予告\s*企画展示|イベント|お知らせ)\s+/g, '')
     .replace(/^(?:【[^】]*】|\[\s*[^\]]*\s*\])\s*/g, (m) => (/お知らせ|イベント|企画展|特別展|NEW|新着|開催/i.test(m) ? '' : m))
     .replace(/(?:の)?(?:お知らせ|ご案内|開催のお知らせ|開催のご案内)[！!]*$/g, '')
     .replace(/\s*[-|｜]\s*[^-|｜]+$/, '')
@@ -487,8 +497,9 @@ async function scrapeOfficialSource(source, todayStr) {
 
   for (const cand of candidates) {
     if (events.length >= 5) break;
-    if (EXCLUDE_TITLE_RE.test(cand.title) || cand.title.length < 6) continue;
+    if (EXCLUDE_TITLE_RE.test(cand.title) || EXCLUDE_TITLE_RE.test(cand.rawText) || cand.title.length < 6) continue;
     if (/\/list\d+[^/]*\.html?$/i.test(cand.url)) continue;
+    if (BLOCKED_URL_RE.test(cand.url)) continue;
     // リンク先頭の「YYYY.MM.DD」や「YYYY年M月D日更新」は記事公開日のことが多いため、古い記事を弾きつつ基準日(refDate)として保持する
     const leadingPubMatch = cand.rawText.match(
       /^\s*(202\d)(?:\s*年\s*|[.\/\-])(\d{1,2})(?:\s*月\s*|[.\/\-])(\d{1,2})\s*日?(?:\s*(?:更新|公開|掲載))?\s*/
@@ -791,8 +802,10 @@ async function main() {
     if (qk.length >= 6) existingFuzzyKeys.add(`q:${qk}`);
   }
 
+  const blocked = loadBlockedSet();
   const added = [];
   for (const ev of [...officialEvents, ...rssEvents]) {
+    if (blocked.ids.has(ev.id) || (ev.url && (blocked.urls.has(ev.url) || BLOCKED_URL_RE.test(ev.url)))) continue;
     const key = `${ev.facility_name}|${ev.date_start}|${ev.title}`;
     const norm = normalizeForDedup(ev.title).slice(0, 14);
     const qk = extractQuotedTitleKey(ev.title);
@@ -824,6 +837,17 @@ async function main() {
 
   fs.writeFileSync(EVENTS_PATH, JSON.stringify(merged, null, 2) + '\n', 'utf-8');
   console.log('[WEB-EVENTS] Updated app/data/events.json successfully.');
+
+  // 4. GEMINI_API_KEY が設定されている場合は、新規未検証イベントを AI 最終審査にかける
+  const hasGeminiKey = Boolean(process.env.GEMINI_API_KEY20261336 || process.env.GEMINI_API_KEY);
+  if (hasGeminiKey && !process.argv.includes('--skip-ai')) {
+    const { spawnSync } = require('child_process');
+    const aiScript = path.join(__dirname, 'verify-events-with-ai.mjs');
+    if (fs.existsSync(aiScript)) {
+      console.log('[WEB-EVENTS] Running Gemini AI event verifier...');
+      spawnSync(process.execPath, [aiScript], { stdio: 'inherit', env: process.env });
+    }
+  }
 }
 
 main().catch((err) => {

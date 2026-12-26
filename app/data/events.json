@@ -11,7 +11,9 @@
     "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/schedule/taikenkouza.html",
     "category": "体験イベント",
     "description": "埋蔵文化財センターでは、実際に見て、体験して、楽しく学んでいただける体験考古学講座を開催しています。",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-3f1575c47681",
@@ -25,7 +27,9 @@
     "url": "https://hitachinaka-maibun.jp/event/%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e8%80%83%e5%8f%a4%e5%ad%a6-%e9%81%ba%e8%b7%a1%e3%81%a8%e4%ba%ba%e3%81%ae%e3%83%af%e3%83%bc%e3%82%af%e3%82%b7%e3%83%a7%e3%83%83%e3%83%9720/",
     "category": "体験イベント",
     "description": "ふるさと考古学　～ 遺跡と人のワークショップ～　パート20",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-e5cb872f78a7",
@@ -39,7 +43,9 @@
     "url": "https://online.bunka.go.jp/museums/detail/13581#event",
     "category": "体験イベント",
     "description": "遺跡の学び館　冬休み!古代体験ひろば",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-1cfb7bbeb8dd",
@@ -53,21 +59,9 @@
     "url": "https://www.pref.yamanashi.jp/kouko-hak/seminar/2026/director.html",
     "category": "講演会",
     "description": "山梨県／令和8年度館長講座「縄文文化の国際発信─山梨から世界へ─」",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-737ad81380cf",
-    "title": "詳細はこちら 縄文前期の巨大祭祀場 阿久 企画展 2023.9.9（土） － 2024.1.8（月・祝）",
-    "date_start": "2026-08-31",
-    "date_end": "2027-01-08",
-    "location_id": "367",
-    "facility_name": "八ヶ岳美術館（原村歴史民俗資料館）",
-    "prefecture": "長野県",
-    "region": "Chubu",
-    "url": "https://yatsubi.com/exhibition/article-back.php?post_id=3586",
-    "category": "企画展",
-    "description": "詳細はこちら 縄文前期の巨大祭祀場 阿久 企画展 2023.9.9（土） － 2024.1.8（月・祝）",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-47aa73cc4954",
@@ -81,7 +75,9 @@
     "url": "https://www.thm.pref.miyagi.jp/exhibition/17024/",
     "category": "企画展",
     "description": "テーマ展示室2 「骨角器の世界 重要文化財 里浜貝塚・田柄貝塚出土品」 開 始 2026年9月1日(火) 終 了 2027年1月31日(日)",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-057fd933df64",
@@ -113,7 +109,7 @@
   },
   {
     "id": "evt-web-a5636a0469ac",
-    "title": "2026年10月8日更新 イベント 【企画展のお知らせ】泉福寺洞窟史跡指定４０周年記念『発掘者物語ー泉福寺洞窟に集った人と研究の記録ー』",
+    "title": "泉福寺洞窟史跡指定40周年記念企画展『発掘者物語』",
     "date_start": "2026-10-08",
     "date_end": "2027-02-21",
     "location_id": "069",
@@ -123,7 +119,9 @@
     "url": "https://www.fukuicave.jp/events/3298884.html",
     "category": "企画展",
     "description": "2026年10月8日更新 イベント 【企画展のお知らせ】泉福寺洞窟史跡指定４０周年記念『発掘者物語ー泉福寺洞窟に集った人と研究の記録ー』",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-c3cbcb3cf4d8",
@@ -137,7 +135,9 @@
     "url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/3/1/3/9164.html",
     "category": "企画展",
     "description": "開催中の企画展 【かねの聲を聞く～出土品と道具から探る金工の技～】",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-fd4b58d255f0",
@@ -151,7 +151,9 @@
     "url": "https://www.city.chiba.jp/kasori/news/2026_kikaku_bshiki.html",
     "category": "企画展",
     "description": "令和8年度企画展「加曽利B式展（県南部編）－加曽利の名を持つもうひとつの土器－」",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-281332d479d2",
@@ -165,11 +167,13 @@
     "url": "https://www.korekawa-jomon.jp/events/event/%e7%b8%84%e6%96%87%e5%9c%9f%e5%99%a8%e4%bd%9c%e3%82%8a%e8%ac%9b%e5%ba%a7-4/",
     "category": "体験イベント",
     "description": "是川縄文館 > イベント > 縄文土器作り講座",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-955b8f6deb8b",
-    "title": "展覧会 開催中 特別陳列Ⅵ「滋賀の縄文・弥生・古墳時代」 〈開催期間〉 2026年11月28日(土)～2027年1月31日(日) 詳細ページへ",
+    "title": "特別陳列Ⅵ「滋賀の縄文・弥生・古墳時代」",
     "date_start": "2026-11-28",
     "date_end": "2027-01-31",
     "location_id": "187",
@@ -179,7 +183,9 @@
     "url": "https://azuchi-museum.or.jp/events/exhibition/tokubetsuchinretsu2026-6/",
     "category": "企画展",
     "description": "展覧会 開催中 特別陳列Ⅵ「滋賀の縄文・弥生・古墳時代」 〈開催期間〉 2026年11月28日(土)～2027年1月31日(日) 詳細ページへ",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-rss-e8f23f0888ca",
@@ -192,7 +198,9 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTkxXQjRrall1WjVBakpqWTRtTWVZb3h3a1ZFMFRicWplVk9GSjRCTXU3ZGJYdkVWMjhfbFlhTXZBRE9Gc0JXaXRTWHE2UXk3WERodTVUcGJuMGs?oc=5",
     "category": "企画展",
     "description": "福島県文化財センター白河館（まほろん）開館25周年記念企画展。旧石器・縄文・弥生時代の名品を一挙公開。",
-    "source": "rss"
+    "source": "rss",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-3ea5cc833252",
@@ -220,7 +228,9 @@
     "url": "https://www.domaibun.or.jp/pages/486?detail=1&b_id=1421&block1421_limit=10&p1421=1#block1421-2104",
     "category": "企画展",
     "description": "まいぶん遺跡探検隊第3次『火おこしに関する体験』",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-b8ab18a2db3f",
@@ -234,7 +244,9 @@
     "url": "https://www.city.saitama.lg.jp/004/005/004/005/iwatsuki/001/p135730.html",
     "category": "企画展",
     "description": "真福寺貝塚は、大正15年(1926)に大山柏(おおやまかしわ)や甲野勇(こうのいさむ)らによって発掘調査が行われ、 一躍全国的に知られるようになりました。今年はそれから100年。発掘された遺物などは戦災によって、灰燼に帰してしまいましたが、奇跡的に残った遺物や図面、写真などから当時の発掘調査の様子をみていきます。さらに",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-rss-e23b601b49f2",
@@ -261,7 +273,9 @@
     "url": "https://www.korekawa-jomon.jp/events/event/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e8%80%83%e5%8f%a4%e5%ad%a6%e8%ac%9b%e5%ba%a7%ef%bc%88%e5%be%8c%e6%9c%9f%ef%bc%89/",
     "category": "講演会",
     "description": "是川縄文館 > イベント > 令和８年度考古学講座（後期）",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-81f72ce1c4c6",
@@ -275,7 +289,9 @@
     "url": "https://www.city.date.hokkaido.jp/funkawan/detail/00009059.html",
     "category": "企画展",
     "description": "だて歴史文化ミュージアムで企画展「世界文化遺産 北黄金貝塚」を開催します。",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-3bbba83ab1b7",
@@ -289,7 +305,9 @@
     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sogobunkazai/1008065/1026312.html",
     "category": "企画展",
     "description": "花巻市総合文化財センター 令和8年度 企画展「遺跡のモノがたり展 ‐花巻・石鳥谷地域の遺跡‐」（令和8年12月12日から令和9年2月14日）を開催します",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-b247786d0f79",
@@ -303,7 +321,9 @@
     "url": "https://www.city.okinawa.okinawa.jp/k063/event/p00039.html",
     "category": "体験イベント",
     "description": "沖縄市立郷土博物館　市民講座第5回　縄文土器作り | 沖縄市役所",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-bb9087669f9c",
@@ -317,7 +337,9 @@
     "url": "https://www.city.chiba.jp/kasori/news/2026_renkeiten.html",
     "category": "企画展",
     "description": "千葉市：ミニ展示　市原歴史博物館連携展「縄文の華ー市原市出土の土製耳飾りー」",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-x-2128777831014375811",
@@ -344,7 +366,9 @@
     "url": "https://www.city.musashino.lg.jp/heiwa_bunka_sports/furusatorekishikan/1055356.html",
     "category": "講演会",
     "description": "[令和9年2月13日] 縄文土器の煮炊きの方法を実験で検証した結果をご紹介します。",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-92d4314d5efc",
@@ -358,7 +382,9 @@
     "url": "https://www.pref.yamanashi.jp/kouko-hak/crafts/gen/2026/08.html",
     "category": "体験イベント",
     "description": "山梨県／原始古代の技に学ぶ第8回「縄文土器作り」",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-rss-ae8afce4fa33",
@@ -371,7 +397,9 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RQU5BTHhuVGZkSU11Nm1ESnNHbWtoV2F0VldtS1BGNW1JSF80N3pmZFdxT2FxdHJNak9vckV0YzNyYVJvZ3N4TnBpbTEyUQ?oc=5",
     "category": "企画展",
     "description": "縄文時代から古墳時代にかけての「墓」に関する展覧会 資料や写真等約300点 安城市歴史博物館で1/24まで（※最新ニュースより収集。正確な開催日程はリンク先記事をご確認ください）",
-    "source": "rss"
+    "source": "rss",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-87105914bd35",
@@ -399,7 +427,9 @@
     "url": "https://www.city.chitose.lg.jp/c40/1002692/1002693/1002695/1007117.html",
     "category": "企画展",
     "description": "千歳市では、市街地から市郊外の大規模農地に至るまで、広い範囲で遺跡が見つかって言います。",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-49d5386e9dc0",
@@ -413,7 +443,9 @@
     "url": "https://www.miyazaki-archive.jp/maibun/wn/11150.html/2026%e5%b9%b46%e6%9c%8821%e6%97%a5%e6%97%a5%e9%96%8b%e5%82%ac%e3%80%80%e3%80%90%e5%9f%8b%e6%96%87%e8%ac%9b%e5%ba%a7%e3%80%91%e6%9d%b1%e7%95%a6%e5%8e%9f%e7%ac%ac%ef%bc%91%e9%81%ba%e8%b7%a1%ef%bc%88/",
     "category": "講演会",
     "description": "2027年1月17日(日)開催　【埋文講座】カタチを録（と）る～調査員の遺跡計測略史～のお知らせ / 宮崎県埋蔵文化財センター",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-f65c54f9ff9d",
@@ -427,7 +459,9 @@
     "url": "https://www.city.kakamigahara.lg.jp/kankobunka/1010039/maibun/1005284/1026277.html",
     "category": "講演会",
     "description": "岩地遺跡は、各務原市那加土山町から岩地町にかけて広がる遺跡です。令和7年度に発掘調査を行い、この遺跡で初めて奈良・平安時代の集落跡が見つかりました。岩地遺跡の調査成果と、前後する時期の芥見町屋遺跡や美濃須衛古窯址群の一つである老洞古窯跡の調査成果から、古代の各務郡について考えます。発掘調査に従事した長屋氏の臨場感あふれ",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-fad55c9091b8",
@@ -441,7 +475,9 @@
     "url": "https://sannaimaruyama.pref.aomori.jp/news/news-11159/",
     "category": "体験イベント",
     "description": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり　１万５千年前の暮らしを知ろう！」を開催します！ | 特別史跡「三内丸山遺跡」",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-c1e8a34cd43a",
@@ -455,7 +491,9 @@
     "url": "https://www.city.ishioka.lg.jp/kosodate_kyoiku_sports/rekishi_bunka/shiryokan/ishiokashiritsuhurusatorekishikan/page013340.html",
     "category": "企画展",
     "description": "白久台遺跡は現在の石岡駅東側、山王川を臨む台地上に位置しています。昭和51年に初めての発掘調査が実施され、平成20年代まで5次にわたる調査が行われました。縄紋中期を中心とした遺構が確認されており、石岡市を代表する遺跡の一つとなっています。概報や資料紹介などにより、白久台遺跡の実態は断片的に語られてきましたが、近年の整理",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-1cbd82679b65",
@@ -469,11 +507,13 @@
     "url": "https://www.korekawa-jomon.jp/events/event/%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e7%b8%84%e6%96%87%e3%83%bb%e3%81%8b%e3%81%9f%e3%81%a1%e3%81%ae%e7%be%8e%ef%bc%8d%e9%a2%a8%e5%bc%b5%ef%bc%91%e9%81%ba%e8%b7%a1%e3%81%ae%e6%b3%a8%e5%8f%a3%e5%9c%9f/",
     "category": "企画展",
     "description": "是川縄文館 > イベント > 企画展「縄文・かたちの美－風張１遺跡の注口土器－」",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-76de270b23b5",
-    "title": "予告 企画展示 トピックス展 「酒々井南部地区の遺跡展」縄文の華・古代の謎 日程 2027年01月09日（土）～2027年02月14日（日）",
+    "title": "トピックス展「酒々井南部地区の遺跡展」縄文の華・古代の謎",
     "date_start": "2027-01-09",
     "date_end": "2027-02-14",
     "location_id": "327",
@@ -483,7 +523,9 @@
     "url": "https://www.chiba-muse.or.jp/NATURAL/exhibition/events/event-20331/",
     "category": "企画展",
     "description": "予告 企画展示 トピックス展 「酒々井南部地区の遺跡展」縄文の華・古代の謎 日程 2027年01月09日（土）～2027年02月14日（日）",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-x-2128778998163673178",
@@ -496,7 +538,9 @@
     "url": "https://x.com/kouko_kanagawa/status/2128778998163673178",
     "category": "現地説明会",
     "description": "整理室の見学ツアーと縄文時代の大集落・稲荷木遺跡を解説する講座および遺物紹介を実施。参加費無料・要事前申込（申込締切：2027年1月5日）。午前の部9:00〜11:50／午後の部13:30〜16:20。",
-    "source": "x"
+    "source": "x",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-bff63491a057",
@@ -509,11 +553,13 @@
     "url": "https://www.fcp.or.jp/mahoron/events/lecture/2647/",
     "category": "講演会",
     "description": "講演会 開館25周年記念「まほろんベストセレクション―旧石器～縄文～弥生Ⅰ・Ⅱ―」関連講演会2 2027年1月23日（土）13:30～15:00",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-95446ac1910d",
-    "title": "2026.12.09 お知らせ 縄文時代の住居に関するイベント募集中！",
+    "title": "縄文人の生活を知ろう①（縄文時代の住居イベント）",
     "date_start": "2027-01-23",
     "date_end": "2027-01-23",
     "location_id": "008",
@@ -523,7 +569,9 @@
     "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e4%bd%8f%e5%b1%85%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
     "category": "イベント",
     "description": "縄文時代の住居に関するイベント募集中！",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-223b7a281829",
@@ -537,7 +585,9 @@
     "url": "https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sogobunkazai/1008003/1026361.html",
     "category": "講演会",
     "description": "令和8年度 花巻市埋蔵文化財講演会「花巻の遺跡を学ぶ会」を開催します（令和9年1月23日）",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-93a2b59bb829",
@@ -551,21 +601,9 @@
     "url": "https://www.pref.kanagawa.jp/docs/ar3/evt/e2853699.html",
     "category": "講演会",
     "description": "e-knagawa電子申請システム　令和8年度かながわの遺跡展第2回講演会申込み",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-78640e5d9d82",
-    "title": "【終了】長者屋敷官衙遺跡 現地説明会を開催します！",
-    "date_start": "2027-01-27",
-    "date_end": "2027-01-27",
-    "location_id": "466",
-    "facility_name": "中津市歴史博物館",
-    "prefecture": "大分県",
-    "region": "KyushuOkinawa",
-    "url": "https://nakahaku.jp/2024/01/17/%e3%80%901%e6%9c%8827%e6%97%a5%e5%9c%9f%e3%80%91%e9%95%b7%e8%80%85%e5%b1%8b%e6%95%b7%e5%ae%98%e8%a1%99%e9%81%ba%e8%b7%a1-%e7%8f%be%e5%9c%b0%e8%aa%ac%e6%98%8e%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac/",
-    "category": "現地説明会",
-    "description": "令和6年1月27日(土)、中津市大字永添にある国指定史跡 長者屋敷官衙遺跡(ちょうじゃやしきかんがいせき）周辺確認調査の現地説明会を開催します。",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-132fe474c717",
@@ -578,11 +616,13 @@
     "url": "https://koukogakuzaidan.or.jp/?p=6720&post_type=seminar",
     "category": "講演会",
     "description": "【2027年1月30日(土)開催】三都県連携事業公開セミナー『接合から探る遺跡』（公益財団法人かながわ考古学財団）",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-96e9d55b67a2",
-    "title": "2026.12.09 イベント 冬季講演会『新たな視点から見えてきた旧石器時代の人びと』",
+    "title": "冬季講演会『新たな視点から見えてきた旧石器時代の人びと』",
     "date_start": "2027-01-30",
     "date_end": "2027-01-30",
     "location_id": "164",
@@ -592,11 +632,13 @@
     "url": "https://www.aj-museum.jp/news/323",
     "category": "講演会",
     "description": "2026.12.09 イベント 冬季講演会『新たな視点から見えてきた旧石器時代の人びと』",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-dc76a62a9080",
-    "title": "2026.11.10 企画展 21(土)～企画展開催！",
+    "title": "第77回企画展『上野原遺跡発掘調査40周年記念 特別企画展』関連講演会",
     "date_start": "2027-02-06",
     "date_end": "2027-02-06",
     "location_id": "008",
@@ -606,11 +648,13 @@
     "url": "https://www.jomon-no-mori.jp/21%e5%9c%9f%ef%bd%9e%e4%bc%81%e7%94%bb%e5%b1%95%e9%96%8b%e5%82%ac%ef%bc%81/",
     "category": "企画展",
     "description": "2026.11.10 企画展 21(土)～企画展開催！",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-4de74bedbc96",
-    "title": "2026.11.10 --> 実験考古学講座「縄文土器づくり教室」（2027年2月）",
+    "title": "実験考古学講座「縄文土器づくり教室」（2027年2月）",
     "date_start": "2027-02-06",
     "date_end": "2027-03-20",
     "location_id": "181",
@@ -620,7 +664,9 @@
     "url": "https://rekihaku.yokohama-history.org/events/%e5%ae%9f%e9%a8%93%e8%80%83%e5%8f%a4%e5%ad%a6%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e5%9c%9f%e5%99%a8%e3%81%a5%e3%81%8f%e3%82%8a%e6%95%99%e5%ae%a4%e3%80%8d/",
     "category": "体験イベント",
     "description": "2026.11.10 --> 実験考古学講座「縄文土器づくり教室」（2027年2月）｜ ー",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-62f422587f2b",
@@ -634,7 +680,9 @@
     "url": "https://www.city.ichikawa.lg.jp/site/edu14/81602.html",
     "category": "講演会",
     "description": "市川歴史セミナー公開講演会「貝輪の考古学 －貝のブレスレットから見えてくる縄文社会・交易・装身習俗」 - 市立市川考古博物館 市立市川歴史博物館 - 市川市公式Webサイト（文化財課）",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-9954c7700a2a",
@@ -648,25 +696,13 @@
     "url": "https://hitachinaka-maibun.jp/event/%e7%ac%ac19%e5%9b%9e%e5%85%ac%e9%96%8b%e8%ac%9b%e5%ba%a7%e3%80%8c%e7%b8%84%e6%96%87%e6%99%82%e4%bb%a3%e3%81%ae%e5%9c%9f%e5%81%b6%e3%80%8d/",
     "category": "講演会",
     "description": "第19回公開講座「縄文時代の土偶」 令和９年２月１３日（土）～令和９年３月６日（土）",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-29f06b3ce728",
-    "title": "【満席御礼】歴史講座 「発掘された宮代の縄文時代」",
-    "date_start": "2027-02-14",
-    "date_end": "2027-03-24",
-    "location_id": "637",
-    "facility_name": "宮代町郷土資料館",
-    "prefecture": "埼玉県",
-    "region": "Kanto",
-    "url": "https://www.town.miyashiro.lg.jp/0000022756.html",
-    "category": "講演会",
-    "description": "【満席御礼】歴史講座 「発掘された宮代の縄文時代」 | 埼玉県宮代町～首都圏でいちばん人が輝く町～",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-394c62b09da5",
-    "title": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
+    "title": "縄文人の生活を知ろう②（縄文料理イベント）",
     "date_start": "2027-02-27",
     "date_end": "2027-02-27",
     "location_id": "008",
@@ -676,7 +712,9 @@
     "url": "https://www.jomon-no-mori.jp/%e7%b8%84%e6%96%87%e6%96%99%e7%90%86%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e5%8f%82%e5%8a%a0%e8%80%85%e5%8b%9f%e9%9b%86%e4%b8%ad%ef%bc%81/",
     "category": "イベント",
     "description": "2026.12.01 お知らせ 縄文料理イベント参加者募集中！",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-web-9160edbcff74",
@@ -690,21 +728,9 @@
     "url": "https://www.town.amagi.lg.jp/docs/5073.html",
     "category": "講演会",
     "description": "3月1日(日)14時より、天城町防災センターにて 『下原洞穴遺跡シンポジウム』 を開催します！",
-    "source": "official"
-  },
-  {
-    "id": "evt-web-c90dbbd5f96c",
-    "title": "講演会第８回 「青田遺跡の調査が残したもの」",
-    "date_start": "2027-03-07",
-    "date_end": "2027-03-07",
-    "location_id": "206",
-    "facility_name": "新潟県埋蔵文化財センター",
-    "prefecture": "新潟県",
-    "region": "Chubu",
-    "url": "https://www.maibun.net/kikakutop.htm#kouenkai",
-    "category": "講演会",
-    "description": "エントランスホールに面した展示スペースは、テーマに沿った企画展示や、最新の発掘調査の成果の展示などを行っています。",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-rss-b1ebae944b38",
@@ -717,6 +743,8 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9URFJyYUtJNzVyU0NUMEFFY2Q5MXZRRjVjNjdBU0pkVEhEWjd3Q1BDOU9vSy1vWlBxZTVYR3pFQWtZZ3dkeWhPMUd1Y0ttMk1wcUo2bjhrVUVtVG9tYkE?oc=5",
     "category": "体験イベント",
     "description": "縄文時代ヒントに生き方を考える！ 3月20日に阿賀町でワークショップ「縄文×変人」 新潟日報",
-    "source": "rss"
+    "source": "rss",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   }
 ]

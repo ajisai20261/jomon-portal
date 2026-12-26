@@ -1,0 +1,35 @@
+{
+  "urls": {
+    "https://yatsubi.com/exhibition/article-back.php?post_id=3586": {
+      "id": "evt-web-737ad81380cf",
+      "title": "詳細はこちら 縄文前期の巨大祭祀場 阿久 企画展 2023.9.9（土） － 2024.1.8（月・祝）",
+      "reason": "2023年9月〜2024年1月開催の過去企画展",
+      "blocked_at": "2026-12-26"
+    },
+    "https://nakahaku.jp/2024/01/17/%e3%80%901%e6%9c%8827%e6%97%a5%e5%9c%9f%e3%80%91%e9%95%b7%e8%80%85%e5%b1%8b%e6%95%b7%e5%ae%98%e8%a1%99%e9%81%ba%e8%b7%a1-%e7%8f%be%e5%9c%b0%e8%aa%ac%e6%98%8e%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac/": {
+      "id": "evt-web-78640e5d9d82",
+      "title": "【終了】長者屋敷官衙遺跡 現地説明会を開催します！",
+      "reason": "2024年1月開催・終了済みの現地説明会",
+      "blocked_at": "2026-12-26"
+    },
+    "https://www.town.miyashiro.lg.jp/0000022756.html": {
+      "id": "evt-web-29f06b3ce728",
+      "title": "【満席御礼】歴史講座 「発掘された宮代の縄文時代」",
+      "reason": "令和6年（2024年）3月開催の過去講座",
+      "blocked_at": "2026-12-26"
+    },
+    "https://www.maibun.net/kikakutop.htm#kouenkai": {
+      "id": "evt-web-c90dbbd5f96c",
+      "title": "講演会第８回 「青田遺跡の調査が残したもの」",
+      "reason": "2026年10月4日開催済みの過去講演会",
+      "blocked_at": "2026-12-26"
+    }
+  },
+  "ids": [
+    "evt-rss-92eaba91d6a5",
+    "evt-web-29f06b3ce728",
+    "evt-web-737ad81380cf",
+    "evt-web-78640e5d9d82",
+    "evt-web-c90dbbd5f96c"
+  ]
+}
