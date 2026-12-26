@@ -23,6 +23,12 @@
       "title": "講演会第８回 「青田遺跡の調査が残したもの」",
       "reason": "2026年10月4日開催済みの過去講演会",
       "blocked_at": "2026-12-26"
+    },
+    "https://fuminomori.jp/index.php/gallery-guidance/1559-2026-08-19-03-12-56": {
+      "id": "evt-web-ef72549d9eee",
+      "title": "夏休み特別展示「ミミズク土偶」",
+      "reason": "2026年9月13日終了済みの夏休み特別展示",
+      "blocked_at": "2026-12-26"
     }
   },
   "ids": [
@@ -30,6 +36,7 @@
     "evt-web-29f06b3ce728",
     "evt-web-737ad81380cf",
     "evt-web-78640e5d9d82",
-    "evt-web-c90dbbd5f96c"
+    "evt-web-c90dbbd5f96c",
+    "evt-web-ef72549d9eee"
   ]
 }
