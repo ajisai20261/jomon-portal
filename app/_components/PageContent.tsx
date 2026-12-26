@@ -1053,10 +1053,28 @@ export default function PageContent({
                         );
                       })()}
                       {(() => {
+                        const isPermanentlyClosed = facility.tags.includes("閉館");
+                        const isTempClosed = !isPermanentlyClosed && facility.tags.includes("休館中");
                         const specialTags = facility.tags.filter((tag: string) => tag === "世界遺産" || tag === "国宝");
-                        if (specialTags.length === 0) return null;
+                        if (!isPermanentlyClosed && !isTempClosed && specialTags.length === 0) return null;
                         return (
                           <div className={styles.cardSpecialCorner}>
+                            {isPermanentlyClosed && (
+                              <span
+                                className={styles.cardSpecialPill}
+                                style={{ backgroundColor: "#334155", color: "#f8fafc", borderColor: "#64748b" }}
+                              >
+                                🏛 閉館
+                              </span>
+                            )}
+                            {isTempClosed && (
+                              <span
+                                className={styles.cardSpecialPill}
+                                style={{ backgroundColor: "#b91c1c", color: "#fef2f2", borderColor: "#fca5a5" }}
+                              >
+                                ⚠️ 休館中
+                              </span>
+                            )}
                             {specialTags.map((tag: string) => (
                               <span key={tag} className={styles.cardSpecialPill}>
                                 {tag === "世界遺産" ? "🌍 世界遺産" : "👑 国宝"}

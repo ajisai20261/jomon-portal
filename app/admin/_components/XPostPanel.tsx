@@ -24,6 +24,7 @@ interface FacilityItem {
   copy?: string;
   description?: string;
   facilityType?: string;
+  tags?: string[];
 }
 
 function formatShortDate(iso?: string): string {
@@ -368,12 +369,17 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
     };
   }, []);
 
-  // 30日 0 PV かつ 看板のみ(marker)を除外した候補インデックス配列
+  // 30日 0 PV かつ 看板のみ(marker)・休館中・閉館を除外した候補インデックス配列
   const candidateFacilityIndices = (() => {
     if (facilities.length === 0) return [] as number[];
     const nonMarker = facilities
       .map((f, idx) => ({ f, idx }))
-      .filter(({ f }) => f.facilityType !== "marker");
+      .filter(
+        ({ f }) =>
+          f.facilityType !== "marker" &&
+          !f.tags?.includes("休館中") &&
+          !f.tags?.includes("閉館")
+      );
     if (zeroPvIds && zeroPvIds.size > 0) {
       const zeroNonMarker = nonMarker.filter(({ f }) => zeroPvIds.has(f.id));
       if (zeroNonMarker.length > 0) return zeroNonMarker.map((x) => x.idx);

@@ -342,6 +342,51 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     </div>
                 </header>
 
+                {/* 休館中・閉館アーカイブ注意バナー */}
+                {facility.tags.includes("閉館") ? (
+                    <aside
+                        aria-label="閉館アーカイブのお知らせ"
+                        style={{
+                            margin: "0 0 18px",
+                            padding: "13px 16px",
+                            borderRadius: "12px",
+                            backgroundColor: "#f1f5f9",
+                            border: "1px solid #cbd5e1",
+                            borderLeft: "4px solid #334155",
+                            color: "#1e293b",
+                            fontSize: "13.5px",
+                            lineHeight: 1.65,
+                        }}
+                    >
+                        <strong style={{ display: "block", marginBottom: "2px", fontSize: "14px" }}>
+                            🏛 閉館済み施設（アーカイブ記録）
+                        </strong>
+                        この施設は閉館していますが、かつて縄文文化を伝えていた貴重な拠点の記録として掲載しています。
+                        {facility.closed ? `（${facility.closed}）` : ""}
+                    </aside>
+                ) : facility.tags.includes("休館中") ? (
+                    <aside
+                        aria-label="休館中のお知らせ"
+                        style={{
+                            margin: "0 0 18px",
+                            padding: "13px 16px",
+                            borderRadius: "12px",
+                            backgroundColor: "#fef2f2",
+                            border: "1px solid #fecaca",
+                            borderLeft: "4px solid #b91c1c",
+                            color: "#7f1d1d",
+                            fontSize: "13.5px",
+                            lineHeight: 1.65,
+                        }}
+                    >
+                        <strong style={{ display: "block", marginBottom: "2px", fontSize: "14px" }}>
+                            ⚠️ 現在休館中のお知らせ
+                        </strong>
+                        現在、改修工事・整備等のため休館中です。最新の再開予定は公式サイトをご確認ください。
+                        {facility.closed ? `（${facility.closed}）` : ""}
+                    </aside>
+                ) : null}
+
                 {/* Thumbnail / Zukan Hero Section */}
                 {(() => {
                     const ftMeta = getFacilityTypeMeta(facility.facilityType);

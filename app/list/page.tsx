@@ -11,6 +11,7 @@ interface FacilityBrief {
   prefecture: string;
   address?: string;
   facilityType?: string;
+  tags?: string[];
 }
 
 const facilities = facilitiesRaw as FacilityBrief[];
@@ -183,6 +184,30 @@ export default function AllFacilitiesListPage() {
                       </Link>
                       <span className={styles.rowMeta}>
                         {muni && <span className={styles.muni}>{muni}</span>}
+                        {f.tags?.includes("閉館") && (
+                          <span
+                            className={styles.typePill}
+                            style={{
+                              backgroundColor: "#334155",
+                              color: "#f8fafc",
+                              borderColor: "#475569",
+                            }}
+                          >
+                            閉館
+                          </span>
+                        )}
+                        {!f.tags?.includes("閉館") && f.tags?.includes("休館中") && (
+                          <span
+                            className={styles.typePill}
+                            style={{
+                              backgroundColor: "#fef2f2",
+                              color: "#b91c1c",
+                              borderColor: "#fca5a5",
+                            }}
+                          >
+                            休館中
+                          </span>
+                        )}
                         <span
                           className={styles.typePill}
                           style={{

@@ -11319,7 +11319,8 @@
       "貝塚",
       "土偶",
       "土器",
-      "石器"
+      "石器",
+      "休館中"
     ],
     "facilityType": "museum",
     "access": {
@@ -11339,7 +11340,7 @@
     "lat": 35.71138,
     "lng": 140.049545,
     "hours": "9:00-17:00",
-    "closed": "月・祝翌日・年末年始"
+    "closed": "2026年7月1日〜2027年3月下旬（予定）改修工事のため休館中"
   },
   {
     "id": "331",
@@ -12968,7 +12969,8 @@
     "thumbnail": "/images/survivor-icons/unique_sado_obsidian_jade.png",
     "tags": [
       "貝塚",
-      "土器"
+      "土器",
+      "休館中"
     ],
     "facilityType": "museum",
     "access": {
@@ -15877,7 +15879,8 @@
     "url": "https://www.city.amami.lg.jp/bunka/kyoiku/bunka/hakubutsukan/usyuku.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "貝塚"
+      "貝塚",
+      "休館中"
     ],
     "facilityType": "park",
     "access": {
@@ -23826,7 +23829,8 @@
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器",
-      "石器"
+      "石器",
+      "休館中"
     ],
     "facilityType": "museum",
     "lat": 34.858849,
@@ -25766,7 +25770,8 @@
     "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
       "土器",
-      "石器"
+      "石器",
+      "休館中"
     ],
     "facilityType": "museum",
     "access": {
