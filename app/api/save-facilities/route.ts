@@ -3,6 +3,12 @@ import { revalidatePath } from 'next/cache';
 import fs from 'fs/promises';
 import fsSyncOps from 'fs';
 import path from 'path';
+import {
+  isSqliteEnabled,
+  replaceAllFacilitiesInDb,
+  resolveDbPath,
+  type DbFacility,
+} from '@/app/_lib/db';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -52,10 +58,21 @@ export async function POST(request: NextRequest) {
     const tmpPath = `${DATA_FACILITIES_PATH}.tmp`;
     const jsonContent = JSON.stringify(facilitiesWithApprovalFlags, null, 2);
 
-    // app/data/ に書き込み（唯一の正解ファイル）
+    // app/data/ に書き込み（唯一の正解ファイル／バックアップスナップショット）
     fsSyncOps.writeFileSync(tmpPath, jsonContent);
     await fs.rename(tmpPath, DATA_FACILITIES_PATH);
     console.log('[POST /api/save-facilities] ✅ Saved to:', DATA_FACILITIES_PATH);
+
+    // SQLite 同期（USE_SQLITE=true または既存DBファイルがある場合のみ安全にデュアルライト）
+    try {
+      const dbPath = resolveDbPath();
+      if (isSqliteEnabled() || fsSyncOps.existsSync(dbPath)) {
+        replaceAllFacilitiesInDb(facilitiesWithApprovalFlags as unknown as DbFacility[]);
+        console.log('[POST /api/save-facilities] ✅ Synced to SQLite:', dbPath);
+      }
+    } catch (dbErr) {
+      console.error('[POST /api/save-facilities] SQLite sync warning (JSON saved safely):', dbErr);
+    }
 
     // キャッシュ破壊：全ページとレイアウトのキャッシュを明示的に削除
     try {

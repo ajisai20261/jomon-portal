@@ -34,9 +34,14 @@ const REGION_VIEWS: Record<string, { label: string; center: [number, number]; zo
 const REGIONS = ['Hokkaido', 'Tohoku', 'Kanto', 'Chubu', 'Kinki', 'ChugokuShikoku', 'KyushuOkinawa'];
 
 export default function JomonMapClient({ facilities }: { facilities: MapFacility[] }) {
+  const markerCount = useMemo(
+    () => facilities.filter((f) => f.facilityType === 'marker').length,
+    [facilities]
+  );
   const [selectedRegion, setSelectedRegion] = useState('');
   const [selectedTag, setSelectedTag] = useState('');
   const [query, setQuery] = useState('');
+  const [includeMarkers, setIncludeMarkers] = useState(markerCount <= 100);
   const [selectedFacility, setSelectedFacility] = useState<MapFacility | null>(null);
   const [locError, setLocError] = useState('');
   const [mapReady, setMapReady] = useState(false);
@@ -61,6 +66,7 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
     const q = query.trim().toLowerCase();
     return facilities.filter((f) => {
       if (!Number.isFinite(f.lat) || !Number.isFinite(f.lng)) return false;
+      if (!includeMarkers && f.facilityType === 'marker') return false;
       if (selectedRegion && f.region !== selectedRegion) return false;
       if (selectedTag && !(f.tags || []).includes(selectedTag)) return false;
       if (q) {
@@ -69,7 +75,7 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
       }
       return true;
     });
-  }, [facilities, selectedRegion, selectedTag, query]);
+  }, [facilities, selectedRegion, selectedTag, query, includeMarkers]);
 
   // Leaflet 初期化
   useEffect(() => {
@@ -232,6 +238,31 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
         <button type="button" onClick={handleLocateMe} className={styles.locBtn}>
           📍 現在地へ移動
         </button>
+
+        {markerCount > 0 && (
+          <label
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 6,
+              fontSize: 13,
+              fontWeight: 600,
+              color: '#4a3f35',
+              cursor: 'pointer',
+              padding: '6px 10px',
+              background: '#fffaf3',
+              border: '1px solid #e2d5c3',
+              borderRadius: 8,
+            }}
+          >
+            <input
+              type="checkbox"
+              checked={includeMarkers}
+              onChange={(e) => setIncludeMarkers(e.target.checked)}
+            />
+            🪧 看板・記念碑も含める（{markerCount}件）
+          </label>
+        )}
       </div>
 
       {locError && <p className={styles.errorMsg}>{locError}</p>}

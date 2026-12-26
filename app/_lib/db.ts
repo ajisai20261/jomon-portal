@@ -390,3 +390,96 @@ export function upsertFacilityToDb(facility: DbFacility, sortOrder = 0): void {
 
   tx();
 }
+
+export function replaceAllFacilitiesInDb(facilities: DbFacility[]): void {
+  const db = getDb(false);
+  const now = new Date().toISOString();
+
+  const upsertFac = db.prepare(
+    `INSERT INTO facilities (
+      id, sort_order, name, region, prefecture, facility_type, status,
+      address, lat, lng, hours, closed, copy, description, url, thumbnail,
+      access_train, access_bus, access_car, access_rank, extra_json, updated_at
+    ) VALUES (
+      @id, @sort_order, @name, @region, @prefecture, @facility_type, @status,
+      @address, @lat, @lng, @hours, @closed, @copy, @description, @url, @thumbnail,
+      @access_train, @access_bus, @access_car, @access_rank, @extra_json, @updated_at
+    )
+    ON CONFLICT(id) DO UPDATE SET
+      sort_order=excluded.sort_order,
+      name=excluded.name,
+      region=excluded.region,
+      prefecture=excluded.prefecture,
+      facility_type=excluded.facility_type,
+      status=excluded.status,
+      address=excluded.address,
+      lat=excluded.lat,
+      lng=excluded.lng,
+      hours=excluded.hours,
+      closed=excluded.closed,
+      copy=excluded.copy,
+      description=excluded.description,
+      url=excluded.url,
+      thumbnail=excluded.thumbnail,
+      access_train=excluded.access_train,
+      access_bus=excluded.access_bus,
+      access_car=excluded.access_car,
+      access_rank=excluded.access_rank,
+      extra_json=excluded.extra_json,
+      updated_at=excluded.updated_at`
+  );
+  const delTags = db.prepare('DELETE FROM facility_tags WHERE facility_id = ?');
+  const insTag = db.prepare(
+    'INSERT OR IGNORE INTO facility_tags (facility_id, tag, sort_order) VALUES (?, ?, ?)'
+  );
+
+  const tx = db.transaction((items: DbFacility[]) => {
+    const incomingIds = new Set(items.map((f) => f.id));
+    const existingRows = db.prepare('SELECT id FROM facilities').all() as { id: string }[];
+    const delFac = db.prepare('DELETE FROM facilities WHERE id = ?');
+    for (const row of existingRows) {
+      if (!incomingIds.has(row.id)) {
+        delFac.run(row.id);
+      }
+    }
+
+    items.forEach((f, idx) => {
+      const extra: Record<string, unknown> = {};
+      for (const [k, v] of Object.entries(f)) {
+        if (!CORE_KEYS.has(k) && v !== undefined) extra[k] = v;
+      }
+      if (f.access) extra.__hasAccess = true;
+      const tags = Array.isArray(f.tags) ? f.tags : [];
+
+      upsertFac.run({
+        id: f.id,
+        sort_order: idx,
+        name: f.name ?? '',
+        region: f.region ?? '',
+        prefecture: f.prefecture ?? '',
+        facility_type: f.facilityType ?? '',
+        status: deriveStatus(tags, f.hours ?? ''),
+        address: f.address ?? '',
+        lat: f.lat ?? null,
+        lng: f.lng ?? null,
+        hours: f.hours ?? '',
+        closed: f.closed ?? '',
+        copy: f.copy ?? '',
+        description: f.description ?? '',
+        url: f.url ?? '',
+        thumbnail: f.thumbnail ?? '',
+        access_train: f.access?.train ?? '',
+        access_bus: f.access?.bus ?? '',
+        access_car: f.access?.car ?? '',
+        access_rank: f.access?.rank ?? '',
+        extra_json: JSON.stringify(extra),
+        updated_at: now,
+      });
+
+      delTags.run(f.id);
+      tags.forEach((tag, tIdx) => insTag.run(f.id, tag, tIdx));
+    });
+  });
+
+  tx(facilities);
+}

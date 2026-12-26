@@ -1,51 +1,54 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import facilitiesRaw from '@/app/data/facilities.json';
+import { getFacilitiesCached } from '@/app/_lib/serverData';
 import JomonMapClient, { type MapFacility } from './_components/JomonMapClient';
 import styles from './page.module.css';
 
-const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
-const PAGE_URL = 'https://www.jomon-portal.jp/map';
-const PAGE_TITLE = `🗺 日本列島 縄文遺跡マップ（全国${TOTAL_SITES}施設・現在地対応） | Jomon Portal`;
-const PAGE_DESCRIPTION =
-  `北海道から沖縄まで全国${TOTAL_SITES}の縄文遺跡・博物館・貝塚・環状列石を日本地図から探せるインタラクティブマップ。世界遺産・国宝・土偶での絞り込みや現在地からの周辺探索にも対応。`;
+export const revalidate = 300;
 
-export const metadata: Metadata = {
-  title: {
-    absolute: PAGE_TITLE,
-  },
-  description: PAGE_DESCRIPTION,
-  alternates: {
-    canonical: '/map',
-  },
-  openGraph: {
-    title: PAGE_TITLE,
-    description: PAGE_DESCRIPTION,
-    url: PAGE_URL,
-    type: 'website',
-    siteName: 'JOMON PORTAL（縄文ポータル）',
-    locale: 'ja_JP',
-    images: [
-      {
-        url: `/images/ogp_jomon_portal.jpg?v=${TOTAL_SITES}`,
-        width: 1200,
-        height: 630,
-        alt: PAGE_TITLE,
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    site: '@Jomon_Portal',
-    creator: '@Jomon_Portal',
-    title: PAGE_TITLE,
-    description: PAGE_DESCRIPTION,
-    images: [`/images/ogp_jomon_portal.jpg?v=${TOTAL_SITES}`],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const totalSites = getFacilitiesCached().length;
+  const pageUrl = 'https://www.jomon-portal.jp/map';
+  const pageTitle = `🗺 日本列島 縄文遺跡マップ（全国${totalSites}施設・現在地対応） | Jomon Portal`;
+  const pageDescription = `北海道から沖縄まで全国${totalSites}の縄文遺跡・博物館・貝塚・環状列石を日本地図から探せるインタラクティブマップ。世界遺産・国宝・土偶での絞り込みや現在地からの周辺探索にも対応。`;
+
+  return {
+    title: {
+      absolute: pageTitle,
+    },
+    description: pageDescription,
+    alternates: {
+      canonical: '/map',
+    },
+    openGraph: {
+      title: pageTitle,
+      description: pageDescription,
+      url: pageUrl,
+      type: 'website',
+      siteName: 'JOMON PORTAL（縄文ポータル）',
+      locale: 'ja_JP',
+      images: [
+        {
+          url: `/images/ogp_jomon_portal.jpg?v=${totalSites}`,
+          width: 1200,
+          height: 630,
+          alt: pageTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: '@Jomon_Portal',
+      creator: '@Jomon_Portal',
+      title: pageTitle,
+      description: pageDescription,
+      images: [`/images/ogp_jomon_portal.jpg?v=${totalSites}`],
+    },
+  };
+}
 
 export default function MapPage() {
-  const facilities: MapFacility[] = (facilitiesRaw as MapFacility[]).map((f) => ({
+  const facilities: MapFacility[] = getFacilitiesCached<MapFacility>().map((f) => ({
     id: f.id,
     name: f.name,
     prefecture: f.prefecture,
@@ -54,7 +57,7 @@ export default function MapPage() {
     lng: f.lng,
     tags: f.tags || [],
     facilityType: f.facilityType,
-    description: f.description,
+    description: f.description ? f.description.slice(0, 90) : '',
     thumbnail: f.thumbnail,
   }));
 
