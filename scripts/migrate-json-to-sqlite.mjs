@@ -13,12 +13,20 @@ import Database from 'better-sqlite3';
 
 const args = process.argv.slice(2);
 const verifyOnly = args.includes('--verify-only');
+const softMode = args.includes('--soft');
+if (softMode) {
+  process.on('uncaughtException', (err) => {
+    console.warn('[migrate] Soft mode caught error (build continues safely with JSON fallback):', err?.message || err);
+    process.exit(0);
+  });
+}
 const dbArgIdx = args.indexOf('--db');
 const dbPath =
   dbArgIdx >= 0 && args[dbArgIdx + 1]
     ? args[dbArgIdx + 1]
     : process.env.JOMON_DB_PATH ||
-      (fs.existsSync('/var/lib/jomon-portal')
+      (process.platform === 'linux' &&
+      (fs.existsSync('/var/lib/jomon-portal') || fs.existsSync('/root/jomon-portal'))
         ? '/var/lib/jomon-portal/jomon.db'
         : path.join(process.cwd(), 'data', 'jomon.db'));
 

@@ -62,16 +62,15 @@ const CORE_KEYS = new Set([
 ]);
 
 export function isSqliteEnabled(): boolean {
-  return process.env.USE_SQLITE === 'true';
+  return process.env.USE_SQLITE !== 'false';
 }
 
 export function resolveDbPath(): string {
   if (process.env.JOMON_DB_PATH) {
     return process.env.JOMON_DB_PATH;
   }
-  const prodDir = '/var/lib/jomon-portal';
-  if (fs.existsSync(prodDir)) {
-    return path.join(prodDir, 'jomon.db');
+  if (process.platform === 'linux' && (fs.existsSync('/var/lib/jomon-portal') || fs.existsSync('/root/jomon-portal'))) {
+    return '/var/lib/jomon-portal/jomon.db';
   }
   return path.join(process.cwd(), 'data', 'jomon.db');
 }

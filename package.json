@@ -6,7 +6,7 @@
     "dev": "node load-env.js next dev",
     "prebuild": "node scripts/preserve-chunks.mjs save",
     "build": "next build",
-    "postbuild": "node scripts/preserve-chunks.mjs restore",
+    "postbuild": "node scripts/preserve-chunks.mjs restore && node scripts/migrate-json-to-sqlite.mjs --soft",
     "start": "next start",
     "lint": "eslint"
   },
