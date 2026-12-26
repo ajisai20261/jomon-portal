@@ -28,6 +28,8 @@ jobs:
           node-version: '20'
 
       - name: Collect events from official sites and Google News RSS
+        env:
+          GEMINI_API_KEY20261336: ${{ secrets.GEMINI_API_KEY20261336 }}
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             node scripts/collect-events-from-web.js --dry-run
@@ -43,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add app/data/events.json app/data/jomon-news.json
+          git add app/data/events.json app/data/jomon-news.json app/data/blocked-event-urls.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(events): 公式サイト・RSSから最新イベント情報を自動更新"
             git pull --rebase --autostash origin main
