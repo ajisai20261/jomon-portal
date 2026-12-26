@@ -539,7 +539,9 @@
     "url": "https://www.museum.hokudai.ac.jp/contents/calendar/event/22557/",
     "category": "講演会",
     "description": "【1月9日開催】2026年度第10回土曜市民セミナー 「縄文文化はどのように始まったのか―北海道における1万年前の転換―」",
-    "source": "official"
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-26"
   },
   {
     "id": "evt-x-2128778998163673178",
