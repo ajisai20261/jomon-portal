@@ -154,6 +154,20 @@ interface FeaturePostPreset {
 function buildFeaturePostPresets(facilityCount: number): FeaturePostPreset[] {
   const baseFeatures: FeaturePostPreset[] = [
     {
+      key: "feat-new-year-2027",
+      label: "🎍 2027お正月特集：初縄文に行ける場所（三が日開館＆元日散歩OK）",
+      icon: "/images/special/newyear-2027-ogp.jpg",
+      text: [
+        "🎍 初詣の次は、初縄文！",
+        "",
+        "2027年お正月・三が日に開館する全国の縄文博物館（東博・九博・三内丸山など）と、元日から散策自由の整備済み史跡公園（看板のみ除外）をまとめました🏺",
+        "",
+        "全国28スポットの詳細はこちら👇",
+        "https://www.jomon-portal.jp/special/new-year",
+        "#初縄文 #縄文 #縄文遺跡 #お正月お出かけ",
+      ].join("\n"),
+    },
+    {
       key: "feat-dogu-hub",
       label: "🏺 国宝5体完全収録！「土偶に会う」アイコン図鑑",
       icon: "/images/survivor-icons/unique_jomon_venus_v2.png",
