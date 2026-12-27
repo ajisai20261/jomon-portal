@@ -194,7 +194,12 @@ if (!verifyOnly) {
       for (const [k, v] of Object.entries(f)) {
         if (!CORE_KEYS.has(k) && v !== undefined) extra[k] = v;
       }
-      if (f.access) extra.__hasAccess = true;
+      if (f.access) {
+        extra.__hasAccess = true;
+        if (typeof f.access.info === 'string' && f.access.info) {
+          extra.__accessInfo = f.access.info;
+        }
+      }
       const tags = Array.isArray(f.tags) ? f.tags : [];
 
       upsertFac.run({

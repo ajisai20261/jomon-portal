@@ -249,8 +249,11 @@ function rowToFacility(row: FacilityRow, tags: string[]): DbFacility {
     row.access_bus !== '' ||
     row.access_car !== '' ||
     row.access_rank !== '' ||
+    typeof extra.__accessInfo === 'string' ||
     extra.__hasAccess === true;
+  const accessInfo = typeof extra.__accessInfo === 'string' ? extra.__accessInfo : undefined;
   delete facility.__hasAccess;
+  delete facility.__accessInfo;
 
   if (hasAccess) {
     facility.access = {
@@ -258,6 +261,7 @@ function rowToFacility(row: FacilityRow, tags: string[]): DbFacility {
       bus: row.access_bus,
       car: row.access_car,
       rank: row.access_rank,
+      ...(accessInfo ? { info: accessInfo } : {}),
     };
   }
 
@@ -314,6 +318,10 @@ export function upsertFacilityToDb(facility: DbFacility, sortOrder = 0): void {
   }
   if (facility.access) {
     extra.__hasAccess = true;
+    const info = (facility.access as Record<string, unknown>).info;
+    if (typeof info === 'string' && info) {
+      extra.__accessInfo = info;
+    }
   }
 
   const tags = Array.isArray(facility.tags) ? facility.tags : [];
@@ -447,7 +455,11 @@ export function replaceAllFacilitiesInDb(facilities: DbFacility[]): void {
       for (const [k, v] of Object.entries(f)) {
         if (!CORE_KEYS.has(k) && v !== undefined) extra[k] = v;
       }
-      if (f.access) extra.__hasAccess = true;
+      if (f.access) {
+        extra.__hasAccess = true;
+        const info = (f.access as Record<string, unknown>).info;
+        if (typeof info === 'string' && info) extra.__accessInfo = info;
+      }
       const tags = Array.isArray(f.tags) ? f.tags : [];
 
       upsertFac.run({
