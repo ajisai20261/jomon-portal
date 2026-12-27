@@ -141,16 +141,35 @@ export default function RootLayout({
         {process.env.NEXT_PUBLIC_GA4_ID ? (
           <>
             <script
+              dangerouslySetInnerHTML={{
+                __html: `
+                  (function(){
+                    try {
+                      var p = new URLSearchParams(window.location.search);
+                      var ex = p.get('exclude_me');
+                      if (ex === '1') window.localStorage.setItem('jomon_exclude_tracking', '1');
+                      if (ex === '0') window.localStorage.removeItem('jomon_exclude_tracking');
+                      if (window.localStorage.getItem('jomon_exclude_tracking') === '1') {
+                        window['ga-disable-${process.env.NEXT_PUBLIC_GA4_ID}'] = true;
+                      }
+                    } catch (e) {}
+                  })();
+                `,
+              }}
+            />
+            <script
               async
               src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA4_ID}`}
             ></script>
             <script
               dangerouslySetInnerHTML={{
                 __html: `
-                  window.dataLayer = window.dataLayer || [];
-                  function gtag(){dataLayer.push(arguments);}
-                  gtag('js', new Date());
-                  gtag('config', '${process.env.NEXT_PUBLIC_GA4_ID}');
+                  if (!window['ga-disable-${process.env.NEXT_PUBLIC_GA4_ID}']) {
+                    window.dataLayer = window.dataLayer || [];
+                    function gtag(){dataLayer.push(arguments);}
+                    gtag('js', new Date());
+                    gtag('config', '${process.env.NEXT_PUBLIC_GA4_ID}');
+                  }
                 `,
               }}
             ></script>
