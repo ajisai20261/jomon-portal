@@ -20,9 +20,9 @@ const FACILITY_BY_ID = new Map(facilitiesList.map((f) => [String(f.id), f]));
 
 const PAGE_URL = 'https://www.jomon-portal.jp/special/new-year';
 const OGP_IMAGE = '/images/special/newyear-2027-ogp.jpg?v=202701';
-const PAGE_TITLE = '【2027お正月特集】初縄文に行ける場所｜縄文遺跡のある神社・三が日開館の博物館・元日から歩ける史跡公園 | JOMON PORTAL';
+const PAGE_TITLE = '【2027お正月特集】初縄文に行ける場所｜三が日開館の博物館・縄文遺跡のある神社・元日から歩ける史跡公園 | JOMON PORTAL';
 const PAGE_DESCRIPTION =
-  `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、初詣で二度美味しい「縄文遺跡のある神社」、2027年三が日（1月1日〜3日）に開館する縄文博物館、元日から散策自由の史跡公園を厳選紹介します。`;
+  `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、2027年三が日（1月1日〜3日）に開館する縄文博物館、初詣で二度美味しい「縄文遺跡のある神社」、元日から散策自由の史跡公園を厳選紹介します。`;
 
 export const metadata: Metadata = {
   title: {
@@ -442,14 +442,14 @@ export default function NewYearSpecialPage() {
           <p className={styles.heroKicker}>初詣の次は、縄文へ。</p>
           <h1 className={styles.heroTitle}>初縄文に行ける場所</h1>
           <p className={styles.heroLead}>
-            全国{TOTAL_SITES}カ所の縄文スポットから、初詣で二度美味しい「縄文遺跡のある神社」、三が日（1月1日〜3日）に開館する博物館、元日から無料で歩ける史跡公園を厳選しました。
+            全国{TOTAL_SITES}カ所の縄文スポットから、三が日（1月1日〜3日）に開館する博物館、初詣で二度美味しい「縄文遺跡のある神社」、元日から無料で歩ける史跡公園を厳選しました。
           </p>
           <div className={styles.heroActions}>
-            <a href="#shrines" className={styles.jumpBtnPrimary}>
-              ⛩ 縄文遺跡のある神社（{shrineCount}選）
-            </a>
-            <a href="#indoor" className={styles.jumpBtnSecondary}>
+            <a href="#indoor" className={styles.jumpBtnPrimary}>
               🏛 三が日開館の博物館（{indoorCount}選）
+            </a>
+            <a href="#shrines" className={styles.jumpBtnSecondary}>
+              ⛩ 縄文遺跡のある神社（{shrineCount}選）
             </a>
             {PARK_GROUPS.map((group) => (
               <a key={group.id} href={`#${group.id}`} className={styles.jumpBtnSecondary}>
@@ -466,24 +466,7 @@ export default function NewYearSpecialPage() {
         年末年始は積雪・荒天や特別スケジュールにより、開館時間短縮や臨時休館となる場合があります。訪問前に各施設詳細ページ内の公式サイトリンクから最新情報をご確認ください。
       </aside>
 
-      {/* セクション1：初詣で二度美味しい？縄文遺跡のある神社 */}
-      <section id="shrines" className={styles.section} style={{ scrollMarginTop: '84px' }}>
-        <div className={styles.sectionHeader}>
-          <span className={styles.sectionTag}>SHRINE × JOMON</span>
-          <h2 className={styles.sectionTitle}>⛩ 初詣で二度美味しい？縄文遺跡のある神社</h2>
-          <p className={styles.sectionDesc}>
-            日当たりが良く湧水や海を望む高台――縄文時代からの「一等地」は、数千年の時を経てそのまま鎮守の森や祈りの聖地（神社）になっていることが少なくありません。初詣の参拝とあわせて、1万年前の人々の祈りに触れられるスポットを厳選しました（※参拝者への配慮を忘れずに）。
-          </p>
-        </div>
-
-        <div className={styles.cardGrid}>
-          {SHRINE_SPOTS.map((pick) => (
-            <SpotCard key={pick.id} pick={pick} />
-          ))}
-        </div>
-      </section>
-
-      {/* セクション2：三が日開館の博物館・展示館 */}
+      {/* セクション1：三が日開館の博物館・展示館 */}
       <section id="indoor" className={styles.section} style={{ scrollMarginTop: '84px' }}>
         <div className={styles.sectionHeader}>
           <span className={styles.sectionTag}>INDOOR SPOTS</span>
@@ -495,6 +478,23 @@ export default function NewYearSpecialPage() {
 
         <div className={styles.cardGrid}>
           {INDOOR_SPOTS.map((pick) => (
+            <SpotCard key={pick.id} pick={pick} />
+          ))}
+        </div>
+      </section>
+
+      {/* セクション2：初詣で二度美味しい？縄文遺跡のある神社 */}
+      <section id="shrines" className={styles.section} style={{ scrollMarginTop: '84px' }}>
+        <div className={styles.sectionHeader}>
+          <span className={styles.sectionTag}>SHRINE × JOMON</span>
+          <h2 className={styles.sectionTitle}>⛩ 初詣で二度美味しい？縄文遺跡のある神社</h2>
+          <p className={styles.sectionDesc}>
+            神社の境内や参道脇に縄文遺跡が残るスポットをピックアップしました。初詣の参拝とあわせて、ゆったり見学できます（※参拝者への配慮を忘れずに）。
+          </p>
+        </div>
+
+        <div className={styles.cardGrid}>
+          {SHRINE_SPOTS.map((pick) => (
             <SpotCard key={pick.id} pick={pick} />
           ))}
         </div>
