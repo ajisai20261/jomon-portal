@@ -189,10 +189,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
             Math.sin(dLon / 2) ** 2;
         return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     };
-    // 展示先施設（史跡現地の場合、最優先で関連施設の先頭に配置）
+    // 展示先施設（史跡現地・アーカイブ・史跡公園の場合、最優先で関連施設の先頭に配置）
     const exhibitNoteById = new Map<string, string>();
     const exhibitLinkedFacilities: Facility[] = [];
-    if (facility.facilityType === "marker" && facility.exhibitFacilities?.length) {
+    if (
+        (facility.facilityType === "marker" || facility.facilityType === "archive" || facility.facilityType === "park") &&
+        facility.exhibitFacilities?.length
+    ) {
         const seenExhibit = new Set<string>();
         for (const ex of facility.exhibitFacilities) {
             if (!ex.id || ex.id === facility.id || seenExhibit.has(ex.id)) continue;
@@ -208,7 +211,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     const exhibitIdSet = new Set(exhibitLinkedFacilities.map((f) => f.id));
     const nearbyCandidates = facility.lat != null && facility.lng != null
         ? facilitiesData
-            .filter(f => f.id !== facility.id && !exhibitIdSet.has(f.id) && f.lat != null && f.lng != null)
+            .filter(f => f.id !== facility.id && f.facilityType !== "archive" && !exhibitIdSet.has(f.id) && f.lat != null && f.lng != null)
             .sort((a, b) =>
                 haversine(facility.lat!, facility.lng!, a.lat!, a.lng!) -
                 haversine(facility.lat!, facility.lng!, b.lat!, b.lng!)
@@ -403,7 +406,31 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         <strong style={{ display: "block", marginBottom: "2px", fontSize: "14px" }}>
                             📜 遺跡アーカイブ（現地見学不可・収蔵館にて展示）
                         </strong>
-                        この遺跡は宅地化・湖底・保存等のため現地見学はできません。近隣へのご配慮のため現地訪問はお控えいただき、出土品・関連資料は解説内の収蔵館・博物館等でご覧ください。
+                        この遺跡は宅地化・湖底・保存等のため現地見学はできません。近隣へのご配慮のため現地訪問はお控えいただき、出土品・関連資料は下記の収蔵館・博物館等でご覧ください。
+                        {exhibitLinkedFacilities.length > 0 && (
+                            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginTop: "10px", alignItems: "center" }}>
+                                <span style={{ fontWeight: 700, fontSize: "13px", color: "#1e293b" }}>🏛 出土品の見学・収蔵先：</span>
+                                {exhibitLinkedFacilities.map((exFac) => (
+                                    <Link
+                                        key={exFac.id}
+                                        href={`/facility/${exFac.id}`}
+                                        style={{
+                                            display: "inline-block",
+                                            padding: "4px 11px",
+                                            borderRadius: "999px",
+                                            backgroundColor: "#ffffff",
+                                            border: "1px solid #94a3b8",
+                                            color: "#0f172a",
+                                            fontWeight: 700,
+                                            fontSize: "12.5px",
+                                            textDecoration: "none",
+                                        }}
+                                    >
+                                        {exFac.name} →
+                                    </Link>
+                                ))}
+                            </div>
+                        )}
                     </aside>
                 ) : null}
 
