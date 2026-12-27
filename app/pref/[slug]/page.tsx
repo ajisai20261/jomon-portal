@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import PrefBrowseContextLink from './_components/PrefBrowseContextLink';
 import { notFound } from 'next/navigation';
-import facilitiesRaw from '@/app/data/facilities.json';
-import eventsRaw from '@/app/data/events.json';
+import { getActiveEventsCached, getFacilitiesCached } from '@/app/_lib/serverData';
 import { getPrefBySlug, PREFECTURES } from '@/app/data/prefectures';
 import styles from '../page.module.css';
+
+export const revalidate = 300;
 
 interface FacilityItem {
   id: string;
@@ -45,7 +46,7 @@ export async function generateMetadata({
   const pref = getPrefBySlug(slug);
   if (!pref) return { title: '都道府県が見つかりません' };
 
-  const facilities = (facilitiesRaw as FacilityItem[]).filter((f) => f.prefecture === pref.name);
+  const facilities = getFacilitiesCached<FacilityItem>().filter((f) => f.prefecture === pref.name);
   const sampleNames = facilities
     .slice(0, 3)
     .map((f) => f.name)
@@ -94,7 +95,7 @@ export default async function PrefecturePage({
   const pref = getPrefBySlug(slug);
   if (!pref) notFound();
 
-  const allFacilities = facilitiesRaw as FacilityItem[];
+  const allFacilities = getFacilitiesCached<FacilityItem>();
   const facilities = allFacilities.filter((f) => f.prefecture === pref.name);
 
   const countByPref: Record<string, number> = {};
@@ -102,9 +103,8 @@ export default async function PrefecturePage({
     countByPref[f.prefecture] = (countByPref[f.prefecture] || 0) + 1;
   });
 
-  const todayStr = new Date().toISOString().slice(0, 10);
-  const prefEvents = (eventsRaw as EventItem[])
-    .filter((ev) => ev.prefecture === pref.name && (ev.date_end || ev.date_start) >= todayStr)
+  const prefEvents = getActiveEventsCached<EventItem>()
+    .filter((ev) => ev.prefecture === pref.name)
     .sort((a, b) => a.date_start.localeCompare(b.date_start))
     .slice(0, 6);
 

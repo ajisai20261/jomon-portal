@@ -122,15 +122,22 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     const { facility } = getFacilityByIdCached<Facility>(id);
     if (!facility) return { title: '施設が見つかりません' };
 
+    const isArchive = facility.facilityType === 'archive';
     const descBase = facility.description ? (facility.description as string).replace(/\s+/g, ' ').trim() : '';
     const shortDesc = descBase.length > 78 ? `${descBase.substring(0, 78)}…` : descBase;
-    const accessSnippet = facility.access?.train
-        ? `アクセス：${facility.access.train.substring(0, 32)}。`
-        : facility.access?.car
-            ? `車アクセス：${facility.access.car.substring(0, 32)}。`
-            : '';
-    const metaDesc = `${facility.prefecture}「${facility.name}」の見どころ・アクセス・開催中イベント情報。${shortDesc}${accessSnippet ? ` ${accessSnippet}` : ''}周辺の縄文遺跡もあわせてチェックできます。`;
-    const fullTitle = `【${facility.prefecture}】${facility.name}の見どころ・アクセス・イベント情報｜JOMON PORTAL`;
+    const accessSnippet = isArchive
+        ? (facility.access?.info ? `${facility.access.info.substring(0, 48)}。` : '現地非公開（出土品は収蔵博物館等で展示）。')
+        : facility.access?.train
+            ? `アクセス：${facility.access.train.substring(0, 32)}。`
+            : facility.access?.car
+                ? `車アクセス：${facility.access.car.substring(0, 32)}。`
+                : '';
+    const metaDesc = isArchive
+        ? `${facility.prefecture}「${facility.name}」（現地非公開・遺跡アーカイブ）の解説・出土品の収蔵館情報。${shortDesc}${accessSnippet ? ` ${accessSnippet}` : ''}`
+        : `${facility.prefecture}「${facility.name}」の見どころ・アクセス・開催中イベント情報。${shortDesc}${accessSnippet ? ` ${accessSnippet}` : ''}周辺の縄文遺跡もあわせてチェックできます。`;
+    const fullTitle = isArchive
+        ? `【${facility.prefecture}】${facility.name}の解説・出土品収蔵館（遺跡アーカイブ）｜JOMON PORTAL`
+        : `【${facility.prefecture}】${facility.name}の見どころ・アクセス・イベント情報｜JOMON PORTAL`;
     const ogImageUrl = `https://www.jomon-portal.jp/api/og/facility/${facility.id}`;
     return {
         title: { absolute: fullTitle },
@@ -225,9 +232,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     const prefHref = prefInfo ? `/pref/${prefInfo.slug}` : `/?pref=${encodeURIComponent(facility.prefecture)}`;
     const prefFullUrl = `${BASE_URL}${prefHref}`;
 
-    const schemaType = facility.tags.some(t => ["博物館", "資料館"].includes(t))
-        ? "Museum"
-        : "LandmarksOrHistoricalBuildings";
+    const isArchive = facility.facilityType === "archive";
+    const isMuseum =
+        facility.facilityType === "museum" ||
+        facility.facilityType === "maibun" ||
+        facility.tags.some(t => ["博物館", "資料館"].includes(t));
+    const schemaType = isMuseum ? "Museum" : "LandmarksOrHistoricalBuildings";
+    const isFreeEntry = facility.tags.includes("入館無料");
 
     const eventJsonLd = directEvents.slice(0, 4).map((ev) => ({
         "@context": "https://schema.org",
@@ -254,12 +265,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
     const jsonLd = [
         {
             "@context": "https://schema.org",
-            "@type": [schemaType, "TouristAttraction"],
+            "@type": isArchive ? schemaType : [schemaType, "TouristAttraction"],
             "name": facility.name,
             "description": facility.description,
             "url": `${BASE_URL}/facility/${facility.id}`,
             ...(facility.url ? { "sameAs": facility.url } : {}),
-            "publicAccess": true,
+            "publicAccess": !isArchive,
+            ...(isFreeEntry ? { "isAccessibleForFree": true } : {}),
             "image": facility.thumbnail ? `${BASE_URL}${facility.thumbnail}` : undefined,
             "address": {
                 "@type": "PostalAddress",
@@ -272,7 +284,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 "latitude": facility.lat,
                 "longitude": facility.lng,
             } : undefined,
-            "touristType": "縄文時代の歴史・文化に関心がある方",
+            ...(isArchive ? {} : { "touristType": "縄文時代の歴史・文化に関心がある方" }),
         },
         {
             "@context": "https://schema.org",

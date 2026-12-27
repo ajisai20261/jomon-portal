@@ -74,6 +74,27 @@ export function getFacilitiesCached<T = Record<string, unknown>>(): T[] {
   return Array.isArray(data) ? data : [];
 }
 
+export function getFacilitiesLastModified(): Date {
+  try {
+    if (isSqliteEnabled()) {
+      const dbPath = resolveDbPath();
+      if (fs.existsSync(dbPath)) {
+        const stat = fs.statSync(dbPath);
+        const walPath = `${dbPath}-wal`;
+        const walMtime = fs.existsSync(walPath) ? fs.statSync(walPath).mtimeMs : 0;
+        return new Date(Math.max(stat.mtimeMs, walMtime));
+      }
+    }
+    const jsonPath = resolveDataPath('facilities.json');
+    if (fs.existsSync(jsonPath)) {
+      return new Date(fs.statSync(jsonPath).mtimeMs);
+    }
+  } catch {
+    // fallback below
+  }
+  return new Date();
+}
+
 export function getFacilityByIdCached<T extends { id: string } = { id: string }>(
   id: string
 ): { facilities: T[]; facility: T | undefined; index: number } {
