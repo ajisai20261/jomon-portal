@@ -19,9 +19,9 @@ function uniqueIds(list: unknown): string[] {
     new Set(
       list
         .map((v) => String(v || '').trim())
-        .filter((v) => /^\d{3}$/.test(v))
+        .filter((v) => /^\d{3,5}$/.test(v))
     )
-  ).sort();
+  ).sort((a, b) => Number(a) - Number(b));
 }
 
 export function loadStamps(): StampState {
