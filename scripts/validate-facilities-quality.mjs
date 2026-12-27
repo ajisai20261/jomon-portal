@@ -17,6 +17,7 @@ const FAC_PATH = path.join(__dirname, '..', 'app', 'data', 'facilities.json');
 const IS_STRICT = process.argv.includes('--strict');
 
 const VALID_TYPES = new Set(['both', 'museum', 'maibun', 'park', 'marker', 'archive']);
+const VALID_ACCESS_RANKS = new Set(['S', 'A', 'B', 'C']);
 
 const OFFICIAL_TAGS = new Set([
   '土器', '入館無料', '石器', '貝塚', '土偶', '駅チカ', '体験可', '重要文化財',
@@ -94,10 +95,15 @@ for (const f of facs) {
     errors.push(`${tag} 全国文化財総覧が英語版(/en/)です: ${f.url}`);
   }
 
-  // 6. access check
+  // 6. access & access.rank (S/A/B/C required for all visitable facilities)
   const hasAccessText = Boolean(f.access?.train || f.access?.bus || f.access?.car || f.access?.info);
   if (!hasAccessText) {
     warnings.push(`${tag} access 情報が空です`);
+  }
+  if (f.facilityType !== 'archive') {
+    if (!f.access?.rank || !VALID_ACCESS_RANKS.has(f.access.rank)) {
+      errors.push(`${tag} access.rank (S/A/B/C) が未設定または不正: ${f.access?.rank ?? 'undefined'}`);
+    }
   }
 
   // 7. coordinates & duplicate coordinate detection

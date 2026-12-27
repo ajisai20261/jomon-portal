@@ -540,7 +540,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                         {heroTags.map((tag) => (
                                             <span key={tag} className={styles.heroTagPill}>{tag}</span>
                                         ))}
-                                        {facility.access?.rank && (
+                                        {facility.facilityType !== "archive" && facility.access?.rank && (
                                             <span className={styles.heroRankChip}>
                                                 <span className={styles.heroAccessLabel}>アクセス</span>
                                                 <span>
