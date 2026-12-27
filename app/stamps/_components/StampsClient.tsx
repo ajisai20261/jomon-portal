@@ -45,7 +45,13 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
   useEffect(() => {
     const initial = loadStamps();
     setStamps(initial);
-    if (initial.visited.length > 0) setTab('visited');
+    const params = new URLSearchParams(window.location.search);
+    const tabParam = params.get('tab');
+    if (tabParam === 'visited' || tabParam === 'want' || tabParam === 'all') {
+      setTab(tabParam);
+    } else if (initial.visited.length > 0) {
+      setTab('visited');
+    }
     const onChange = () => setStamps(loadStamps());
     window.addEventListener(STAMPS_EVENT, onChange);
     window.addEventListener('storage', onChange);

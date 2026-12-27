@@ -9,6 +9,7 @@ const PRIMARY_LINKS = [
   { href: '/guide', label: '🧭 楽しみ方' },
   { href: '/events', label: '📅 イベント' },
   { href: '/news', label: '📰 ニュース' },
+  { href: '/stamps', label: '📒 スタンプ帳' },
   { href: '/survivor', label: '🎮 ゲーム', highlight: true },
 ];
 
