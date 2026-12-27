@@ -580,12 +580,86 @@
 
 .heroHoursRow {
     display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding-top: 0.45rem;
+    border-top: 1px dashed rgba(139, 98, 52, 0.2);
+}
+
+.heroHoursTop {
+    display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between;
     gap: 0.15rem 0.6rem;
-    padding-top: 0.45rem;
-    border-top: 1px dashed rgba(139, 98, 52, 0.2);
+}
+
+.heroVisitNotice {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.35rem;
+    padding: 0.35rem 0.55rem;
+    border-radius: 6px;
+    background: rgba(217, 119, 6, 0.1);
+    border: 1px solid rgba(217, 119, 6, 0.32);
+    color: #7c2d12;
+    font-size: 0.74rem;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.heroVisitNoticeIcon {
+    flex: 0 0 auto;
+    line-height: 1.35;
+}
+
+.heroHoursDetails {
+    font-size: 0.75rem;
+    color: #4a3b2c;
+}
+
+.heroHoursSummary {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.73rem;
+    font-weight: 700;
+    color: #8b4513;
+    user-select: none;
+    list-style: none;
+}
+
+.heroHoursSummary::-webkit-details-marker {
+    display: none;
+}
+
+.heroHoursSummary::before {
+    content: "＋";
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.heroHoursDetails[open] .heroHoursSummary::before {
+    content: "－";
+}
+
+.heroHoursDetailsBody {
+    margin-top: 0.3rem;
+    padding: 0.45rem 0.6rem;
+    border-radius: 6px;
+    background: rgba(139, 98, 52, 0.06);
+    border: 1px solid rgba(139, 98, 52, 0.16);
+    line-height: 1.5;
+}
+
+.heroHoursDetailsBody p {
+    margin: 0;
+}
+
+.heroHoursDetailsBody p + p {
+    margin-top: 0.2rem;
 }
 
 .heroHoursMain {

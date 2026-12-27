@@ -117,6 +117,107 @@ function isWalkableFromStation(train?: string): boolean {
     return m ? parseInt(m[1]) <= 10 : false;
 }
 
+const VISIT_NOTICE_RE =
+    /立入禁止|立入不可|立入制限|敷地内|配慮|小学校|中学校|高校|幼稚園|病院|墓地|寺院|神社|教会|住宅|団地|喫煙|休館|閉館|見学不可|工事中|要予約|有料|特別公開|柵内/;
+
+function parseHoursDisplay(
+    rawHours?: string,
+    rawClosed?: string,
+    facilityType?: FacilityType
+): {
+    basicHours: string;
+    shortClosed?: string;
+    visitNotice?: string;
+    detailsLines: string[];
+} {
+    const h = (rawHours || "").trim();
+    const c = (rawClosed || "").trim();
+    const detailsLines: string[] = [];
+
+    if (!h && !c) {
+        return { basicHours: "要公式確認", detailsLines };
+    }
+
+    let basicHours = h || "要公式確認";
+    let visitNotice: string | undefined;
+
+    if (facilityType === "marker" && h === "常時見学可") {
+        basicHours = "見学自由（常時）";
+    } else if (h.startsWith("【") && h.includes("】")) {
+        // 例: 【休館中：2026年1月26日〜...】
+        const closeIdx = h.indexOf("】");
+        const head = h.slice(1, closeIdx);
+        const rest = h.slice(closeIdx + 1).trim();
+        basicHours = head.length > 18 ? `${head.slice(0, 18)}…` : head;
+        visitNotice = rest ? `${head} ${rest}` : head;
+    } else {
+        // 括弧内の補足や「／」区切りを分離して整理
+        const parenMatch = h.match(/^([^（(]+)（([^）]+)）(.*)$/);
+        const slashParts = h.split(/\s*[／/]\s*/).filter(Boolean);
+
+        if (parenMatch) {
+            const head = parenMatch[1].trim();
+            const inside = parenMatch[2].trim();
+            const tail = parenMatch[3].replace(/^[／/\s]+/, "").trim();
+            basicHours = head;
+
+            const extraParts = [inside, tail].filter(Boolean);
+            const noticeParts = extraParts.filter((p) => VISIT_NOTICE_RE.test(p));
+            const nonNoticeParts = extraParts.filter((p) => !VISIT_NOTICE_RE.test(p));
+
+            if (noticeParts.length > 0) {
+                visitNotice = noticeParts.join("／");
+            }
+            if (nonNoticeParts.length > 0) {
+                detailsLines.push(`時間詳細：${h}`);
+            }
+        } else if (slashParts.length >= 2) {
+            const first = slashParts[0];
+            const rest = slashParts.slice(1);
+            // 最初の要素から代表時間帯を抽出（例: 4-10月 9:00-17:00 -> 9:00-17:00）
+            const timeMatch = first.match(/\d{1,2}:\d{2}\s*[〜~\-]\s*\d{1,2}:\d{2}/);
+            basicHours = timeMatch ? timeMatch[0] : (first.length > 20 ? `${first.slice(0, 20)}…` : first);
+
+            const noticeParts = rest.filter((p) => VISIT_NOTICE_RE.test(p));
+            if (noticeParts.length > 0) {
+                visitNotice = noticeParts.join("／");
+            }
+            detailsLines.push(`時間詳細：${h}`);
+        } else if (h.length > 22) {
+            const timeMatch = h.match(/\d{1,2}:\d{2}\s*[〜~\-]\s*\d{1,2}:\d{2}/);
+            if (timeMatch) {
+                basicHours = timeMatch[0];
+                if (VISIT_NOTICE_RE.test(h)) {
+                    visitNotice = h;
+                } else {
+                    detailsLines.push(`時間詳細：${h}`);
+                }
+            } else if (VISIT_NOTICE_RE.test(h)) {
+                basicHours = /見学不可|休館|閉館/.test(h) ? "見学不可・休館" : "見学時注意あり";
+                visitNotice = h;
+            }
+        } else if (VISIT_NOTICE_RE.test(h) && !/^(常時見学可|日中見学可|公道側から見学可|見学自由)$/.test(h)) {
+            if (/見学不可|休館|閉館|要予約/.test(h)) {
+                visitNotice = h;
+            }
+        }
+    }
+
+    let shortClosed: string | undefined;
+    if (c) {
+        if (c.length <= 16 && !VISIT_NOTICE_RE.test(c)) {
+            shortClosed = c;
+        } else {
+            if (VISIT_NOTICE_RE.test(c) && !visitNotice) {
+                visitNotice = c;
+            }
+            detailsLines.push(`休館・休業：${c}`);
+        }
+    }
+
+    return { basicHours, shortClosed, visitNotice, detailsLines };
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params;
     const { facility } = getFacilityByIdCached<Facility>(id);
@@ -570,29 +671,47 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     </a>
                                 )}
                             </div>
-                            {(facility.hours || facility.closed) && (
-                                <div className={styles.heroHoursRow}>
-                                    <div className={styles.heroHoursMain}>
-                                        <span>
-                                            🕒{" "}
-                                            {facility.facilityType === "marker" && facility.hours === "常時見学可"
-                                                ? "見学自由。案内板・史跡本体等があります。"
-                                                : (facility.hours || "要公式確認")}
-                                        </span>
-                                        {facility.closed && (
-                                            <>
-                                                <span className={styles.heroHoursSep}>/</span>
-                                                <span>
-                                                    <span className={styles.heroClosedLabel}>休</span> {facility.closed}
-                                                </span>
-                                            </>
+                            {(facility.hours || facility.closed) && (() => {
+                                const parsed = parseHoursDisplay(facility.hours, facility.closed, facility.facilityType);
+                                return (
+                                    <div className={styles.heroHoursRow}>
+                                        <div className={styles.heroHoursTop}>
+                                            <div className={styles.heroHoursMain}>
+                                                <span>🕒 {parsed.basicHours}</span>
+                                                {parsed.shortClosed && (
+                                                    <>
+                                                        <span className={styles.heroHoursSep}>/</span>
+                                                        <span>
+                                                            <span className={styles.heroClosedLabel}>休</span> {parsed.shortClosed}
+                                                        </span>
+                                                    </>
+                                                )}
+                                            </div>
+                                            {facility.closed && (
+                                                <span className={styles.heroHoursNote}>※祝休・臨時休館は公式要確認</span>
+                                            )}
+                                        </div>
+                                        {parsed.visitNotice && (
+                                            <div className={styles.heroVisitNotice}>
+                                                <span className={styles.heroVisitNoticeIcon} aria-hidden="true">⚠️</span>
+                                                <span>{parsed.visitNotice}</span>
+                                            </div>
+                                        )}
+                                        {parsed.detailsLines.length > 0 && (
+                                            <details className={styles.heroHoursDetails}>
+                                                <summary className={styles.heroHoursSummary}>
+                                                    季節・曜日・休館日の詳細を見る
+                                                </summary>
+                                                <div className={styles.heroHoursDetailsBody}>
+                                                    {parsed.detailsLines.map((line, i) => (
+                                                        <p key={i}>{line}</p>
+                                                    ))}
+                                                </div>
+                                            </details>
                                         )}
                                     </div>
-                                    {facility.closed && (
-                                        <span className={styles.heroHoursNote}>※祝休・臨時休館は公式要確認</span>
-                                    )}
-                                </div>
-                            )}
+                                );
+                            })()}
                         </div>
                     </div>
                 </div>
