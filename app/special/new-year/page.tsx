@@ -20,9 +20,9 @@ const FACILITY_BY_ID = new Map(facilitiesList.map((f) => [String(f.id), f]));
 
 const PAGE_URL = 'https://www.jomon-portal.jp/special/new-year';
 const OGP_IMAGE = '/images/special/newyear-2027-ogp.jpg?v=202701';
-const PAGE_TITLE = '【2027お正月特集】初縄文に行ける場所｜初詣×縄文神社・三が日開館の博物館・元日から歩ける史跡公園 | JOMON PORTAL';
+const PAGE_TITLE = '【2027お正月特集】初縄文に行ける場所｜縄文遺跡のある神社・三が日開館の博物館・元日から歩ける史跡公園 | JOMON PORTAL';
 const PAGE_DESCRIPTION =
-  `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、初詣と同時に巡れる「神社境内の縄文遺跡（縄文神社）」、2027年三が日（1月1日〜3日）に開館する縄文博物館、元日から散策自由の史跡公園を厳選紹介します。`;
+  `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、初詣で二度美味しい「縄文遺跡のある神社」、2027年三が日（1月1日〜3日）に開館する縄文博物館、元日から散策自由の史跡公園を厳選紹介します。`;
 
 export const metadata: Metadata = {
   title: {
@@ -133,7 +133,7 @@ const SHRINE_SPOTS: SpotPick[] = [
     id: '1183',
     badge: '初詣×都指定貝塚・駅徒歩2分',
     badgeTone: 'park',
-    note: '虎ノ門の鎮守・西久保八幡神社の裏手斜面に残る都指定史跡。縄文海進期の暖海性の貝殻が見つかった都会の「縄文神社」です。',
+    note: '虎ノ門の鎮守・西久保八幡神社の裏手斜面に残る都指定史跡。縄文海進期の暖海性の貝殻が見つかった、都会の真ん中の貴重な遺跡です。',
   },
   {
     id: '1192',
@@ -394,7 +394,7 @@ export default function NewYearSpecialPage() {
   const indoorCount = INDOOR_SPOTS.length;
   const shrineCount = SHRINE_SPOTS.length;
   const shareText = encodeURIComponent(
-    '🎍 初詣の次は、初縄文！\n\n2027年お正月・初詣とあわせて巡れる「神社境内の縄文遺跡（縄文神社）」、三が日開館の博物館、元日から散策できる史跡公園をまとめました🏺⛩\n\n👇 特集ページはこちら\n'
+    '🎍 初詣の次は、初縄文！\n\n2027年お正月・初詣で二度美味しい「縄文遺跡のある神社」、三が日開館の博物館、元日から散策できる史跡公園をまとめました🏺⛩\n\n👇 特集ページはこちら\n'
   );
   const shareUrl = encodeURIComponent(PAGE_URL);
   const shareHashtags = encodeURIComponent('初縄文,縄文,JOMONPORTAL');
@@ -442,11 +442,11 @@ export default function NewYearSpecialPage() {
           <p className={styles.heroKicker}>初詣の次は、縄文へ。</p>
           <h1 className={styles.heroTitle}>初縄文に行ける場所</h1>
           <p className={styles.heroLead}>
-            全国{TOTAL_SITES}カ所の縄文スポットから、初詣と同時に巡れる「神社境内の縄文遺跡（縄文神社）」、三が日（1月1日〜3日）に開館する博物館、元日から無料で歩ける史跡公園を厳選しました。
+            全国{TOTAL_SITES}カ所の縄文スポットから、初詣で二度美味しい「縄文遺跡のある神社」、三が日（1月1日〜3日）に開館する博物館、元日から無料で歩ける史跡公園を厳選しました。
           </p>
           <div className={styles.heroActions}>
             <a href="#shrines" className={styles.jumpBtnPrimary}>
-              ⛩ 初詣×縄文神社（{shrineCount}選）
+              ⛩ 縄文遺跡のある神社（{shrineCount}選）
             </a>
             <a href="#indoor" className={styles.jumpBtnSecondary}>
               🏛 三が日開館の博物館（{indoorCount}選）
@@ -466,11 +466,11 @@ export default function NewYearSpecialPage() {
         年末年始は積雪・荒天や特別スケジュールにより、開館時間短縮や臨時休館となる場合があります。訪問前に各施設詳細ページ内の公式サイトリンクから最新情報をご確認ください。
       </aside>
 
-      {/* セクション1：初詣×縄文神社（神社境内の縄文スポット） */}
+      {/* セクション1：初詣で二度美味しい？縄文遺跡のある神社 */}
       <section id="shrines" className={styles.section} style={{ scrollMarginTop: '84px' }}>
         <div className={styles.sectionHeader}>
-          <span className={styles.sectionTag}>JOMON SHRINES</span>
-          <h2 className={styles.sectionTitle}>⛩ 初詣×初縄文！神社境内に眠る縄文スポット（縄文神社）</h2>
+          <span className={styles.sectionTag}>SHRINE × JOMON</span>
+          <h2 className={styles.sectionTitle}>⛩ 初詣で二度美味しい？縄文遺跡のある神社</h2>
           <p className={styles.sectionDesc}>
             日当たりが良く湧水や海を望む高台――縄文時代からの「一等地」は、数千年の時を経てそのまま鎮守の森や祈りの聖地（神社）になっていることが少なくありません。初詣の参拝とあわせて、1万年前の人々の祈りに触れられるスポットを厳選しました（※参拝者への配慮を忘れずに）。
           </p>
