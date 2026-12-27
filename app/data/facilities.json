@@ -35191,5 +35191,1218 @@
     ],
     "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/isekihogo/shakujii.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1227",
+    "name": "大島下高洞遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大島町元町神田屋敷（元町・湯の浜南端の海食崖付近）",
+    "lat": 34.74332,
+    "lng": 139.35861,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "鉄道駅なし（元町・湯の浜南端周辺／大島バス・車利用）"
+    },
+    "copy": "大島町元の台地に広がる縄文時代の遺跡",
+    "description": "約8,000年前の縄文時代早期に営まれた、伊豆大島最古の東京都指定史跡です。海食崖下部のA地区から竪穴住居跡や土坑とともに、平坂式尖底土器、神津島産黒曜石の石鏃、イノシシの頭骨などが出土しました。上部のB地区では古墳時代末から奈良時代初頭の遺構も確認されており、火山島における先史時代からの海の交流と暮らしを今に伝えています。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "黒曜石"
+    ],
+    "url": "https://izuoshima-geo.org/know/highlights/culturalsite/bunkasite-4.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
+  },
+  {
+    "id": "1228",
+    "name": "鉄砲場の岩陰遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大島町泉津秋之原31-1（万根崎南の海岸沿い）",
+    "lat": 34.78548,
+    "lng": 139.41314,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "鉄道駅なし（大島バス「秋の浜入口」下車後、海沿いの道へ）"
+    },
+    "copy": "大島の海食洞窟に残る縄文岩陰遺跡",
+    "description": "泉津・万根崎の南海岸にある、間口約7メートル、奥行約8メートル、高さ約3メートルの自然洞窟を利用した東京都指定史跡です。昭和32年の調査で、縄文時代前期末の十三菩提式土器や中期初頭の土器・石器、魚骨・獣骨などが多数出土しました。弥生・古墳時代の利用痕跡もあり、自然地形を活かした島嶼部の居住文化を伝えています。",
+    "tags": [
+      "土器",
+      "石器",
+      "指定文化財"
+    ],
+    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/osima/cultural_property/oshima_list/teppobanoiwakageiseki",
+    "thumbnail": "/images/survivor-icons/landmark_nat_strait.png"
+  },
+  {
+    "id": "1229",
+    "name": "大島竜の口遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大島町野増ゼンニャウ（野増・間伏付近）",
+    "lat": 34.72411,
+    "lng": 139.3529,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "大島の台地に広がる縄文時代の遺跡",
+    "description": "明治34年に東京大学人類学教室の坪井正五郎や鳥居龍蔵らが調査し、「溶岩流下の石器時代遺跡」として初めて学会へ報告された縄文遺跡です。この発見を契機に伊豆諸島の考古学研究が始まった学史的価値が高く評価され、昭和63年に東京都指定史跡となりました。現在は崩落のため立ち入り禁止ですが、火山活動と縄文人の暮らしの関わりを物語る重要史跡です。",
+    "tags": [
+      "石器",
+      "指定文化財"
+    ],
+    "url": "https://izuoshima-geo.org/know/highlights/culturalsite/bunkasite-5.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1230",
+    "name": "吹之江遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都新島村式根島（式根島北端・泊港を望む高台／緊急用ヘリポート）",
+    "lat": 34.33442,
+    "lng": 139.21107,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "鉄道駅なし（泊港を望む島北部の高台／港から自転車・車または徒歩利用）"
+    },
+    "copy": "新島の台地に広がる縄文時代の遺跡",
+    "description": "式根島北端の高台に広がる東京都指定史跡で、縄文時代早期から中期にかけての土器や竪穴、土坑、配石遺構などが確認されています。居住区と祭祀・信仰に関わる地区に分かれた集落が営まれたほか、古墳時代から奈良・平安・中世の土師器や須恵器、鉄製品も出土しました。泊港を見下ろす台地上にあり、離島の長期的な定住と海上交通の歴史を今に伝えています。",
+    "tags": [
+      "土器",
+      "環状列石",
+      "指定文化財"
+    ],
+    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/osima/cultural_property/list",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1231",
+    "name": "島屋敷遺跡（解説板）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都三鷹市新川4丁目25（新川・島屋敷通り団地内）",
+    "lat": 35.6747,
+    "lng": 139.57249,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王線「仙川駅」またはJR中央線「三鷹駅」「吉祥寺駅」方面（新川・島屋敷通り団地内、バス利用推奨）"
+    },
+    "copy": "縄文から中世館跡の記憶",
+    "description": "仙川を水濠のように巡らせた地形から「島屋敷」の名が伝わる、三鷹市新川の複合遺跡です。中世の豪族館跡や近世の旗本陣屋跡として知られる一方、三鷹市遺跡調査会や東京都埋蔵文化財センターによる発掘調査では旧石器時代および縄文時代の遺構・遺物も確認されています。団地内に立つ解説板を通して、仙川沿いに重なる長い地域の歴史を辿れます。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "http://www.mitaka-iseki.jp/tokubetsu3/shimayashiki.pdf",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1232",
+    "name": "染地遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都調布市染地2丁目41-12（調布市立染地児童館周辺）",
+    "lat": 35.64218,
+    "lng": 139.55582,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "調布の台地に広がる縄文時代の遺跡",
+    "description": "多摩川中流域左岸の沖積低地に約36万平方メートルにわたって広がる複合集落遺跡です。これまでの発掘調査で、縄文時代晩期から弥生・古墳・奈良・平安・中近世に至る各時代の遺構・遺物が検出されています。多摩川低地集落の様相を示す貴重な遺跡であり、出土資料は調布市郷土博物館や東京都埋蔵文化財センターで保管・公開されています。",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.chofu.lg.jp/100200/p073018.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1233",
+    "name": "古天神公園（古天神遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都調布市布田5丁目53-22（古天神公園内）",
+    "lat": 35.6445,
+    "lng": 139.54369,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王線「布田駅」・「調布駅」方面（古天神公園内）"
+    },
+    "copy": "縄文から中世の生活跡",
+    "description": "『延喜式』に記された布多天神社の旧鎮座地と伝わる「古天神」の一帯に広がる複合遺跡です。昭和55年の住宅建設に伴う発掘調査では、約1万年前の旧石器や4〜5千年前の縄文時代の人々の生活跡をはじめ、5世紀頃の墓、7世紀の竪穴住居跡3軒、鎌倉〜室町時代の遺構が見つかりました。公園内の案内板で、縄文から歴史時代へと続く土地の記憶を辿れます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.chofu.lg.jp/100200/p073068.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1234",
+    "name": "下布田遺跡史跡公園（国指定史跡 下布田遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都調布市布田6丁目（府中崖線沿い）",
+    "lat": 35.64402,
+    "lng": 139.54895,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王線「布田駅」・「調布駅」方面（布田6丁目・府中崖線沿い）"
+    },
+    "copy": "調布で縄文の暮らしに触れる史跡公園",
+    "description": "縄文文化から弥生文化への移行期にあたる縄文時代晩期（約2,800年前）の国指定史跡です。600個以上の河原石を四角く並べた方形配石遺構、10数本の石棒を集めた特殊遺構、合口土器棺墓など祭祀・葬送色の濃い遺構が発見されました。群馬県千網谷戸遺跡との関連が窺える日本最大級の重要文化財「土製耳飾」（直径9.8cm）でも知られています。",
+    "tags": [
+      "土器",
+      "環状列石",
+      "装身具",
+      "石棒"
+    ],
+    "url": "https://www.city.chofu.lg.jp/100200/p073022.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1235",
+    "name": "武蔵台遺跡公園（武蔵台東遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都府中市武蔵台2丁目29（武蔵台遺跡公園内）",
+    "lat": 35.69313,
+    "lng": 139.46642,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線・武蔵野線「西国分寺駅」南口から南へ約720メートル（徒歩約9〜10分相当 ※現地訪問記録に基づく距離換算）"
+    },
+    "copy": "府中で縄文の暮らしに触れる史跡公園",
+    "description": "旧石器時代から縄文時代（早期・中期）、奈良・平安時代にかけて営まれた武蔵台東遺跡の一角を整備した公園です。発掘調査では77軒の竪穴建物跡や土偶、動物装飾付釣手土器など多彩な遺物が出土しました。園内には約4,000年前の柄鏡形敷石住居跡が発掘時の状態で復元展示されており、住宅街の中で往時の住まいを観察できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "土偶",
+      "竪穴住居"
+    ],
+    "url": "https://www.fuchu-cpf.or.jp/museum/tenji/1000074/1000862/1004921/1005054.html",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png"
+  },
+  {
+    "id": "1236",
+    "name": "武蔵台遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都府中市武蔵台2丁目8（東京都立多摩総合医療センター敷地内）",
+    "lat": 35.69106,
+    "lng": 139.46275,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "国分寺崖線上に広がる都内最大級の旧石器",
+    "description": "高低差約12メートルの国分寺崖線に面した高台に広がる、旧石器時代から縄文・奈良・平安時代の複合遺跡です。医療センター建設に伴う調査では、都内最古級の3万5,000年前を含む6万点超の旧石器と150基近い礫群が出土したほか、縄文時代の住居跡4棟も確認されました。武蔵国分寺跡にも近接する先史研究の要衝です。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.fuchu-cpf.or.jp/museum/tenji/1000074/1000862/1004920/1003089.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1237",
+    "name": "御殿山遺跡敷石住居址",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市桜町3丁目7-1（都立小金井公園・江戸東京たてもの園内）",
+    "lat": 35.71662,
+    "lng": 139.51181,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武新宿線「花小金井駅」（南花小金井のりば）またはJR中央線「武蔵小金井駅」からバス「小金井公園西口」下車徒歩5分"
+    },
+    "copy": "小金井市桜の台地に広がる縄文時代の遺跡",
+    "description": "武蔵野市御殿山の井の頭池にほど近い台地上で発見された縄文時代の敷石住居跡を、都立小金井公園内の江戸東京たてもの園へ移設し保存・展示している遺構です。同園の前身である武蔵野郷土館から受け継がれた貴重な考古資料であり、江戸から昭和の歴史的建造物群とともに、東京における住まいの原形を実物の石敷きから間近に体感できます。",
+    "tags": [
+      "竪穴住居",
+      "駅チカ"
+    ],
+    "url": "https://www.tatemonoen.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1238",
+    "name": "方砂遺跡敷石住居址",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市桜町3丁目7-1（都立小金井公園・江戸東京たてもの園内）",
+    "lat": 35.71653,
+    "lng": 139.51164,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武新宿線「花小金井駅」（南花小金井のりば）またはJR中央線「武蔵小金井駅」からバス「小金井公園西口」下車徒歩5分"
+    },
+    "copy": "小金井市桜の台地に広がる縄文時代の遺跡",
+    "description": "青梅市友田町の方砂遺跡で発見された縄文時代の敷石住居跡を、都立小金井公園内の江戸東京たてもの園に移設保存した屋外展示遺構です。円形や隅丸方形、柄鏡形といった特徴を持つ多摩地域の敷石住居文化を物語る実物資料であり、隣接する御殿山遺跡敷石住居址と見比べることで、縄文時代の住まいの原形や石敷きの工夫を具体的に学べます。",
+    "tags": [
+      "竪穴住居",
+      "駅チカ"
+    ],
+    "url": "https://www.tatemonoen.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1239",
+    "name": "武蔵野公園低湿地遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市中町1丁目1（都立武蔵野公園・野川第一調節池付近／※東町5丁目にも跨る）",
+    "lat": 35.69224,
+    "lng": 139.51837,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線「武蔵小金井駅」または西武多摩川線「多磨駅」「新小金井駅」方面（都立武蔵野公園内）"
+    },
+    "copy": "小金井市中で縄文の暮らしに触れる史跡公園",
+    "description": "国分寺崖線（はけ）直下に広がる野川沿いの低湿地に立地する、後期旧石器時代から縄文・古墳・中世にかけての複合遺跡です。昭和58年の野川第一調節池工事に伴う発掘調査で、縄文時代後期のまとまった土器群とともに、通常の乾燥地では残りにくい有機物の出土品が確認されました。湧水と低湿地の自然環境を活かした縄文後期の暮らしを示す重要遺跡です。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.koganei.lg.jp/kankobunka/bunkazai/oshirase/D850102020151007.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1240",
+    "name": "野川中洲北遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市中町1丁目1（都立武蔵野公園西・小金井新橋付近）",
+    "lat": 35.69307,
+    "lng": 139.51495,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線「武蔵小金井駅」南口方面（都立武蔵野公園西側・小金井新橋付近）"
+    },
+    "copy": "小金井市中の台地に広がる縄文時代の遺跡",
+    "description": "野川沿いの小金井市中町1丁目に位置する、後期旧石器時代から縄文時代、奈良・平安、中近世にわたる複合遺跡です。縄文時代では草創期・早期・後期の遺構や遺物が確認されており、周辺の武蔵野公園低湿地遺跡などとあわせて、野川流域における長期的な人間活動の変遷を物語ります。小金井新橋そばの案内板を目印に、豊かな水辺の景観とともに往時を偲べます。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.koganei.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1241",
+    "name": "西之台遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市中町4丁目14-7（前原町3丁目・中町4丁目一帯）",
+    "lat": 35.69748,
+    "lng": 139.50642,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "国分寺崖線上に重なる全国的に著名な旧石器",
+    "description": "小金井市前原町3丁目から中町4丁目にかけての国分寺崖線上に立地する、後期旧石器時代から縄文時代にかけての複合遺跡です。昭和32年の調査報告以来、約3万5,000年前に遡る旧石器時代の遺跡として全国的に知られる一方、縄文時代の遺構・遺物も検出されています。湧水に恵まれた崖線の段丘上が、長きにわたり人々の拠点であったことを物語ります。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.koganei.lg.jp/kankobunka/bunkazai/oshirase/D850102020151007.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1242",
+    "name": "前原遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市前原町2丁目",
+    "lat": 35.69354,
+    "lng": 139.50786,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "小金井市前原の台地に広がる縄文時代の遺跡",
+    "description": "野川を望む台地縁辺に立地する、後期旧石器時代から縄文時代（草創期〜後期）にわたる大規模複合遺跡です。旧石器時代では日本列島最大級の3号礫群が検出されたほか、縄文時代では草創期の隆起線文土器や有舌尖頭器、中期の勝坂式・加曾利E式竪穴建物跡、後期の称名寺式柄鏡形建物跡や堀之内式建物跡が見つかり、各時期の暮らしの推移を詳細に示しています。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.koganei.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1243",
+    "name": "平代坂遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市前原町3丁目32（平代坂沿い）",
+    "lat": 35.69873,
+    "lng": 139.50138,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線「武蔵小金井駅」南口方面（前原町3丁目・平代坂沿い）"
+    },
+    "copy": "平代坂の両側に展開する旧石器",
+    "description": "国分寺崖線にかかる平代坂の両側、武蔵野段丘上に広がる複合遺跡です。昭和46年以来の調査により、旧石器時代から縄文時代（草創期〜後期、特に中期集落）、古墳時代の横穴墓、さらには室町時代の遺構・遺物まで幅広い時代の痕跡が確認されています。小金井街道と野川に挟まれた崖線の地形を歩きながら、現地説明板で数万年の歴史の重なりを実感できます。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.koganei.lg.jp/kankobunka/bunkazai/oshirase/heidazakaisekihokoku.files/heidaizakashiryo.pdf",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1244",
+    "name": "はけうえ遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小金井市前原町1丁目1（新小金井街道・貫井トンネル上付近）",
+    "lat": 35.69854,
+    "lng": 139.49788,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線「武蔵小金井駅」南口方面（新小金井街道・貫井トンネル上）"
+    },
+    "copy": "小金井市前原の台地に広がる縄文時代の遺跡",
+    "description": "国分寺崖線（はけ）の上部から斜面にかけて立地する、後期旧石器時代から縄文時代の重要な集落遺跡です。旧石器時代には11層もの文化層と神津島産を含む各地の黒曜石が確認されたほか、縄文時代は草創期から後期の遺構・遺物が出土しました。なかでも早期前半・撚糸文土器期の竪穴建物17棟が南側斜面から見つかった点は、早期集落研究で注目されています。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "黒曜石"
+    ],
+    "url": "https://www.city.koganei.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
+  },
+  {
+    "id": "1245",
+    "name": "本町（国分寺村石器時代）遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都国分寺市本町2丁目1（国分寺駅北口自転車駐車場入口）",
+    "lat": 35.70046,
+    "lng": 139.48312,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線・西武線「国分寺駅」北口すぐ（駅北口自転車駐車場入口）"
+    },
+    "copy": "国分寺市本の台地に広がる縄文時代の遺跡",
+    "description": "明治27年（1894年）、考古学者の大野延太郎と鳥居龍蔵によって、日本人単独による日本初の考古学発掘調査が行われた学史的に重要な縄文遺跡です。切り崩された崖面に石器などの包含層を発見し、『東京人類学雑誌』に発表したことで広く知られました。現在も国分寺駅北口そばの解説板が、日本近代考古学の出発点となった地を静かに伝えています。",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.kokubunji.tokyo.jp/shisetsu/kouen/1005196/1018614.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1246",
+    "name": "恋ヶ窪東遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都国分寺市本町4丁目9-8 17（本町4丁目公園内・本町4-17）",
+    "lat": 35.70148,
+    "lng": 139.47711,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線・西武線「国分寺駅」北口方面（本町4丁目公園内）"
+    },
+    "copy": "野川源流域の縄文集落",
+    "description": "国分寺市本町4丁目から東恋ヶ窪1・2丁目にかけて広がる、旧石器時代および縄文時代の集落遺跡です。発掘調査では、縄文時代中期末から後期にかけて関東地方で発達した柄鏡形敷石住居跡が確認されており、隣接する恋ヶ窪遺跡とともに野川源流域の縄文集落群の一翼を担っていました。本町4丁目公園内の説明板から、住宅地の地下に眠る集落の姿を学べます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.kokubunji.tokyo.jp/shisetsu/kouen/1005196/1018614.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1247",
+    "name": "恋ヶ窪遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都国分寺市東恋ケ窪1丁目217（東恋ヶ窪でんしゃ公園内・東恋ヶ窪1-280）",
+    "lat": 35.70425,
+    "lng": 139.47035,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武国分寺線「恋ヶ窪駅」またはJR中央線「西国分寺駅」方面（東恋ヶ窪でんしゃ公園内）"
+    },
+    "copy": "国分寺の台地に広がる縄文時代の遺跡",
+    "description": "野川の源流域に立地し、古くから縄文時代の著名な集落跡として研究されてきた国分寺市を代表する遺跡です。115次を超える発掘調査が重ねられており、多数の縄文時代竪穴住居跡や集石、土坑、豊富な縄文土器・石器が確認されています（旧石器・奈良・平安時代の遺構も複合）。東恋ヶ窪でんしゃ公園の案内板で、湧水地帯に栄えたムラの姿を学べます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.kokubunji.tokyo.jp/shisetsu/kouen/1005196/1018614.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1248",
+    "name": "南養寺遺跡敷石住居跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都国立市谷保6218（南養寺境内）",
+    "lat": 35.68059,
+    "lng": 139.43234,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR南武線「谷保駅」・「矢川駅」方面（南養寺境内）"
+    },
+    "copy": "国立の台地に広がる縄文時代の遺跡",
+    "description": "昭和57年に南養寺の庫裡改修工事で発見された、縄文時代中期末（約4,000年前）の国立市指定史跡です。直径3メートルの円形本体部に炉を設け、長さ2.5メートルの張出部を備えた柄鏡形敷石住居跡で、周辺では人体文土器や顔面把手付土器も出土しました。境内案内板と近隣のくにたち郷土文化館の復元展示を併せて見学できます。",
+    "tags": [
+      "土器",
+      "土偶",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.kunitachi.tokyo.jp/soshiki/Dept08/Div03/Sec01/gyomu/0061/0062/0067/0070/1463551209456.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1249",
+    "name": "鈴木遺跡保存区",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都小平市鈴木町1丁目390（住宅街内・小平市鈴木遺跡資料館から東へ徒歩約5分）",
+    "lat": 35.71895,
+    "lng": 139.49985,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武新宿線「花小金井駅」から徒歩25分（資料館まで）、またはJR「武蔵小金井駅」・西武「小平駅」からバス「回田本通り」下車徒歩5〜10分（保存区は資料館から東へ徒歩約5分）"
+    },
+    "copy": "小平市鈴木の台地に広がる縄文時代の遺跡",
+    "description": "石神井川源流の谷頭部を囲む総面積約22万平方メートルの国指定史跡・鈴木遺跡の保存区です。主体は約3万8,000〜1万6,000年前の後期旧石器時代（12文化層）ですが、調査では縄文時代の落とし穴や遺物も検出されています。西へ徒歩約5分の小平市鈴木遺跡資料館では、剥ぎ取り標本や縄文資料を無料で見学できます。",
+    "tags": [
+      "石器",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.kodaira.tokyo.jp/kurashi/072/072847.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1250",
+    "name": "向郷遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都立川市錦町4丁目10-10（錦町〜羽衣町一帯）",
+    "lat": 35.68977,
+    "lng": 139.42178,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "立川市錦の台地に広がる縄文時代の遺跡",
+    "description": "立川市錦町から羽衣町にかけての台地縁辺に約26万平方メートルの規模で広がる、旧石器〜縄文時代中期の環状集落跡です。墓域からは290基を超える墓穴が見つかり、頭に土器を逆さに被せた「甕被り葬」やコハク・滑石製の垂飾が出土しました。市重宝指定の勝坂式土器を含め、多摩川流域の縄文社会を知る重要遺跡です。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.tachikawa.lg.jp/kanko/bunka/1004244/1004847/1019994/1004867.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1251",
+    "name": "普済寺遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都立川市柴崎町4丁目15-6（普済寺周辺）",
+    "lat": 35.69079,
+    "lng": 139.40563,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "立川市柴崎の台地に広がる縄文時代の遺跡",
+    "description": "立川市柴崎町4丁目の名刹・普済寺周辺に広がる埋蔵文化財包蔵地です。中世の豪族・立川氏ゆかりの板碑群の伝承地として知られる一方、立川市教育委員会による埋蔵文化財発掘調査では縄文時代中期の遺構・遺物が確認されています。隣接する大和田遺跡とともに、多摩川左岸の段丘縁辺が縄文時代から人々の生活舞台であったことを示す遺跡です。",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.tachikawa.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1252",
+    "name": "大和田遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都立川市柴崎町4丁目5-8（青柳段丘上）",
+    "lat": 35.69058,
+    "lng": 139.40876,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "立川市柴崎の台地に広がる縄文時代の遺跡",
+    "description": "立川市柴崎町4丁目の青柳段丘縁辺に広がる、旧石器時代から縄文時代、奈良・平安時代、近世にかけての複合遺跡です。昭和29年以降たびたび調査が行われ、約1万年前の縄文時代早期初頭に遡る集落跡や、中〜後期の敷石住居などが確認されました。多摩川を望む段丘地形の利点を活かし、縄文時代の幕開けから人々が定住を重ねた立川の重要拠点の一つです。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.tachikawa.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1253",
+    "name": "神明上遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都日野市神明2丁目（日野市役所・日野中央公園周辺）",
+    "lat": 35.67027,
+    "lng": 139.39324,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "日野の台地に広がる縄文時代の遺跡",
+    "description": "多摩川と浅川に挟まれた日野台地上に広がる、旧石器時代から近世に至る複合遺跡です。調査では縄文時代早期から中期の土坑・焼土跡・集石とともに、有舌尖頭器・石鏃・打製石斧・石皿などの石器や縄文土器が出土しています。「神明上遺跡出土土器」は日野市指定文化財に指定されており、日野台地東端の豊かな縄文文化を物語ります。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.hino.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1254",
+    "name": "落川遺跡（落川遺跡公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都日野市落川865-3（落川遺跡公園・都営落川住宅付近）",
+    "lat": 35.65379,
+    "lng": 139.43732,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王線「百草園駅」・「聖蹟桜ヶ丘駅」方面（落川遺跡公園）"
+    },
+    "copy": "日野で縄文の暮らしに触れる史跡公園",
+    "description": "沖積微高地上に立地する東京都指定史跡「落川・一の宮遺跡」の一部を整備した公園です。4世紀末から14世紀初頭まで約960年間続いた集落として著名ですが、調査では縄文時代晩期の掘立柱建物跡や縄文土器・石器、弥生時代の竪穴建物跡も確認されています。約1,250平方メートルの公園内に立つ説明板で、低地遺跡の歩みを学べます。",
+    "tags": [
+      "土器",
+      "石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.hino.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1255",
+    "name": "中田遺跡公園（中田遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都八王子市中野山王3丁目12-23（中田遺跡公園内）",
+    "lat": 35.67426,
+    "lng": 139.32356,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線「八王子駅」・京王線「京王八王子駅」方面（都営中野団地内、バス利用推奨）"
+    },
+    "copy": "八王子で縄文の暮らしに触れる史跡公園",
+    "description": "都営中野団地の造成に伴い昭和41年から42年にかけて発掘調査された、縄文時代から平安時代にわたる大規模複合集落跡（八王子市指定史跡）です。70軒を超える竪穴住居跡や多数の土器・石器が発見され、当時の考古学界で注目を集めました。公園の地下には住居跡が保存され、地上には古墳時代後期の大型復元住居と解説板が整備されています。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005347.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1256",
+    "name": "北野石器時代住居跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都八王子市北野町550-1（北野天満社社殿裏手）",
+    "lat": 35.64692,
+    "lng": 139.353,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王線「北野駅」から徒歩約5分（北野天満社境内 ※現地訪問記録による目安）"
+    },
+    "copy": "八王子市北野の台地に広がる縄文時代の遺跡",
+    "description": "昭和16年に旧市立由井第一小学校の敷地内で発見され、昭和38年の区画整理に伴い北野天満社の社殿裏手へ移設保存された八王子市指定史跡です。長径約3.3メートル、短径約2.9メートル規模の覆屋内に、方形の炉を備えた縄文時代の住居跡が移設展示され、説明板とともに見学できます。北野駅から徒歩約5分と気軽に立ち寄れる保存遺構です。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026821.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1257",
+    "name": "船田石器時代遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都八王子市長房町360（都営長房団地周辺）",
+    "lat": 35.6576,
+    "lng": 139.29819,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR中央線「西八王子駅」方面（都営長房団地付近、バス利用推奨）"
+    },
+    "copy": "八王子市長房の台地に広がる縄文時代の遺跡",
+    "description": "八王子市長房町に所在する、縄文時代中期末から後期初頭にかけての敷石住居跡を中心とした国指定史跡（指定面積1,218平方メートル）です。多摩地域の敷石住居文化と当時の集落の広がりを伝える学術的価値が認められ、国の史跡として地下保存されています。現地には史跡を示す標柱のみが立つ静かな佇まいですが、八王子の先史時代を語る重要史跡です。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026821.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1258",
+    "name": "椚田遺跡公園（国指定史跡 椚田遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都八王子市椚田町541（椚田遺跡公園）",
+    "lat": 35.63644,
+    "lng": 139.3085,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王高尾線「めじろ台駅」南側方面（椚田町541）"
+    },
+    "copy": "八王子市椚田で縄文の暮らしに触れる史跡公園",
+    "description": "昭和50年の区画整理事業に伴う発掘調査で、縄文時代中期の典型的な大集落として良好な保存状態が確認され、昭和53年に国史跡に指定された遺跡です。全体の約6分の1の調査で45軒の竪穴建物跡が見つかり、総数は270軒以上と推定されています。公園内では柱穴や炉、敷石を再現した住居跡3軒と縄文生活林を通じて、ムラの景観を体感できます。",
+    "tags": [
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/005/p005307.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1259",
+    "name": "高ヶ坂石器時代遺跡（八幡平遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都町田市高ヶ坂2丁目2（八幡平遺跡エリア）",
+    "lat": 35.54534,
+    "lng": 139.45698,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR横浜線・小田急線「町田駅」またはJR横浜線「成瀬駅」方面（高ヶ坂2丁目）"
+    },
+    "copy": "町田の台地に広がる縄文時代の遺跡",
+    "description": "恩田川沿いの低段丘上に点在する3地点から成る国指定史跡「高ヶ坂石器時代遺跡」のうち、牢場・稲荷山遺跡と谷を隔てた台地上に位置する八幡平遺跡です。縄文時代中期末の敷石住居跡がレプリカ石材で復元展示され、園路や説明板も整っています。南側の牢場・稲荷山遺跡と併せて巡れば、縄文集落の立地を実感できます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/bunkazai/bunkazaimeguru/bunkazaimeguru/kogasaka.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1260",
+    "name": "本町田遺跡公園（本町田遺跡公園ガイダンスルーム併設）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都町田市本町田3455（本町田遺跡公園・本町田3455-36他）",
+    "lat": 35.56733,
+    "lng": 139.44966,
+    "facilityType": "both",
+    "hours": "9:00〜17:00（要公式確認）",
+    "access": {
+      "train": "JR横浜線・小田急線「町田駅」（町田バスセンター11番）または小田急線「鶴川駅」（1番）からバス「市立博物館前」下車徒歩7分／小田急線「玉川学園前駅」から玉ちゃんバス「朝日公園」下車徒歩15分（駐車場7台）"
+    },
+    "copy": "町田市本で縄文の暮らしに触れる史跡公園",
+    "description": "多摩丘陵の高台に営まれた縄文時代と弥生時代の集落跡を保存した東京都指定史跡公園です。発掘された住居跡の真上に縄文・弥生それぞれの竪穴住居が1棟ずつ復元されており、内部の見学を通じて両時代の違いを比較できます。2024年10月に展示を一新した園内ガイダンスルーム（土日祝の指定日開室）では、生活の様子をわかりやすく紹介しています。",
+    "tags": [
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/bunkazai/bunkazaimeguru/bunkazaimeguru/hommachida.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1261",
+    "name": "忠生遺跡B地区",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都町田市根岸町（根岸町1006-5付近）",
+    "lat": 35.57741,
+    "lng": 139.40674,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR横浜線「淵野辺駅」・「古淵駅」・「町田駅」方面（根岸町1006-5付近、バス利用推奨）"
+    },
+    "copy": "草創期から後期まで続く町田屈指の複合大集落",
+    "description": "町田市最大級の忠生遺跡群のうち、区画整理に伴い調査されたB地区の遺跡です。旧石器時代から縄文時代草創期〜後期の遺構・遺物が見つかり、中期中葉〜後葉には竪穴住居跡42軒、掘立柱建物跡4棟、土坑63基、集石30基以上が展開しました。古墳時代の横穴墓や室町時代の墓地も重なり、現地表示と説明板で歴史を辿れます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/bunkazai/bunkazaimeguru/bunkazaimeguru/madamada/tadaohonmachida.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1262",
+    "name": "田端環状積石遺構（田端遺跡・田端東遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都町田市小山町3112-2（多摩境駅西側）",
+    "lat": 35.60102,
+    "lng": 139.36357,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王相模原線「多摩境駅」西側至近（町田市公式で「日本一駅から近いストーンサークル」と紹介）"
+    },
+    "copy": "町田市小山の台地に広がる縄文時代の遺跡",
+    "description": "昭和43年に耕作中に偶然発見され、昭和46年に東京都指定史跡となった縄文時代中期〜晩期の遺跡です。後期中葉に土壙墓や周石墓の集団墓地が形成されたのち、その上部へ自然石を帯状に積み上げ、長軸9メートル・短軸7メートルの環状積石遺構が築かれました。駅近の立地で、縄文の祭祀と祈りの空間を間近に体感できます。",
+    "tags": [
+      "環状列石",
+      "指定文化財"
+    ],
+    "url": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/bunkazai/bunkazaimeguru/bunkazaimeguru/tabatakanjoutumiishiikou.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1263",
+    "name": "平和台遺跡群（平和台第一児童公園・敷石住居跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都町田市能ヶ谷7丁目25（平和台第一児童公園内）",
+    "lat": 35.59208,
+    "lng": 139.48097,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "小田急線「鶴川駅」方面（能ヶ谷7丁目25・平和台第一児童公園内）"
+    },
+    "copy": "町田で縄文の暮らしに触れる史跡公園",
+    "description": "昭和43年の平和台住宅造成に伴って発掘調査された5地点から成る遺跡群で、縄文時代早期から後期および古墳時代の集落が確認されました。なかでもNo.1遺跡では縄文時代中〜後期の竪穴住居跡20軒が見つかり、後期の住居跡はすべて敷石住居でした。そのうちの1軒が平和台第一児童公園に移設保存されており、身近な公園で縄文の住居構造を観察できます。",
+    "tags": [
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.machida.tokyo.jp/bunka/bunka_geijutsu/bunkazai/bunkazaimeguru/bunkazaimeguru/madamada/oyamadaonojimiwa.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1264",
+    "name": "椙山神社北遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都町田市三輪町361（町田市立三輪小学校・下三輪椙山神社北側）",
+    "lat": 35.57723,
+    "lng": 139.4972,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "小田急線「鶴川駅」方面（三輪町361・三輪小学校前、バス利用推奨）"
+    },
+    "copy": "古墳集落まで重なる鶴見川上流の遺跡",
+    "description": "下三輪の椙山神社北側から三輪小学校敷地にかけて広がる、旧石器時代から縄文・弥生・古墳時代の複合遺跡です。昭和54年の開校前調査や近年の発掘で、縄文時代中期・後期・晩期の土器片や石器のほか、弥生時代中期後半の宮ノ台式土器・中部地方系台付甕を伴う住居跡や古墳時代の住居跡が確認されました。学校前の案内板で鶴見川上流域の歴史を学べます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.machida.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1265",
+    "name": "林ノ上遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都昭島市緑町4丁目13-20周辺（林ノ上公園・市立緑会館一帯）",
+    "lat": 35.71429,
+    "lng": 139.34404,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "昭島市緑の台地に広がる縄文時代の遺跡",
+    "description": "拝島駅の南約500メートル、かつて湧水に恵まれた立川段丘の端に位置する昭島市最古の遺跡です。昭和16年以来の調査・採集により、今から約1万年前の縄文時代早期に属する拝島式土器をはじめ、夏島式土器や茅山式土器が確認されました。現在は林ノ上公園や緑会館などとして市街地化していますが、多摩川流域における縄文早期の歩みを伝える重要遺跡です。",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://adeac.jp/akishima-arch/top/space/spaceA/A18.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1266",
+    "name": "前田耕地遺跡（前田公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都あきる野市野辺1-1（前田公園内）",
+    "lat": 35.72479,
+    "lng": 139.31603,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR五日市線「東秋留駅」・JR青梅線「熊川駅」方面（野辺1-1・前田公園内）"
+    },
+    "copy": "あきる野で縄文の暮らしに触れる史跡公園",
+    "description": "多摩川と秋川の合流点にあたる秋川左岸の河岸段丘上に立地する東京都指定史跡です。約15,500年前の縄文時代草創期に属する日本最古級の住居跡2棟とともに、河原の良質なチャートを用いた石槍や未成品など2,616点（国指定重要文化財）の石器群が発見されました。現在は一部が前田公園として保存され、住居跡の表示と解説板を見学できます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "重要文化財",
+      "指定文化財"
+    ],
+    "url": "https://www.city.akiruno.tokyo.jp/0000011091.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1267",
+    "name": "西秋留石器時代住居跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都あきる野市牛沼265-1（市公式表記：あきる野市牛沼265-2）",
+    "lat": 35.71984,
+    "lng": 139.28927,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR五日市線「秋川駅」から徒歩25分、またはバス（八王子行）「牛沼」下車徒歩5分"
+    },
+    "copy": "あきる野の台地に広がる縄文時代の遺跡",
+    "description": "秋川左岸の河岸段丘上に営まれた縄文時代後期の集落跡で、昭和7年の発掘調査により敷石住居跡5軒、石棺墓2基、石組炉1基などが発見されました。翌昭和8年に国史跡に指定され、現在も円形や半円形に石を敷き中央に炉を備えた5軒の敷石住居跡が露出保存されています。金網越しにいつでも見学でき、縄文後期の住まいを観察できます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "指定文化財",
+      "駅チカ"
+    ],
+    "url": "https://www.city.akiruno.tokyo.jp/0000001160.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1268",
+    "name": "東伏見駅南口 縄文モニュメント（国指定史跡 下野谷遺跡案内拠点）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都西東京市東伏見2丁目5（西武新宿線東伏見駅南口駅前広場）",
+    "lat": 35.72835,
+    "lng": 139.56427,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武新宿線「東伏見駅」南口駅前広場（南口すぐ／国史跡下野谷遺跡公園まで徒歩約7分）"
+    },
+    "copy": "西東京の台地に広がる縄文時代の遺跡",
+    "description": "西東京市東伏見に広がる縄文時代中期の巨大双環状集落・国指定史跡「下野谷遺跡」（総面積約13.4万平方メートル・住居跡400軒以上）の玄関口として、東伏見駅南口に設置された案内モニュメントです。台座のハンドルを回すと多言語の音声ガイドで「したのやムラ」の解説が流れます。徒歩約7分の下野谷遺跡公園と併せて巡るのがおすすめです。",
+    "tags": [
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.nishitokyo.lg.jp/enjoy/rekishi_bunka/rekishi_bunka2/syukusitei.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1269",
+    "name": "下里本邑遺跡公園",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東久留米市野火止3丁目4（下里本邑遺跡公園）",
+    "lat": 35.76096,
+    "lng": 139.50907,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武池袋線「清瀬駅」南口から西武バス10分「押出し橋」下車徒歩2分、または「東久留米駅」からバス10分「久留米西高入口」下車徒歩5分"
+    },
+    "copy": "東久留米で縄文の暮らしに触れる史跡公園",
+    "description": "黒目川沿いの台地と低地約8,000平方メートルを現地保存した、東京都指定史跡「下里本邑遺跡」の公園です。約3万年前の旧石器から約9,000年前の縄文時代の生活跡、弥生・奈良・平安時代の集落まで長い歴史が重なっています。園内にはムラをかたどった植栽や各時代の表示・説明板が整い、隣接の遺跡館と合わせて見学できます。",
+    "tags": [
+      "石器",
+      "旧石器",
+      "指定文化財",
+      "駅チカ"
+    ],
+    "url": "https://www.city.higashikurume.lg.jp/bunka/bunka/1027827/1027857/1027873.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1270",
+    "name": "新山遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東久留米市下里3丁目21（東久留米市立下里中学校北側・下里3-21-1）",
+    "lat": 35.75209,
+    "lng": 139.49961,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武池袋線「清瀬駅」・「東久留米駅」からバス「下里団地」方面（下里中学校北側）"
+    },
+    "copy": "東久留米の台地に広がる縄文時代の遺跡",
+    "description": "昭和51〜53年の下里小・中学校建設に伴い調査され、昭和53年に東京都指定史跡となった縄文時代中期（約4,500年前）の大集落跡です。柄鏡形住居跡が数多く発見されたことで知られ、豊富な縄文土器や石器が出土しました。現在も校庭下に遺跡が保存され、学校北側では精密複写で再現された1軒の住居跡を外から見学できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.higashikurume.lg.jp/bunka/bunka/1027827/1027857/1027872.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1271",
+    "name": "小山台遺跡公園",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東久留米市小山1丁目10（小山台遺跡公園）",
+    "lat": 35.76477,
+    "lng": 139.52924,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武池袋線「東久留米駅」から徒歩10分"
+    },
+    "copy": "東久留米で縄文の暮らしに触れる史跡公園",
+    "description": "黒目川近くの小山緑地保全地域に広がる、東久留米市内最大規模の縄文時代集落跡を保存した遺跡公園です。昭和26年に確認され、昭和41〜45年の調査で約4,500〜5,000年前の縄文中期の住居跡が発見されました（旧石器・弥生遺物も出土）。園内には1軒の住居跡レプリカが復元され、市内を一望する眺望も楽しめます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.higashikurume.lg.jp/bunka/bunka/1027827/1027857/1027862.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1272",
+    "name": "縄文の丘（六仙遺跡／都立六仙公園内）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東久留米市中央町3丁目19（都立六仙公園内）",
+    "lat": 35.75134,
+    "lng": 139.52366,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武池袋線「東久留米駅」から西武バス「神明社」下車約650メートル（徒歩約8分相当）、または「中央図書館」下車徒歩15分"
+    },
+    "copy": "東久留米市中央で縄文の暮らしに触れる史跡公",
+    "description": "都立六仙公園のほぼ全域に広がる旧石器〜縄文時代中期の集落跡「六仙遺跡」の中心部を整備したスポットです。調査では30軒以上の住居跡（うち縄文の丘地点で14軒）と土器・石器が見つかり、出土品の一部は市指定文化財となっています。園内には住居跡をかたどったモニュメントやオニグルミの植栽があり、丘からは富士山も望めます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.higashikurume.lg.jp/bunka/bunka/1027827/1027857/1027884.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1273",
+    "name": "精進バケ遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都羽村市羽西2丁目9（新青梅街道脇・中央地域備蓄倉庫敷地）",
+    "lat": 35.76811,
+    "lng": 139.29848,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR青梅線「羽村駅」西口方面（羽西2丁目9・新青梅街道脇）"
+    },
+    "copy": "羽村の台地に広がる縄文時代の遺跡",
+    "description": "多摩川が刻んだ河岸段丘の縁辺（ハケ）に立地する、羽村市内4か所の縄文時代中期集落遺跡の一つです。発掘調査では羽村市域で最も古い段階の縄文時代中期の竪穴住居跡や埋甕炉の重なりが確認され、ハケから出る湧水で飲料水を確保しながら時期を変えて繰り返し暮らしていたことがわかっています。新青梅街道沿いの説明板で往時を偲べます。",
+    "tags": [
+      "竪穴住居"
+    ],
+    "url": "https://www.city.hamura.tokyo.jp/0000001542.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1274",
+    "name": "向ノ岡遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都多摩市連光寺1丁目",
+    "lat": 35.64649,
+    "lng": 139.46041,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "多摩の台地に広がる縄文時代の遺跡",
+    "description": "多摩市連光寺に営まれた、縄文時代前期から中期にかけての集落遺跡です。口縁にイノシシなどの獣面を表現した前期前半の諸磯b式土器が出土したほか、中期の住居跡1軒から多摩川や大栗川の砂岩・頁岩を用いた多数の打製石斧がまとまって見つかるなど、縄文人の生業と造形美を示す資料が豊富です。出土土器は多摩市デジタルアーカイブで3D鑑賞も可能です。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居"
+    ],
+    "url": "https://adeac.jp/lib-city-tama/top/topg/03_relics/index.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1275",
+    "name": "遺跡庭園 縄文の村（多摩ニュータウンNo.57遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都多摩市落合1丁目14-2（東京都埋蔵文化財センター隣接）",
+    "lat": 35.62595,
+    "lng": 139.42823,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王相模原線「京王多摩センター駅」・小田急多摩線「小田急多摩センター駅」東口から徒歩5分、多摩都市モノレール「多摩センター駅」から徒歩8分"
+    },
+    "copy": "多摩の台地に広がる縄文時代の遺跡",
+    "description": "東京都埋蔵文化財センターに隣接する東京都指定史跡「多摩ニュータウンNo.57遺跡」（縄文時代前期・中期の集落跡）を盛土保存し、当時の多摩丘陵の景観を復元した遺跡庭園です。園内には3棟の復元竪穴住居があり、解説や火おこし体験イベントも開かれます。併設センターの常設展示と併せ、東京の縄文を丸ごと学べます。",
+    "tags": [
+      "竪穴住居",
+      "体験可",
+      "指定文化財",
+      "駅チカ"
+    ],
+    "url": "https://www.tomaibun.jp/jomon.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1276",
+    "name": "八幡谷戸遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東大和市奈良橋1丁目258（東大和市立郷土博物館北側隣接・奈良橋1-257ほか）",
+    "lat": 35.7565,
+    "lng": 139.42304,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武拝島線「東大和市駅」・多摩モノレール「上北台駅」方面（東大和市立郷土博物館北側隣接）"
+    },
+    "copy": "東大和の台地に広がる縄文時代の遺跡",
+    "description": "狭山丘陵南麓に抱かれた東大和市指定史跡（昭和55年指定）です。昭和53年度の確認調査により、縄文時代中期の竪穴住居跡や縄文土器、打製石斧を主とする石器群が良好に保存されていることが実証されました。現地の解説板とすぐ南に隣接する東大和市立郷土博物館の出土品展示を併せて巡れば、丘陵の暮らしを深く理解できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.higashiyamato.lg.jp/bunkasports/bunkazai/1006670/1007406.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1277",
+    "name": "東大和市立郷土博物館",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都東大和市奈良橋1丁目260-21",
+    "lat": 35.75501,
+    "lng": 139.42307,
+    "facilityType": "museum",
+    "hours": "9:00〜17:00（要公式確認）",
+    "closed": "月曜・祝翌日休",
+    "access": {
+      "train": "西武拝島線「東大和市駅」・多摩モノレール「上北台駅」方面（奈良橋1丁目260-2）"
+    },
+    "copy": "多摩湖遺跡群の縄文遺物を伝える博物館",
+    "description": "「狭山丘陵とくらし」をテーマに1994年に開館し、郷土の歴史・民俗・自然を紹介する市立博物館です。館内には発掘現場の再現展示のほか、隣接する八幡谷戸遺跡や多摩湖遺跡群出土の縄文土器、石鏃、打製石器、ナイフ型石器などが並びます。村山貯水池の歴史やプラネタリウム（有料）も備え、展示室は無料で学べます。",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.higashiyamato.lg.jp/bunkasports/museum/index.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1278",
+    "name": "吉祥山遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都武蔵村山市本町4丁目33（狭山丘陵南麓）",
+    "lat": 35.75836,
+    "lng": 139.38805,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "武蔵村山市本の台地に広がる縄文時代の遺跡",
+    "description": "狭山丘陵の南麓に位置する武蔵村山市を代表する考古遺跡の一つです。発掘調査では縄文時代中期の住居跡や弥生時代の竪穴住居跡が確認されたほか、狭山丘陵では数少ない縄文時代晩期の遺跡としても学術的に重視されています。現地は市街地化していますが、近隣の武蔵村山市立歴史民俗資料館では本遺跡から出土した貴重な縄文土器等を無料で見学できます。",
+    "tags": [
+      "土器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.musashimurayama.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1279",
+    "name": "小豆沢貝塚（龍福寺墓地周辺）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都板橋区小豆沢4丁目16-3（龍福寺墓地一帯／※多摩・島しょ外23区データ）",
+    "lat": 35.78039,
+    "lng": 139.69939,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "都営三田線「志村坂上駅」方面（龍福寺境内・墓地）"
+    },
+    "copy": "板橋の台地に残る縄文時代の貝塚跡",
+    "description": "「板碑の寺」として知られる真言宗の古刹・龍福寺の墓地を中心に広がる、縄文時代後期から晩期にかけての貝塚（板橋区登録史跡）です。かつて台地下に七々子崎と呼ばれた荒川の入江が迫っていた地形を背景に営まれ、出土する魚や動物の骨から当時の豊かな食生活が窺えます。鎌倉時代の建長7年銘板碑群とともに、板橋の長い歴史を伝える史跡です。",
+    "tags": [
+      "貝塚",
+      "指定文化財"
+    ],
+    "url": "https://www.city.itabashi.tokyo.jp/1014983/1015442/1015448/1015451/1015811.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   }
 ]
