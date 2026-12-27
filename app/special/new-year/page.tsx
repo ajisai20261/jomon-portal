@@ -91,22 +91,16 @@ const INDOOR_SPOTS: SpotPick[] = [
     note: '黒曜石の聖地・星ヶ塔遺跡のガイダンス拠点。冬期は水曜定休ですが、2027年の三が日（金・土・日）は開館日。諏訪大社への初詣とセットもおすすめ！',
   },
   {
-    id: '347',
-    badge: '元日(1/1)から無休',
-    badgeTone: 'jan1',
-    note: '年末年始も休まず開館する伊豆諸島・八丈島の資料館。南国の島で、黒曜石や本土との海上交流を物語る縄文遺跡の出土品に出会えます。',
-  },
-  {
-    id: '680',
-    badge: '元日(1/1)から無休',
-    badgeTone: 'jan1',
-    note: '伊豆大島の玄関口から訪ねられる年中無休の資料館。火山島・大島の縄文土器や石器など、島の先史文化を静かに学べます。',
-  },
-  {
     id: '001',
     badge: '1月2日(土)から開館',
     badgeTone: 'jan2',
     note: '世界遺産「北海道・北東北の縄文遺跡群」の代表拠点！12/30〜1/1は休館ですが、1月2日9:00から開館。雪化粧の大型掘立柱建物は冬ならではの絶景です。',
+  },
+  {
+    id: '1191',
+    badge: '1月2日・3日 12:00〜開館',
+    badgeTone: 'jan2',
+    note: '年末年始の特別開館として1月2日・3日は12:00〜17:00に開館！葛飾区の縄文土器・石器などの考古展示とプラネタリウムを暖かい館内で楽しめます。',
   },
   {
     id: '115',
@@ -174,6 +168,36 @@ const PARK_GROUPS: Array<{ title: string; subtitle: string; spots: SpotPick[] }>
         badge: '公園は元日から散策自由',
         badgeTone: 'park',
         note: '勝坂式土器を生んだ相模原の国史跡公園。復元竪穴住居と敷石住居跡が見どころです（※管理棟は年末年始休館）。',
+      },
+      {
+        id: '1198',
+        badge: '初詣×初縄文・駅徒歩5分',
+        badgeTone: 'park',
+        note: '初詣でも大人気の代々木八幡宮の境内に縄文時代の復元竪穴住居が建つ、まさに「初詣×初縄文」の決定版！参拝とあわせて気軽に訪ねられます。',
+      },
+      {
+        id: '1099',
+        badge: '初詣×環状列石',
+        badgeTone: 'park',
+        note: '相模国三之宮・比々多神社の境内に縄文の環状列石（ストーンサークル）と住居跡を復元。神奈川の初詣と縄文めぐりを一度に叶えられます。',
+      },
+      {
+        id: '1262',
+        badge: '元日から散策自由・駅徒歩5分',
+        badgeTone: 'park',
+        note: '多摩境駅から徒歩5分、「駅から最も近い縄文のストーンサークル」。都指定史跡の環状積石遺構を元日から気軽に体感できます。',
+      },
+      {
+        id: '1199',
+        badge: '元日から散策自由・駅徒歩4分',
+        badgeTone: 'park',
+        note: '池尻大橋駅から徒歩4分の都心オアシス。復元竪穴住居と湧水が整備されており、新年の気軽な初縄文散歩にぴったりです。',
+      },
+      {
+        id: '1258',
+        badge: '元日から散策自由',
+        badgeTone: 'park',
+        note: '縄文時代中期の大集落跡を整備した八王子の国史跡公園。冬晴れの多摩丘陵で広々とした縄文ムラのスケールを歩けます。',
       },
     ],
   },
@@ -304,6 +328,8 @@ function SpotCard({ pick }: { pick: SpotPick }) {
 }
 
 export default function NewYearSpecialPage() {
+  const indoorCount = INDOOR_SPOTS.length;
+  const parkCount = PARK_GROUPS.reduce((sum, g) => sum + g.spots.length, 0);
   const shareText = encodeURIComponent(
     '🎍 初詣の次は、初縄文！\n\n2027年お正月・三が日に開館する全国の縄文博物館＆元日から散策できる整備済み史跡公園をまとめました🏺\n\n👇 特集ページはこちら\n'
   );
@@ -357,10 +383,10 @@ export default function NewYearSpecialPage() {
           </p>
           <div className={styles.heroActions}>
             <a href="#indoor" className={styles.jumpBtnPrimary}>
-              🏛 三が日開館の博物館（9選）
+              🏛 三が日開館の博物館（{indoorCount}選）
             </a>
             <a href="#parks" className={styles.jumpBtnSecondary}>
-              🌲 元日から歩ける史跡公園（19選）
+              🌲 元日から歩ける史跡公園（{parkCount}選）
             </a>
           </div>
         </div>
@@ -410,34 +436,6 @@ export default function NewYearSpecialPage() {
             </div>
           </div>
         ))}
-      </section>
-
-      {/* セクション3：楽しみ方3選 */}
-      <section className={styles.tipsSection}>
-        <h2 className={styles.tipsHeading}>✨ 編集部おすすめ「初縄文」3つの楽しみ方</h2>
-        <div className={styles.tipsGrid}>
-          <div className={styles.tipCard}>
-            <div className={styles.tipNum}>01</div>
-            <h3>博物館に初もうで</h3>
-            <p>
-              元日開館の東京国立博物館・九州国立博物館や、1月2日開館の三内丸山遺跡へ。新年の干支展示や国宝の縄文土器・土偶を拝む縁起の良いスタートに！
-            </p>
-          </div>
-          <div className={styles.tipCard}>
-            <div className={styles.tipNum}>02</div>
-            <h3>冬の澄んだ空気で復元住居＆巨石群めぐり</h3>
-            <p>
-              加曽利貝塚・水子貝塚公園・大歳山遺跡公園・唐人駄場遺跡など、見晴らしの良い史跡公園は冬の青空が最高。混雑を避けてゆったり歩けます。
-            </p>
-          </div>
-          <div className={styles.tipCard}>
-            <div className={styles.tipNum}>03</div>
-            <h3>暖かい南国・離島で初縄文</h3>
-            <p>
-              沖縄・伊計島の「仲原遺跡」や年中無休の八丈島・大島資料館なら、冬でもポカポカ。リゾート旅に縄文のロマンをひとさじ加えられます。
-            </p>
-          </div>
-        </div>
       </section>
 
       {/* シェア＆導線 */}
