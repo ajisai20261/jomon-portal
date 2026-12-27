@@ -1304,7 +1304,7 @@
     "address": "千葉県市川市堀之内2-26-1",
     "description": "国指定史跡。後期を代表する「堀之内式土器」の標式遺跡です。U字型の美しい馬蹄形貝塚の景観が保存されています。隣接する博物館では、市川市内の姥山貝塚や曽谷貝塚など、周辺の重要遺跡の資料も一括して学ぶことができ、下総台地の縄文文化の厚みを感じられます。",
     "url": "https://www.city.ichikawa.lg.jp/site/edu14/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "tags": [
       "貝塚"
     ],
@@ -11354,7 +11354,7 @@
     "address": "千葉県船橋市薬円台4-25-19",
     "description": "2018年1月にリニューアルオープンした薬円台公園内の資料館です。2階常設展示室「船橋の歴史」では旧石器時代から中世に至る考古資料を通史展示し、原始時代コーナーに市内出土の土偶・縄文土器・石器を多数陳列しています。飛ノ台史跡公園博物館との併訪もおすすめです。",
     "url": "https://www.city.funabashi.lg.jp/soshiki/140000/140300/140338/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "休館中",
       "土偶",
@@ -40030,7 +40030,7 @@
       "土器"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/tsukinoki.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40101,7 +40101,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/uchinodaiichidoban.html",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/c_1355.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40137,7 +40137,7 @@
       "土器"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kotehashikaiduka.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40172,7 +40172,7 @@
       "石器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/22494",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40207,7 +40207,7 @@
       "土器"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/kemigawaoogahasu.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "thumbnail": "/images/survivor-icons/c_1505.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40238,7 +40238,7 @@
       "骨角器"
     ],
     "url": "https://adeac.jp/chiba-city/texthtml/d100010/mp000010-100010/ht000890",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40274,7 +40274,7 @@
       "石器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/143583",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40310,7 +40310,7 @@
       "土器"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/arayashiki.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40381,7 +40381,7 @@
       "駅チカ"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/higashiderayama.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40416,7 +40416,7 @@
       "土器"
     ],
     "url": "https://adeac.jp/chiba-city/table-of-contents/mp000010-100010/d100010",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40520,7 +40520,7 @@
       "土器"
     ],
     "url": "https://www.seibu-la.co.jp/chibaheiwapark/files/heiwakoen_remainsmap.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40555,7 +40555,7 @@
       "土器"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/hasebekaiduka.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -40591,7 +40591,7 @@
       "骨角器"
     ],
     "url": "https://www.echiba.org/wp-content/uploads/2022/12/%E5%B9%B3%E6%88%9020%E5%B9%B4%E5%BA%A6%E3%80%8C%E6%88%BF%E7%B7%8F%E7%99%BA%E6%8E%98%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A%E2%80%95%E3%81%8A%E3%82%86%E3%81%BF%E9%87%8E%E7%B7%A8%E3%80%8D%E5%9B%B3%E9%8C%B2.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "203",
@@ -40626,7 +40626,7 @@
       "装身具"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/29374",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "203",
@@ -40696,7 +40696,7 @@
       "貝塚"
     ],
     "url": "https://www.city.ichikawa.lg.jp/page/6601.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "039",
@@ -40726,7 +40726,7 @@
       "石器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/56114",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "039",
@@ -40756,7 +40756,7 @@
       "土器"
     ],
     "url": "https://www.city.ichikawa.lg.jp/page/6608.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "039",
@@ -40786,7 +40786,7 @@
       "竪穴住居"
     ],
     "url": "https://www.city.ichikawa.lg.jp/culture/24247.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "039",
@@ -40815,7 +40815,7 @@
       "土器"
     ],
     "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0005/p000225.html",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/c_1376.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -40846,7 +40846,7 @@
       "駅チカ"
     ],
     "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0005/0002/p070446_d/fil/museumfunabashi17.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -40876,7 +40876,7 @@
       "土器"
     ],
     "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0002/p000223.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/c_1478.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -40946,7 +40946,7 @@
       "土器"
     ],
     "url": "https://www.city.funabashi.lg.jp/gakushu/0005/p008818_d/fil/hunabashisinobunnkazai.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -40976,7 +40976,7 @@
       "土器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/56122",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -41036,7 +41036,7 @@
       "貝塚"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/62441",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -41066,7 +41066,7 @@
       "竪穴住居"
     ],
     "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0005/p000216.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/c_1384.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -41222,7 +41222,7 @@
       "土器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/55972",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -41253,7 +41253,7 @@
       "土製品"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/131977",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "034",
@@ -41284,7 +41284,7 @@
       "石器"
     ],
     "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p411-035.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "1396",
@@ -41315,7 +41315,7 @@
       "土器"
     ],
     "url": "https://adeac.jp/yachiyo_ed/texthtml/d100010/mp010010/ht100110",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
         "id": "1398",
@@ -41428,7 +41428,7 @@
       "駅チカ"
     ],
     "url": "https://www.city.yachiyo.lg.jp/soshiki/81/4883.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+    "thumbnail": "/images/survivor-icons/generic_dogu.png"
   },
   {
     "id": "1400",
@@ -41450,7 +41450,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/hanawakaiduka.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "003",
@@ -41486,7 +41486,7 @@
       "駅チカ"
     ],
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/documents/bunkazaimap-oyumino.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "203",
@@ -41517,7 +41517,7 @@
       "旧石器"
     ],
     "url": "https://www.echiba.org/wp-content/uploads/2022/12/%E5%B9%B3%E6%88%9020%E5%B9%B4%E5%BA%A6%E3%80%8C%E6%88%BF%E7%B7%8F%E7%99%BA%E6%8E%98%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A%E2%80%95%E3%81%8A%E3%82%86%E3%81%BF%E9%87%8E%E7%B7%A8%E3%80%8D%E5%9B%B3%E9%8C%B2.pdf",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "203",
@@ -41575,7 +41575,7 @@
       "土器"
     ],
     "url": "https://www.city.narashino.lg.jp/soshiki/shakaikyoiku/gyomu/koho/news/shougaigakushuu/jomonbones.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png"
   },
   {
     "id": "1405",
@@ -41599,7 +41599,7 @@
       "駅チカ"
     ],
     "url": "https://matsudo-digital-museum.jp/point/map/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41691,7 +41691,7 @@
       "骨角器"
     ],
     "url": "https://matsudo-digital-museum.jp/course/detail.html?course_id=3",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41721,7 +41721,7 @@
       "土器"
     ],
     "url": "https://matsudo-digital-museum.jp/point/map/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41752,7 +41752,7 @@
       "石器"
     ],
     "url": "https://matsudo-digital-museum.jp/point/map/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41813,7 +41813,7 @@
       "駅チカ"
     ],
     "url": "https://matsudo-digital-museum.jp/point/map/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41844,7 +41844,7 @@
       "駅チカ"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/56354",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41904,7 +41904,7 @@
       "土器"
     ],
     "url": "https://matsudo-digital-museum.jp/point/map/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -41997,7 +41997,7 @@
       "駅チカ"
     ],
     "url": "https://matsudo-digital-museum.jp/point/map/",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "thumbnail": "/images/survivor-icons/t_1266_maedakochi_spearhead.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -42028,7 +42028,7 @@
       "駅チカ"
     ],
     "url": "https://matsudo-digital-museum.jp/course/detail.html?course_id=3",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -42059,7 +42059,7 @@
       "指定文化財"
     ],
     "url": "https://matsudo-digital-museum.jp/point/detail/?point_id=24",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/s_1305_sekiyama_pot.png",
     "exhibitFacilities": [
       {
         "id": "160",
@@ -42088,7 +42088,7 @@
       "土器"
     ],
     "url": "https://www.city.nagareyama.chiba.jp/institution/1004311/1004320/1004321.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "647",
@@ -42237,7 +42237,7 @@
       "竪穴住居"
     ],
     "url": "https://www.city.nagareyama.chiba.jp/institution/1004311/1004320/1004321.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "647",
@@ -42267,7 +42267,7 @@
       "土器"
     ],
     "url": "https://noda-muse.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "646",
@@ -42325,7 +42325,7 @@
       "土器"
     ],
     "url": "https://noda-muse.jp/",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "646",
@@ -42356,7 +42356,7 @@
       "入館無料"
     ],
     "url": "https://www.kanko-nodacity.jp/yamazakikaiduka",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "646",
@@ -42447,7 +42447,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.noda.chiba.jp/kurashi/kyoiku/bunka/1000550/1003453/1000554.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
         "id": "646",
@@ -42507,7 +42507,7 @@
       "駅チカ"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/56879",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "1460",
@@ -42567,7 +42567,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.abiko.chiba.jp/kouko/siteibunkazai/sagetosyutsudo.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/k_1158_kamidai_face_pot.png",
     "exhibitFacilities": [
       {
         "id": "1460",
@@ -42769,7 +42769,7 @@
       "土器"
     ],
     "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/rekishi/omonaiseki.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "331",
@@ -42799,7 +42799,7 @@
       "土器"
     ],
     "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/rekishi/omonaiseki.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "331",
@@ -42889,7 +42889,7 @@
       "旧石器"
     ],
     "url": "https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/rekishi/rekishi/omonaiseki.html",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilities": [
       {
         "id": "331",
@@ -42920,7 +42920,7 @@
       "装身具"
     ],
     "url": "https://www.city.kamagaya.chiba.jp/kosodate-kyouiku/kyoikuindex/bunka_menu/bunkazai.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "exhibitFacilities": [
       {
         "id": "332",
@@ -42951,7 +42951,7 @@
       "装身具"
     ],
     "url": "https://www.city.kamagaya.chiba.jp/kosodate-kyouiku/kyoikuindex/bunka_menu/bunkazai.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "332",
@@ -42982,7 +42982,7 @@
       "土偶"
     ],
     "url": "https://www.city.yotsukaido.chiba.jp/miryoku/smile/rekishi_bunkazai/bunkazai/publication/f_maga/yshakaikyuusekki.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+    "thumbnail": "/images/survivor-icons/c_1355.png"
   },
   {
     "id": "1451",
@@ -43087,7 +43087,7 @@
       "土製品"
     ],
     "url": "https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sakurabunkazai/genre/3416.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "1461",
@@ -43123,7 +43123,7 @@
       "竪穴住居"
     ],
     "url": "https://www.city.sakura.lg.jp/soshiki/bunkaka/oshirase/21402.html",
-    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "thumbnail": "/images/survivor-icons/landmark_earth_ring.png",
     "exhibitFacilities": [
       {
         "id": "1461",
@@ -43159,7 +43159,7 @@
       "駅チカ"
     ],
     "url": "https://www.archives.city.sakura.lg.jp/ja/Content/Detail/B-BO-0016",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "1461",
@@ -43325,7 +43325,7 @@
       "土器"
     ],
     "url": "https://www.city.nagareyama.chiba.jp/institution/1004311/1004320/1004321.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "647",
@@ -43355,7 +43355,7 @@
       "土器"
     ],
     "url": "https://www.city.sakura.lg.jp/soshiki/bunkaka/bunkazai/sakurabunkazai/genre/3416.html",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/s_1349_komagata_yamagata_dogu.png",
     "exhibitFacilities": [
       {
         "id": "1461",
@@ -43389,7 +43389,7 @@
       "土器"
     ],
     "url": "https://www.city.abiko.chiba.jp/kouko/tenjishitsu/jomon/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "1460",
@@ -43507,7 +43507,7 @@
       "土器"
     ],
     "url": "https://www.town.sakae.chiba.jp/kyouikuiinkai/bunkazai/maizou-bunkazai-chimei/page000861.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "329",
@@ -43592,7 +43592,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.tomisato.lg.jp/0000001152.html",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
+    "thumbnail": "/images/survivor-icons/t_1266_maedakochi_spearhead.png"
   },
   {
     "id": "1473",
@@ -43616,7 +43616,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.tomisato.lg.jp/0000001164.html",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
+    "thumbnail": "/images/survivor-icons/t_1266_maedakochi_spearhead.png"
   },
   {
     "id": "1474",
@@ -43639,7 +43639,7 @@
       "土偶"
     ],
     "url": "https://khirin.rekihaku.ac.jp/pid/nmjh_collection/A-762.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
         "id": "171",
@@ -43670,7 +43670,7 @@
       "指定文化財"
     ],
     "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p411-060.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "650",
@@ -43701,7 +43701,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.narita.chiba.jp/bunka_sports/page215300.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "1507",
@@ -43731,7 +43731,7 @@
       "木製品"
     ],
     "url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210214.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "thumbnail": "/images/survivor-icons/c_1477.png",
     "exhibitFacilities": [
       {
         "id": "1504",
@@ -43762,7 +43762,7 @@
       "重要文化財"
     ],
     "url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210180.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/c_1478.png",
     "exhibitFacilities": [
       {
         "id": "1504",
@@ -43793,7 +43793,7 @@
       "指定文化財"
     ],
     "url": "https://www.pref.chiba.lg.jp/kkbunka/b-shigen/03shiseki/index.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png"
   },
   {
     "id": "1480",
@@ -43817,7 +43817,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.katori.lg.jp/sightseeing/meisho/rekishi/yoshibumi.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/c_1480.png",
     "exhibitFacilities": [
       {
         "id": "650",
@@ -43848,7 +43848,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.katori.lg.jp/sightseeing/meisho/rekishi/atamadai.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/c_1481.png",
     "exhibitFacilities": [
       {
         "id": "650",
@@ -43902,7 +43902,7 @@
       "木製品"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/148076",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+    "thumbnail": "/images/survivor-icons/c_1505.png"
   },
   {
     "id": "1484",
@@ -43925,7 +43925,7 @@
       "土器"
     ],
     "url": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/bunkazai/p181-001.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "thumbnail": "/images/survivor-icons/c_1505.png",
     "exhibitFacilities": [
       {
         "id": "327",
@@ -43978,7 +43978,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.ichihara.lg.jp/bunka/rekishi/1005563/1005567.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "328",
@@ -44063,7 +44063,7 @@
       "石器"
     ],
     "url": "https://tateyama-field-museum.jp/archives/7539",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "653",
@@ -44154,7 +44154,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.mobara.chiba.jp/promotion/0000001113.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "exhibitFacilities": [
       {
         "id": "1508",
@@ -44236,7 +44236,7 @@
       "土器"
     ],
     "url": "https://www.city.sodegaura.lg.jp/site/kyouiku/hakkututyousahoukokusyo.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "exhibitFacilities": [
       {
         "id": "1496",
@@ -44438,7 +44438,7 @@
       "装身具"
     ],
     "url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210046.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+    "thumbnail": "/images/survivor-icons/c_1477.png"
   },
   {
     "id": "1505",
@@ -44463,7 +44463,7 @@
       "木製品"
     ],
     "url": "https://www.town.tako.chiba.jp/docs/2018011900170/",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+    "thumbnail": "/images/survivor-icons/c_1505.png"
   },
   {
     "id": "1506",
@@ -44537,7 +44537,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.mobara.chiba.jp/promotion/0000009322.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
     "id": "1509",
@@ -44561,7 +44561,7 @@
       "指定文化財"
     ],
     "url": "https://www.city.mobara.chiba.jp/promotion/0000001115.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
         "id": "1508",
@@ -44590,7 +44590,7 @@
       "土器"
     ],
     "url": "https://www.city.katori.lg.jp/culture_sport/bunkazai/isan/121-130.html",
-    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
         "id": "650",
