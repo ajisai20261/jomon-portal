@@ -112,6 +112,29 @@ export default function AdminPage() {
   const [password, setPassword] = useState("");
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [activeTab, setActiveTab] = useState<"analytics" | "xpost" | "facilities">("analytics");
+  const [excludeTracking, setExcludeTracking] = useState(false);
+
+  useEffect(() => {
+    try {
+      setExcludeTracking(window.localStorage.getItem("jomon_exclude_tracking") === "1");
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
+
+  const handleToggleExcludeTracking = () => {
+    try {
+      const next = !excludeTracking;
+      if (next) {
+        window.localStorage.setItem("jomon_exclude_tracking", "1");
+      } else {
+        window.localStorage.removeItem("jomon_exclude_tracking");
+      }
+      setExcludeTracking(next);
+    } catch {
+      // ignore storage errors
+    }
+  };
 
   // 施設管理
   const [facilities, setFacilities] = useState<Facility[]>([]);
@@ -757,6 +780,26 @@ export default function AdminPage() {
           >
             🏛 ポータルを開く ↗
           </a>
+          <button
+            type="button"
+            onClick={handleToggleExcludeTracking}
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "5px",
+              padding: "6px 14px",
+              backgroundColor: excludeTracking ? "#15803d" : "#fff",
+              color: excludeTracking ? "#fff" : "#92400e",
+              border: excludeTracking ? "1.5px solid #15803d" : "1.5px solid #d97706",
+              borderRadius: "999px",
+              fontSize: "13px",
+              fontWeight: 700,
+              cursor: "pointer",
+            }}
+            title="このブラウザ（スマホ・PC）のGA4および独自アクセス解析の計測を除外します"
+          >
+            {excludeTracking ? "🚫 この端末を計測除外中（GA4/解析）" : "📊 この端末を計測除外する"}
+          </button>
         </div>
         <button
           onClick={() => setIsAuthenticated(false)}
