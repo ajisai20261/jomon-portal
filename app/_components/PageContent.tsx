@@ -728,8 +728,11 @@ export default function PageContent({
                 <Link href="/map" className={styles.mapGuideLink}>
                   🗺 地図で探す
                 </Link>
-                <Link href="/pref" className={styles.mapGuideLink}>
-                  🗾 都道府県別
+                <Link href="/stamps" className={styles.mapGuideLink}>
+                  📒 スタンプ帳
+                </Link>
+                <Link href="/events" className={styles.mapGuideLink}>
+                  📅 イベント
                 </Link>
                 <Link href="/courses" className={styles.mapGuideLink}>
                   🚃 モデルコース

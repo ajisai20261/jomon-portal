@@ -778,7 +778,22 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                             )}
                                         </div>
                                     ) : (
-                                        <p className={styles.accessInfoText}>{facility.access.info || "現在、詳細なアクセス情報を準備中です。"}</p>
+                                        <div>
+                                            <p className={styles.accessInfoText}>{facility.access.info || "現在、詳細なアクセス情報を準備中です。"}</p>
+                                            {isArchive && exhibitLinkedFacilities.length > 0 && (
+                                                <div className={styles.accessExhibitLinks}>
+                                                    {exhibitLinkedFacilities.map((exFac) => (
+                                                        <Link
+                                                            key={exFac.id}
+                                                            href={`/facility/${exFac.id}`}
+                                                            className={styles.accessExhibitPill}
+                                                        >
+                                                            🏛️ {exFac.name}を見る →
+                                                        </Link>
+                                                    ))}
+                                                </div>
+                                            )}
+                                        </div>
                                     )}
                                 </div>
                             </div>
@@ -806,11 +821,18 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                                     {ev.date_end && ev.date_end !== ev.date_start ? ` 〜 ${ev.date_end}` : ""}
                                                     {ev.category ? `｜${ev.category}` : ""}
                                                 </span>
-                                                <a href={ev.url} target="_blank" rel="noopener noreferrer" className={styles.newsLink}>
-                                                    {ev.title}
+                                                <a href={ev.url} target="_blank" rel="noopener noreferrer" className={styles.newsLinkRow}>
+                                                    <span className={styles.newsLinkText}>{ev.title}</span>
+                                                    <span className={styles.newsLinkArrow} aria-hidden="true">↗</span>
                                                 </a>
                                                 {!isDirectEventMatch && ev.facility_name && (
-                                                    <span className={styles.eventFacilityMeta}>📍 {ev.facility_name}</span>
+                                                    ev.location_id ? (
+                                                        <Link href={`/facility/${ev.location_id}`} className={styles.eventFacilityLink}>
+                                                            📍 {ev.facility_name} →
+                                                        </Link>
+                                                    ) : (
+                                                        <span className={styles.eventFacilityMeta}>📍 {ev.facility_name}</span>
+                                                    )
                                                 )}
                                             </li>
                                         ))}

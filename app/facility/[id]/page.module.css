@@ -1247,6 +1247,79 @@
     text-decoration: underline;
 }
 
+.newsLinkRow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.93rem;
+    color: var(--text-primary);
+    line-height: 1.45;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.newsLinkRow:hover {
+    color: var(--heading-accent);
+}
+
+.newsLinkRow:hover .newsLinkText {
+    text-decoration: underline;
+}
+
+.newsLinkText {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.newsLinkArrow {
+    flex: 0 0 auto;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--accent-terracotta);
+    margin-top: 1px;
+}
+
+.eventFacilityLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    margin-top: 4px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--heading-accent);
+    text-decoration: none;
+}
+
+.eventFacilityLink:hover {
+    text-decoration: underline;
+}
+
+.accessExhibitLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.accessExhibitPill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: var(--accent-forest);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: filter 0.15s ease;
+}
+
+.accessExhibitPill:hover {
+    filter: brightness(1.1);
+}
+
 .twitterWrapper {
     width: 100%;
     border-radius: 8px;
