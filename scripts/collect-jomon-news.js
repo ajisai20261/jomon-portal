@@ -47,7 +47,10 @@ const JOMON_CORE_RE =
   /縄文|土偶|遮光器|火焔型|火焔土器|貝塚|環状列石|ストーンサークル|周堤墓|環状木柱列|黒曜石|押型文|曽畑式|竪穴住居|竪穴建物|亀ヶ岡|三内丸山|加曽利|尖石|井戸尻|是川|大湯|御所野|小牧野|伊勢堂岱|北黄金|垣ノ島|大船遺跡|キウス|真脇|鳥浜|福井洞窟|上野原|なじょもん|じょーもぴあ/;
 
 const NOISE_RE =
-  /株価|決算|求人|採用|ふるさと納税|楽天|Amazon|メルカリ|ガチャ|カプセルトイ|福袋|ホテル予約|不動産|マンション|選挙|議会|交通事故|逮捕|容疑|火災|地震速報|天気予報|占い|競馬|ウマニティ|出馬表|パチンコ|パチスロ|撮影）$/;
+  /株価|決算|求人|採用|ふるさと納税|楽天|Amazon|メルカリ|ガチャ|カプセルトイ|福袋|ホテル予約|不動産|マンション|選挙|議会|交通事故|逮捕|容疑|火災|地震速報|天気予報|占い|競馬|ウマニティ|出馬表|パチンコ|パチスロ|不正生コン|生コンクリート|偽装|リコール|詐欺|強盗|殺人|暴行|不祥事|貝塚駅|撮影）$/;
+
+const MODERN_KAIZUKA_PLACE_RE =
+  /(?:JR|西鉄|南海)?貝塚駅|貝塚市|貝塚線|貝塚IC|貝塚インター|貝塚警察署|貝塚病院/g;
 
 const NON_JOMON_ONLY_RE =
   /古墳|埴輪|はにわ|弥生|飛鳥時代|奈良時代|平安時代|鎌倉時代|室町時代|戦国|織田信長|豊臣秀吉|徳川家康|江戸時代|幕末|恐竜|化石|アンモナイト|マンモス/;
@@ -256,10 +259,12 @@ async function main() {
       if (!sourceName) sourceName = 'ニュース';
 
       const combined = `${cleanTitle} ${descRaw}`;
-      if (!JOMON_CORE_RE.test(combined)) continue;
+      const combinedForCore = combined.replace(MODERN_KAIZUKA_PLACE_RE, '');
+      const titleForCore = cleanTitle.replace(MODERN_KAIZUKA_PLACE_RE, '');
+      if (!JOMON_CORE_RE.test(combinedForCore)) continue;
       if (NOISE_RE.test(cleanTitle) || NOISE_RE.test(sourceName)) continue;
       // タイトルが非縄文時代のみで「縄文」関連語がタイトルにないものは除外
-      if (NON_JOMON_ONLY_RE.test(cleanTitle) && !JOMON_CORE_RE.test(cleanTitle)) continue;
+      if (NON_JOMON_ONLY_RE.test(cleanTitle) && !JOMON_CORE_RE.test(titleForCore)) continue;
       // 海外の貝塚・石器ニュース（縄文の言及がないもの）を除外
       if (/(?:中国|韓国|エジプト|ローマ|欧州|ヨーロッパ|アメリカ|メキシコ|ペルー|イスラエル|トルコ)/.test(cleanTitle) && !/縄文|日本/.test(cleanTitle)) continue;
 
