@@ -1033,7 +1033,7 @@
     "title": "福岡市科学館が遺跡をメタバース空間に再現！「バーチャル（メタバース）探検！縄文人の家に入ってみよう」開催",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6M3Q3SW8wb2x5NmlaRTdZUXl3a3Q2dkYzN25KYVNRSnBwQnROYUZuUy04Y3Z4UDVBWDJ5LXQtUmNjWmVad1BDS0VRazR4TTBKVV8yMWszRlNuVkZ6RGpOZXdYM09FZTVNZTZj?oc=5",
-    "source_name": "prtimes.com",
+    "source_name": "PR TIMES",
     "published_at": "2026-10-19",
     "category": "研究・分析",
     "prefecture": "福岡県",
@@ -1245,6 +1245,17 @@
     "category": "文化財・指定",
     "prefecture": "北海道",
     "region": "Hokkaido"
+  },
+  {
+    "id": "news-c474d2d41e73",
+    "title": "【佐賀市】8,000年前の縄文かごを現代に復元",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TbXJZamkyM0luYTRVWXotNVFqVDFxaTA5NEFPMm9yUG1oQnpwUXhRV3ZCejQteHd0V0xVY0dBVmM3MGl0dkkwemFfWUxYbGRHS05wZHlLWnRRU2t3S01vVUFaaWNJWEVxeWNF?oc=5",
+    "source_name": "PR TIMES",
+    "published_at": "2026-09-30",
+    "category": "研究・分析",
+    "prefecture": "佐賀県",
+    "region": "KyushuOkinawa"
   },
   {
     "id": "news-0bc0d6234f9f",
@@ -1607,16 +1618,5 @@
     "category": "文化財・指定",
     "prefecture": "青森県",
     "region": "Tohoku"
-  },
-  {
-    "id": "news-7bf340e0a11d",
-    "title": "福岡市科学館・企画展「タネとムシからはっけん！neo縄文」",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Hc0IwOHllWE90LVc4MjdVQWFMZHc5TGdtTFFpY2t3dTllcGxOb0M0X2xyS3VtWFJIdlVHSWd5bVczRjBpeWdURklSTXFKdXppQ0hBSllhQUlDQVJrLXplLXF5MlM?oc=5",
-    "source_name": "福岡市",
-    "published_at": "2026-08-25",
-    "category": "研究・分析",
-    "prefecture": "福岡県",
-    "region": "KyushuOkinawa"
   }
 ]

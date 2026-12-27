@@ -464,6 +464,22 @@
     "ai_verified_at": "2026-12-26"
   },
   {
+    "id": "evt-web-af7bd3ca9bbc",
+    "title": "第4回企画展「橘樹郡家跡発見30周年記念 橘樹官衙遺跡群と高津区の遺跡」関連イベント「史跡探訪 古代の橘樹をめぐる」",
+    "date_start": "2026-12-26",
+    "date_end": "2027-02-06",
+    "location_id": "1079",
+    "facility_name": "川崎市大山街道ふるさと館",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://www.furusatokan.info/archives/2080/index.html",
+    "category": "企画展",
+    "description": "第4回企画展「橘樹郡家跡発見30周年記念 橘樹官衙遺跡群と高津区の遺跡」関連イベント「史跡探訪 古代の橘樹をめぐる」",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-27"
+  },
+  {
     "id": "evt-web-fad55c9091b8",
     "title": "じょもじょもにてトーク＆ワークショップイベント「縄文のはじまり １万５千年前の暮らしを知ろう！」を開催します！",
     "date_start": "2026-12-26",
@@ -542,6 +558,22 @@
     "source": "official",
     "ai_verified": true,
     "ai_verified_at": "2026-12-26"
+  },
+  {
+    "id": "evt-web-fae4289386a3",
+    "title": "橘樹郡家発見30周年記念事業 令和8年度橘樹官衙遺跡群保存活用事業 第2・3回橘樹学連続講座「古代橘樹を知り、活用する！！」を開催します！",
+    "date_start": "2027-01-16",
+    "date_end": "2027-01-30",
+    "location_id": "1069",
+    "facility_name": "千年伊勢山台遺跡（国史跡 橘樹官衙遺跡群・橘樹歴史公園）",
+    "prefecture": "神奈川県",
+    "region": "Kanto",
+    "url": "https://www.city.kawasaki.jp/880/page/0000191633.html",
+    "category": "講演会",
+    "description": "川崎市教育委員会 : 橘樹郡家発見30周年記念事業　令和8年度橘樹官衙遺跡群保存活用事業　第2・3回橘樹学連続講座「古代橘樹を知り、活用する！！」を開催します！",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-27"
   },
   {
     "id": "evt-x-2128778998163673178",
@@ -651,6 +683,22 @@
     "source": "official",
     "ai_verified": true,
     "ai_verified_at": "2026-12-26"
+  },
+  {
+    "id": "evt-web-2d552ade98e2",
+    "title": "要申込み 募集中 郷土 第1回：令和9年1月30日（土曜日）、第2回：2月20日（土曜日）、いずれも午後2時～4時 考古学講座「江戸を考古学から探る」 モンチャレポイント",
+    "date_start": "2027-01-30",
+    "date_end": "2027-01-30",
+    "location_id": "1191",
+    "facility_name": "葛飾区郷土と天文の博物館",
+    "prefecture": "東京都",
+    "region": "Kanto",
+    "url": "https://www.museum.city.katsushika.lg.jp/event/2026/11/post-279.php",
+    "category": "講演会",
+    "description": "要申込み 募集中 郷土 第1回：令和9年1月30日（土曜日）、第2回：2月20日（土曜日）、いずれも午後2時～4時 考古学講座「江戸を考古学から探る」 モンチャレポイント付与対象",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-27"
   },
   {
     "id": "evt-web-dc76a62a9080",
