@@ -169,29 +169,49 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
       setLocError('お使いのブラウザは位置情報に対応していません。');
       return;
     }
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        const { latitude, longitude } = pos.coords;
-        const map = mapRef.current;
-        const L = leafletRef.current;
-        if (map && L) {
-          if (userMarkerRef.current) {
-            userMarkerRef.current.remove();
-          }
-          userMarkerRef.current = L.circleMarker([latitude, longitude], {
-            radius: 9,
-            fillColor: '#2563eb',
-            color: '#ffffff',
-            weight: 3,
-            fillOpacity: 0.95,
-          })
-            .bindTooltip('現在地')
-            .addTo(map);
-          map.flyTo([latitude, longitude], 10, { duration: 0.9 });
+
+    const onSuccess = (pos: GeolocationPosition) => {
+      const { latitude, longitude } = pos.coords;
+      const map = mapRef.current;
+      const L = leafletRef.current;
+      if (map && L) {
+        if (userMarkerRef.current) {
+          userMarkerRef.current.remove();
         }
+        userMarkerRef.current = L.circleMarker([latitude, longitude], {
+          radius: 9,
+          fillColor: '#2563eb',
+          color: '#ffffff',
+          weight: 3,
+          fillOpacity: 0.95,
+        })
+          .bindTooltip('現在地')
+          .addTo(map);
+        map.flyTo([latitude, longitude], 10, { duration: 0.9 });
+      }
+    };
+
+    const onFinalError = () => {
+      setLocError('現在地を取得できませんでした。ブラウザの位置情報設定をご確認ください。');
+    };
+
+    navigator.geolocation.getCurrentPosition(
+      onSuccess,
+      (err) => {
+        if (err.code === err.PERMISSION_DENIED) {
+          onFinalError();
+          return;
+        }
+        navigator.geolocation.getCurrentPosition(onSuccess, onFinalError, {
+          enableHighAccuracy: false,
+          maximumAge: 0,
+          timeout: 10000,
+        });
       },
-      () => {
-        setLocError('現在地を取得できませんでした。ブラウザの位置情報設定をご確認ください。');
+      {
+        enableHighAccuracy: true,
+        maximumAge: 0,
+        timeout: 12000,
       }
     );
   };

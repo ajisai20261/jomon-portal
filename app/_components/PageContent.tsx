@@ -322,6 +322,50 @@ export default function PageContent({
     return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   };
 
+  const requestFreshLocation = (keepSortOnError = false) => {
+    if (!navigator.geolocation) {
+      setLocationError("お使いのブラウザは位置情報に対応していません。");
+      if (!keepSortOnError) setSortByDistance(false);
+      setIsLocating(false);
+      return;
+    }
+    setIsLocating(true);
+    setLocationError("");
+
+    const onSuccess = (position: GeolocationPosition) => {
+      setUserLocation({ lat: position.coords.latitude, lng: position.coords.longitude });
+      setLocationError("");
+      setIsLocating(false);
+    };
+
+    const onFinalError = () => {
+      setLocationError("現在地を取得できませんでした。ブラウザの位置情報設定を確認してください。");
+      if (!keepSortOnError) setSortByDistance(false);
+      setIsLocating(false);
+    };
+
+    // 常にキャッシュを使わず最新GPSを取得（maximumAge: 0）。高精度でタイムアウトしたら通常精度へ自動フォールバック
+    navigator.geolocation.getCurrentPosition(
+      onSuccess,
+      (err) => {
+        if (err.code === err.PERMISSION_DENIED) {
+          onFinalError();
+          return;
+        }
+        navigator.geolocation.getCurrentPosition(onSuccess, onFinalError, {
+          enableHighAccuracy: false,
+          maximumAge: 0,
+          timeout: 10000,
+        });
+      },
+      {
+        enableHighAccuracy: true,
+        maximumAge: 0,
+        timeout: 12000,
+      }
+    );
+  };
+
   const handleToggleLocationSort = () => {
     const next = !sortByDistance;
     setSortByDistance(next);
@@ -329,27 +373,11 @@ export default function PageContent({
       setIsLocating(false);
       return;
     }
-    if (next && !userLocation) {
-      if (navigator.geolocation) {
-        setIsLocating(true);
-        navigator.geolocation.getCurrentPosition(
-          (position) => {
-            setUserLocation({ lat: position.coords.latitude, lng: position.coords.longitude });
-            setLocationError("");
-            setIsLocating(false);
-          },
-          () => {
-            setLocationError("現在地を取得できませんでした。ブラウザの設定を確認してください。");
-            setSortByDistance(false);
-            setIsLocating(false);
-          }
-        );
-      } else {
-        setLocationError("お使いのブラウザは位置情報に対応していません。");
-        setSortByDistance(false);
-        setIsLocating(false);
-      }
-    }
+    requestFreshLocation(false);
+  };
+
+  const handleRefreshLocation = () => {
+    requestFreshLocation(true);
   };
 
   const hasActiveFilters =
@@ -874,6 +902,16 @@ export default function PageContent({
                 >
                   {isLocating ? "📍 取得中…" : sortByDistance ? "📍 近くの遺跡 ✓" : "📍 近くの遺跡"}
                 </button>
+                {sortByDistance && !isLocating && (
+                  <button
+                    type="button"
+                    onClick={handleRefreshLocation}
+                    className={styles.quickTagBtn}
+                    title="現在地を最新のGPS情報で再取得します"
+                  >
+                    🔄 現在地を更新
+                  </button>
+                )}
                 {QUICK_TAGS.map((item) => {
                   const active = selectedType === item.key;
                   return (
