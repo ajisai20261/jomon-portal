@@ -701,6 +701,26 @@ export default function AdminPage() {
             >
               Login
             </button>
+
+            <div style={{ marginTop: "18px", paddingTop: "16px", borderTop: "1px dashed #e5e7eb" }}>
+              <button
+                type="button"
+                onClick={handleToggleExcludeTracking}
+                style={{
+                  width: "100%",
+                  padding: "10px 12px",
+                  backgroundColor: excludeTracking ? "#15803d" : "#fffbeb",
+                  color: excludeTracking ? "#fff" : "#92400e",
+                  border: excludeTracking ? "1.5px solid #15803d" : "1.5px solid #d97706",
+                  borderRadius: "8px",
+                  fontSize: "13.5px",
+                  fontWeight: 700,
+                  cursor: "pointer",
+                }}
+              >
+                {excludeTracking ? "🚫 この端末を計測除外中（GA4/解析）" : "📊 この端末を計測除外する（GA4/解析）"}
+              </button>
+            </div>
           </div>
         </div>
 
