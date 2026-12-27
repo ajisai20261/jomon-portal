@@ -1,0 +1,252 @@
+/**
+ * Jomon Portal - Google Maps Places API (New) Unregistered Jomon Spot Discoverer
+ *
+ * Google Maps Platform の Places API (New) Text Search (Pro) を使用し、
+ * 無料枠（月 5,000 回まで0円）の範囲内で、Googleマップに実在する縄文スポット
+ * （貝塚・縄文遺跡・史跡碑・説明板）を抽出し、既存 facilities.json と自動名寄せします。
+ *
+ * 安全設計:
+ *   - X-Goog-FieldMask を Pro 枠の最小フィールドのみに厳格制限（Enterprise課金なし）
+ *   - ハード上限 --max-calls（デフォルト 120回）を超えたら即停止
+ *
+ * 使い方:
+ *   node scripts/discover-places-from-gmaps.mjs --pref 神奈川県 --dry-run
+ *   node scripts/discover-places-from-gmaps.mjs --pref 神奈川県 --max-calls 100
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT = path.join(__dirname, '..');
+const FAC_PATH = path.join(ROOT, 'app', 'data', 'facilities.json');
+const ENV_LOCAL_PATH = path.join(ROOT, '.env.local');
+
+function loadEnvKey() {
+  if (process.env.GOOGLE_MAPS_API_KEY) return process.env.GOOGLE_MAPS_API_KEY.trim();
+  if (fs.existsSync(ENV_LOCAL_PATH)) {
+    const lines = fs.readFileSync(ENV_LOCAL_PATH, 'utf8').split(/\r?\n/);
+    for (const l of lines) {
+      const m = l.match(/^GOOGLE_MAPS_API_KEY=(.+)$/);
+      if (m) return m[1].trim().replace(/^['"]|['"]$/g, '');
+    }
+  }
+  return '';
+}
+
+function getArg(flag, fallback) {
+  const idx = process.argv.indexOf(flag);
+  return idx >= 0 && process.argv[idx + 1] ? process.argv[idx + 1] : fallback;
+}
+
+const PREF = getArg('--pref', '神奈川県');
+const MAX_CALLS = Math.min(300, Math.max(1, parseInt(getArg('--max-calls', '120'), 10)));
+const IS_DRY_RUN = process.argv.includes('--dry-run');
+const OUT_DIR = getArg('--out-dir', path.join(ROOT, 'data'));
+
+// 神奈川県の市・エリア単位クエリ（約78コール＝無料枠5,000回の約1.5%）
+const PREF_AREAS = {
+  神奈川県: [
+    '横浜市鶴見区', '横浜市神奈川区', '横浜市西区・中区', '横浜市南区・港南区',
+    '横浜市保土ケ谷区・旭区', '横浜市磯子区・金沢区', '横浜市港北区', '横浜市緑区・青葉区',
+    '横浜市都筑区', '横浜市戸塚区・栄区・泉区・瀬谷区',
+    '川崎市川崎区・幸区・中原区', '川崎市高津区・宮前区', '川崎市多摩区・麻生区',
+    '横須賀市', '鎌倉市・逗子市・葉山町', '三浦市',
+    '相模原市緑区', '相模原市中央区・南区',
+    '藤沢市', '茅ヶ崎市・寒川町', '平塚市・大磯町・二宮町',
+    '秦野市・伊勢原市', '厚木市・愛川町・清川村', '大和市・座間市・海老名市・綾瀬市',
+    '小田原市・南足柄市・箱根町・湯河原町・山北町',
+  ],
+  東京都: [
+    '大田区・品川区', '目黒区・世田谷区', '渋谷区・港区・千代田区・中央区',
+    '新宿区・文京区・台東区', '豊島区・北区', '板橋区', '練馬区',
+    '杉並区・中野区', '荒川区・足立区・葛飾区・江戸川区・墨田区・江東区',
+    '武蔵野市・三鷹市・調布市・狛江市', '府中市・小金井市・国分寺市・国立市',
+    '西東京市・小平市・東久留米市・清瀬市・東村山市',
+    '立川市・昭島市・東大和市・武蔵村山市',
+    '八王子市', '町田市', '日野市・多摩市・稲城市',
+    '青梅市・福生市・羽村市・あきる野市・瑞穂町・日の出町・檜原村・奥多摩町',
+    '伊豆大島・新島・神津島・三宅島・八丈島',
+  ],
+};
+
+const KEYWORDS = ['貝塚', '縄文 遺跡', '石器時代 遺跡'];
+
+// Pro 枠（月5,000回まで無料）に収まる最小フィールドのみ指定
+const FIELD_MASK = [
+  'places.id',
+  'places.displayName',
+  'places.formattedAddress',
+  'places.location',
+  'places.types',
+  'places.googleMapsUri',
+].join(',');
+
+function normName(s) {
+  return String(s || '')
+    .replace(/（[^）]*）|\([^)]*\)/g, '')
+    .replace(/^(?:国指定史跡|国史跡|県指定史跡|市指定史跡|町指定史跡|神奈川県指定史跡|横浜市指定史跡|横浜市登録地域史跡|川崎市指定史跡|横須賀市指定史跡|三浦市指定史跡|藤沢市指定史跡|伊勢原市指定史跡|史跡)[\s　]*/g, '')
+    .replace(/[\s　・\-ー―]/g, '')
+    .toLowerCase();
+}
+
+function isLikelyJomonPlace(place) {
+  const name = place.displayName?.text || '';
+  const addr = place.formattedAddress || '';
+  if (!addr.includes(PREF)) return false;
+  // 飲食店・店舗・駅・学校単体・古墳単体・城跡等のノイズを除外
+  const strongJomon = /貝塚|縄文|石器時代|環状列石|ストーンサークル|竪穴住居|敷石住居|土偶|土器/.test(name);
+  const weakSite = /遺跡|史跡|洞窟|洞穴|岩陰|博物館|資料館|考古館|埋蔵文化財/.test(name);
+  const noise = /古墳|城跡|城址|駅$|バス停|小学校|中学校|高等学校|大学$|神社$|寺$|食堂|ラーメン|カフェ|喫茶|居酒屋|ホテル|旅館|マンション|ハイツ|コーポ|駐車場|コインパーキング|コンビニ|スーパー|病院|クリニック|薬局|美容室|郵便局|銀行|自治会館|公民館|保育園|幼稚園/.test(name);
+  if (noise && !strongJomon) return false;
+  return strongJomon || weakSite;
+}
+
+async function searchTextPlaces(query, apiKey) {
+  const res = await fetch('https://places.googleapis.com/v1/places:searchText', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Goog-Api-Key': apiKey,
+      'X-Goog-FieldMask': FIELD_MASK,
+    },
+    body: JSON.stringify({
+      textQuery: query,
+      languageCode: 'ja',
+      regionCode: 'JP',
+      maxResultCount: 20,
+    }),
+  });
+  if (!res.ok) {
+    const errText = await res.text().catch(() => '');
+    throw new Error(`HTTP ${res.status}: ${errText.slice(0, 240)}`);
+  }
+  const data = await res.json();
+  return data.places || [];
+}
+
+async function main() {
+  const areas = PREF_AREAS[PREF] || [PREF];
+  const queries = [];
+  for (const area of areas) {
+    for (const kw of KEYWORDS) {
+      queries.push(`${PREF} ${area} ${kw}`);
+    }
+  }
+
+  console.log(`[GMAPS] Target: ${PREF} | Planned queries: ${queries.length} | Hard cap: ${MAX_CALLS}`);
+  if (IS_DRY_RUN) {
+    console.log('[GMAPS] Dry-run mode (0 API calls). Sample queries:');
+    queries.slice(0, 10).forEach((q, i) => console.log(`  ${i + 1}. ${q}`));
+    return;
+  }
+
+  const apiKey = loadEnvKey();
+  if (!apiKey) {
+    console.error('[GMAPS] GOOGLE_MAPS_API_KEY が .env.local または環境変数に設定されていません。');
+    process.exit(1);
+  }
+
+  const facilities = JSON.parse(fs.readFileSync(FAC_PATH, 'utf8'));
+  const prefFacs = facilities.filter((f) => f.prefecture === PREF);
+  const existingNorms = new Set(prefFacs.map((f) => normName(f.name)));
+
+  const placeMap = new Map();
+  let calls = 0;
+
+  for (const q of queries) {
+    if (calls >= MAX_CALLS) {
+      console.log(`[GMAPS] Hard cap (${MAX_CALLS}) reached. Stopping.`);
+      break;
+    }
+    calls++;
+    try {
+      const places = await searchTextPlaces(q, apiKey);
+      for (const p of places) {
+        if (!p.id || placeMap.has(p.id)) continue;
+        if (!isLikelyJomonPlace(p)) continue;
+        placeMap.set(p.id, { ...p, matchedQuery: q });
+      }
+      process.stdout.write(`  [${calls}/${Math.min(queries.length, MAX_CALLS)}] ${q} -> ${places.length} raw (unique kept: ${placeMap.size})\n`);
+    } catch (err) {
+      console.error(`  [ERR] ${q} -> ${err.message}`);
+      if (String(err.message).includes('HTTP 403') || String(err.message).includes('HTTP 400')) {
+        console.error('[GMAPS] API認証または権限エラーのため中断します。');
+        break;
+      }
+    }
+    await new Promise((r) => setTimeout(r, 120));
+  }
+
+  // 既存施設と名寄せ（名称一致 or 座標250m以内）
+  const unregistered = [];
+  const alreadyRegistered = [];
+
+  for (const p of placeMap.values()) {
+    const name = p.displayName?.text || '';
+    const nn = normName(name);
+    const lat = p.location?.latitude ?? null;
+    const lng = p.location?.longitude ?? null;
+
+    const hit = prefFacs.find((f) => {
+      const fn = normName(f.name);
+      if (fn === nn || (nn.length >= 4 && fn.includes(nn)) || (fn.length >= 4 && nn.includes(fn))) return true;
+      if (lat && lng && typeof f.lat === 'number' && typeof f.lng === 'number') {
+        const dLat = (lat - f.lat) * 111000;
+        const dLng = (lng - f.lng) * 91000;
+        if (Math.hypot(dLat, dLng) < 250) return true;
+      }
+      return false;
+    });
+
+    const record = {
+      name,
+      address: (p.formattedAddress || '').replace(/^日本、〒\d{3}-\d{4}\s*/, ''),
+      lat: lat ? Number(lat.toFixed(5)) : null,
+      lng: lng ? Number(lng.toFixed(5)) : null,
+      googleMapsUri: p.googleMapsUri || '',
+      types: p.types || [],
+      matchedQuery: p.matchedQuery,
+    };
+
+    if (hit) {
+      alreadyRegistered.push({ ...record, matchedId: hit.id, matchedName: hit.name });
+    } else {
+      unregistered.push(record);
+    }
+  }
+
+  unregistered.sort((a, b) => a.address.localeCompare(b.address, 'ja') || a.name.localeCompare(b.name, 'ja'));
+
+  if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
+  const slugMap = { 神奈川県: 'kanagawa', 東京都: 'tokyo', 千葉県: 'chiba', 埼玉県: 'saitama', 長野県: 'nagano', 青森県: 'aomori', 北海道: 'hokkaido' };
+  const slug = slugMap[PREF] || 'pref';
+  const outJson = path.join(OUT_DIR, `gmaps_${slug}_unregistered.json`);
+  fs.writeFileSync(
+    outJson,
+    JSON.stringify(
+      {
+        prefecture: PREF,
+        apiCallsUsed: calls,
+        totalUniquePlaces: placeMap.size,
+        alreadyRegisteredCount: alreadyRegistered.length,
+        unregisteredCount: unregistered.length,
+        unregistered,
+        alreadyRegistered,
+      },
+      null,
+      2
+    ),
+    'utf8'
+  );
+
+  console.log(`\n[GMAPS] DONE! API calls=${calls} | Unique Jomon candidates=${placeMap.size} | Already registered=${alreadyRegistered.length} | Unregistered NEW=${unregistered.length}`);
+  console.log(`[GMAPS] Saved: ${outJson}`);
+}
+
+main().catch((err) => {
+  console.error('[GMAPS] Fatal:', err);
+  process.exit(1);
+});
