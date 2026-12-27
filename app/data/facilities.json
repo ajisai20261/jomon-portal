@@ -2512,10 +2512,7 @@
     "lat": 34.9856,
     "lng": 135.9058,
     "access": {
-      "train": "京阪石山坂本線「粟津駅」下車、東へ徒歩約10分",
-      "bus": "なし",
-      "car": "名神高速道路「瀬田西IC」から約10分",
-      "rank": "C"
+      "info": "現地非公開（出土品は「大津市歴史博物館」等で収蔵・展示）"
     },
     "copy": "琵琶湖に眠る縄文の食卓",
     "userApproved": true,
@@ -3681,10 +3678,7 @@
     "lat": 40.8477,
     "lng": 141.2018,
     "access": {
-      "train": "野辺地町立歴史民俗資料館は「野辺地駅」から車・タクシー約5分または徒歩約20分（東北町歴史民俗資料館は「上北町駅」から徒歩約20分）",
-      "bus": "",
-      "car": "野辺地町立歴史民俗資料館は青森自動車道「青森東IC」から車で約60分（駐車場あり）",
-      "rank": "C"
+      "info": "現地非公開（出土品28点は「野辺地町立歴史民俗資料館」で公開展示）"
     },
     "copy": "旧石器から縄文へ架ける神子柴・長者久保文化",
     "name_en": "Chojakubo Site",
@@ -4073,10 +4067,7 @@
     "lat": 35.5384,
     "lng": 139.5536,
     "access": {
-      "train": "遺跡跡地は横浜市都筑区見花山周辺（※現地は宅地化されているため、出土品が展示されている横浜市歴史博物館での見学を推奨）",
-      "bus": "",
-      "car": "横浜市都筑区・港北ニュータウンエリア（※見学は横浜市歴史博物館を推奨）",
-      "rank": "B"
+      "info": "現地非公開（出土品は「横浜市歴史博物館」「東京国立博物館」等で収蔵・展示）"
     },
     "copy": "約3千点の草創期資料が出土した横浜の原点",
     "name_en": "Hanamiyama Site",
@@ -6017,7 +6008,6 @@
     "thumbnail": "/images/survivor-icons/unique_rekihaku_jomon_v2.png",
     "tags": [
       "土偶",
-      "土器",
       "石棒",
       "ジオラマ"
     ],
@@ -6052,9 +6042,8 @@
     "thumbnail": "/images/survivor-icons/unique_kyuhaku_sea_exchange.png",
     "tags": [
       "土偶",
-      "土器",
-      "石器",
-      "漆器"
+      "漆器",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6154,10 +6143,9 @@
     "url": "https://www.thm.pref.miyagi.jp/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
+      "重要文化財",
       "貝塚",
-      "土器",
-      "骨角器",
-      "重要文化財"
+      "骨角器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6189,12 +6177,9 @@
     "url": "https://www.akihaku.jp/",
     "thumbnail": "/images/survivor-icons/unique_akita_chukodoki_v2.png",
     "tags": [
-      "土器",
-      "石器",
-      "土偶",
-      "竪穴住居",
       "重要文化財",
-      "入館無料"
+      "土偶",
+      "竪穴住居"
     ],
     "facilityType": "museum",
     "access": {
@@ -6228,8 +6213,7 @@
     "tags": [
       "国宝",
       "土偶",
-      "土器",
-      "石器"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6262,10 +6246,8 @@
     "thumbnail": "/images/survivor-icons/unique_mahoron_excavation.png",
     "tags": [
       "重要文化財",
-      "土器",
       "竪穴住居",
-      "体験可",
-      "入館無料"
+      "体験可"
     ],
     "facilityType": "maibun",
     "access": {
@@ -6297,10 +6279,9 @@
     "url": "https://grekisi.pref.gunma.jp/",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
       "土偶",
       "装身具",
-      "石器"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6402,9 +6383,7 @@
     "tags": [
       "重要文化財",
       "土偶",
-      "貝塚",
-      "石器",
-      "入館無料"
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -6437,7 +6416,6 @@
     "thumbnail": "/images/survivor-icons/unique_nagano_domen.png",
     "tags": [
       "土偶",
-      "土器",
       "竪穴住居",
       "ジオラマ"
     ],
@@ -6471,8 +6449,6 @@
     "url": "https://www.ishikawa-maibun.net/",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
-      "石器",
       "竪穴住居",
       "体験可",
       "入館無料"
@@ -6509,7 +6485,6 @@
     "tags": [
       "重要文化財",
       "貝塚",
-      "土器",
       "入館無料"
     ],
     "facilityType": "maibun",
@@ -6543,9 +6518,8 @@
     "thumbnail": "/images/survivor-icons/unique_ikawazu_dogu.png",
     "tags": [
       "貝塚",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6611,10 +6585,9 @@
     "url": "https://www.kyoto-arc.or.jp/museum/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
       "竪穴住居",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6678,10 +6651,9 @@
     "url": "https://kyureki.jp/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "骨角器",
       "木製品",
-      "骨角器"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -6747,7 +6719,6 @@
     "thumbnail": "/images/survivor-icons/unique_okinawa_shell_bracelet.png",
     "tags": [
       "貝塚",
-      "土器",
       "装身具",
       "ジオラマ"
     ],
@@ -6781,10 +6752,9 @@
     "url": "https://www.city.sapporo.jp/s356/8607.html",
     "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
-      "土器",
-      "石器",
       "ジオラマ",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -6816,8 +6786,6 @@
     "url": "https://www.city.sapporo.jp/s356/138472.html",
     "thumbnail": "/images/survivor-icons/unique_okadama_amber_beads_v2.png",
     "tags": [
-      "土器",
-      "石器",
       "ジオラマ",
       "体験可",
       "入館無料"
@@ -6955,7 +6923,6 @@
     "thumbnail": "/images/survivor-icons/unique_mimizuku_dogu.png",
     "tags": [
       "土偶",
-      "土器",
       "体験可",
       "入館無料"
     ],
@@ -6991,9 +6958,7 @@
     "tags": [
       "土偶",
       "貝塚",
-      "土器",
-      "骨角器",
-      "入館無料"
+      "骨角器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7026,10 +6991,8 @@
     "thumbnail": "/images/survivor-icons/unique_tochigi_tomozo_dogu_v3.png",
     "tags": [
       "土偶",
-      "土器",
       "装身具",
-      "体験可",
-      "入館無料"
+      "体験可"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7061,9 +7024,7 @@
     "url": "https://gunmaibun.org/excavation",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
       "土偶",
-      "石器",
       "体験可",
       "入館無料"
     ],
@@ -7133,7 +7094,6 @@
     "tags": [
       "土偶",
       "貝塚",
-      "土器",
       "入館無料"
     ],
     "facilityType": "maibun",
@@ -7234,11 +7194,8 @@
     "thumbnail": "/images/survivor-icons/landmark_jade_workshop.png",
     "tags": [
       "土偶",
-      "土器",
       "漆器",
-      "装身具",
-      "体験可",
-      "入館無料"
+      "装身具"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7272,9 +7229,7 @@
     "tags": [
       "土偶",
       "装身具",
-      "土器",
-      "体験可",
-      "入館無料"
+      "体験可"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7307,7 +7262,6 @@
     "thumbnail": "/images/survivor-icons/unique_goshono_earth_roof.png",
     "tags": [
       "竪穴住居",
-      "土器",
       "体験可",
       "入館無料"
     ],
@@ -7442,9 +7396,7 @@
     "url": "https://www.smaibun.jp/",
     "thumbnail": "/images/survivor-icons/unique_rekihaku_jomon_v2.png",
     "tags": [
-      "土器",
       "土偶",
-      "石器",
       "体験可",
       "入館無料"
     ],
@@ -7613,8 +7565,6 @@
     "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "貝塚",
-      "土器",
-      "石器",
       "体験可",
       "入館無料"
     ],
@@ -7649,11 +7599,8 @@
     "thumbnail": "/images/survivor-icons/unique_kobe_oshigatamon_dogu.png",
     "tags": [
       "土偶",
-      "土器",
       "石棒",
-      "石器",
-      "体験可",
-      "入館無料"
+      "体験可"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7718,11 +7665,9 @@
     "url": "https://www.pref.tottori.lg.jp/223752.htm",
     "thumbnail": "/images/survivor-icons/unique_tottori_long_canoe.png",
     "tags": [
-      "木製品",
-      "土器",
       "竪穴住居",
-      "体験可",
-      "入館無料"
+      "木製品",
+      "体験可"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7821,10 +7766,9 @@
     "url": "https://www.city.okayama.jp/kurashi/0000005659.html",
     "thumbnail": "/images/survivor-icons/unique_mahoron_excavation.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7856,10 +7800,9 @@
     "url": "https://www.kurashiki-oky.ed.jp/lpk-maizo-bunkazai-c/index_2_2_2.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7891,10 +7834,9 @@
     "url": "https://www.pref.tokushima.lg.jp/rekishiru",
     "thumbnail": "/images/survivor-icons/unique_rekihaku_jomon_v2.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -7991,7 +7933,6 @@
     "url": "https://www.pref.oita.jp/site/maizobunka/",
     "thumbnail": "/images/survivor-icons/unique_oita_doki_wall_bag_v2.png",
     "tags": [
-      "土器",
       "木製品",
       "体験可",
       "入館無料"
@@ -8096,9 +8037,7 @@
     "tags": [
       "貝塚",
       "装身具",
-      "ジオラマ",
-      "体験可",
-      "入館無料"
+      "ジオラマ"
     ],
     "facilityType": "maibun",
     "access": {
@@ -8164,7 +8103,6 @@
     "url": "https://www.town.imakane.lg.jp/pirika/cat629/post.html",
     "thumbnail": "/images/survivor-icons/unique_sanukite.png",
     "tags": [
-      "石器",
       "重要文化財",
       "体験可",
       "入館無料"
@@ -8200,9 +8138,8 @@
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土偶",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -8301,10 +8238,9 @@
     "url": "https://www.town.fukushima.hokkaido.jp/kyouiku/shisetsu/chiroppu/",
     "thumbnail": "/images/survivor-icons/unique_yonago_shark_tooth.png",
     "tags": [
-      "土器",
-      "石器",
       "骨角器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -8862,7 +8798,6 @@
     "thumbnail": "/images/survivor-icons/unique_shirataki_obsidian.png",
     "tags": [
       "国宝",
-      "石器",
       "黒曜石",
       "体験可"
     ],
@@ -9327,8 +9262,7 @@
     "tags": [
       "重要文化財",
       "土偶",
-      "漆器",
-      "石器"
+      "漆器"
     ],
     "facilityType": "museum",
     "access": {
@@ -9496,7 +9430,6 @@
     "thumbnail": "/images/survivor-icons/unique_misawa_oldest_dogu.png",
     "tags": [
       "土偶",
-      "土器",
       "体験可",
       "入館無料"
     ],
@@ -9530,7 +9463,6 @@
     "url": "https://www.r-kk.com/",
     "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
-      "土器",
       "竪穴住居",
       "ジオラマ",
       "入館無料"
@@ -9633,10 +9565,9 @@
     "url": "https://www.city.rikuzentakata.iwate.jp/soshiki/kyouikusoumuka/hakubutsukan/riyouannai/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -9869,9 +9800,8 @@
     "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "tags": [
       "環状列石",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -10039,9 +9969,8 @@
     "thumbnail": "/images/survivor-icons/unique_ishinomaki_ganban.png",
     "tags": [
       "重要文化財",
-      "貝塚",
       "土偶",
-      "石棒"
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -10107,9 +10036,8 @@
     "url": "https://www.sendai-jomon.jp/",
     "thumbnail": "/images/survivor-icons/unique_sendai_jomon_mori.png",
     "tags": [
-      "竪穴住居",
-      "土器",
       "土偶",
+      "竪穴住居",
       "体験可"
     ],
     "facilityType": "park",
@@ -10150,9 +10078,8 @@
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -10185,9 +10112,8 @@
     "thumbnail": "/images/survivor-icons/unique_yamagata_keppatu_dogu_v2.png",
     "tags": [
       "土偶",
-      "土器",
-      "入館無料",
-      "平日のみ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -10220,7 +10146,6 @@
     "thumbnail": "/images/survivor-icons/hut_v2.png",
     "tags": [
       "竪穴住居",
-      "土器",
       "体験可",
       "入館無料"
     ],
@@ -10289,9 +10214,8 @@
     "thumbnail": "/images/survivor-icons/unique_fukushima_sanganji_bone.png",
     "tags": [
       "貝塚",
-      "骨角器",
-      "土器",
-      "竪穴住居"
+      "竪穴住居",
+      "骨角器"
     ],
     "facilityType": "museum",
     "access": {
@@ -10498,10 +10422,9 @@
     "url": "https://rekishikan-ibk.jp/exhibition/permanent/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "貝塚",
       "土偶",
-      "土器",
-      "石器"
+      "貝塚",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -10566,9 +10489,8 @@
     "url": "https://www.city.inashiki.lg.jp/page/page000756.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "貝塚",
       "土偶",
-      "土器",
+      "貝塚",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -10634,9 +10556,8 @@
     "thumbnail": "/images/survivor-icons/unique_kashima_kataoka_dogu_v3.png",
     "tags": [
       "土偶",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -10804,9 +10725,8 @@
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
       "土偶",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -10873,9 +10793,8 @@
     "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
       "土偶",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -11075,8 +10994,7 @@
     "tags": [
       "重要文化財",
       "土偶",
-      "土器",
-      "石器"
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -11142,8 +11060,7 @@
     "tags": [
       "重要文化財",
       "土偶",
-      "土器",
-      "石器"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -11276,9 +11193,8 @@
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -11440,11 +11356,9 @@
     "url": "https://www.city.funabashi.lg.jp/soshiki/140000/140300/140338/index.html",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png",
     "tags": [
-      "貝塚",
+      "休館中",
       "土偶",
-      "土器",
-      "石器",
-      "休館中"
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -11544,7 +11458,6 @@
     "tags": [
       "重要文化財",
       "土偶",
-      "土器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -11674,9 +11587,8 @@
     "thumbnail": "/images/survivor-icons/unique_chofu_shimofuda_earring.png",
     "tags": [
       "重要文化財",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -12301,9 +12213,8 @@
     "thumbnail": "/images/survivor-icons/unique_minamialps_ravi_dogu_v3.png",
     "tags": [
       "重要文化財",
-      "黒曜石",
       "土偶",
-      "土器"
+      "黒曜石"
     ],
     "facilityType": "museum",
     "access": {
@@ -12963,7 +12874,6 @@
     "tags": [
       "重要文化財",
       "火焔型土器",
-      "土器",
       "入館無料"
     ],
     "facilityType": "maibun",
@@ -12998,7 +12908,6 @@
     "tags": [
       "重要文化財",
       "火焔型土器",
-      "土器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -13033,7 +12942,6 @@
     "tags": [
       "火焔型土器",
       "土偶",
-      "土器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -13435,7 +13343,6 @@
     "tags": [
       "重要文化財",
       "石棒",
-      "土器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -13697,9 +13604,8 @@
     "url": "https://www.town.nagaizumi.lg.jp/soshiki/syogai/200/1177.html",
     "thumbnail": "/images/survivor-icons/unique_nagaizumi_ganmen_doki_v3.png",
     "tags": [
-      "石棒",
       "土偶",
-      "土器",
+      "石棒",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -14256,9 +14162,8 @@
     "thumbnail": "/images/survivor-icons/unique_osaka_yamagata_dogu_v4.png",
     "tags": [
       "重要文化財",
-      "貝塚",
       "土偶",
-      "土器"
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -23002,11 +22907,9 @@
     "url": "https://www.kansai-u.ac.jp/Museum/",
     "thumbnail": "/images/survivor-icons/kinki_737_kansai_ketsujo.png",
     "tags": [
-      "土器",
-      "装身具",
       "重要文化財",
-      "入館無料",
-      "駅チカ"
+      "装身具",
+      "入館無料"
     ],
     "facilityType": "museum",
     "lat": 34.769669,
@@ -23056,10 +22959,9 @@
     "url": "https://www.city.kashiwara.lg.jp/docs/2014082800227/",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.573044,
@@ -23084,10 +22986,9 @@
     "url": "https://www.shijonawate-rekishi.jp/",
     "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "入館無料",
-      "体験可"
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.736843,
@@ -23112,11 +23013,9 @@
     "url": "https://www.city.osaka-izumi.lg.jp/kakukano/syougaibu/bunkaisan/bunkazai_facilities/izumishi_izuminokuni_rekishikan/rekishikan.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "旧石器",
-      "入館無料",
-      "体験可"
+      "入館無料"
     ],
     "facilityType": "museum",
     "lat": 34.449062,
@@ -23195,10 +23094,9 @@
     "url": "https://itami-im.jp/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.782654,
@@ -23223,10 +23121,9 @@
     "url": "https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1037443/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.714664,
@@ -23251,11 +23148,9 @@
     "url": "https://www.city.kawanishi.hyogo.jp/shiseijoho/shokai/kankouannai/1003058/1018400/index.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "旧石器",
-      "入館無料",
-      "体験可"
+      "入館無料"
     ],
     "facilityType": "museum",
     "lat": 34.819714,
@@ -23280,10 +23175,9 @@
     "url": "https://www.city.ono.hyogo.jp/sisetu/kokokan.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "石器",
-      "土器",
       "体験可",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.843227,
@@ -23308,10 +23202,9 @@
     "url": "https://www.city.shiso.lg.jp/soshiki/kyoikuiinkai/rekishishiryokan/index.html",
     "thumbnail": "/images/survivor-icons/kinki_748_shiso_spiral.png",
     "tags": [
-      "土器",
-      "石器",
       "竪穴住居",
-      "体験可"
+      "体験可",
+      "土器"
     ],
     "facilityType": "both",
     "lat": 35.183117,
@@ -23336,10 +23229,9 @@
     "url": "https://www.city.tatsuno.lg.jp/soshiki/1041/gyomu/3/4413.html",
     "thumbnail": "/images/survivor-icons/landmark_shrine.png",
     "tags": [
-      "土器",
-      "石器",
       "石棒",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "maibun",
     "lat": 34.926277,
@@ -23364,10 +23256,9 @@
     "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "入館無料",
-      "体験可"
+      "土器"
     ],
     "facilityType": "maibun",
     "lat": 34.813251,
@@ -23392,10 +23283,9 @@
     "url": "https://www.city.asago.hyogo.jp/site/kyoiku/1412.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "入館無料",
-      "体験可"
+      "土器"
     ],
     "facilityType": "maibun",
     "lat": 35.304977,
@@ -23473,11 +23363,9 @@
     "url": "https://www.city.katsuragi.nara.jp/soshiki/rekishihakubutsukan/3/2146.html",
     "thumbnail": "/images/survivor-icons/kinki_754_katsuragi_sanukite.png",
     "tags": [
-      "土器",
-      "石器",
       "石棒",
-      "指定文化財",
-      "駅チカ"
+      "駅チカ",
+      "指定文化財"
     ],
     "facilityType": "museum",
     "lat": 34.477093,
@@ -23664,10 +23552,9 @@
     "url": "https://www.city.iwade.lg.jp/soshiki/22/1954.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "入館無料",
-      "体験可"
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.289612,
@@ -23720,10 +23607,8 @@
     "thumbnail": "/images/survivor-icons/kinki_763_aiya_dogu.png",
     "tags": [
       "土偶",
-      "土器",
       "丸木舟",
-      "漆器",
-      "入館無料"
+      "漆器"
     ],
     "facilityType": "maibun",
     "lat": 34.972923,
@@ -23749,9 +23634,8 @@
     "thumbnail": "/images/survivor-icons/kinki_764_maibara_kappa.png",
     "tags": [
       "土偶",
-      "土器",
-      "石器",
-      "指定文化財"
+      "指定文化財",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 35.382481,
@@ -23854,10 +23738,9 @@
     "url": "https://www.city.ayabe.lg.jp/0000002176.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 35.311008,
@@ -23943,12 +23826,9 @@
     "url": "https://www.city.yokkaichi.mie.jp/museum/museum01/pg379.html",
     "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
-      "土器",
-      "石器",
       "竪穴住居",
-      "入館無料",
-      "駅チカ",
-      "体験可"
+      "体験可",
+      "入館無料"
     ],
     "facilityType": "museum",
     "lat": 34.968193,
@@ -24026,10 +23906,9 @@
     "url": "https://www.city.nabari.lg.jp/s061/010/020/050/20150417120351.html",
     "thumbnail": "/images/survivor-icons/kinki_774_nabari_domen.png",
     "tags": [
-      "土器",
       "土偶",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.598503,
@@ -24054,10 +23933,9 @@
     "url": "https://isehaku.city.ise.mie.jp/",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "駅チカ",
-      "体験可"
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.487484,
@@ -24109,10 +23987,9 @@
     "url": "https://www.city.shima.mie.jp/kakuka/kyouiku/syogaigakusyusportska/shimashirekishiminzokushiryokannogoannai/1454319968938.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "lat": 34.374275,
@@ -24163,10 +24040,9 @@
     "url": "https://www.town.kotoura.tottori.jp/docs/2012121900419/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -24191,11 +24067,9 @@
     "url": "https://www.yakumotatu-fudokinooka.jp/",
     "thumbnail": "/images/survivor-icons/landmark_village_v2.png",
     "tags": [
-      "土器",
-      "石器",
+      "重要文化財",
       "竪穴住居",
-      "体験可",
-      "重要文化財"
+      "体験可"
     ],
     "facilityType": "both",
     "access": {
@@ -24273,10 +24147,9 @@
     "url": "https://www.town.okinoshima.shimane.jp/soshiki/gokashisho/gyomu/2/2301.html",
     "thumbnail": "/images/survivor-icons/cs_783_oki_canoe.png",
     "tags": [
-      "黒曜石",
       "丸木舟",
-      "土器",
-      "石器"
+      "黒曜石",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -24327,10 +24200,9 @@
     "url": "https://www.city.hamada.shimane.jp/www/contents/1001000002474/index.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "黒曜石",
-      "要予約"
+      "要予約",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -24409,11 +24281,9 @@
     "url": "https://www.city.maniwa.lg.jp/site/hiruhaku/",
     "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
     "tags": [
-      "土器",
-      "石器",
-      "旧石器",
+      "竪穴住居",
       "装身具",
-      "竪穴住居"
+      "旧石器"
     ],
     "facilityType": "museum",
     "access": {
@@ -24438,10 +24308,9 @@
     "url": "https://www.city.soja.okayama.jp/soshiki/26/3740.html",
     "thumbnail": "/images/survivor-icons/cs_789_soja_pottery.png",
     "tags": [
-      "土器",
-      "石器",
+      "平日のみ",
       "入館無料",
-      "平日のみ"
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -24466,10 +24335,8 @@
     "url": "https://www.city.ibara.okayama.jp/site/mahoroba/",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
-      "土器",
-      "石器",
-      "入館無料",
       "体験可",
+      "入館無料",
       "駅チカ"
     ],
     "facilityType": "maibun",
@@ -24522,12 +24389,9 @@
     "url": "https://www.city.higashihiroshima.lg.jp/soshiki/kyoikuiinkaishogaigakushu/14/riyoannai/17803.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "木製品",
-      "入館無料",
       "平日のみ",
-      "駅チカ"
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -24552,10 +24416,9 @@
     "url": "https://www.city.fuchu.hiroshima.jp/soshiki/kyoiku_iinkai/kyoikuseisakuka/bingokokufu/museum/798.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "体験可",
       "入館無料",
-      "体験可"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -24580,10 +24443,8 @@
     "url": "https://www.city.fukuyama.hiroshima.jp/soshiki/shinichi-rekimin/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
-      "入館無料",
       "体験可",
+      "入館無料",
       "駅チカ"
     ],
     "facilityType": "museum",
@@ -24636,11 +24497,9 @@
     "url": "https://www.shimo-kouko.jp/",
     "thumbnail": "/images/survivor-icons/cs_796_shimonoseki_strait.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "入館無料",
-      "体験可"
+      "体験可",
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -24719,8 +24578,6 @@
     "url": "https://www.town.higashimiyoshi.lg.jp/docs/993.html",
     "thumbnail": "/images/survivor-icons/cs_799_higashimiyoshi_oshigata.png",
     "tags": [
-      "土器",
-      "石器",
       "骨角器",
       "入館無料",
       "駅チカ"
@@ -24828,10 +24685,8 @@
     "url": "https://www.city.zentsuji.kagawa.jp/soshiki/50/kyoudokan.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
-      "旧石器",
       "重要文化財",
+      "旧石器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -24857,11 +24712,9 @@
     "url": "https://kamahaku.jp/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "駅チカ",
-      "入館無料"
+      "入館無料",
+      "駅チカ"
     ],
     "facilityType": "museum",
     "access": {
@@ -24886,7 +24739,6 @@
     "url": "https://goshikivc.jp/",
     "thumbnail": "/images/survivor-icons/cs_805_goshikidai_sanukite.png",
     "tags": [
-      "石器",
       "ジオラマ",
       "体験可",
       "入館無料"
@@ -24966,10 +24818,9 @@
     "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shiryokan/sirokawarekimin/18404.html",
     "thumbnail": "/images/survivor-icons/cs_809_shirokawa_cave_artifacts.png",
     "tags": [
-      "土器",
-      "石器",
+      "装身具",
       "ジオラマ",
-      "装身具"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -25080,10 +24931,9 @@
     "url": "https://www.kaminomachi.or.jp/exhibit/museum/rekihaku/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -25189,10 +25039,9 @@
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12542",
     "thumbnail": "/images/survivor-icons/cs_817_shimanto_stoneaxe.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -25347,9 +25196,8 @@
     "url": "https://kodaitaiken-ogori.jp/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "入館無料",
       "体験可",
+      "入館無料",
       "駅チカ"
     ],
     "facilityType": "maibun",
@@ -25375,11 +25223,9 @@
     "url": "https://www.city.kurume.fukuoka.jp/1080kankou/2015bunkazai/3020maibuncenter/2007-0711-1250-253.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
-      "駅チカ",
       "平日のみ",
-      "入館無料"
+      "入館無料",
+      "駅チカ"
     ],
     "facilityType": "maibun",
     "access": {
@@ -25404,10 +25250,9 @@
     "url": "https://www.city.chikushino.fukuoka.jp/soshiki/48/3550.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "入館無料",
       "駅チカ",
-      "入館無料"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -25459,10 +25304,9 @@
     "url": "https://www.city.munakata.lg.jp/searoad/",
     "thumbnail": "/images/survivor-icons/ko_827_munakata_sea.png",
     "tags": [
-      "土器",
       "世界遺産",
-      "入館無料",
-      "体験可"
+      "体験可",
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -25567,7 +25411,6 @@
     "url": "https://www.city.koga.fukuoka.jp/cityhall/work/bunka/bunkazai/001.php",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -25621,7 +25464,6 @@
     "url": "https://www.city.ogi.lg.jp/main.php/4989.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -25736,9 +25578,8 @@
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
       "貝塚",
-      "土器",
-      "石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "both",
     "access": {
@@ -25763,10 +25604,8 @@
     "url": "https://www.city.nagasaki.lg.jp/page/2482.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
-      "入館無料",
       "体験可",
+      "入館無料",
       "駅チカ"
     ],
     "facilityType": "museum",
@@ -25792,10 +25631,9 @@
     "url": "https://www.city.isahaya.nagasaki.jp/site/bireki/",
     "thumbnail": "/images/survivor-icons/ko_839_isahaya_sobata.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -25872,7 +25710,6 @@
     "url": "https://rekishi-higashisonogi.jp/rekisikan.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "石器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -25900,10 +25737,9 @@
     "url": "https://www.city.sasebo.lg.jp/benrimap/shisetsu/kyoiku/263.html",
     "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
     "tags": [
-      "土器",
-      "石器",
+      "要予約",
       "入館無料",
-      "要予約"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -26009,11 +25845,9 @@
     "url": "https://www.city.hita.oita.jp/soshiki/29/3010.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
-      "土器",
-      "石器",
-      "入館無料",
       "体験可",
-      "平日のみ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -26038,11 +25872,9 @@
     "url": "https://www.beppu-u.ac.jp/research/institutions/museum/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "平日のみ",
       "入館無料",
-      "駅チカ",
-      "平日のみ"
+      "駅チカ"
     ],
     "facilityType": "museum",
     "access": {
@@ -26201,10 +26033,9 @@
     "url": "https://www.city.saito.lg.jp/kanko_bunka/museum/post_202611171648",
     "thumbnail": "/images/survivor-icons/ko_854_saito_shuseki.png",
     "tags": [
-      "土器",
-      "石器",
       "ジオラマ",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -26309,10 +26140,9 @@
     "url": "https://www.city.shibushi.lg.jp/soshiki/22/1436.html",
     "thumbnail": "/images/survivor-icons/ko_858_shibushi_earplug.png",
     "tags": [
-      "土器",
-      "石器",
       "装身具",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -26416,10 +26246,9 @@
     "url": "https://www.tokunoshima-town.org/shakaikyoikuka/kurashi/kyoiku/bunka/kyodoshiryo/museum.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -26556,11 +26385,9 @@
     "url": "https://www.sendai-chiteinomori.jp/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "旧石器",
-      "駅チカ",
-      "休館中"
+      "駅チカ"
     ],
     "facilityType": "both",
     "access": {
@@ -26585,12 +26412,9 @@
     "url": "https://www.city.sendai.jp/sebikatsuyo/kurashi/manabu/kyoiku/inkai/bunkazai/tenjishisetsu/tenjishitsu.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
-      "入館無料",
-      "平日のみ",
       "要予約",
-      "駅チカ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -26641,10 +26465,9 @@
     "url": "https://www.town.minakami.gunma.jp/politics/13sisetu/bunkashisetsu/2023-0425-1544-71.html",
     "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "重要文化財",
-      "休館中"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -26669,14 +26492,9 @@
     "url": "https://www.city.kasukabe.lg.jp/kosodate_kyoiku_bunka/kyoikuiinkai/bunkazai_rekishi/27528.html",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
-      "貝塚",
-      "土器",
-      "土偶",
-      "装身具",
-      "竪穴住居",
-      "駅チカ",
       "休館中",
-      "入館無料"
+      "土偶",
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -26701,11 +26519,9 @@
     "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/shisetsu/bunkakouryuu/megurorekisisiryokan.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
+      "休館中",
       "貝塚",
-      "土器",
-      "石器",
-      "駅チカ",
-      "休館中"
+      "駅チカ"
     ],
     "facilityType": "museum",
     "access": {
@@ -26730,13 +26546,9 @@
     "url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/hakubutsukan/",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
+      "休館中",
       "貝塚",
-      "土器",
-      "石器",
-      "木製品",
-      "入館無料",
-      "駅チカ",
-      "休館中"
+      "木製品"
     ],
     "facilityType": "museum",
     "access": {
@@ -26788,10 +26600,9 @@
     "url": "https://www.city.higashiosaka.lg.jp/0000003607.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
+      "休館中",
       "貝塚",
-      "土器",
-      "石器",
-      "休館中"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -26816,11 +26627,9 @@
     "url": "https://www.kiifudoki.wakayama-c.ed.jp/",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "tags": [
-      "貝塚",
-      "土器",
+      "休館中",
       "土偶",
-      "石棒",
-      "休館中"
+      "貝塚"
     ],
     "facilityType": "both",
     "access": {
@@ -26845,11 +26654,9 @@
     "url": "https://www.kyoto-be.ne.jp/tango-m/cms/",
     "thumbnail": "/images/survivor-icons/landmark_nat_strait.png",
     "tags": [
-      "土器",
-      "石器",
-      "貝塚",
+      "休館中",
       "丸木舟",
-      "休館中"
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -26874,10 +26681,9 @@
     "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/rekishi/index.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "駅チカ",
-      "休館中"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -26902,10 +26708,9 @@
     "url": "https://bunkazai.city.fukuoka.lg.jp/maibun/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "入館無料",
-      "休館中"
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -26982,11 +26787,9 @@
     "url": "https://www.city.yatsushiro.lg.jp/museum/kiji00326755/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "貝塚",
-      "土器",
-      "石器",
+      "休館中",
       "土偶",
-      "休館中"
+      "貝塚"
     ],
     "facilityType": "museum",
     "access": {
@@ -27011,11 +26814,9 @@
     "url": "https://www.city.uki.kumamoto.jp/kankobunka/bunka/kyodo/2020716",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
+      "休館中",
       "貝塚",
-      "土器",
-      "石器",
-      "体験可",
-      "休館中"
+      "体験可"
     ],
     "facilityType": "museum",
     "access": {
@@ -27247,11 +27048,9 @@
     "url": "https://bunkazai.city.fukuoka.lg.jp/cultural_properties/detail/430",
     "thumbnail": "/images/survivor-icons/p_892_itazuke_yusu.png",
     "tags": [
-      "土器",
-      "石器",
       "竪穴住居",
-      "入館無料",
-      "体験可"
+      "体験可",
+      "入館無料"
     ],
     "facilityType": "both",
     "access": {
@@ -27302,8 +27101,6 @@
     "url": "https://www.onojo-occm.jp/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -27357,10 +27154,9 @@
     "url": "https://www.city.yukuhashi.fukuoka.jp/site/bunkazai/1535.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -27385,11 +27181,9 @@
     "url": "https://www.town.kanda.lg.jp/page/12072.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "旧石器",
-      "入館無料",
-      "休館中"
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -27414,8 +27208,6 @@
     "url": "https://www.omura-dejihaku.jp/shiryou/index.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -27523,10 +27315,9 @@
     "url": "https://www.pref.kumamoto.jp/soshiki/125/73467.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
       "装身具",
-      "入館無料",
-      "平日のみ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -27551,10 +27342,9 @@
     "url": "https://ebino-shiryoukan.com/riyou_annai.php",
     "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -27579,10 +27369,9 @@
     "url": "https://www.city.aira.lg.jp/bunkazai/shisetsu/kyoiku/shiryokan/20150623.html",
     "thumbnail": "/images/survivor-icons/landmark_nat_volcano.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -27633,8 +27422,6 @@
     "url": "https://www.museum.kagoshima-u.ac.jp/front.html",
     "thumbnail": "/images/survivor-icons/landmark_nat_sakurajima.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -27662,7 +27449,6 @@
     "url": "https://www.town.tatsugo.lg.jp/ryugakukan/chose/machinoshisetsu/idx-ryugakukan.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "土器",
       "貝塚",
       "装身具",
       "入館無料"
@@ -27744,10 +27530,9 @@
     "url": "https://www.town.motobu.okinawa.jp/doc/2025011500026/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28106,7 +27891,6 @@
     "url": "https://www.city.kofu.lg.jp/k096/p003017.html",
     "thumbnail": "/images/survivor-icons/p_924_kofu_facepot.png",
     "tags": [
-      "土器",
       "土偶",
       "入館無料",
       "駅チカ"
@@ -28211,10 +27995,9 @@
     "url": "https://www.city.nakano.nagano.jp/hakubutukan/2022060200044/",
     "thumbnail": "/images/survivor-icons/p_928_nakano_venus.png",
     "tags": [
-      "土器",
-      "石器",
       "土偶",
-      "旧石器"
+      "旧石器",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28342,10 +28125,9 @@
     "url": "https://minamimaki-art.jp/",
     "thumbnail": "/images/survivor-icons/p_933_minamimaki_shinano.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28583,10 +28365,9 @@
     "url": "https://hmuseum.doshisha.ac.jp/",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
-      "土器",
       "貝塚",
-      "入館無料",
-      "平日のみ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -28689,10 +28470,9 @@
     "url": "https://www.city.hatsukaichi.hiroshima.jp/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28794,11 +28574,9 @@
     "url": "https://www.vill.tokai.ibaraki.jp/tokaivillagemuseum/index.html",
     "thumbnail": "/images/survivor-icons/p_950_tokai_taishu.png",
     "tags": [
-      "土器",
       "装身具",
       "体験可",
-      "入館無料",
-      "駅チカ"
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -28823,10 +28601,9 @@
     "url": "https://www.city.hokota.lg.jp/page/page004580.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28904,10 +28681,8 @@
     "url": "https://www.town.oizumi.gunma.jp/s032/kanko/030/020/20200819130457.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
-      "旧石器",
       "黒曜石",
+      "旧石器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -28933,10 +28708,9 @@
     "url": "https://www.town.tamamura.lg.jp/docs/2014091807989/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28961,10 +28735,9 @@
     "url": "https://www.city.kiryu.lg.jp/shisetsu/bunka/1002119.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
       "要予約",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -28989,10 +28762,9 @@
     "url": "https://www.city.saitama.lg.jp/004/005/004/005/008/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29017,7 +28789,6 @@
     "url": "https://www.city.toda.saitama.jp/soshiki/377/",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
-      "土器",
       "竪穴住居",
       "入館無料",
       "駅チカ"
@@ -29045,11 +28816,9 @@
     "url": "https://www.kumagaya-bunkazai.jp/museum/shisetsu/kounan/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "体験可",
-      "入館無料",
-      "平日のみ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -29101,10 +28870,9 @@
     "url": "https://www.town.chonan.chiba.jp/shisetsu/90/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "黒曜石",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29287,8 +29055,6 @@
     "url": "https://www.city.yamato.lg.jp/gyosei/soshik/2017/rekishi_bunkazai/tsurumainosatorekishishiryokan/4126.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
       "入館無料",
       "駅チカ"
@@ -29367,11 +29133,9 @@
     "url": "https://www.ao-maibun.jp/center/riyou.html",
     "thumbnail": "/images/survivor-icons/landmark_sannai.png",
     "tags": [
-      "土器",
       "土偶",
-      "入館無料",
-      "平日のみ",
-      "要予約"
+      "要予約",
+      "平日のみ"
     ],
     "facilityType": "maibun",
     "access": {
@@ -29450,10 +29214,9 @@
     "url": "https://www.city.goshogawara.lg.jp/kyouiku/bunka/shiurarekimin.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "貝塚",
-      "休館中"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29478,10 +29241,9 @@
     "url": "https://www.town.hirono.iwate.jp/doc/2006010100851/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29558,8 +29320,6 @@
     "url": "https://www.city.morioka.iwate.jp/shisetsu/bunka/kinenkan/1006827.html",
     "thumbnail": "/images/survivor-icons/landmark_kamegaoka.png",
     "tags": [
-      "土器",
-      "石器",
       "土偶",
       "旧石器",
       "入館無料"
@@ -29613,10 +29373,9 @@
     "url": "https://www.city.kamaishi.iwate.jp/docs/2025031400054/",
     "thumbnail": "/images/survivor-icons/landmark_kaizuka.png",
     "tags": [
-      "土器",
-      "石器",
       "貝塚",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29641,10 +29400,9 @@
     "url": "https://www.city.yurihonjo.lg.jp/shisetsu/1005609/1005612/1006450.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29695,10 +29453,9 @@
     "url": "https://www.city.yurihonjo.lg.jp/shisetsu/1005609/1005612/1006451.html",
     "thumbnail": "/images/survivor-icons/p_983_yashima_sakeishi.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29723,11 +29480,9 @@
     "url": "https://www.city.tagajo.miyagi.jp/maibun/shisetsu/tenjisitsu.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "土器",
       "貝塚",
-      "入館無料",
-      "駅チカ",
-      "体験可"
+      "体験可",
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -29779,10 +29534,9 @@
     "url": "https://www.city.nihonmatsu.lg.jp/johokan/syoukai/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
+      "閉館",
       "駅チカ",
-      "閉館"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -29888,14 +29642,9 @@
     "url": "https://www.town.atsuma.lg.jp/site/maibun/",
     "thumbnail": "/images/survivor-icons/m_990_atsuma_kirakira.png",
     "tags": [
-      "土器",
-      "石器",
       "装身具",
-      "旧石器",
-      "入館無料",
       "体験可",
-      "平日のみ",
-      "要予約"
+      "旧石器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -30025,11 +29774,9 @@
     "url": "https://www.town.okushiri.lg.jp/hotnews/detail/00001479.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "装身具",
-      "入館無料",
-      "休館中"
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -30054,10 +29801,9 @@
     "url": "https://www.town.urausu.hokkaido.jp/kankou/spot/spot02.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
-      "土器",
+      "休館中",
       "竪穴住居",
-      "入館無料",
-      "休館中"
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -30134,10 +29880,9 @@
     "url": "https://higashikawa-town.jp/portal/kurashi/panel/83",
     "thumbnail": "/images/survivor-icons/landmark_nat_mountain.png",
     "tags": [
-      "土器",
-      "石器",
+      "休館中",
       "入館無料",
-      "休館中"
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -30264,11 +30009,8 @@
     "url": "http://www.town.hamatonbetsu.hokkaido.jp/education/detail.php?content=352",
     "thumbnail": "/images/survivor-icons/m_1004_hamatonbetsu_amber.png",
     "tags": [
-      "土器",
       "装身具",
-      "入館無料",
       "体験可",
-      "平日のみ",
       "要予約"
     ],
     "facilityType": "museum",
@@ -30370,10 +30112,9 @@
     "url": "https://www.l.u-tokyo.ac.jp/tokoro/info/open.html",
     "thumbnail": "/images/survivor-icons/m_1008_tokoro_otter.png",
     "tags": [
-      "土器",
-      "石器",
       "竪穴住居",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -30398,11 +30139,9 @@
     "url": "https://www.town.oketo.hokkaido.jp/kyouiku_bunka/kyodo/",
     "thumbnail": "/images/survivor-icons/m_1009_oketo_obsidian.png",
     "tags": [
-      "石器",
+      "休館中",
       "黒曜石",
-      "旧石器",
-      "要予約",
-      "休館中"
+      "旧石器"
     ],
     "facilityType": "museum",
     "access": {
@@ -30427,10 +30166,8 @@
     "url": "https://www.town.ozora.hokkaido.jp/soshiki/1008/8/2/434.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "土器",
-      "石器",
-      "平日のみ",
       "要予約",
+      "平日のみ",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -30456,12 +30193,9 @@
     "url": "https://www.town.ozora.hokkaido.jp/soshiki/1008/8/2/985.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "石器",
       "黒曜石",
-      "入館無料",
-      "駅チカ",
-      "平日のみ",
-      "要予約"
+      "要予約",
+      "平日のみ"
     ],
     "facilityType": "museum",
     "access": {
@@ -30565,10 +30299,9 @@
     "url": "https://www.town.shikaoi.lg.jp/shisetsu/art/kyodo/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "黒曜石",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -30644,10 +30377,8 @@
     "url": "https://www.city.kainan.lg.jp/kakubusho/kyoikuiinkai/shogaigakusyuka/gakusyuu_dokusyokatsudou/8205.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土器",
       "土偶",
       "装身具",
-      "入館無料",
       "体験可"
     ],
     "facilityType": "museum",
@@ -30673,10 +30404,9 @@
     "url": "https://www.city.azumino.nagano.jp/soshiki/43/1456.html",
     "thumbnail": "/images/survivor-icons/m_1019_hotaka_wineglass.png",
     "tags": [
-      "土器",
-      "石器",
       "土偶",
-      "装身具"
+      "装身具",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -30961,11 +30691,9 @@
     "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7928.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料",
-      "平日のみ"
+      "平日のみ",
+      "入館無料"
     ],
     "facilityType": "maibun",
     "access": {
@@ -31017,10 +30745,9 @@
     "url": "https://www.city.gamagori.lg.jp/site/museum/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
-      "土器",
-      "石器",
       "入館無料",
-      "駅チカ"
+      "駅チカ",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -31071,10 +30798,9 @@
     "url": "https://www.lib.niigata-u.ac.jp/tenjikan/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki.png",
     "tags": [
-      "土器",
-      "石器",
       "旧石器",
-      "入館無料"
+      "入館無料",
+      "土器"
     ],
     "facilityType": "museum",
     "access": {
@@ -31099,10 +30825,9 @@
     "url": "https://www.okayama-u.ac.jp/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "土器",
-      "石器",
+      "要予約",
       "平日のみ",
-      "要予約"
+      "土器"
     ],
     "facilityType": "maibun",
     "access": {
@@ -34060,7 +33785,7 @@
     "facilityType": "archive",
     "hours": "本体非公開（出土品は収蔵館で展示）",
     "access": {
-      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+      "info": "現地非公開（出土品は「藤沢市郷土歴史課・関連施設」「神奈川県埋蔵文化財センター」等で保管）"
     },
     "copy": "藤沢北部の縄文時代集落アーカイブ",
     "description": "藤沢市北部の台地上に展開する遺跡群で、「用田南原遺跡・葛原下滝谷戸遺跡・葛原滝谷戸遺跡出土品」が藤沢市指定有形文化財（考古資料）に指定されている。葛原滝谷戸遺跡は神奈川県の考古学講座資料でも縄文時代集落の長期変遷例（第III〜V期）として取り上げられており、内陸台地部における藤沢の縄文文化を物語る中核資料となっている。",
@@ -34068,7 +33793,14 @@
       "指定文化財"
     ],
     "url": "https://www.city.fujisawa.kanagawa.jp/documents/34661/siryo3.pdf",
-    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "exhibitFacilities": [
+      {
+        "id": "204",
+        "name": "神奈川県埋蔵文化財センター",
+        "note": "関連資料・出土品の収蔵・管理"
+      }
+    ]
   },
   {
     "id": "1138",
@@ -34376,7 +34108,7 @@
     "facilityType": "archive",
     "hours": "本体非公開（出土品は収蔵館で展示）",
     "access": {
-      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+      "info": "現地非公開（出土品は「二宮町教育委員会・かながわ考古学財団・神奈川県埋蔵文化財センター」等で保管）"
     },
     "copy": "二宮町山西の縄文時代集落アーカイブ",
     "description": "二宮町を代表する縄文時代遺跡で、縄文時代中期前葉から後期中葉（約5,000〜4,000年前）にかけての土器片・石器類および弥生時代後期の土器片が出土している。大磯丘陵西縁・二宮町域における縄文人の長期的な生活痕跡を示す基準遺跡であり、常設の町立博物館を持たない同町では「湘南にのみやバーチャル郷土館」や町公式情報を通じて資料公開が行われている。",
@@ -34385,7 +34117,14 @@
       "石器"
     ],
     "url": "https://www.town.ninomiya.kanagawa.jp/0000000134.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "exhibitFacilities": [
+      {
+        "id": "204",
+        "name": "神奈川県埋蔵文化財センター",
+        "note": "関連資料・出土品の収蔵・管理"
+      }
+    ]
   },
   {
     "id": "1150",
@@ -37749,7 +37488,7 @@
     "facilityType": "archive",
     "hours": "本体非公開（出土品は収蔵館で展示）",
     "access": {
-      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+      "info": "現地非公開（出土品は「東村山ふるさと歴史館」「東京都埋蔵文化財センター」等で収蔵・管理）"
     },
     "copy": "昭島市緑の台地に広がる縄文時代の遺跡",
     "description": "拝島駅の南約500メートル、かつて湧水に恵まれた立川段丘の端に位置する昭島市最古の遺跡です。昭和16年以来の調査・採集により、今から約1万年前の縄文時代早期に属する拝島式土器をはじめ、夏島式土器や茅山式土器が確認されました。現在は林ノ上公園や緑会館などとして市街地化していますが、多摩川流域における縄文早期の歩みを伝える重要遺跡です。",
@@ -37757,7 +37496,14 @@
       "土器"
     ],
     "url": "https://adeac.jp/akishima-arch/top/space/spaceA/A18.html",
-    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "exhibitFacilities": [
+      {
+        "id": "202",
+        "name": "東京都埋蔵文化財センター",
+        "note": "関連資料・出土品の収蔵・管理"
+      }
+    ]
   },
   {
     "id": "1266",
