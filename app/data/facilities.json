@@ -34147,5 +34147,1049 @@
     ],
     "url": "https://www.city.hadano.kanagawa.jp/soshiki/4/1019/8/1/2/3/3474.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png"
+  },
+  {
+    "id": "1181",
+    "name": "牛ヶ淵貝塚（牛ヶ淵貝塚碑）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都千代田区九段南1丁目6-4（九段会館敷地内）",
+    "lat": 35.69496,
+    "lng": 139.75125,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "地下鉄「九段下駅」周辺"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "九段坂から牛ヶ淵を見下ろす台地上に形成された縄文時代の貝塚跡です。縄文海進の時代、現在の九段下付近まで東京湾の入り江が迫り、坂の下が波打ち際となっていました。豊かな海辺の恵みを得た縄文人の暮らしの記憶は、現在も九段会館の敷地内に建つ記念碑によって静かに伝えられています。",
+    "tags": [
+      "貝塚"
+    ],
+    "url": "https://www.city.chiyoda.lg.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1182",
+    "name": "紀尾井町遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都千代田区紀尾井町3-12（紀尾井町ビル周辺）",
+    "lat": 35.68183,
+    "lng": 139.73664,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "「麹町駅」方面"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "江戸時代に紀州徳川家の麹町邸などが置かれた紀尾井町の台地上に広がる複合遺跡です。近世の大名屋敷遺構の下層から、縄文時代中期から後期の加曽利EIII式や堀之内I式を中心とした縄文土器が良好な状態で出土しています。都心の高台が数千年にわたり人々に選ばれ続けた歴史を伝えています。",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://jmapps.ne.jp/chiyoda/det.html?data_id=35952",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1183",
+    "name": "西久保八幡貝塚",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都港区虎ノ門5丁目10-14",
+    "lat": 35.66171,
+    "lng": 139.74256,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "港区虎ノ門5丁目・西久保八幡神社内"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "虎ノ門の台地先端にある西久保八幡神社の裏手斜面に残る東京都指定史跡です。縄文時代後期中頃（約3,700年前）を主体に前期から晩期までの包含層が確認され、15種以上の貝殻や土器、獣魚骨が出土しました。現在は和歌山県以南に棲む暖海性の貝も含まれ、当時の温暖な気候と海辺の環境を物語ります。",
+    "tags": [
+      "貝塚",
+      "土器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.minato.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1184",
+    "name": "丸山貝塚",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都港区芝公園4丁目10-17（芝公園内・芝丸山古墳麓）",
+    "lat": 35.65456,
+    "lng": 139.74846,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "芝公園内・芝丸山古墳麓"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "芝丸山古墳が築かれた独立丘陵の東南斜面に残る縄文時代中期後葉から後期の貝塚です。貝層はマガキを主体に22種の貝が確認される一方、土器や石器、獣骨などの遺物が極めて少ない特徴を持ちます。集落の廃棄場ではなく、海辺で貝を採取・処理した「ハマ貝塚」であったと考えられています。",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.minato.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1185",
+    "name": "本村町貝塚",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都港区南麻布3丁目12（集合住宅敷地脇・崖斜面付近）",
+    "lat": 35.64849,
+    "lng": 139.73015,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "港区南麻布3丁目"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "赤坂・飯倉・麻布台地の南端から古川を望む崖斜面に形成された縄文時代前期の貝塚です。海がすぐそばまで入り込んでいた時代、当時の人々が海辺で採ったハマグリやサルボウなどの二枚貝を食料にしていた痕跡が地中に残されました。急峻な崖の地形から、かつての海岸線の姿を偲ぶことができます。",
+    "tags": [
+      "貝塚"
+    ],
+    "url": "https://www.city.minato.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1186",
+    "name": "伊皿子貝塚（三田台公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都港区三田4丁目17-28（港区立三田台公園内）",
+    "lat": 35.64219,
+    "lng": 139.73974,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "info": "港区三田4丁目・聖坂沿い"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "三田台地の標高約11メートルの斜面に位置した縄文時代後期（約4,000年前）中心の貝塚遺跡です。1978年の発掘調査ではハイガイやマガキを主体とする貝層が確認され、単なる廃棄場ではなく貝類の加工処理場であった可能性も指摘されています。三田台公園内では復元住居と貝層展示を見学できます。",
+    "tags": [
+      "貝塚",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.minato.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1187",
+    "name": "小日向一丁目東遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都文京区小日向1丁目23（集合住宅前・切支丹屋敷跡向かい）",
+    "lat": 35.71346,
+    "lng": 139.73824,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東京メトロ丸ノ内線「茗荷谷駅」より徒歩約8分（隣接する切支丹屋敷跡の碑についての文京区案内）"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "茗荷谷の谷を見下ろす小日向台の東縁に位置する複合遺跡です。2014年の発掘調査では、江戸時代の切支丹屋敷跡に関連する墓や人骨が注目を集めましたが、下層からは縄文時代の竪穴住居跡や弥生・古墳・奈良・平安時代の遺構も確認されました。都心の高台に数千年の居住史が重なる場所です。",
+    "tags": [
+      "竪穴住居"
+    ],
+    "url": "https://www.city.bunkyo.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1188",
+    "name": "御殿前遺跡（豊島郡衙跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都北区西ケ原2丁目1（滝野川公園内）",
+    "lat": 35.74497,
+    "lng": 139.74427,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "北区西ケ原2丁目・滝野川公園内"
+    },
+    "copy": "北の台地に広がる縄文時代の遺跡",
+    "description": "旧石器時代から近世まで連綿と人の営みが続いた北区西ケ原の複合遺跡です。奈良・平安時代の武蔵国豊島郡の役所「豊島郡衙跡」として知られますが、縄文時代早期後葉にはクリの多産やウルシの存在が確認され、後期には称名寺式から堀之内式期の活動痕跡も見つかっています。滝野川公園内の案内板で概要を学べます。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.kita.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1189",
+    "name": "西ヶ原貝塚",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都北区西ケ原3丁目5-12（北区立飛鳥中学校入口脇）",
+    "lat": 35.74425,
+    "lng": 139.74193,
+    "facilityType": "marker",
+    "hours": "公道側から見学可（敷地内立入不可）",
+    "access": {
+      "info": "北区西ケ原3丁目・飛鳥中学校入口脇"
+    },
+    "copy": "土器製塩研究でも注目の都史跡",
+    "description": "明治11年（1878）頃に発見され、明治26年には坪井正五郎が発掘調査を行った日本考古学黎明期の著名な貝塚です。縄文時代の豊かな暮らしを伝える東京都指定史跡であり、近年は出土土器の分析から新たな製塩研究も進展しています。飛鳥中学校入口脇に説明板があり、出土資料は北区飛鳥山博物館で鑑賞できます。",
+    "tags": [
+      "貝塚",
+      "土器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.kita.lg.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1190",
+    "name": "道合遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都北区赤羽台1丁目5-16（赤羽団地敷地内）",
+    "lat": 35.77756,
+    "lng": 139.7144,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "北区赤羽台1丁目・赤羽団地内"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "武蔵野台地の東岸として奥東京湾を望む赤羽台上に広がる、縄文時代早期から近世までの大規模複合遺跡です。発掘調査では縄文時代早期の炉穴群や前期の貝塚、後期前葉の土坑・焼土遺構など豊かな縄文の痕跡に加え、弥生後期の住居跡や土製勾玉なども発見されました。現在は団地敷地内の説明板でその歩みを辿れます。",
+    "tags": [
+      "貝塚",
+      "竪穴住居",
+      "装身具"
+    ],
+    "url": "https://www.city.kita.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1191",
+    "name": "葛飾区郷土と天文の博物館",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都葛飾区白鳥3丁目25-1",
+    "lat": 35.75293,
+    "lng": 139.84322,
+    "facilityType": "museum",
+    "hours": "9:00〜17:00（要公式確認）",
+    "access": {
+      "train": "京成線「お花茶屋駅」より徒歩8分"
+    },
+    "copy": "地域の考古資料を学べる葛飾の博物館",
+    "description": "葛飾の歴史をたどる郷土博物館と星の世界を探る天文博物館が一つになった区立博物館です。常設展示では縄文海進以降の東京低地の環境変化を踏まえつつ、旧石器や縄文土器、古墳時代の埴輪から昭和の暮らしまで地元の資料をもとに丁寧に解説しています。プラネタリウムとあわせて地域の成り立ちを体感できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.museum.city.katsushika.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1192",
+    "name": "居木橋貝塚",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都品川区大崎3丁目8（居木神社表参道鳥居手前・石段左手）",
+    "lat": 35.61975,
+    "lng": 139.72553,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "品川区大崎3丁目・居木神社参道"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "居木神社の南方に広がる台地上に営まれた、約5,000〜6,000年前（縄文時代前期）の貝塚群を中心とする集落遺跡です。発掘調査では多数の竪穴住居跡とともに縄文土器が出土し、大崎周辺に早くから定住集落が築かれていたことが明らかになっています。表参道脇の説明掲示板で往時の様子を知ることができます。",
+    "tags": [
+      "貝塚",
+      "土器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.shinagawa.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1193",
+    "name": "馬込貝塚（中馬込貝塚公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大田区中馬込1丁目19-3（大田区立中馬込貝塚公園）",
+    "lat": 35.59471,
+    "lng": 139.70509,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "出土の堀之内式土器は博物館に収蔵",
+    "description": "大森貝塚や雪ヶ谷貝塚と並び、大田区の縄文人が海の幸を享受していた証を伝える馬込貝塚の所在エリアです。縄文時代後期の堀之内式土器をはじめとする優品が出土しており、実物資料は大田区立郷土博物館に収蔵・展示されています。現地の中馬込貝塚公園に遺構展示はないものの、公園名に貝塚の記憶をとどめています。",
+    "tags": [
+      "貝塚",
+      "土器"
+    ],
+    "url": "https://www.city.ota.tokyo.jp/shisetsu/park/nakamagomekaiduka.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1194",
+    "name": "田園調布南遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大田区田園調布南27-1",
+    "lat": 35.57124,
+    "lng": 139.68648,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "大田の台地に広がる縄文時代の遺跡",
+    "description": "都立田園調布高校の敷地内に眠る、縄文時代前期から弥生時代後期にわたる重要遺跡です。弥生後期の方形周溝墓群で知られる一方、縄文期の土坑やハマグリ・オキシジミ・カキを含む貝塚も発見され、人々が丸木舟で東京湾の海産物を運んだ営みが窺えます。敷地は非公開ですが、貝層断面の一部は大田区立郷土博物館で見学できます。",
+    "tags": [
+      "貝塚",
+      "丸木舟"
+    ],
+    "url": "https://www.city.ota.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1195",
+    "name": "千鳥窪貝塚（千鳥久保貝塚）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大田区南久が原1丁目4-3（大森第七中学校南側・南久が原1丁目4・7・8周辺）",
+    "lat": 35.57807,
+    "lng": 139.68843,
+    "facilityType": "archive",
+    "hours": "本体非公開（出土品は収蔵館で展示）",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は解説内の収蔵博物館・資料館にて展示）"
+    },
+    "copy": "遺物は郷土博物館に展示",
+    "description": "かつて千鳥形に入り込んだ入り江の奥に形成された縄文時代中期から後期の貝塚です。1948年の発掘では、頭部が鳥形の鹿角製短剣状装身具を胸に抱いた約4,500年前の男性人骨が発見され、全国でも稀な呪術師や指導者の埋葬例として注目されました。現地に表示はありませんが、出土品は大田区立郷土博物館で鑑賞できます。",
+    "tags": [
+      "貝塚",
+      "装身具"
+    ],
+    "url": "https://www.city.ota.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1196",
+    "name": "久ヶ原遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都大田区久が原5丁目24（久が原南台児童公園内）",
+    "lat": 35.575,
+    "lng": 139.69584,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東急池上線「久が原駅」"
+    },
+    "copy": "弥生後期「久ヶ原式」で名高い台地複合遺跡",
+    "description": "1,000軒を超える竪穴住居跡が確認され、南関東の弥生時代後期土器編年の基準「久ヶ原式土器」の標式遺跡として全国的に名高い大集落跡です。実は旧石器時代から中世に及ぶ複合遺跡であり、発掘調査では縄文時代前期の遺物包含層や縄文土器も検出されています。久が原南台児童公園内の案内板でその概要を学べます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.ota.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1197",
+    "name": "豊沢貝塚",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区恵比寿2丁目32（渋谷同胞幼稚園脇）",
+    "lat": 35.64542,
+    "lng": 139.72165,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR「恵比寿駅」よりバスで7分"
+    },
+    "copy": "渋谷の台地に残る縄文時代の貝塚跡",
+    "description": "渋谷区恵比寿2丁目の台地と低地の境に広がる、縄文時代後期から晩期を主体とする貝塚・集落遺跡です。発掘調査では旧石器時代から古代にわたる長期の居住痕跡に加え、加曽利B式土器などの縄文土器や石皿・磨石、泥炭層も確認されました。渋谷同胞幼稚園脇の説明板から、かつての恵比寿の原風景を辿れます。",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.shibuya.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1198",
+    "name": "代々木八幡遺跡（代々木八幡宮）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都渋谷区代々木5丁目1-1（代々木八幡宮境内）",
+    "lat": 35.67147,
+    "lng": 139.6885,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "小田急線「代々木八幡駅」より徒歩5分／東京メトロ千代田線「代々木公園駅」より徒歩5分"
+    },
+    "copy": "渋谷の台地に広がる縄文時代の遺跡",
+    "description": "標高約32メートルの高台に鎮座する代々木八幡宮の境内全域に広がる渋谷区指定史跡です。1950年に國學院大學と地元中学生らが発掘を行い、約4,500年前（縄文時代中期・加曽利E式期）の竪穴住居跡や埋甕炉の土器、石器を発見しました。境内では復元竪穴住居とガラス張りの陳列館で、縄文の暮らしを身近に体感できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.yoyogihachimangu.or.jp/grounds.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1199",
+    "name": "東山貝塚公園",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都目黒区東山3丁目16-7（目黒区立東山貝塚公園）",
+    "lat": 35.64938,
+    "lng": 139.68538,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東急田園都市線「池尻大橋駅」より徒歩4分"
+    },
+    "copy": "目黒の台地に残る縄文時代の貝塚跡",
+    "description": "池尻大橋駅からほど近い目黒区東山の斜面地に整備された史跡公園です。園内には縄文時代（約4,000〜5,000年前）の竪穴住居が復元され、当時の人々の暮らしぶりが模型で再現されています。貝塚が見つかった西側斜面の崖下からは今も清らかな湧水が湧き出ており、縄文人が水辺を求めて暮らした立地環境を実感できます。",
+    "tags": [
+      "貝塚",
+      "竪穴住居",
+      "ジオラマ",
+      "指定文化財"
+    ],
+    "url": "https://www.city.meguro.tokyo.jp/douro/shisetsu/sports/kaiduka.html",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1200",
+    "name": "東山貝塚遺跡（東山街かど公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都目黒区東山3丁目20-1",
+    "lat": 35.64845,
+    "lng": 139.68697,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東急田園都市線「池尻大橋駅」方面"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "東山貝塚公園を見下ろす台地上に位置し、縄文時代の集落跡を保存・展示する目的で設けられた小公園です。発掘で確認された竪穴住居跡の位置と形が舗装の色分けによって地面に表示され、中央の炉跡と周囲4か所の柱穴の配置が一目でわかります。近接する東山貝塚公園とあわせて巡ると、台地と湧水の地形関係がより鮮明になります。",
+    "tags": [
+      "貝塚",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/bunkazaimegurikamimeguri.html",
+    "thumbnail": "/images/survivor-icons/landmark_kaizuka_v2.png"
+  },
+  {
+    "id": "1201",
+    "name": "奥沢台遺跡（千駄丸）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都世田谷区奥沢6丁目17-17（千駄丸周辺・遺跡碑あり）",
+    "lat": 35.60359,
+    "lng": 139.66308,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "世田谷区奥沢6丁目17"
+    },
+    "copy": "世田谷の台地に広がる縄文時代の遺跡",
+    "description": "旧石器時代から近世に及ぶ世田谷区奥沢6丁目の複合遺跡です。縄文時代後期（約4,000年前）の土坑墓からは、注口部を欠きつつも良好に残った注口土器が発見され、世田谷区の指定有形文化財となっています。かつて「千駄丸」と呼ばれた奥沢6丁目の一角には、現在も遺跡の所在を記す石碑が静かに佇んでいます。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.setagaya.lg.jp/02059/3451.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1202",
+    "name": "瀬田貝塚跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都世田谷区瀬田1丁目13（行善寺山門・行善寺坂上T字路付近）",
+    "lat": 35.61556,
+    "lng": 139.63035,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "世田谷区瀬田1丁目・行善寺坂上"
+    },
+    "copy": "世田谷の台地に残る縄文時代の貝塚跡",
+    "description": "多摩川低地を望む行善寺坂上に位置する縄文時代前期の貝塚跡です。縄文海進が進んだ時期に内陸まで海の恵みがもたらされていたことを示す貴重な遺跡で、世田谷区を代表する縄文遺跡の一つに数えられます。現在も坂上のT字路付近に石碑と案内板が建ち、急峻な坂道の地形とともに太古の風景を伝えています。",
+    "tags": [
+      "貝塚"
+    ],
+    "url": "https://www.city.setagaya.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1203",
+    "name": "将監山遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都世田谷区瀬田4丁目16-1（カトリック瀬田教会敷地内）",
+    "lat": 35.62014,
+    "lng": 139.62771,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "世田谷区瀬田4丁目・瀬田教会内"
+    },
+    "copy": "世田谷の台地に広がる縄文時代の遺跡",
+    "description": "世田谷区瀬田4丁目に広がる旧石器時代から縄文時代にかけての遺跡です。1974年（昭和49年）に実施された発掘調査により、縄文時代の遺構・遺物をはじめとする当時の人々の生活痕跡が確認されました。現在は静かな佇まいを見せるカトリック瀬田教会の敷地内に「将監山遺跡」の石碑が建てられ、土地の古い歴史を刻んでいます。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.setagaya.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png"
+  },
+  {
+    "id": "1204",
+    "name": "下山遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都世田谷区瀬田4丁目8-1（玉川病院正門前中庭）",
+    "lat": 35.62109,
+    "lng": 139.62432,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "世田谷区瀬田4丁目・玉川病院正門前"
+    },
+    "copy": "古代墓まで連なる玉川病院前の複合遺跡",
+    "description": "世田谷区瀬田4丁目に広がる、旧石器時代から奈良・平安時代までの大規模な複合遺跡です。旧石器時代の石器製作跡として区を代表する存在であるとともに、縄文時代も早期から晩期まで継続的に利用された痕跡が確認されています。現在は玉川病院の正門前に建つ石碑が、幾万年にわたる人類の足跡を静かに示しています。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.setagaya.lg.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1205",
+    "name": "北江古田遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都中野区江古田3丁目14（江古田の森公園内・調節池脇）",
+    "lat": 35.73012,
+    "lng": 139.66754,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "中野区江古田3丁目・江古田の森公園内"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "江古田川沿いの低湿地と丘陵の端に広がる、縄文時代のほぼ全期の遺物が出土した重要遺跡です。特に中期（約4,500年前）の貯蔵穴など湿った地層からは、通常は腐ってしまうカゴやクルミ、イヌガヤ製の丸木弓、漆塗りの耳飾り・木胎漆器が良好な状態で発見されました。江古田の森公園内の案内板でその価値を知ることができます。",
+    "tags": [
+      "装身具",
+      "木製品"
+    ],
+    "url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/bunka/torokubunkazai/bunkazaihyojiban.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1206",
+    "name": "向山遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区堀ノ内2丁目5-26（堀ノ内熊野神社西側道沿い・旧区立済美教育センター跡付近）",
+    "lat": 35.68586,
+    "lng": 139.65182,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "杉並区堀ノ内2丁目・堀ノ内熊野神社向かい"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "善福寺川の蛇行により形作られた堀ノ内2丁目の台地上に位置する複合遺跡です。旧区立済美教育研究所の改築等に伴う調査では、古墳時代後期の竪穴住居址3軒や墨書痕のある須恵器、江戸時代後期の遺構が見つかったほか、縄文時代中期の土器片も出土しました。堀ノ内熊野神社向かいの標示板で歴史を辿れます。",
+    "tags": [
+      "土器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1207",
+    "name": "松ノ木遺跡復原住居（杉並区立和田堀公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区松ノ木1丁目3（杉並区立和田堀公園・松ノ木運動場脇）",
+    "lat": 35.68579,
+    "lng": 139.64056,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "JR「高円寺駅」または京王井の頭線「永福町駅」より関東バス［高45］で「都立和田堀公園」下車徒歩約4分（最寄り駅：永福町駅・新高円寺駅）"
+    },
+    "copy": "杉並で縄文の記憶に触れる史跡公園",
+    "description": "善福寺川北岸の舌状台地約2万平方メートルに広がる杉並区内最大級の複合遺跡です。旧石器時代から縄文・弥生・古墳時代に至る大集落の痕跡が重なり、明治時代から存在が知られてきました。園内の復原住居は近隣の方南峰遺跡の古墳時代住居をモデルに再現されており、窓越しに内部の暮らしや音声解説を楽しめます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1208",
+    "name": "井草遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区上井草4丁目3-26付近（案内板・碑は上井草4-13 都立杉並工科高校グラウンド脇および切り通し公園）",
+    "lat": 35.71826,
+    "lng": 139.59788,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "杉並区上井草4丁目・都立杉並工科高校脇"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "約1万年前の縄文時代早期に位置づけられる「井草式土器」の標式遺跡です。昭和12年（1937）に農藝高校教諭の矢島清作によって土器が採集され、昭和15年の初発掘を経て、かつて日本最古の土器として全国にその名が知られるようになりました。井草川源流の台地脇に立つ案内板と碑が、考古学史に残る発見の舞台を伝えています。",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1209",
+    "name": "大宮遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区大宮2丁目24-6（大宮八幡宮・高千穂大学周辺）",
+    "lat": 35.68316,
+    "lng": 139.64028,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "杉並区大宮2丁目・大宮八幡宮周辺"
+    },
+    "copy": "杉並の台地に広がる縄文時代の遺跡",
+    "description": "杉並区大宮2丁目の大宮八幡宮や高千穂大学周辺に広がる、旧石器時代から中世にわたる複合遺跡です。縄文時代には土器をはじめ、当時の精神世界を物語る土偶や石棒などの祭祀具が出土しています。弥生時代の方形周溝墓や古墳時代の円墳も重なっており、現地の案内板からこの台地の長い歴史を辿ることができます。",
+    "tags": [
+      "土器",
+      "石器",
+      "土偶",
+      "旧石器"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png"
+  },
+  {
+    "id": "1210",
+    "name": "向方南遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区方南1丁目52-7（杉並区立方南小学校・方南児童館前）",
+    "lat": 35.67924,
+    "lng": 139.65889,
+    "facilityType": "marker",
+    "hours": "公道側から見学可（敷地内立入不可）",
+    "access": {
+      "info": "杉並区方南1丁目・方南児童館前"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "神田川沿いの低地から台地にかけて広がる縄文時代草創期から後期の遺跡です。1982年に後期（約2,500年前）の遺物散布地として発見されたのち、低湿地部分の調査で早期の沈線文系土器や大量の土器片に加え、木製品や籃胎漆器、編組製品といった極めて貴重な有機質遺物が出土しました。方南児童館付近の説明板で概要を学べます。",
+    "tags": [
+      "土器",
+      "木製品"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/s113/7526.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1211",
+    "name": "釜寺東遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区方南2丁目6-11（方南二丁目公園内・東運寺東隣）",
+    "lat": 35.68095,
+    "lng": 139.6586,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東京メトロ丸ノ内線「方南町駅」近く"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "通称「釜寺」の名で親しまれる東運寺の周辺一帯に広がる、縄文時代後期（約2,500年前）と古墳時代後期（約1,400年前）を主体とする複合遺跡です。1979年の調査などで弥生時代を含む各時代の土器や集落の痕跡が確認され、神田川水系の暮らしの連続性を伝えています。東運寺に隣接する方南二丁目公園内で案内板を見学できます。",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1212",
+    "name": "高井戸東遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区高井戸東3丁目7（高井戸地域区民センター・高井戸市民センター広場内）",
+    "lat": 35.68398,
+    "lng": 139.61661,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "杉並区高井戸東3丁目・高井戸地域区民センター内"
+    },
+    "copy": "杉並の台地に広がる縄文時代の遺跡",
+    "description": "神田川流域に展開する、東京都区部最大級の旧石器時代遺跡として全国的に知られる標式的遺跡です。関東ローム層から出土した局部磨製石斧は杉並区指定有形文化財となっていますが、上層からは縄文時代草創期から後期にわたる縄文土器なども確認され、旧石器から江戸時代までの複合遺跡を形成しています。区民センター内に標示板があります。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/histmus/2141.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1213",
+    "name": "塚山遺跡（下高井戸塚山遺跡・塚山公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区下高井戸5丁目23-12（杉並区立塚山公園内）",
+    "lat": 35.67509,
+    "lng": 139.62491,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "京王線「上北沢駅」または京王井の頭線「浜田山駅」"
+    },
+    "copy": "杉並で縄文の記憶に触れる史跡公園",
+    "description": "神田川を見下ろす雑木林の台地に営まれた、約4,000年前（縄文時代中期）の大規模な環状集落跡です。昭和11年（1936）に杉並区初の竪穴住居跡が発掘され、市民の保存運動を経て1988年に塚山公園として開園しました。地下に200軒以上の住居跡を保存するほか、園内では石囲い炉を備えた復元竪穴住居と生活模型を見学できます。",
+    "tags": [
+      "竪穴住居",
+      "ジオラマ",
+      "指定文化財"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1214",
+    "name": "向ノ原遺跡B地点",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都杉並区久我山2丁目16-14（東京都太田記念館隣）",
+    "lat": 35.68617,
+    "lng": 139.60066,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "杉並区久我山2丁目・東京都太田記念館隣"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "井の頭池に発する神田川南岸の台地上に広がる、旧石器時代から縄文時代早期・中期にかけての集落跡です。1987〜1988年の発掘調査などで旧石器時代の遺構とともに、土器誕生期の指標となる縄文時代草創期の隆起線文土器片が確認されました。東京都太田記念館の隣に立つ標示板から、神田川上流域の古い人類史を知ることができます。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.suginami.tokyo.jp/s113/7462.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1215",
+    "name": "稲荷台遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都板橋区稲荷台23-23（板橋区立加賀小学校正門脇）",
+    "lat": 35.76186,
+    "lng": 139.71001,
+    "facilityType": "marker",
+    "hours": "公道側から見学可（敷地内立入不可）",
+    "access": {
+      "info": "板橋区稲荷台23-23・加賀小学校門脇"
+    },
+    "copy": "小学校脇に建つ記念碑",
+    "description": "縄文時代早期の尖底土器「稲荷台式土器」の標式遺跡として知られる、板橋区登録文化財の史跡です。昭和12年（1937）、工事現場を通りかかった中学生の白崎高保が新種の土器を発見し、同級生の江坂輝彌らと資料を集めたことが昭和14年の発掘へと結びつきました。加賀小学校の門脇に建つ石碑と由緒書きが、考古学史に残る発見を伝えています。",
+    "tags": [
+      "土器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.itabashi.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1216",
+    "name": "根ノ上遺跡緑地",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都板橋区小茂根1丁目5-6（板橋区立根ノ上遺跡緑地・小茂根図書館隣）",
+    "lat": 35.74594,
+    "lng": 139.68093,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "「小竹向原駅」より徒歩約5分"
+    },
+    "copy": "板橋で縄文の記憶に触れる史跡公園",
+    "description": "旧石器時代から平安時代にかけての遺構が重なる板橋区指定史跡です。縄文時代早期には関東の撚糸文土器とともに、中部地方に分布の中心を持つ押型文土器が多数出土し、広域交流の様相を示しています。現地は遺構を地中に埋め戻した緑地として整備され、弥生後期の住居跡復元展示や説明板、隣接図書館の床表示で立体的に見学できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.itabashi.tokyo.jp/bunka/bunkazi/bunkazai/shozaichi/1004873.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1217",
+    "name": "茂呂遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都板橋区小茂根5丁目17（オセド山・東京都指定史跡）",
+    "lat": 35.75438,
+    "lng": 139.67567,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東武東上線「上板橋駅」南側"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "石神井川に面した通称「オセド山」の独立丘陵に位置する東京都指定史跡です。古くから縄文時代早期の土器破片が多く見つかる場所として知られていましたが、1951年に土器採集を契機として関東ローム層中から「茂呂型ナイフ形石器」が発見され、日本列島における旧石器文化の普遍的存在を実証しました。道路沿いの石碑と詳細パネルを見学できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.itabashi.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+  },
+  {
+    "id": "1218",
+    "name": "中台畠中遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都板橋区中台2丁目43-12（集会所公園付近）",
+    "lat": 35.77369,
+    "lng": 139.68267,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "板橋区中台2丁目・都営三田線沿線エリア"
+    },
+    "copy": "鉄鏃まで出土した中台丘陵の複合集落跡",
+    "description": "板橋区中台2丁目の丘陵上に展開する、旧石器時代から平安時代までの長い歴史を刻む複合遺跡です。1988年以降の複数回にわたる発掘調査では、縄文時代の遺構・遺物を含む各時代の集落跡が確認され、なかでも平安時代の馬具や鉄鏃などの鉄製品が出土して注目を集めました。現地の公園付近に建つ説明板で調査成果を知ることができます。",
+    "tags": [
+      "石器",
+      "旧石器"
+    ],
+    "url": "https://www.city.itabashi.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1219",
+    "name": "中台馬場崎貝塚（板橋区立若木三丁目貝塚公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都板橋区若木3丁目4（板橋区立若木三丁目貝塚公園内）",
+    "lat": 35.77437,
+    "lng": 139.6768,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "板橋区若木3丁目・若木三丁目貝塚公園"
+    },
+    "copy": "東京23区の台地に残る縄文時代の貝塚跡",
+    "description": "明治時代から存在が知られる、縄文時代早期から晩期（主体は前期・諸磯a式期、約5,500年前）の貝塚遺跡です。1967年の発掘調査では縄文時代前期の竪穴住居跡3軒と住居内に堆積した貝層、縄文土器・石器などが検出されました。貝塚の一部が地中に残存する現地は若木三丁目貝塚公園として親しまれ、往時の記憶を伝えています。",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.itabashi.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
+  },
+  {
+    "id": "1220",
+    "name": "貫井二丁目遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区貫井2丁目18-1（都営貫井二丁目アパート・貫井川緑道西側）",
+    "lat": 35.73969,
+    "lng": 139.63237,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "train": "西武池袋線「富士見台駅」〜「中村橋駅」の北側台地"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "貫井川沿いの台地上に広がる複合遺跡です。複数次にわたる発掘調査により、縄文時代中期から後期の竪穴住居址が多数検出され、土器や石器が豊富に出土しました。さらに奈良・平安時代の住居址からは馬具飾の系譜をひく金銅製飾金具も見つかっています。貫井川緑道に面した都営住宅付近の説明板でその歴史に触れられます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/isekihogo/shakujii.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1221",
+    "name": "堀北遺跡・富士見丘清風荘跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区富士見台4丁目34（文化財説明板設置地点）",
+    "lat": 35.74207,
+    "lng": 139.6219,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "練馬区富士見台4丁目34"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "石神井川流域の台地上に営まれた縄文時代中期を主体とする集落遺跡です。これまでの発掘調査では縄文時代中期の竪穴住居址が10軒以上密集して検出されたほか、1998年の調査などで古墳時代の住居址も確認されており、長期にわたり暮らしやすい環境であったことが窺えます。現地では近代の療養所跡と併記された文化財説明板を見学できます。",
+    "tags": [
+      "竪穴住居"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/isekihogo/shakujii.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1222",
+    "name": "扇山遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区石神井台4丁目5-5（練馬区立扇山公園内）",
+    "lat": 35.73169,
+    "lng": 139.58626,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "練馬区石神井台4丁目・扇山公園内"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "石神井川に向かって張り出した南向きの半島状台地に広がる、旧石器時代および縄文時代中期の集落遺跡です。発掘調査では炉や10個の柱穴を備えた径約5メートルの竪穴住居址をはじめとする複数の住居跡と土器・石器が確認され、上流の下野谷遺跡や対岸の城山遺跡とともに石神井川流域の縄文文化を伝えています。扇山公園内に案内板があります。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1223",
+    "name": "富士見池遺跡群 溜淵遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区関町北3丁目9（都営住宅敷地内・武蔵関公園隣接）",
+    "lat": 35.72442,
+    "lng": 139.56701,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "練馬区関町北3丁目・武蔵関公園隣接"
+    },
+    "copy": "東京23区の台地に広がる縄文時代の遺跡",
+    "description": "武蔵関公園の富士見池周辺から石神井川右岸の台地に展開する富士見池遺跡群の中核をなす遺跡です。戦後の宅地造成や都営住宅建替えに伴う調査で縄文時代の住居跡や土器・石器が出土しており、谷を挟んで西東京市の下野谷遺跡と向かい合う立地が特徴です。公園隣接の都営住宅脇に立つ案内板で往時を辿れます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/kakarikara/kokuchi.html",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+  },
+  {
+    "id": "1224",
+    "name": "大泉井頭遺跡",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区東大泉7丁目35（東大泉7-35-31地先・説明板設置地点）",
+    "lat": 35.74668,
+    "lng": 139.5794,
+    "facilityType": "marker",
+    "hours": "常時見学可",
+    "access": {
+      "info": "練馬区東大泉7丁目35"
+    },
+    "copy": "練馬の台地に広がる縄文時代の遺跡",
+    "description": "練馬区東大泉7丁目に広がる、縄文時代前期から後期の集落遺跡です。複数次の発掘調査により竪穴住居跡や土坑・柱穴が検出され、なかでも住居跡から見つかった胴張りの「有孔鍔付土器」は縄文時代後期の貴重な優品として練馬区の文化財となっています。現地の説明板とあわせ、実物は石神井公園ふるさと文化館に収蔵されています。",
+    "tags": [
+      "土器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/shubetsu.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "1225",
+    "name": "栗原遺跡（都立城北中央公園）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区氷川台1丁目7",
+    "lat": 35.75468,
+    "lng": 139.67234,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "train": "東武東上線「上板橋駅」より徒歩約15分"
+    },
+    "copy": "東京23区で縄文の記憶に触れる史跡公園",
+    "description": "石神井川と田柄川に挟まれた日当たりの良い台地上に広がる複合遺跡です。1955年の運動場造成に伴う調査で旧石器時代の黒曜石製石器や縄文土器、弥生から平安時代の竪穴住居跡が次々と発見されました。都立城北中央公園内には奈良時代初期のかまど付き竪穴住居がケヤキやスギ、茅を用いて復元され、説明板とともに見学できます。",
+    "tags": [
+      "土器",
+      "石器",
+      "竪穴住居",
+      "旧石器"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/bunkazai/b046.html",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+  },
+  {
+    "id": "1226",
+    "name": "練馬区立 早宮史跡公園（東早淵遺跡）",
+    "region": "Kanto",
+    "prefecture": "東京都",
+    "address": "東京都練馬区早宮1丁目18（練馬区立早宮史跡公園）",
+    "lat": 35.75094,
+    "lng": 139.66046,
+    "facilityType": "park",
+    "hours": "常時見学可",
+    "access": {
+      "info": "練馬区早宮1丁目18・早宮史跡公園"
+    },
+    "copy": "東京23区で縄文の記憶に触れる史跡公園",
+    "description": "石神井川沿いに広がる「東早淵遺跡」の一部を地下に埋め戻し、雑木林とともに保存した史跡公園です。1983年以降の発掘調査では旧石器時代の石器製作跡や縄文時代早期の土坑、弥生時代後期の住居跡、区内初となる方形周溝墓が見つかりました。園内では児童参加の発掘を記念したタイル石塔やモニュメントを見学できます。",
+    "tags": [
+      "石器",
+      "竪穴住居",
+      "旧石器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/rekishiwoshiru/rekishibunkazai/isekihogo/shakujii.html",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png"
   }
 ]
