@@ -20,9 +20,9 @@ const FACILITY_BY_ID = new Map(facilitiesList.map((f) => [String(f.id), f]));
 
 const PAGE_URL = 'https://www.jomon-portal.jp/special/new-year';
 const OGP_IMAGE = '/images/special/newyear-2027-ogp.jpg?v=202701';
-const PAGE_TITLE = '【2027お正月特集】初縄文に行ける場所｜三が日に開館する縄文博物館＆元日から歩ける史跡公園 | JOMON PORTAL';
+const PAGE_TITLE = '【2027お正月特集】初縄文に行ける場所｜初詣×縄文神社・三が日開館の博物館・元日から歩ける史跡公園 | JOMON PORTAL';
 const PAGE_DESCRIPTION =
-  `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、2027年お正月・三が日（1月1日〜3日）に開館する縄文博物館・展示館と、元日から散策自由の復元住居・貝塚・巨石群の整備済み史跡公園を厳選紹介します。`;
+  `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、初詣と同時に巡れる「神社境内の縄文遺跡（縄文神社）」、2027年三が日（1月1日〜3日）に開館する縄文博物館、元日から散策自由の史跡公園を厳選紹介します。`;
 
 export const metadata: Metadata = {
   title: {
@@ -71,7 +71,7 @@ const INDOOR_SPOTS: SpotPick[] = [
     id: '170',
     badge: '元日 12:00〜開館',
     badgeTone: 'jan1',
-    note: '毎年恒例「博物館に初もうで」！1月1日12:00〜、1月2日〜通常9:30開館。火焔型土器や遮光器土偶など国宝・重文の縄文名品に新年のご挨拶ができます。',
+    note: '上野公園・寛永寺への初詣とあわせて楽しみたい毎年恒例「博物館に初もうで」！1月1日12:00〜、1月2日〜通常9:30開館。火焔型土器や遮光器土偶など国宝・重文の縄文名品に新年のご挨拶ができます。',
   },
   {
     id: '1191',
@@ -121,6 +121,72 @@ const INDOOR_SPOTS: SpotPick[] = [
   },
 ];
 
+const SHRINE_SPOTS: SpotPick[] = [
+  // 東京都（先頭）
+  {
+    id: '1198',
+    badge: '初詣×復元住居・駅徒歩5分',
+    badgeTone: 'jan1',
+    note: '初詣でも大人気の代々木八幡宮の境内に縄文時代中期の復元竪穴住居が建つ、まさに「初詣×初縄文」の決定版！参拝とあわせて気軽に訪ねられます。',
+  },
+  {
+    id: '1183',
+    badge: '初詣×都指定貝塚・駅徒歩2分',
+    badgeTone: 'park',
+    note: '虎ノ門の鎮守・西久保八幡神社の裏手斜面に残る都指定史跡。縄文海進期の暖海性の貝殻が見つかった都会の「縄文神社」です。',
+  },
+  {
+    id: '1192',
+    badge: '初詣×参道脇貝塚・駅徒歩3分',
+    badgeTone: 'park',
+    note: '大崎駅から徒歩3分、居木神社の表参道脇に伝わる約5,000〜6,000年前の縄文前期貝塚。初詣の石段を登る前に太古の海辺を偲べます。',
+  },
+  {
+    id: '1209',
+    badge: '初詣×祭祀遺跡',
+    badgeTone: 'park',
+    note: '「東京のへそ」大宮八幡宮の周辺に広がり、土偶や石棒などの祭祀具が出土した聖地。善福寺川を望む高台で初詣と縄文めぐりを楽しめます。',
+  },
+  {
+    id: '1256',
+    badge: '初詣×復元住居・駅徒歩5分',
+    badgeTone: 'park',
+    note: '京王線・北野駅から徒歩5分。北野天満社の社殿裏手に縄文時代の敷石住居跡が移設保存されており、参拝とセットで見学できます。',
+  },
+  // 神奈川県
+  {
+    id: '1043',
+    badge: '初詣×鎮守の森の貝塚',
+    badgeTone: 'park',
+    note: '「関東随一大霊験所」師岡熊野神社の鎮守の森に眠る横浜市指定史跡。古鶴見湾岸を望む高台の地形とともに縄文の貝塚を体感できます。',
+  },
+  {
+    id: '1099',
+    badge: '初詣×環状列石',
+    badgeTone: 'jan1',
+    note: '相模国三之宮・比々多神社の境内に縄文の環状列石（ストーンサークル）と住居跡を復元。神奈川の初詣と縄文めぐりを一度に叶えられます。',
+  },
+  {
+    id: '1046',
+    badge: '初詣×港北の貝塚',
+    badgeTone: 'park',
+    note: '都筑中央公園内の杉山神社裏手に残る縄文海進期の貝塚。初詣とあわせて緑豊かな里山公園を散策できます。',
+  },
+  // 富山県・和歌山県
+  {
+    id: '072',
+    badge: '初詣×洞窟遺跡',
+    badgeTone: 'park',
+    note: '日本初の洞窟遺跡として知られる氷見市の大境洞窟住居跡。白山神社に隣接しており、初詣と初縄文を同時に叶えられます。',
+  },
+  {
+    id: '1021',
+    badge: '世界遺産・年中無休',
+    badgeTone: 'jan1',
+    note: '世界遺産・熊野速玉大社の境内に建つ熊野神宝館。年中無休で拝観でき、熊野信仰の聖地から出土した縄文の記憶に触れられます。',
+  },
+];
+
 const PARK_GROUPS: Array<{ id: string; shortLabel: string; title: string; subtitle: string; spots: SpotPick[] }> = [
   {
     id: 'parks-kanto',
@@ -129,12 +195,6 @@ const PARK_GROUPS: Array<{ id: string; shortLabel: string; title: string; subtit
     subtitle: '都心からもアクセス抜群！初詣とあわせて巡れる神社境内遺跡や復元住居の丘で初散歩',
     spots: [
       // 東京都
-      {
-        id: '1198',
-        badge: '初詣×初縄文・駅徒歩5分',
-        badgeTone: 'park',
-        note: '初詣でも大人気の代々木八幡宮の境内に縄文時代の復元竪穴住居が建つ、まさに「初詣×初縄文」の決定版！参拝とあわせて気軽に訪ねられます。',
-      },
       {
         id: '1199',
         badge: '元日から散策自由・駅徒歩4分',
@@ -145,7 +205,7 @@ const PARK_GROUPS: Array<{ id: string; shortLabel: string; title: string; subtit
         id: '118',
         badge: '元日から散策自由',
         badgeTone: 'park',
-        note: '吉祥寺・井の頭公園一帯に広がる湧水地の縄文遺跡群。弁財天への初詣とあわせて縄文の湧水地形を巡れます。',
+        note: '吉祥寺・井の頭公園一帯に広がる湧水地の縄文遺跡群。井の頭弁財天への初詣とあわせて縄文の湧水地形を巡れます。',
       },
       {
         id: '158',
@@ -166,12 +226,6 @@ const PARK_GROUPS: Array<{ id: string; shortLabel: string; title: string; subtit
         note: '縄文時代中期の大集落跡を整備した八王子の国史跡公園。冬晴れの多摩丘陵で広々とした縄文ムラのスケールを歩けます。',
       },
       // 神奈川県
-      {
-        id: '1099',
-        badge: '初詣×環状列石',
-        badgeTone: 'park',
-        note: '相模国三之宮・比々多神社の境内に縄文の環状列石（ストーンサークル）と住居跡を復元。神奈川の初詣と縄文めぐりを一度に叶えられます。',
-      },
       {
         id: '036',
         badge: '公園は元日から散策自由',
@@ -223,12 +277,6 @@ const PARK_GROUPS: Array<{ id: string; shortLabel: string; title: string; subtit
         badge: '元日から散策自由',
         badgeTone: 'park',
         note: '佐渡島・小木の台地に広がる国史跡。復元住居や発掘遺構の展示広場を散策できます（※冬季は積雪状況を確認）。',
-      },
-      {
-        id: '072',
-        badge: '元日から散策自由',
-        badgeTone: 'park',
-        note: '日本初の洞窟遺跡として知られる氷見市の大境洞窟住居跡。白山神社に隣接しており、初詣と初縄文を同時に叶えられます。',
       },
       {
         id: '125',
@@ -344,9 +392,9 @@ function SpotCard({ pick }: { pick: SpotPick }) {
 
 export default function NewYearSpecialPage() {
   const indoorCount = INDOOR_SPOTS.length;
-  const parkCount = PARK_GROUPS.reduce((sum, g) => sum + g.spots.length, 0);
+  const shrineCount = SHRINE_SPOTS.length;
   const shareText = encodeURIComponent(
-    '🎍 初詣の次は、初縄文！\n\n2027年お正月・三が日に開館する全国の縄文博物館＆元日から散策できる整備済み史跡公園をまとめました🏺\n\n👇 特集ページはこちら\n'
+    '🎍 初詣の次は、初縄文！\n\n2027年お正月・初詣とあわせて巡れる「神社境内の縄文遺跡（縄文神社）」、三が日開館の博物館、元日から散策できる史跡公園をまとめました🏺⛩\n\n👇 特集ページはこちら\n'
   );
   const shareUrl = encodeURIComponent(PAGE_URL);
   const shareHashtags = encodeURIComponent('初縄文,縄文,JOMONPORTAL');
@@ -394,10 +442,13 @@ export default function NewYearSpecialPage() {
           <p className={styles.heroKicker}>初詣の次は、縄文へ。</p>
           <h1 className={styles.heroTitle}>初縄文に行ける場所</h1>
           <p className={styles.heroLead}>
-            全国{TOTAL_SITES}カ所の縄文スポットから、三が日（1月1日〜3日）に開館する博物館・展示館と、元日から無料で歩ける整備済み史跡公園（看板のみ遺跡を除く）を厳選しました。
+            全国{TOTAL_SITES}カ所の縄文スポットから、初詣と同時に巡れる「神社境内の縄文遺跡（縄文神社）」、三が日（1月1日〜3日）に開館する博物館、元日から無料で歩ける史跡公園を厳選しました。
           </p>
           <div className={styles.heroActions}>
-            <a href="#indoor" className={styles.jumpBtnPrimary}>
+            <a href="#shrines" className={styles.jumpBtnPrimary}>
+              ⛩ 初詣×縄文神社（{shrineCount}選）
+            </a>
+            <a href="#indoor" className={styles.jumpBtnSecondary}>
               🏛 三が日開館の博物館（{indoorCount}選）
             </a>
             {PARK_GROUPS.map((group) => (
@@ -415,8 +466,25 @@ export default function NewYearSpecialPage() {
         年末年始は積雪・荒天や特別スケジュールにより、開館時間短縮や臨時休館となる場合があります。訪問前に各施設詳細ページ内の公式サイトリンクから最新情報をご確認ください。
       </aside>
 
-      {/* セクション1：三が日開館の博物館・展示館 */}
-      <section id="indoor" className={styles.section}>
+      {/* セクション1：初詣×縄文神社（神社境内の縄文スポット） */}
+      <section id="shrines" className={styles.section} style={{ scrollMarginTop: '84px' }}>
+        <div className={styles.sectionHeader}>
+          <span className={styles.sectionTag}>JOMON SHRINES</span>
+          <h2 className={styles.sectionTitle}>⛩ 初詣×初縄文！神社境内に眠る縄文スポット（縄文神社）</h2>
+          <p className={styles.sectionDesc}>
+            日当たりが良く湧水や海を望む高台――縄文時代からの「一等地」は、数千年の時を経てそのまま鎮守の森や祈りの聖地（神社）になっていることが少なくありません。初詣の参拝とあわせて、1万年前の人々の祈りに触れられるスポットを厳選しました（※参拝者への配慮を忘れずに）。
+          </p>
+        </div>
+
+        <div className={styles.cardGrid}>
+          {SHRINE_SPOTS.map((pick) => (
+            <SpotCard key={pick.id} pick={pick} />
+          ))}
+        </div>
+      </section>
+
+      {/* セクション2：三が日開館の博物館・展示館 */}
+      <section id="indoor" className={styles.section} style={{ scrollMarginTop: '84px' }}>
         <div className={styles.sectionHeader}>
           <span className={styles.sectionTag}>INDOOR SPOTS</span>
           <h2 className={styles.sectionTitle}>🏛 三が日（1/1〜1/3）から開館する博物館・展示館</h2>
