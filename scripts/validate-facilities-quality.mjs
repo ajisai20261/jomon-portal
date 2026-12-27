@@ -129,6 +129,16 @@ for (const f of facs) {
       }
     }
   }
+
+  // 9. thumbnail file existence check
+  if (!f.thumbnail) {
+    errors.push(`${tag} thumbnail が未設定です`);
+  } else {
+    const thumbFull = path.join(__dirname, '..', 'public', f.thumbnail.replace(/^\//, ''));
+    if (!fs.existsSync(thumbFull)) {
+      errors.push(`${tag} thumbnail ファイルが存在しません: ${f.thumbnail}`);
+    }
+  }
 }
 
 // Check exact duplicate copies
