@@ -429,15 +429,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 </ol>
             </nav>
 
-            {/* 前後の遺跡ナビ（スワイプ・矢印キー・クリック対応） */}
-            <FacilityPager
-                prev={{ id: prevFacility.id, name: prevFacility.name, prefecture: prevFacility.prefecture }}
-                next={{ id: nextFacility.id, name: nextFacility.name, prefecture: nextFacility.prefecture }}
-                currentId={facility.id}
-                currentIndex={facilityIndex + 1}
-                total={totalFacilities}
-            />
-
             <article className={styles.article}>
                 {/* Header Section */}
                 <header className={styles.header}>
@@ -658,18 +649,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
 
                             <div className={styles.heroAddressRow}>
                                 <span className={styles.heroAddressMain}>{facility.address}</span>
-                                {facility.facilityType !== "archive" && (facility.address || (facility.lat && facility.lng)) && (
-                                    <a
-                                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                                            facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`
-                                        )}`}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className={styles.inlineMapBtn}
-                                    >
-                                        地図 ↗
-                                    </a>
-                                )}
                             </div>
                             {(facility.hours || facility.closed) && (() => {
                                 const parsed = parseHoursDisplay(facility.hours, facility.closed, facility.facilityType);
@@ -691,6 +670,14 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                                 <span className={styles.heroHoursNote}>※祝休・臨時休館は公式要確認</span>
                                             )}
                                         </div>
+                                        {facility.facilityType === "marker" && (
+                                            <p className={styles.heroMarkerNote}>
+                                                ℹ️ 現地は史跡・案内板等のみ
+                                                {exhibitLinkedFacilities[0]
+                                                    ? `（出土品は「${exhibitLinkedFacilities[0].name}」で展示）`
+                                                    : "（展示館や復元住居はありません）"}
+                                            </p>
+                                        )}
                                         {parsed.visitNotice && (
                                             <div className={styles.heroVisitNotice}>
                                                 <span className={styles.heroVisitNoticeIcon} aria-hidden="true">⚠️</span>
@@ -712,6 +699,39 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                     </div>
                                 );
                             })()}
+                            {(() => {
+                                const hasMapBtn = facility.facilityType !== "archive" && Boolean(facility.address || (facility.lat && facility.lng));
+                                const mapHref = hasMapBtn
+                                    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                                        facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`
+                                    )}`
+                                    : undefined;
+                                if (!hasMapBtn && !facility.url) return null;
+                                return (
+                                    <div className={hasMapBtn && facility.url ? styles.heroActionRow : styles.heroActionRowSingle}>
+                                        {mapHref && (
+                                            <a
+                                                href={mapHref}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className={styles.heroActionBtnMap}
+                                            >
+                                                🗺️ Googleマップ ↗
+                                            </a>
+                                        )}
+                                        {facility.url && (
+                                            <a
+                                                href={facility.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className={styles.heroActionBtnOfficial}
+                                            >
+                                                🌐 公式サイト ↗
+                                            </a>
+                                        )}
+                                    </div>
+                                );
+                            })()}
                         </div>
                     </div>
                 </div>
@@ -724,7 +744,13 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         <h2 className={styles.sectionTitle}>{facility.name}の見どころ</h2>
                         <p className={styles.description}>{facility.description}</p>
 
-                        <StampActionBar facilityId={facility.id} totalFacilities={facilitiesData.length} />
+                        <StampActionBar
+                            facilityId={facility.id}
+                            totalFacilities={facilitiesData.length}
+                            isArchive={isArchive}
+                            exhibitHref={exhibitLinkedFacilities[0] ? `/facility/${exhibitLinkedFacilities[0].id}` : undefined}
+                            exhibitName={exhibitLinkedFacilities[0]?.name}
+                        />
 
                         {facility.access ? (
                             <div className={styles.accessSection}>
@@ -909,6 +935,17 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     📚 縄文時代とは（6時期・地域差解説） →
                 </Link>
             </nav>
+            {/* 前後の遺跡ナビ（下部配置・PCフローティング矢印・スワイプ対応） */}
+            <div className={styles.pagerBottomWrap}>
+                <FacilityPager
+                    prev={{ id: prevFacility.id, name: prevFacility.name, prefecture: prevFacility.prefecture }}
+                    next={{ id: nextFacility.id, name: nextFacility.name, prefecture: nextFacility.prefecture }}
+                    currentId={facility.id}
+                    currentIndex={facilityIndex + 1}
+                    total={totalFacilities}
+                />
+            </div>
+
             {/* 縄文サバイバー宣伝バナー */}
             <SurvivorBanner marginTop="24px" marginBottom="16px" />
 
@@ -922,6 +959,25 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     : ""}
                 {facility.access?.train ? `で、主なアクセスは${facility.access.train}` : ""}。
             </aside>
+
+            {/* スマホ親指ゾーン固定クイックバー */}
+            <div className={styles.mobileStickyWrap}>
+                <StampActionBar
+                    facilityId={facility.id}
+                    totalFacilities={facilitiesData.length}
+                    isArchive={isArchive}
+                    exhibitHref={exhibitLinkedFacilities[0] ? `/facility/${exhibitLinkedFacilities[0].id}` : undefined}
+                    exhibitName={exhibitLinkedFacilities[0]?.name}
+                    mapUrl={
+                        !isArchive && (facility.address || (facility.lat && facility.lng))
+                            ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                                facility.address ? `${facility.name} ${facility.address}` : `${facility.lat},${facility.lng}`
+                            )}`
+                            : undefined
+                    }
+                    variant="sticky"
+                />
+            </div>
         </main>
     );
 }

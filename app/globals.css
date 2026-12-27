@@ -5,7 +5,8 @@
   --text-primary: #1C150A;         /* 墨色 */
   --text-secondary: #5A4E3A;       /* 古木色 */
   --accent-terracotta: #B8401A;    /* 漆の朱色 */
-  --accent-forest: #2E4A22;        /* 深い森の緑 */
+  --accent-forest: #2E4A22;        /* 深い森の緑（ボタン背景用） */
+  --heading-accent: #2E4A22;       /* 見出し用アクセント（ライト時：深緑） */
 
   /* ── ガラスモーフィズム（温かみのある琥珀ガラス）── */
   --glass-bg: rgba(248, 242, 226, 0.80);
@@ -27,6 +28,7 @@
     --bg-card: rgba(32, 25, 14, 0.88);
     --text-primary: #EDE8DC;
     --text-secondary: #A89880;
+    --heading-accent: #F0E6CE;     /* 見出し用アクセント（ダーク時：明るいアイボリー） */
     --glass-bg: rgba(32, 25, 14, 0.80);
     --glass-border: rgba(160, 120, 60, 0.18);
     --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
