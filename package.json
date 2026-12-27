@@ -8,7 +8,8 @@
     "build": "next build",
     "postbuild": "node scripts/preserve-chunks.mjs restore && node scripts/migrate-json-to-sqlite.mjs --soft",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "validate:data": "node scripts/validate-facilities-quality.mjs"
   },
   "dependencies": {
     "@google/generative-ai": "^0.21.0",
