@@ -35,6 +35,7 @@ const idSet = new Set(facs.map((f) => f.id));
 const errors = [];
 const warnings = [];
 const coordMap = new Map();
+const copyMap = new Map();
 
 for (const f of facs) {
   const tag = `[${f.id} ${f.name}]`;
@@ -44,12 +45,15 @@ for (const f of facs) {
     errors.push(`${tag} 無効な facilityType: ${f.facilityType}`);
   }
 
-  // 2. copy length <= 21
+  // 2. copy length <= 21 & uniqueness tracking
   const copyLen = (f.copy || '').length;
   if (copyLen === 0) {
     errors.push(`${tag} copy が空です`);
   } else if (copyLen > 21) {
     errors.push(`${tag} copy が21文字超過 (${copyLen}字): ${f.copy}`);
+  } else {
+    if (!copyMap.has(f.copy)) copyMap.set(f.copy, []);
+    copyMap.get(f.copy).push(`${f.id}:${f.name}`);
   }
 
   // 3. official 28 tags only & strictly <= 3 tags across ALL facilities
@@ -124,6 +128,13 @@ for (const f of facs) {
         errors.push(`${tag} exhibitFacilities に存在しないID参照: ${ex.id}`);
       }
     }
+  }
+}
+
+// Check exact duplicate copies
+for (const [cp, list] of copyMap.entries()) {
+  if (list.length >= 2) {
+    errors.push(`同一キャッチコピー重複 (${list.length}件) "${cp}": ${list.join(' / ')}`);
   }
 }
 
