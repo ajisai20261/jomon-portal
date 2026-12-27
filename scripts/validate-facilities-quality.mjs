@@ -51,10 +51,13 @@ for (const f of facs) {
     errors.push(`${tag} copy が21文字超過 (${copyLen}字): ${f.copy}`);
   }
 
-  // 3. official 28 tags only
+  // 3. official 28 tags only (new facilities >= 1039 strictly <= 3 tags)
   if (!Array.isArray(f.tags) || f.tags.length === 0) {
     errors.push(`${tag} tags が空です`);
   } else {
+    if (Number(f.id) >= 1039 && f.tags.length > 3) {
+      errors.push(`${tag} tags が3個超過 (${f.tags.length}個): ${f.tags.join(', ')}`);
+    }
     for (const t of f.tags) {
       if (!OFFICIAL_TAGS.has(t)) {
         errors.push(`${tag} 公式28タグ外のタグが混入: "${t}"`);
