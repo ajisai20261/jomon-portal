@@ -596,6 +596,15 @@ const STRUCTURED_DATA = {
   ],
 };
 
+const ERA_TABLE_FEATURES: Record<string, string> = {
+  incipient: '世界最古級の土器と弓矢が誕生し、サケ・マス漁や定住の兆しが始まる。',
+  earliest: '南九州で大規模定住が先行する一方、約7,300年前の鬼界アカホヤ大噴火で西日本の文化が再編。',
+  early: '縄文海進で内陸に貝塚が発達。三内丸山遺跡など大型集落と黒曜石・ヒスイ交易が本格化。',
+  middle: '縄文文化の黄金期。火焔型土器や勝坂式土器、八ヶ岳山麓・関東の大型環状集落が最盛期を迎える。',
+  late: '4.2ka寒冷化で集落が再編。環状列石や土偶・耳飾りなど祈りの文化と土器製塩が高度化。',
+  final: '東北で遮光器土偶の亀ヶ岡文化が頂点に。北部九州から水田稲作が始まり、北海道・沖縄は独自編年へ。',
+};
+
 function renderSiteChip(ref: SiteRef, facMap: Map<string, FacilityRecord>) {
   const fac = facMap.get(ref.id);
   if (!fac) {
@@ -898,7 +907,6 @@ export default function HistoryPage() {
                   <th>年代目安（較正年代）</th>
                   <th>気候・環境イベント</th>
                   <th>主な特徴</th>
-                  <th>代表遺跡</th>
                 </tr>
               </thead>
               <tbody>
@@ -911,8 +919,7 @@ export default function HistoryPage() {
                     </th>
                     <td>{era.years}</td>
                     <td>{era.env}</td>
-                    <td>{era.detailSummary.slice(0, 62)}…</td>
-                    <td>{era.featuredSites.map((s) => s.label).join('・')}</td>
+                    <td>{ERA_TABLE_FEATURES[era.id]}</td>
                   </tr>
                 ))}
               </tbody>
