@@ -45,6 +45,7 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
   const [selectedFacility, setSelectedFacility] = useState<MapFacility | null>(null);
   const [locError, setLocError] = useState('');
   const [mapReady, setMapReady] = useState(false);
+  const [viewportTick, setViewportTick] = useState(0);
 
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<LType.Map | null>(null);
@@ -101,6 +102,9 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
       }).addTo(map);
 
       markersLayerRef.current = L.layerGroup().addTo(map);
+      map.on('zoomend moveend', () => {
+        setViewportTick((t) => t + 1);
+      });
       mapRef.current = map;
       setMapReady(true);
     })();
@@ -114,14 +118,19 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
     };
   }, []);
 
-  // ピン描画
+  // ピン＆クラスタ描画（3,000件対応：広域ズーム時はピクセルグリッドで自動クラスタリング）
   useEffect(() => {
-    if (!mapReady || !leafletRef.current || !markersLayerRef.current) return;
+    if (!mapReady || !leafletRef.current || !markersLayerRef.current || !mapRef.current) return;
     const L = leafletRef.current;
+    const map = mapRef.current;
     const layer = markersLayerRef.current;
     layer.clearLayers();
 
-    filtered.forEach((f) => {
+    const zoom = map.getZoom();
+    const bounds = map.getBounds().pad(0.22);
+    const inView = filtered.filter((f) => bounds.contains([f.lat, f.lng]));
+
+    const renderSingleMarker = (f: MapFacility) => {
       const isSelected = selectedFacility?.id === f.id;
       const isSpecial = (f.tags || []).includes('世界遺産') || (f.tags || []).includes('国宝');
       const regionColor = REGION_VIEWS[f.region]?.color || '#b8401a';
@@ -145,15 +154,89 @@ export default function JomonMapClient({ facilities }: { facilities: MapFacility
         if (mapRef.current) {
           const currentZoom = mapRef.current.getZoom();
           mapRef.current.panTo([f.lat, f.lng], { animate: true });
-          if (currentZoom < 8) {
-            mapRef.current.setZoom(8, { animate: true });
+          if (currentZoom < 9) {
+            mapRef.current.setZoom(9, { animate: true });
           }
         }
       });
 
       marker.addTo(layer);
+    };
+
+    // ズーム12以上（または表示件数が少ない時）は個別ピンをそのまま表示
+    if (zoom >= 12 || inView.length <= 28) {
+      inView.forEach(renderSingleMarker);
+      return;
+    }
+
+    // ズームに応じたクラスタセル幅（px）
+    const cellSize = zoom <= 6 ? 48 : zoom <= 8 ? 44 : 38;
+    const cells = new Map<string, MapFacility[]>();
+
+    for (const f of inView) {
+      if (selectedFacility?.id === f.id) {
+        renderSingleMarker(f);
+        continue;
+      }
+      const pt = map.latLngToContainerPoint([f.lat, f.lng]);
+      const key = `${Math.floor(pt.x / cellSize)}_${Math.floor(pt.y / cellSize)}`;
+      const bucket = cells.get(key);
+      if (bucket) {
+        bucket.push(f);
+      } else {
+        cells.set(key, [f]);
+      }
+    }
+
+    cells.forEach((items) => {
+      if (items.length === 1) {
+        renderSingleMarker(items[0]);
+        return;
+      }
+      let sumLat = 0;
+      let sumLng = 0;
+      let hasSpecial = false;
+      for (const it of items) {
+        sumLat += it.lat;
+        sumLng += it.lng;
+        if ((it.tags || []).includes('世界遺産') || (it.tags || []).includes('国宝')) {
+          hasSpecial = true;
+        }
+      }
+      const avgLat = sumLat / items.length;
+      const avgLng = sumLng / items.length;
+      const count = items.length;
+      const size = count >= 100 ? 44 : count >= 30 ? 38 : count >= 10 ? 34 : 30;
+      const bg = count >= 50 ? '#9a3412' : count >= 15 ? '#b8401a' : '#2e4a22';
+      const ring = hasSpecial ? '2.5px solid #fde047' : '2.5px solid #ffffff';
+
+      const icon = L.divIcon({
+        className: 'jomon-cluster-icon',
+        html: `<div style="width:${size}px;height:${size}px;border-radius:999px;background:${bg};color:#fff;border:${ring};box-shadow:0 3px 10px rgba(0,0,0,0.32);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:${count >= 100 ? 12 : 13}px;line-height:1;cursor:pointer;">${count}</div>`,
+        iconSize: [size, size],
+        iconAnchor: [size / 2, size / 2],
+      });
+
+      const clusterMarker = L.marker([avgLat, avgLng], { icon });
+      clusterMarker.bindTooltip(`${count}件の縄文スポット（タップして拡大）`, {
+        direction: 'top',
+        offset: [0, -size / 2],
+      });
+      clusterMarker.on('click', () => {
+        const clusterBounds = L.latLngBounds(items.map((it) => [it.lat, it.lng] as [number, number]));
+        if (clusterBounds.isValid()) {
+          map.fitBounds(clusterBounds, {
+            padding: [52, 52],
+            maxZoom: Math.min(zoom + 3, 14),
+            animate: true,
+          });
+        } else {
+          map.setView([avgLat, avgLng], Math.min(zoom + 2, 14), { animate: true });
+        }
+      });
+      clusterMarker.addTo(layer);
     });
-  }, [filtered, mapReady, selectedFacility]);
+  }, [filtered, mapReady, selectedFacility, viewportTick]);
 
   const handleRegionChange = (region: string) => {
     setSelectedRegion(region);

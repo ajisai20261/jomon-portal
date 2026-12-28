@@ -524,3 +524,115 @@
     height: 102px;
   }
 }
+
+
+/* ===== 土偶詳細モーダル／スマホボトムシート ===== */
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(20, 13, 6, 0.62);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.modalSheet {
+  width: 100%;
+  max-width: 820px;
+  max-height: 88vh;
+  background: #fdf9f1;
+  border-radius: 18px;
+  border: 1px solid rgba(139, 98, 52, 0.28);
+  box-shadow: 0 18px 48px rgba(20, 12, 4, 0.42);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: doguSheetIn 0.18s ease-out;
+}
+
+.modalTopBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #f5ecdc;
+  border-bottom: 1px solid rgba(139, 98, 52, 0.2);
+  flex-shrink: 0;
+}
+
+.modalStepBtns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modalStepBtn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(139, 98, 52, 0.32);
+  background: #ffffff;
+  color: #3d2817;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.modalStepBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.modalStepCount {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b533b;
+}
+
+.modalCloseBtn {
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: none;
+  background: #3d2817;
+  color: #fef3c7;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.modalBody {
+  padding: 18px 20px 24px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@keyframes doguSheetIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .modalBackdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+  .modalSheet {
+    max-height: 86vh;
+    border-radius: 20px 20px 0 0;
+    border-bottom: none;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .modalBody {
+    padding: 14px 14px 22px;
+  }
+}

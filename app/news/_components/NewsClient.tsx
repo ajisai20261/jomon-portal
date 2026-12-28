@@ -97,9 +97,15 @@ export default function NewsClient({ news }: { news: JomonNewsItem[] }) {
     return (priority.length >= 3 ? priority : news).slice(0, 3);
   }, [news]);
 
+  const isDefaultView = selectedCategory === 'ALL' && selectedRegion === 'ALL' && !keyword.trim();
+
+  const headlineIdSet = useMemo(() => new Set(topHeadlines.map((h) => h.id)), [topHeadlines]);
+
   const filtered = useMemo(() => {
     const q = keyword.trim().toLowerCase();
     return news.filter((item) => {
+      // デフォルト表示時は「今日の注目ヘッドライン」掲載済みの記事を一覧から重複除外
+      if (isDefaultView && headlineIdSet.has(item.id)) return false;
       if (selectedCategory !== 'ALL' && item.category !== selectedCategory) return false;
       if (selectedRegion !== 'ALL' && item.region !== selectedRegion) return false;
       if (q) {
@@ -108,10 +114,9 @@ export default function NewsClient({ news }: { news: JomonNewsItem[] }) {
       }
       return true;
     });
-  }, [news, selectedCategory, selectedRegion, keyword]);
+  }, [news, selectedCategory, selectedRegion, keyword, isDefaultView, headlineIdSet]);
 
   const displayed = filtered.slice(0, visibleCount);
-  const isDefaultView = selectedCategory === 'ALL' && selectedRegion === 'ALL' && !keyword.trim();
 
   return (
     <main className={styles.page}>
