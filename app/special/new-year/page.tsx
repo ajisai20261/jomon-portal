@@ -19,7 +19,7 @@ const TOTAL_SITES = facilitiesList.length;
 const FACILITY_BY_ID = new Map(facilitiesList.map((f) => [String(f.id), f]));
 
 const PAGE_URL = 'https://www.jomon-portal.jp/special/new-year';
-const OGP_IMAGE = '/images/special/newyear-2027-ogp.jpg?v=202701';
+const OGP_IMAGE = '/images/special/newyear-2027-ogp.jpg?v=202702';
 const PAGE_TITLE = '【2027初縄文スポット特集】縄文遺跡のある寺社・初詣と巡る博物館＆元日散策の史跡公園 | JOMON PORTAL';
 const PAGE_DESCRIPTION =
   `初詣の次は、初縄文！全国${TOTAL_SITES}施設から、寛永寺×東博・太宰府天満宮×九博などの初詣名所ミュージアム、境内や参道に縄文遺跡が残る神社・お寺、元日から散策自由の史跡公園をエリア別に厳選紹介します。`;
