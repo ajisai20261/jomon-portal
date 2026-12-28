@@ -1336,7 +1336,7 @@
     "address": "茨城県稲敷郡美浦村土浦2359",
     "description": "「日本考古学の原点」とされる国指定史跡。明治時代、日本人自らの手で初めて学術的発掘が行われた記念碑的な遺跡です。霞ヶ浦を望む丘陵に広がる国内屈指の規模を誇る貝塚で、センターではその歴史的背景と、長期にわたる定住の変遷を詳しく紹介しています。",
     "url": "https://www.vill.miho.lg.jp/kankou-event/minohobunkazai/mihomurabunkazaicenter/page003523.html",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "thumbnail": "/images/survivor-icons/ib_040_okadaira_double_pot.png",
     "tags": [
       "貝塚"
     ],
@@ -10487,7 +10487,7 @@
     "address": "茨城県稲敷市八千石18-1",
     "description": "椎塚貝塚・福田貝塚など縄文後・晩期の著名な貝塚を擁する霞ヶ浦南岸の資料館です。常設展「生活の始まりと文化の交流」では、福田貝塚出土の国指定重要文化財「人面装飾付注口土器」の精巧な複製（原品は東京国立博物館蔵）や、幸田・幸田台遺跡の出土遺物を展示しています。",
     "url": "https://www.city.inashiki.lg.jp/page/page000756.html",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "thumbnail": "/images/survivor-icons/ib_1634_fukuda_face_pot.png",
     "tags": [
       "土偶",
       "貝塚",
@@ -10587,7 +10587,7 @@
     "address": "茨城県北相馬郡利根町大字中谷967",
     "description": "約8,000〜9,000年前の縄文時代早期を代表する花輪台貝塚（利根町早尾）から出土した貝類や遺物の一部、日本最古級のヴィーナス型土偶に関連する資料を常設展示しています。館内では解説放送が流れ、利根川下流域の初期縄文文化をじっくり学べます（館内撮影禁止）。",
     "url": "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/bunkashisetsu/page000168.html",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
+    "thumbnail": "/images/survivor-icons/ib_1610_hanawadai_venus.png",
     "tags": [
       "貝塚",
       "土偶",
@@ -47150,7 +47150,7 @@
       "土器"
     ],
     "url": "https://www.rekishikan.museum.ibk.ed.jp/07_hanbai/zuroku/shiozukuri.htm",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "thumbnail": "/images/survivor-icons/ib_1604_hirohata_salt.png",
     "exhibitFacilities": [
       {
         "id": "040",
@@ -47209,7 +47209,7 @@
       "土偶"
     ],
     "url": "https://www.city.inashiki.lg.jp/page/page000758.html",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "thumbnail": "/images/survivor-icons/ib_1600_shiizuka_dogu.png",
     "exhibitFacilities": [
       {
         "id": "304",
@@ -47337,7 +47337,7 @@
       "骨角器"
     ],
     "url": "https://kyoiku.pref.ibaraki.jp/bunkazai/kuni-106/",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
+    "thumbnail": "/images/survivor-icons/ib_1604_hirohata_salt.png",
     "exhibitFacilities": [
       {
         "id": "304",
@@ -47519,7 +47519,7 @@
       "土偶"
     ],
     "url": "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/shiseki-bunkazai/page000136.html",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/ib_1610_hanawadai_venus.png",
     "exhibitFacilities": [
       {
         "id": "307",
@@ -47973,7 +47973,7 @@
       "黒曜石"
     ],
     "url": "https://www.vr-ibaraki.jp/category/shell-mound-remains.html",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/kanto_589_tsukuba_mimizuku.png",
     "exhibitFacilities": [
       {
         "id": "589",
@@ -48163,7 +48163,7 @@
       "土偶"
     ],
     "url": "https://www.town.tone.ibaraki.jp/kanko-bunka/rekisibunka/shiseki-bunkazai/page000137.html",
-    "thumbnail": "/images/survivor-icons/landmark_shrine.png",
+    "thumbnail": "/images/survivor-icons/ib_1631_tatsugi_shrine.png",
     "exhibitFacilities": [
       {
         "id": "307",
@@ -48247,7 +48247,7 @@
       "土偶"
     ],
     "url": "https://www.city.inashiki.lg.jp/page/page000758.html",
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "thumbnail": "/images/survivor-icons/ib_1634_fukuda_face_pot.png",
     "exhibitFacilities": [
       {
         "id": "304",
