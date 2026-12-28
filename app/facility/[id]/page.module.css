@@ -809,13 +809,6 @@
     }
 }
 
-@media (prefers-color-scheme: dark) {
-    .mobileStickyWrap {
-        background: rgba(26, 20, 11, 0.96);
-        border-top-color: rgba(160, 120, 60, 0.32);
-    }
-}
-
 .inlineMapBtn {
     flex-shrink: 0;
     display: inline-flex;
@@ -1116,13 +1109,6 @@
     font-weight: 700;
     color: var(--text-secondary);
     letter-spacing: 0.02em;
-}
-
-@media (prefers-color-scheme: dark) {
-    .accessBox {
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.05);
-    }
 }
 
 /* ===== アクションボタン（画像直下）===== */
@@ -1454,13 +1440,6 @@
         font-size: 0.85rem;
         padding: 0.65rem 0.75rem;
         gap: 5px;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    .widget {
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.05);
     }
 }
 

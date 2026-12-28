@@ -1,5 +1,6 @@
 :root {
-  /* ── カラーパレット：縄文の大地と森 ── */
+  color-scheme: light;
+  /* ── カラーパレット：縄文の大地と森（全ページ統一ライトテーマ） ── */
   --bg-color: #F0EAD6;             /* 生成り色（なまなり）*/
   --bg-card: rgba(248, 242, 226, 0.88); /* カード背景：温かい羊皮紙 */
   --text-primary: #1C150A;         /* 墨色 */
@@ -22,19 +23,7 @@
   --font-hero: var(--font-shippori-mincho), "Shippori Mincho", "游明朝", "Yu Mincho", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-color: #17120A;
-    --bg-card: rgba(32, 25, 14, 0.88);
-    --text-primary: #EDE8DC;
-    --text-secondary: #A89880;
-    --heading-accent: #F0E6CE;     /* 見出し用アクセント（ダーク時：明るいアイボリー） */
-    --glass-bg: rgba(32, 25, 14, 0.80);
-    --glass-border: rgba(160, 120, 60, 0.18);
-    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
-    --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.35);
-  }
-}
+/* 屋外スマホ視認性・全ページ統一感のため、温かい生成りライトテーマで統一 */
 
 html,
 body {
