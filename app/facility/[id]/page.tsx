@@ -218,6 +218,21 @@ function parseHoursDisplay(
     return { basicHours, shortClosed, visitNotice, detailsLines };
 }
 
+const JOMON_ERA_MATCHERS: Array<{ id: string; label: string; re: RegExp }> = [
+    { id: "era-incipient", label: "縄文時代草創期", re: /草創期/ },
+    { id: "era-earliest", label: "縄文時代早期", re: /早期/ },
+    { id: "era-early", label: "縄文時代前期", re: /前期|前・中期/ },
+    { id: "era-middle", label: "縄文時代中期", re: /中期|前・中期|中・後期|中後期/ },
+    { id: "era-late", label: "縄文時代後期", re: /後期|中・後期|中後期|後・晩期|後晩期/ },
+    { id: "era-final", label: "縄文時代晩期", re: /晩期|後・晩期|後晩期/ },
+];
+
+function detectJomonEraLinks(text: string): Array<{ id: string; label: string }> {
+    if (!text) return [];
+    const matched = JOMON_ERA_MATCHERS.filter((m) => m.re.test(text)).map(({ id, label }) => ({ id, label }));
+    return matched.slice(0, 3);
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params;
     const { facility } = getFacilityByIdCached<Facility>(id);
@@ -743,6 +758,30 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                     <section className={styles.mainInfo}>
                         <h2 className={styles.sectionTitle}>{facility.name}の見どころ</h2>
                         <p className={styles.description}>{facility.description}</p>
+
+                        {(() => {
+                            const eraLinks = detectJomonEraLinks(`${facility.copy || ""} ${facility.description || ""}`);
+                            return (
+                                <div className={styles.historyLinkBar}>
+                                    <span className={styles.historyLinkLabel}>📚 時代背景を知る：</span>
+                                    {eraLinks.length > 0 ? (
+                                        eraLinks.map((era) => (
+                                            <Link
+                                                key={era.id}
+                                                href={`/history#${era.id}`}
+                                                className={styles.historyLinkPill}
+                                            >
+                                                {era.label}の詳しい特徴を見る →
+                                            </Link>
+                                        ))
+                                    ) : (
+                                        <Link href="/history" className={styles.historyLinkPill}>
+                                            縄文時代6時期の年表・地域差を見る →
+                                        </Link>
+                                    )}
+                                </div>
+                            );
+                        })()}
 
                         <StampActionBar
                             facilityId={facility.id}

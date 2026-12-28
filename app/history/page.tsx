@@ -10,9 +10,9 @@ import facilitiesRaw from '@/app/data/facilities.json';
 const FACILITY_COUNT = (facilitiesRaw as unknown[]).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/history';
 const PAGE_TITLE =
-  '縄文時代とは？「時代 × 地域差」で一目でわかる日本列島1万年の歴史 | Jomon Portal';
+  '縄文時代とは？6時期の年表・特徴・地域差を徹底解説｜JOMON PORTAL';
 const PAGE_DESCRIPTION =
-  `草創期から晩期まで約1万数千年続いた縄文時代は、地域ごとに異なる進化を遂げました。東日本・西日本の森と食料・貯蔵法の違い、鬼界アカホヤ大噴火や縄文海進、4.2ka寒冷化への適応、弥生移行の時間差、北海道・沖縄の独自編年まで「時代×地域マトリクス」でわかりやすく解説。全国${FACILITY_COUNT}カ所の遺跡・博物館や無料ゲーム『縄文サバイバー』とも連動。`;
+  `縄文時代（約1万6,000年前〜約2,400年前）の草創期〜晩期6時期の年表・特徴・旧石器/弥生時代との違い・東日本と西日本の地域差・北海道や沖縄の独自編年を一次情報に基づき徹底解説。全国${FACILITY_COUNT}カ所の縄文遺跡・博物館データとも連動。`;
 
 export const metadata: Metadata = {
   title: {
@@ -468,6 +468,22 @@ const ERA_DATA: EraRow[] = [
 
 const FAQ_ITEMS = [
   {
+    q: '縄文人の見た目・平均身長・寿命はどれくらいでしたか？',
+    a: '成人男性の平均身長は約158〜160cm、成人女性は約147〜149cm前後で、彫りが深く眉間がくっきりした顔立ちが特徴です。乳幼児の死亡率が高かったため出生時平均余命は30歳前後とされますが、15歳まで生き延びた成人の平均寿命は30代後半〜40代、なかには60歳以上まで生きた高齢者も人骨調査で確認されています。',
+  },
+  {
+    q: '縄文時代の服装はどのようなものでしたか？',
+    a: 'カラムシ（苧麻）やアサ、樹皮（オヒョウ・シナノキなど）の繊維を編んだ「編布（あんぎん）」の貫頭衣や腰布、冬場はシカ・イノシシ・クマなどの獣皮を着ていました。鳥浜貝塚などの低湿地遺跡から繊維製品が出土しており、土偶の文様からは袖口や裾に幾何学模様を施したおしゃれな衣服や、ヒスイの垂飾・漆塗りの櫛・土製耳飾などの装身具も確認できます。',
+  },
+  {
+    q: '縄文時代に戦争や争いはあったのですか？',
+    a: '組織的な大規模戦争の痕跡はほとんど見つかっておらず、弥生時代以降に比べると長期的に平和な社会だったと考えられています。全国の縄文人骨約2,500体を分析した研究では、武器による受傷人骨の割合は約1.8%にとどまり、争いがあっても小規模な個人間・集団間の衝突レベルでした。',
+  },
+  {
+    q: '縄文時代はなぜ終わったのですか？',
+    a: '気候の寒冷化による食料資源の変動と、大陸から北部九州へ伝わった水田稲作・金属器（弥生文化）の普及が主な要因です。ただし全国一斉に終わったわけではなく、九州から東北へと数百年かけて緩やかに移行し、北海道では続縄文時代、沖縄では沖縄貝塚時代として縄文的な生業がさらに長く続きました。',
+  },
+  {
     q: '縄文時代の遺跡や土偶が東日本に多いのはなぜですか？',
     a: '東日本の落葉広葉樹林帯では、クリ・クルミ・ナラ類・トチノキなど保存性の高い堅果類と高度なアク抜き・林の管理技術、さらにサケ・マス類や寒流・暖流が交わる豊かな沿岸水産資源が組み合わさり、中〜後期に大規模な定住集落と人口集中が生まれました。一方、西日本は沖積低地の厚い土砂の下に埋没している遺跡が多く発見されにくいという地形的バイアスもあるため、近年は東名遺跡や粟津湖底遺跡などの調査から西日本の豊かさも再評価されています。',
   },
@@ -479,9 +495,33 @@ const FAQ_ITEMS = [
     q: '縄文時代は全国一斉に弥生時代へ変わったのですか？',
     a: 'いいえ、地域によって数百年以上の大きな時間差がありました。北部九州の菜畑遺跡などでは紀元前10世紀後半頃（※較正年代説。開始年代には諸説あり）には最古級の水田稲作が始まりましたが、同じ時期の東北地方では遮光器土偶や漆器で知られる縄文晩期の「亀ヶ岡文化」が栄えていました。さらに北海道では水田稲作を受容せず紀元後7世紀頃まで「続縄文時代」が続き、沖縄でも独自の「沖縄貝塚時代（弥生〜平安並行時代）」が展開しました。',
   },
+];
+
+const REFERENCES = [
   {
-    q: '縄文時代の1万年と地域差を無料で体験できるブラウザゲームはありますか？',
-    a: 'はい、Jomon Portal 内で公開している完全無料・登録不要のブラウザゲーム『縄文サバイバー』で体験できます。草創期から晩期までの時代進行、縄文海進や鬼界アカホヤ大噴火、北海道から沖縄まで実在する全国の縄文ムラ巡り、全11種類のマルチエンディングをPC・スマホのブラウザからそのまま遊べます。',
+    title: '国立歴史民俗博物館（歴博）— 縄文・弥生時代のAMS放射性炭素年代研究',
+    url: 'https://www.rekihaku.ac.jp/',
+    note: 'AMS炭素14年代測定・較正年代・縄文から弥生への移行期研究の一次機関',
+  },
+  {
+    title: '文化庁「国指定文化財等データベース」',
+    url: 'https://kunishitei.bunka.go.jp/',
+    note: '全国の国指定史跡・国宝・重要文化財（土偶・火焔型土器等）の公式台帳',
+  },
+  {
+    title: '北海道・北東北の縄文遺跡群（世界遺産公式サイト）',
+    url: 'https://jomon-japan.jp/',
+    note: '世界文化遺産17遺跡の保存・解説および縄文の定住・精神文化に関する公式情報',
+  },
+  {
+    title: '奈良文化財研究所「全国文化財総覧」',
+    url: 'https://sitereports.nabunken.go.jp/ja',
+    note: '全国自治体の発掘調査報告書・遺跡分布データの公的アーカイブ',
+  },
+  {
+    title: '小林達雄『縄文人の世界』（朝日新聞出版）／山田康弘『縄文時代の歴史』（講談社現代新書）',
+    url: null,
+    note: '縄文6時期の変遷・東西地域差・人口変動・4.2ka寒冷化等の概説参照文献',
   },
 ];
 
@@ -499,7 +539,7 @@ const STRUCTURED_DATA = {
       inLanguage: 'ja',
       image: 'https://www.jomon-portal.jp/images/ogp_jomon_portal.jpg',
       datePublished: '2026-12-06',
-      dateModified: '2026-12-06',
+      dateModified: '2026-12-28',
       author: {
         '@type': 'Organization',
         name: 'JOMON PORTAL（縄文ポータル）',
@@ -537,6 +577,15 @@ const STRUCTURED_DATA = {
       })),
     },
     {
+      '@type': 'DefinedTerm',
+      '@id': `${PAGE_URL}#term-jomon`,
+      name: '縄文時代',
+      alternateName: 'Jomon period',
+      description:
+        '約1万6,000年前〜約2,400年前まで日本列島で続いた、世界史上の新石器時代に相当する時代区分。縄文土器と弓矢・磨製石器の発明により定住生活が始まり、狩猟・漁労・採集を基盤に草創期・早期・前期・中期・後期・晩期の6期にわたって1万年以上持続した。',
+      inDefinedTermSet: 'https://www.jomon-portal.jp/history',
+    },
+    {
       '@type': 'BreadcrumbList',
       '@id': `${PAGE_URL}#breadcrumb`,
       itemListElement: [
@@ -570,7 +619,7 @@ function renderSiteChip(ref: SiteRef, facMap: Map<string, FacilityRecord>) {
 
 export default function HistoryPage() {
   const facMap = loadFacilitiesMap();
-  const totalFacilities = facMap.size || 150;
+  const totalFacilities = facMap.size || FACILITY_COUNT;
 
   const matrixEras: MatrixEraData[] = ERA_DATA.map((era) => {
     const resolvedCells = {} as MatrixEraData['cells'];
@@ -617,26 +666,28 @@ export default function HistoryPage() {
       {/* ファーストビュー */}
       <section className={styles.hero}>
         <span className={styles.badge}>📚 縄文時代 総合解説ハブ</span>
-        <h1 className={styles.h1}>「時期」×「地域」でわかる縄文時代</h1>
+        <h1 className={styles.h1}>縄文時代とは？「時期」×「地域」でわかる日本列島1万年の歴史</h1>
+        <div className={styles.tldrBox} role="region" aria-label="縄文時代の定義と要点">
+          <p className={styles.tldrLabel}>📌 30秒でわかる縄文時代（要点まとめ）</p>
+          <p className={styles.tldrText}>
+            <strong>縄文時代</strong>とは、約1万6,000年前〜約2,400年前まで日本列島で続いた、世界史上の新石器時代に相当する時代区分です。縄文土器と弓矢の発明により定住生活が始まり、狩猟・漁労・採集を基盤に1万年以上持続しました。時期は草創期〜晩期の6期に分けられ、植生の違いから東日本と西日本で大きく異なる文化が発達しました。
+          </p>
+        </div>
         <p className={styles.lead}>
-          一万年を超える縄文時代は、日本列島全体が一律に変化したわけではありません。
+          一万年を超える縄文時代は、気候変動や火山噴火、森の植生の違いによって時代ごとに主役となる地域や文化が大きく移り変わりました。
           <br />
-          気候変動や火山噴火、森の植生の違いによって時代ごとに主役となる地域や文化が大きく移り変わりました。
-          <br />
-          本ページでは、縄文6時期と地域ごとの違いを最新の考古学知見に基づいて俯瞰しながら
-          <br />
-          縄文ポータル登録の全国の遺跡やゲーム『縄文サバイバー』の内容とあわせて立体的に解説します。
+          本ページでは、縄文6時期の年表と地域ごとの違いを最新の考古学知見に基づき俯瞰しながら、全国{totalFacilities}カ所の実在遺跡・博物館データと連動して解説します。
         </p>
         <p className={styles.noteBadge}>
-          ※本ページの年代はAMS放射性炭素年代測定に基づく暦年較正年代の目安です（『縄文サバイバー』ではゲーム体験として1万年＝1,000秒に凝縮・アレンジしています）。
+          ※本ページの年代はAMS放射性炭素年代測定に基づく暦年較正年代の目安です（最終更新：2026年12月28日）。
         </p>
 
         <div className={styles.tocRow}>
           <a href="#basics" className={styles.tocLink}>
-            1. 縄文のきほん
+            1. 縄文のきほん・時代比較
           </a>
           <a href="#eras" className={styles.tocLink}>
-            2. 6時期の解説
+            2. 6時期の年表・詳細
           </a>
           <a href="#east-west" className={styles.tocLink}>
             3. 地域差（東vs西・北と南）
@@ -646,6 +697,9 @@ export default function HistoryPage() {
           </a>
           <a href="#faq" className={styles.tocLink}>
             5. Q&amp;A
+          </a>
+          <a href="#references" className={styles.tocLink}>
+            6. 参考文献・出典
           </a>
         </div>
       </section>
@@ -771,6 +825,54 @@ export default function HistoryPage() {
           </article>
         </div>
 
+        <div className={styles.tableBlock}>
+          <h3 className={styles.tableHeading}>旧石器時代・縄文時代・弥生時代の比較表</h3>
+          <div className={styles.tableWrap}>
+            <table className={styles.dataTable}>
+              <thead>
+                <tr>
+                  <th>比較項目</th>
+                  <th>旧石器時代</th>
+                  <th>縄文時代</th>
+                  <th>弥生時代</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>年代の目安</th>
+                  <td>約3万8,000年前〜約1万6,000年前</td>
+                  <td>約1万6,000年前〜約2,400年前</td>
+                  <td>紀元前10世紀頃〜紀元後3世紀頃（※諸説あり）</td>
+                </tr>
+                <tr>
+                  <th>主な道具</th>
+                  <td>打製石器（ナイフ形石器・細石刃）</td>
+                  <td>縄文土器・磨製石器・弓矢・骨角器</td>
+                  <td>弥生土器・鉄器・青銅器・木製農具</td>
+                </tr>
+                <tr>
+                  <th>主な食料・生業</th>
+                  <td>ナウマンゾウなど大型獣の狩猟・採集</td>
+                  <td>狩猟・漁労・採集（木の実のアク抜き・クリ等の林管理）</td>
+                  <td>水田稲作（農耕）＋狩猟・漁労</td>
+                </tr>
+                <tr>
+                  <th>住居・暮らし</th>
+                  <td>テント状の簡易住居で移動生活</td>
+                  <td>竪穴住居による定住集落・貝塚・環状列石</td>
+                  <td>環壕集落・高床倉庫の出現</td>
+                </tr>
+                <tr>
+                  <th>社会構造</th>
+                  <td>小規模な遊動集団</td>
+                  <td>大きな身分差のない互酬的社会（大規模戦争の痕跡ほぼなし）</td>
+                  <td>貧富の差・身分制・クニの形成と抗争</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <p className={styles.basicsBridge}>
           💡 <strong>次のステップ：</strong>
           基本の暮らしを押さえたら、1万数千年の移り変わりを
@@ -779,12 +881,44 @@ export default function HistoryPage() {
         </p>
       </section>
 
-      {/* ② 6時期の詳細解説 ＆ サイト内循環リンク */}
+      {/* ② 6時期の年表・詳細解説 ＆ サイト内循環リンク */}
       <section id="eras" className={styles.section}>
-        <h2 className={styles.h2}>縄文6時期の詳細解説</h2>
+        <h2 className={styles.h2}>縄文6時期の年表と詳細解説</h2>
         <p className={styles.sectionLead}>
-          各時代の特徴と環境イベント、ポータル掲載の代表遺跡（全国{totalFacilities}施設から厳選）、そして『縄文サバイバー』内での体験ポイントをまとめました。
+          草創期から晩期まで6つの時代区分について、年代目安・気候や環境イベント・主な特徴・全国{totalFacilities}カ所から厳選した代表遺跡をまとめました。
         </p>
+
+        <div className={styles.tableBlock}>
+          <h3 className={styles.tableHeading}>縄文時代 6時期の早見表</h3>
+          <div className={styles.tableWrap}>
+            <table className={styles.dataTable}>
+              <thead>
+                <tr>
+                  <th>時期</th>
+                  <th>年代目安（較正年代）</th>
+                  <th>気候・環境イベント</th>
+                  <th>主な特徴</th>
+                  <th>代表遺跡</th>
+                </tr>
+              </thead>
+              <tbody>
+                {ERA_DATA.map((era) => (
+                  <tr key={`summary-${era.id}`}>
+                    <th>
+                      <a href={`#era-${era.id}`} className={styles.tableAnchor}>
+                        縄文{era.name}
+                      </a>
+                    </th>
+                    <td>{era.years}</td>
+                    <td>{era.env}</td>
+                    <td>{era.detailSummary.slice(0, 62)}…</td>
+                    <td>{era.featuredSites.map((s) => s.label).join('・')}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
 
         <div className={styles.eraList}>
           {ERA_DATA.map((era, idx) => (
@@ -799,20 +933,9 @@ export default function HistoryPage() {
                     </h3>
                   </div>
                 </div>
-                <span className={styles.eraGamePill}>🎮 ゲーム：{era.gamePhase}</span>
               </div>
 
               <p className={styles.eraDetailBody}>{era.detailSummary}</p>
-
-              <div className={styles.gameBox}>
-                <div className={styles.gameBoxContent}>
-                  <span className={styles.gameBoxLabel}>🎮 『縄文サバイバー』での体験</span>
-                  <p className={styles.gameBoxText}>{era.gameExperience}</p>
-                </div>
-                <Link href="/survivor" className={styles.gameMiniBtn}>
-                  プレイする →
-                </Link>
-              </div>
 
               <div className={styles.eraSitesWrap}>
                 <span className={styles.eraSitesLabel}>🏛 この時代を代表する掲載遺跡</span>
@@ -939,6 +1062,53 @@ export default function HistoryPage() {
           </div>
         </div>
 
+        <div className={styles.tableBlock}>
+          <h3 className={styles.tableHeading}>東日本・西日本・北海道・沖縄の地域差比較表</h3>
+          <div className={styles.tableWrap}>
+            <table className={styles.dataTable}>
+              <thead>
+                <tr>
+                  <th>エリア</th>
+                  <th>主な植生・環境</th>
+                  <th>主な食料・加工法</th>
+                  <th>住居・貝塚・祭祀の特徴</th>
+                  <th>縄文後の行方</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>東日本</th>
+                  <td>落葉広葉樹林帯（ナラ・ブナ・クリ）</td>
+                  <td>クリ・クルミ・トチノキ（加熱・木灰・水場での高度なアク抜き）、サケ・マス漁</td>
+                  <td>大型環状集落・火焔型土器・多数の土偶・環状列石・大型馬蹄形貝塚</td>
+                  <td>晩期に亀ヶ岡文化が頂点を迎え、遅れて弥生文化へ移行</td>
+                </tr>
+                <tr>
+                  <th>西日本</th>
+                  <td>照葉樹林帯（シイ・カシ）</td>
+                  <td>シイ・イチイガシ（生食可や水さらし）・低湿地型貯蔵穴・沿岸漁労</td>
+                  <td>早期に南九州で先進定住、鬼界アカホヤ噴火後に再編。低湿地遺跡が豊富</td>
+                  <td>北部九州から日本列島で最も早く水田稲作（弥生時代）が開幕</td>
+                </tr>
+                <tr>
+                  <th>北海道</th>
+                  <td>亜寒帯・冷温帯林、寒流沿岸</td>
+                  <td>海獣猟（オットセイ・クジラ等）・サケ・マス・クルミ等の採集</td>
+                  <td>環状列石・周堤墓（キウス周堤墓群）・独自の土器文化</td>
+                  <td>稲作を受容せず紀元後7世紀頃まで「続縄文時代」へ</td>
+                </tr>
+                <tr>
+                  <th>沖縄（琉球列島）</th>
+                  <td>亜熱帯照葉樹林・サンゴ礁海域</td>
+                  <td>サンゴ礁の魚貝類・ジュゴン・イノシシ・ヤシや堅果類</td>
+                  <td>荻堂式・伊波式土器・貝塚・九州とのゴホウラ等貝輪交易</td>
+                  <td>水稲を受容せず独自の「沖縄貝塚時代（弥生〜平安並行）」へ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <p className={styles.basicsBridge}>
           💡 <strong>次のステップ：</strong>
           「時期」と「地域差」の2つの視点がそろいました！下の
@@ -962,40 +1132,83 @@ export default function HistoryPage() {
       <section id="faq" className={styles.section}>
         <h2 className={styles.h2}>よくある質問（FAQ）</h2>
         <div className={styles.faqList}>
-          {FAQ_ITEMS.map((item, i) => (
+          {FAQ_ITEMS.map((item) => (
             <div key={item.q} className={styles.faqItem}>
               <h3 className={styles.faqQ}>Q. {item.q}</h3>
-              <p className={styles.faqA}>
-                A. {item.a}
-                {i === FAQ_ITEMS.length - 1 && (
-                  <>
-                    {' '}
-                    <Link href="/survivor" className={styles.faqInlineLink}>
-                      今すぐ『縄文サバイバー』をプレイする →
-                    </Link>
-                  </>
-                )}
-              </p>
+              <p className={styles.faqA}>A. {item.a}</p>
             </div>
           ))}
         </div>
       </section>
 
+      {/* ⑥ 参考文献・一次情報源 */}
+      <section id="references" className={styles.section}>
+        <h2 className={styles.h2}>参考文献・一次情報源</h2>
+        <p className={styles.sectionLead}>
+          本ページの時代区分・年代目安・地域差の解説は、以下の公的機関データベースおよび考古学研究の知見を参照して構成しています。
+        </p>
+        <ul className={styles.refList}>
+          {REFERENCES.map((ref) => (
+            <li key={ref.title} className={styles.refItem}>
+              {ref.url ? (
+                <a href={ref.url} target="_blank" rel="noopener noreferrer" className={styles.refLink}>
+                  {ref.title} ↗
+                </a>
+              ) : (
+                <span className={styles.refTitlePlain}>{ref.title}</span>
+              )}
+              <span className={styles.refNote}>{ref.note}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 独立セクション：ゲーム『縄文サバイバー』での体験（歴史解説と分離） */}
+      <aside id="game-experience" className={styles.gameAside} aria-label="ブラウザゲーム『縄文サバイバー』での体験">
+        <div className={styles.gameAsideHead}>
+          <div>
+            <span className={styles.gameAsideBadge}>🎮 関連コンテンツ（オリジナル演出）</span>
+            <h2 className={styles.gameAsideTitle}>ゲーム『縄文サバイバー』で1万年を体感する</h2>
+            <p className={styles.gameAsideLead}>
+              ※以下は JOMON PORTAL 公開の無料ブラウザゲーム『縄文サバイバー』内のオリジナル演出です（1万年を1,000秒に凝縮した体験アレンジを含みます）。
+            </p>
+          </div>
+          <Link href="/survivor" className={styles.ctaPrimary}>
+            🎮 無料でプレイする →
+          </Link>
+        </div>
+        <details className={styles.gameAsideDetails}>
+          <summary className={styles.gameAsideSummary}>
+            6時期ごとのゲーム内イベント・体験内容を見る（クリックで展開）
+          </summary>
+          <div className={styles.gameAsideGrid}>
+            {ERA_DATA.map((era, idx) => (
+              <div key={`game-${era.id}`} className={styles.gameAsideCard}>
+                <span className={styles.gameAsidePhase}>
+                  0{idx + 1}. 縄文{era.name}（ゲーム：{era.gamePhase}）
+                </span>
+                <p className={styles.gameAsideText}>{era.gameExperience}</p>
+              </div>
+            ))}
+          </div>
+        </details>
+      </aside>
+
       {/* 下部 CTA */}
       <section className={styles.bottomCta}>
-        <h2 className={styles.bottomCtaTitle}>知識を「体験」と「旅」へつなげよう</h2>
+        <h2 className={styles.bottomCtaTitle}>知識を「旅」と「体験」へつなげよう</h2>
         <p className={styles.bottomCtaText}>
-          全国{totalFacilities}カ所の実在遺跡を巡るもよし、まずはブラウザゲームで1万年の列島史を駆け抜けるもよし。
+          全国{totalFacilities}カ所の実在する縄文遺跡・博物館を巡るもよし、地図や都道府県一覧から地元の縄文スポットを探すもよし。
         </p>
         <div className={styles.bottomCtaRow}>
-          <Link href="/survivor" className={styles.ctaPrimary}>
-            🎮 『縄文サバイバー』を無料でプレイ
-          </Link>
-          <Link href="/" className={styles.ctaSecondary}>
+          <Link href="/" className={styles.ctaPrimary}>
             🏛 全国{totalFacilities}遺跡一覧から探す
           </Link>
-          <Link href="/survivor/guide" className={styles.ctaSecondary}>
-            📖 ゲーム紹介・ガイドを見る
+          <Link href="/map" className={styles.ctaSecondary}>
+            🗺️ 地図から遺跡を探す
+          </Link>
+          <Link href="/dogu" className={styles.ctaSecondary}>
+            🗿 国宝・重文の土偶に会いに行く
           </Link>
         </div>
       </section>

@@ -4,6 +4,7 @@ import { headers } from 'next/headers';
 import fs from 'fs';
 import path from 'path';
 import EventsClient, { type JomonEvent } from './_components/EventsClient';
+import facilitiesFallback from '@/app/data/facilities.json';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -21,7 +22,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { e } = await searchParams;
   const facilitiesMap = loadFacilitiesMapSync();
-  const facilityCount = facilitiesMap.size || 730;
+  const facilityCount = facilitiesMap.size || (facilitiesFallback as unknown[]).length;
   const ogImage = `/images/ogp_jomon_portal.jpg?v=${facilityCount}`;
 
   let cardTitle = '縄文イベント情報・企画展カレンダー｜JOMON PORTAL';

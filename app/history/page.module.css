@@ -1037,3 +1037,220 @@
     min-width: 132px;
   }
 }
+
+/* === LLMO / SEO Additions: TL;DR, HTML Tables, References, Separated Game Aside === */
+.tldrBox {
+  margin: 14px auto 16px;
+  max-width: 780px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: #fffbeb;
+  border: 1.5px solid #d97706;
+  text-align: left;
+  box-shadow: 0 3px 10px rgba(180, 83, 9, 0.08);
+}
+
+.tldrLabel {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #b45309;
+  letter-spacing: 0.02em;
+}
+
+.tldrText {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #292524;
+}
+
+.tableBlock {
+  margin: 22px 0;
+}
+
+.tableHeading {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #2b1f12;
+}
+
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(139, 98, 52, 0.25);
+  background: #fff;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #2b1f12;
+  min-width: 620px;
+}
+
+.dataTable thead th {
+  background: #f5ece0;
+  color: #4a351e;
+  font-weight: 800;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1.5px solid rgba(139, 98, 52, 0.3);
+  white-space: nowrap;
+}
+
+.dataTable tbody th {
+  background: #faf6ef;
+  color: #3f2b16;
+  font-weight: 800;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(139, 98, 52, 0.14);
+  white-space: nowrap;
+  vertical-align: top;
+}
+
+.dataTable tbody td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(139, 98, 52, 0.14);
+  vertical-align: top;
+}
+
+.dataTable tbody tr:last-child th,
+.dataTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tableAnchor {
+  color: #b8401a;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.refList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.refItem {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid rgba(139, 98, 52, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.refLink {
+  font-size: 14px;
+  font-weight: 700;
+  color: #9a3412;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.refTitlePlain {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2b1f12;
+}
+
+.refNote {
+  font-size: 12.5px;
+  color: #6b5b49;
+}
+
+.gameAside {
+  margin: 34px 0 28px;
+  padding: 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2b1a0e 0%, #432613 100%);
+  border: 1px solid rgba(217, 119, 6, 0.45);
+  color: #fef3c7;
+}
+
+.gameAsideHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gameAsideBadge {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #fde68a;
+  background: rgba(251, 191, 36, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.gameAsideTitle {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.gameAsideLead {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: rgba(254, 243, 199, 0.88);
+  max-width: 620px;
+}
+
+.gameAsideDetails {
+  margin-top: 14px;
+  border-top: 1px solid rgba(251, 191, 36, 0.22);
+  padding-top: 12px;
+}
+
+.gameAsideSummary {
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #fde68a;
+}
+
+.gameAsideGrid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+}
+
+.gameAsideCard {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(251, 191, 36, 0.2);
+  border-radius: 10px;
+  padding: 11px 13px;
+}
+
+.gameAsidePhase {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #fde68a;
+  margin-bottom: 4px;
+}
+
+.gameAsideText {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: rgba(254, 243, 199, 0.9);
+}
