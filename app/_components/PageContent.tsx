@@ -799,10 +799,10 @@ export default function PageContent({
                     </span>
                   </div>
                   <div style={{ fontSize: "clamp(15px, 3vw, 19px)", fontWeight: 900, lineHeight: 1.3, color: "#341e10" }}>
-                    初縄文に行ける場所（全国28選）
+                    初縄文スポット特集｜縄文遺跡のある寺社＆初詣と巡る博物館
                   </div>
                   <div style={{ fontSize: "12px", color: "#5c422a", marginTop: "2px", fontWeight: 600 }}>
-                    三が日に開館する博物館＆縄文遺跡のある神社・史跡公園まとめ
+                    寛永寺×東博・太宰府×九博、縄文遺跡のある神社・お寺（22選）＆元日散策の史跡公園まとめ
                   </div>
                 </div>
                 <span
