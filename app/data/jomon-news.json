@@ -1,5 +1,18 @@
 [
   {
+    "id": "news-40c04598aa37",
+    "title": "遙か昔に思いを寄せる、東京都渋谷区の國學院大學博物館で「縄文早期の居家以人骨と岩陰遺跡」が開催中",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taDRBcWRRYVJXcXNtMjdhaFVPaFcxLXk3eE9BTFVsQnBxbXFBWWV0LV9DNTI2NGtYc1FhaXBMbXhFWVNWdzZJazB1anVxM0JxNHJmZ29R0gFbQVVfeXFMTlB6S2lvS2J3dXVtTVpvcUltbVhxdEdKWVlBSHZxZV9yYnNyeldpNC1mQU9KelhST2FoeFhMLVdwd3NDMEVZb1lwNXBSR0tKQ0NVLUNwMV9Ic0FzNA?oc=5",
+    "source_name": "ウォーカープラス",
+    "published_at": "2026-12-27",
+    "category": "文化財・指定",
+    "prefecture": "東京都",
+    "region": "Kanto",
+    "facility_id": "333",
+    "facility_name": "國學院大學博物館"
+  },
+  {
     "id": "news-5407d0fae90c",
     "title": "琵琶湖の湖底遺跡「土器棺墓」を多数確認 あえて選んだ「墓域」か 縄文時代の集落が発見されるかも",
     "summary": "",
@@ -59,7 +72,7 @@
     "title": "富山で出土の縄文石器 北海道産黒曜石と発表 南山大など",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hNWxqU3RzZXNQTW84UGo1aFkyYjVQZEtKdEt5YzE5WElFaUt6T3JCTkZvVjRxRmlERW0xbS1BQldYRko4QzVscVFETVh4bHVtOWw3bjVZX3NmdGRxUy1MdXppNElkVzZYeXd0UFprU1hTanc?oc=5",
-    "source_name": "www.chukei-news.co.jp",
+    "source_name": "chukei-news.co.jp",
     "published_at": "2026-12-22",
     "category": "発掘・新発見",
     "prefecture": "北海道",
@@ -334,7 +347,11 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EeU9rX0hLdVBIc25DMWJQcFMxSmczZ1p5TnVjTjRkYTlmRjRSckQzQ2pCcDN2cGZPVEh6d3JzRUEtb3p1WUp1ZVhWRnhLUQ?oc=5",
     "source_name": "Meiji NOW",
     "published_at": "2026-12-09",
-    "category": "文化財・指定"
+    "category": "文化財・指定",
+    "prefecture": "埼玉県",
+    "region": "Kanto",
+    "facility_id": "1318",
+    "facility_name": "デーノタメ遺跡"
   },
   {
     "id": "news-18630e0c9ddd",
@@ -689,7 +706,11 @@
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMlAxYmhTQVBSUV8tMmZpd0pVc0VmUnY5aU0xWXhzem4tOXY2ZG1mTzdtVHRWZGNwZTlZNXVfbFJKSFJ6alowckRsY0NWeF9LakhCTm43SXEtQnc3c2R0VEEyejMwY2YzTFljTTIxSm9adC1yeDdYT2hsdldmakNqZ3B3?oc=5",
     "source_name": "明治大学",
     "published_at": "2026-11-08",
-    "category": "研究・分析"
+    "category": "研究・分析",
+    "prefecture": "埼玉県",
+    "region": "Kanto",
+    "facility_id": "1318",
+    "facility_name": "デーノタメ遺跡"
   },
   {
     "id": "news-485a0deb33e5",
@@ -1074,7 +1095,7 @@
   },
   {
     "id": "news-46c6b9c7a39a",
-    "title": "愛子さま 青森・八戸市で国宝\"合掌土偶\"を鑑賞 「時を経て見せていただけてありがたいです」 父・天皇陛下の感動した話を事前に聞き（2026年10月12日掲載）",
+    "title": "愛子さま 青森・八戸市で国宝\"合掌土偶\"を鑑賞 「時を経て見せていただけてありがたいです」 父・天皇陛下の感動した話を事前に聞き（2026年10月12日掲載）｜日テレNEWS NNN",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81YmM5Sk0xMWcyb2xLLTlsY1NTRTFEdDRrejJTREFJVC1VVXZId1dEend3LUl1ajBKNzQ1OE4wcWZVVHFUYWxMU2lOcUR1SDJTOC1WMWp1dGpTZXpGWllPbERFTkZ2clVYOS04ZlYzdS00SEdVNUp1ZUFFYWI?oc=5",
     "source_name": "日テレNEWS NNN",
@@ -1303,6 +1324,15 @@
     "category": "研究・分析"
   },
   {
+    "id": "news-638c7a2e8f56",
+    "title": "全国の発掘成果、確かめよう 是川縄文館で秋の特別展始まる／八戸",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yRXRUZUVfZHNVdWJ4YXZHOWxOWmEzZVlRdVJlUzlIT29zdzhOMnpvVWxaTmk0QzJGRXBCUnUyY2JfOFlOaElVUEtVNVFPNEU3SU5tTDhtbTJxYkRhemZoc3dEU2RqcmM?oc=5",
+    "source_name": "デーリー東北",
+    "published_at": "2026-09-25",
+    "category": "発掘・新発見"
+  },
+  {
     "id": "news-d172b807d74e",
     "title": "【2026/9/27】ものづくりとトークで縄文に親しむ「世界遺産登録5周年記念 JOMON WEEK 2026 オープニングイベント」",
     "summary": "",
@@ -1465,7 +1495,11 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tYW8wYy1UWkNnSTNPZS13ZjdOM0E4SlFlaFVRTF9rVkIyM0ptWFVOYXdMazV6dkZweTBmdWZ1SU1qd0dtVGgyMGtfUFpVaWY1YjdselVhVXVxRWVVMExoQThn?oc=5",
     "source_name": "立正大学",
     "published_at": "2026-09-09",
-    "category": "発掘・新発見"
+    "category": "発掘・新発見",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "facility_id": "1492",
+    "facility_name": "石神貝塚"
   },
   {
     "id": "news-379789af441d",

@@ -140,6 +140,22 @@
     "ai_verified_at": "2026-12-26"
   },
   {
+    "id": "evt-web-9785bbf42d44",
+    "title": "企画展 「1万年前、船橋に海がきた～史跡 取掛西貝塚からみる縄文の暮らし～」",
+    "date_start": "2026-10-17",
+    "date_end": "2027-01-11",
+    "location_id": "1385",
+    "facility_name": "高根木戸遺跡",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0003/p108325.html",
+    "category": "企画展",
+    "description": "企画展　「1万年前、船橋に海がきた～史跡 取掛西貝塚からみる縄文の暮らし～」",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-28"
+  },
+  {
     "id": "evt-web-fd4b58d255f0",
     "title": "令和8年度企画展「加曽利B式展（県南部編）－加曽利の名を持つもうひとつの土器－」",
     "date_start": "2026-10-20",
@@ -186,6 +202,38 @@
     "source": "official",
     "ai_verified": true,
     "ai_verified_at": "2026-12-26"
+  },
+  {
+    "id": "evt-web-0ee81782f240",
+    "title": "野田かるた大会 ～郷土かるたでめぐる身近な歴史・自然・くらし～",
+    "date_start": "2026-11-29",
+    "date_end": "2027-02-14",
+    "location_id": "1427",
+    "facility_name": "東金野井貝塚",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "url": "https://noda-muse.jp/14724",
+    "category": "企画展",
+    "description": "野田かるたを使った地域歴史・自然・暮らしを学ぶ大会です。",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-28"
+  },
+  {
+    "id": "evt-web-734f9f318dbe",
+    "title": "講演会：考古学講座",
+    "date_start": "2026-12-01",
+    "date_end": "2027-01-30",
+    "location_id": "1385",
+    "facility_name": "高根木戸遺跡",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "url": "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0003/p074729.html",
+    "category": "講演会",
+    "description": "撚糸文土器と無文土器－取掛西貝塚から出土した縄文時代早期の土器－",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-28"
   },
   {
     "id": "evt-rss-e8f23f0888ca",
@@ -574,6 +622,22 @@
     "source": "official",
     "ai_verified": true,
     "ai_verified_at": "2026-12-27"
+  },
+  {
+    "id": "evt-web-0d3c6ae2c51f",
+    "title": "企画展「よみがえる曽谷貝塚 ～国内最大級の馬蹄形貝塚～」",
+    "date_start": "2027-01-16",
+    "date_end": "2027-03-28",
+    "location_id": "039",
+    "facility_name": "市川考古博物館・堀之内貝塚",
+    "prefecture": "千葉県",
+    "region": "Kanto",
+    "url": "https://www.city.ichikawa.lg.jp/site/edu14/80028.html",
+    "category": "企画展",
+    "description": "企画展示・常設展示 > 企画展示 >",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-28"
   },
   {
     "id": "evt-x-2128778998163673178",
