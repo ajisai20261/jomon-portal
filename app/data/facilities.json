@@ -62958,7 +62958,7 @@
       "指定文化財"
     ],
     "hours": "終日見学可（現地は埋め戻し保存・解説板あり）",
-    "url": "https://bunka.nii.ac.jp/herits/detail/43967",
+    "url": "https://online.bunka.go.jp/heritages/detail/215879",
     "thumbnail": "/images/survivor-icons/yamagata_2179_ichinosaka_longhouse.png",
     "access": {
       "train": "JR奥羽本線（山形新幹線）「米沢駅」からタクシー約10分（約3km）",
@@ -62987,15 +62987,15 @@
       "土器",
       "石器"
     ],
-    "hours": "9:00〜17:00（入館16:30まで）／休館日：4〜11月第4水曜、12〜3月毎週月曜（祝日の場合翌平日）、年末年始（12/27〜1/1等・要確認）／一般410円、高大生210円、小中学生110円",
-    "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/",
+    "hours": "9:00〜17:00（入館16:30まで / 常設縄文展示なし・縄文遺物は企画展時のみ公開 / 企画・常設一体型特別展期間中は特別展料金のみ）",
+    "url": "https://www.denkoku-no-mori.yonezawa.yamagata.jp/uesugi.htm",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR奥羽本線（山形新幹線）「米沢駅」から約2km（徒歩約25分、タクシー約10分）",
       "bus": "米沢駅から市街地循環路線・学園都市線・白布小野川線で「上杉神社前（上杉城史苑）」下車すぐ",
       "car": "東北中央自動車道「米沢中央IC」から車で約10分（無料駐車場120台）",
       "info": "「伝国の杜」内の歴史博物館。常設展は上杉氏の歴史文化を中心に構成されており、特別展・企画展（「いにしえのロマン―米沢考古学のあゆみ―」等）で一ノ坂遺跡や台ノ上遺跡などの縄文出土品を公開。観覧料は常設展一般410円、高大生210円、小中学生110円（企画展は別料金）。",
-      "rank": "S"
+      "rank": "B"
     }
   },
   {
@@ -63019,13 +63019,13 @@
       "平日のみ"
     ],
     "hours": "事前申請・許可制（平日対応・原則無料／要米沢市文化課へ事前相談）",
-    "url": "https://www.city.yonezawa.yamagata.jp/soshiki/17/3278.html",
+    "url": "https://www.city.yonezawa.yamagata.jp/soshiki/18/2/10974.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "train": "JR奥羽本線（山形新幹線）「米沢駅」から徒歩約4分",
       "bus": "JR「米沢駅」周辺各バス停利用",
       "car": "東北中央自動車道「米沢中央IC」から車で約10分",
-      "info": "米沢市教育委員会が発掘調査した一ノ坂遺跡・台ノ上遺跡・花沢A遺跡等の出土品を整理・保管する行政研究施設。常時一般公開の展示施設ではないため、出土品の閲覧・見学には米沢市教育管理部文化課文化財担当（0238-21-6111 内線7530・7531）への事前相談および許可申請が必要。",
+      "info": "見学・閲覧は事前に米沢市教育委員会文化課（0238-22-5111）へお問い合わせください。",
       "rank": "C"
     }
   },
@@ -63067,8 +63067,8 @@
     "region": "Tohoku",
     "facilityType": "archive",
     "address": "山形県米沢市花沢1丁目（米沢駅前3丁目付近）",
-    "lat": 37.91406,
-    "lng": 140.12539,
+    "lat": 37.9145,
+    "lng": 140.1225,
     "copy": "土器片複式炉と石棒祭壇を備えた中期集落",
     "description": "JR米沢駅の北西約700m付近に広がる縄文時代中期後葉〜末葉（約4,000年前）の集落・墓跡。発掘調査では円形の竪穴住居跡や土器埋設遺構、土坑群が確認され、置賜地方の縄文時代中期後半を代表する大規模集落の一つとして知られる。石組炉の部分を土器片で構成する特異な複式炉を持つ竪穴住居跡や、壁際に石棒を立石した祭壇状の高まりを伴う大型住居跡も発見され、当時の信仰や祭祀のあり方を伝える貴重な事例となっている。",
     "highlights": [
@@ -63119,7 +63119,7 @@
   },
   {
     "id": "2185",
-    "name": "杢代遺跡（法将寺遺跡）",
+    "name": "法将寺遺跡（杢代遺跡）",
     "prefecture": "山形県",
     "region": "Tohoku",
     "facilityType": "archive",
@@ -63176,32 +63176,6 @@
     }
   },
   {
-    "id": "2187",
-    "name": "馳上遺跡",
-    "prefecture": "山形県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "山形県米沢市川井",
-    "lat": 37.9222,
-    "lng": 140.13671,
-    "copy": "古墳〜平安の大集落で縄文晩期土器も出土",
-    "description": "羽黒川によって形成された河岸段丘・後背湿地に位置し、東北中央自動車道や道の駅整備事業等に伴い複数次の発掘調査が実施された複合遺跡。主軸は古墳時代から奈良・平安時代の大規模集落・官衙関連遺構であるが、第7次調査等のトレンチおよび包含層からは縄文時代晩期の深鉢形土器（押し潰された状態で出土）や石器が確認されており、羽黒川流域に縄文時代から人々の営みがあったことを示している。",
-    "highlights": [
-      "第7次調査等で縄文時代晩期の深鉢形土器や石器が明確に出土",
-      "古墳〜平安時代の拠点集落の下層に縄文時代の生活痕跡を確認"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "hours": "現地見学不可（道路・施設用地等として記録保存）",
-    "url": "https://sitereports.nabunken.go.jp/21768",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
-    "access": {
-      "info": "東北中央自動車道や道の駅整備事業等に伴う発掘調査後に記録保存されており現地見学不可。"
-    }
-  },
-  {
     "id": "2188",
     "name": "南陽市立結城豊太郎記念館",
     "prefecture": "山形県",
@@ -63220,7 +63194,7 @@
       "土器",
       "入館無料"
     ],
-    "hours": "9:00〜16:30（入館受付16:00まで）／休館日：毎週月曜（祝日の場合翌日または翌々日）、年末年始（12/29〜1/3）／入館無料",
+    "hours": "9:00〜16:30（受付16:00まで / 月曜・年末年始休館 / 入館無料 / 常設縄文展示なし・巡回展・企画展時のみ公開）",
     "url": "https://nanyo-bunka.jp/yuuki/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
@@ -63306,7 +63280,7 @@
       "石器"
     ],
     "hours": "現地見学不可（山麓保存地・隣接の大野平キャンプ場は2019年以降休止）",
-    "url": "https://sitereports.nabunken.go.jp/27494",
+    "url": "http://www.city.nanyo.yamagata.jp/rekisibunka/326",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "info": "織機川上流の山麓に立地する保存地であり、隣接していた市営須刈田大野平キャンプ場も2019年10月以降休止中のため現地見学不可。"
@@ -63414,7 +63388,7 @@
       "石器"
     ],
     "hours": "現地見学不可（丘陵上の学校敷地等として記録保存）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/18431",
+    "url": "http://www.city.nanyo.yamagata.jp/rekisibunka/326",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "赤湯小学校周辺の丘陵上に位置し、調査後は学校敷地・宅地等として記録保存されているため現地見学不可。"
@@ -63442,7 +63416,7 @@
       "石器"
     ],
     "hours": "常時見学可（山麓・未舗装路のため日中の見学推奨）",
-    "url": "https://www.town.takahata.yamagata.jp/soshiki/7/2428.html",
+    "url": "https://www.town.takahata.yamagata.jp/soshiki/14/1008.html",
     "thumbnail": "/images/survivor-icons/unique_takahata_hinata.png",
     "access": {
       "train": "JR山形新幹線「高畠駅」から車で約15分",
@@ -63516,7 +63490,7 @@
       "石器"
     ],
     "hours": "常時見学可（山腹のため日中見学推奨）",
-    "url": "https://bunka.nii.ac.jp/heritages/detail/215869",
+    "url": "https://online.bunka.go.jp/heritages/detail/215869",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "train": "JR山形新幹線「高畠駅」または「赤湯駅」から車で約20分",
@@ -63535,8 +63509,8 @@
     "name": "大立洞窟",
     "prefecture": "山形県",
     "region": "Tohoku",
-    "facilityType": "marker",
-    "address": "山形県東置賜郡高畠町大字北目3574-1",
+    "facilityType": "archive",
+    "address": "山形県東置賜郡高畠町大字高畠字大立山",
     "lat": 38.0209,
     "lng": 140.20798,
     "copy": "間口13mを誇る草創期からの国史跡洞窟",
@@ -63551,15 +63525,14 @@
       "土器",
       "石器"
     ],
-    "hours": "常時見学可（山麓のため日中の見学推奨）",
-    "url": "https://bunka.nii.ac.jp/heritages/detail/215857",
+    "hours": "現地非公開（県公式DB「公開の有無：無」・個人所有地のため無断立入不可）",
+    "url": "https://online.bunka.go.jp/heritages/detail/137947",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "train": "JR山形新幹線「高畠駅」から車で約15分",
       "bus": "公共交通機関の便が限られるため車またはタクシー利用推奨",
       "car": "東北中央自動車道「南陽高畠IC」から約15分",
-      "info": "凝灰岩の山麓に位置し専用駐車場は限定的。山道や足元に注意のうえ日中見学推奨。",
-      "rank": "C"
+      "info": "個人所有地に所在し、山形県公式文化財データベースでも非公開とされているため現地への無断立入はお控えください。出土品は高畠町内の資料館等で紹介されています。"
     },
     "exhibitFacilityIds": [
       "103",
@@ -63576,7 +63549,7 @@
     "lat": 38.02961,
     "lng": 140.17026,
     "copy": "彩漆土器と縄文クッキーが出土した低湿地",
-    "description": "白竜湖畔の大谷地と呼ばれる泥炭湿地帯に位置する縄文時代前期後半（約5,500〜5,800年前）の低湿地集落遺跡。泥炭層に覆われて有機質遺物が極めて良好に遺存し、丸太を敷いた平地式住居跡のほか、赤漆地に黒漆で文様を描いた「彩漆土器」、赤漆塗櫛・盤、木製品、編物、動物肉や木の実を混ぜて焼いた「縄文クッキー（クッキー状炭化物）」などが出土した。遺跡自体は史跡未指定だが、出土品1,015点は国指定重要文化財（1996年指定）であり、現地に案内板が立つ。",
+    "description": "白竜湖畔の大谷地と呼ばれる泥炭湿地帯に位置する縄文時代前期後半（約5,500〜5,800年前）の低湿地集落遺跡。泥炭層に覆われて有機質遺物が極めて良好に遺存し、丸太を敷いた平地式住居跡のほか、赤漆地に黒漆で文様を描いた「彩漆土器」、赤漆塗櫛・盤、木製品、編物、動物肉や木の実を混ぜて焼いた「縄文クッキー（クッキー状炭化物）」などが出土した。遺跡自体は史跡未指定だが、出土品一括（1996年指定・2020年9月30日追加指定）は国指定重要文化財（1996年指定）であり、現地に案内板が立つ。",
     "highlights": [
       "国指定重要文化財の彩漆土器や漆塗木製品など1,015点を出土",
       "肉や木の実を混ぜて焼いた「縄文クッキー（クッキー状炭化物）」を発見",
@@ -63588,7 +63561,7 @@
       "土器"
     ],
     "hours": "常時見学可（現地に解説案内板あり）",
-    "url": "https://sitereports.nabunken.go.jp/97843",
+    "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/10126",
     "thumbnail": "/images/survivor-icons/unique_oshidashi_lacquer.png",
     "access": {
       "train": "JR山形新幹線「高畠駅」から車で約10〜15分",
@@ -63612,15 +63585,15 @@
     "lat": 38.03736,
     "lng": 140.24954,
     "copy": "縄文遺物が出土した寺院裏山の天然岩窟",
-    "description": "縄文遺跡のある寺院・大洞山慶昌寺の境内から西方山腹に続く「観音岩」の岩巡りコース内にある自然洞窟「千畳敷（評定岩）」を中心とする遺跡。凝灰岩の奇岩群に観音像や十三仏が祀られる信仰の場であるとともに、数十人が入れる千畳敷洞窟からは縄文時代から弥生時代の土器や石器、貝殻、骨角器などが出土し、古代人の居住跡であったことが確認されている。",
+    "description": "縄文遺跡のある寺院・大洞山慶昌寺の境内から西方山腹に続く「観音岩」の岩巡りコース内にある自然洞窟「千畳敷（評定岩）」を中心とする遺跡。凝灰岩の奇岩群に観音像や十三仏が祀られる信仰の場であるとともに、数十人が入れる千畳敷洞窟からは縄文時代から弥生時代の土器や石器、貝殻、骨角器などが出土し、古代人の居住跡であったことが確認されている。 1981年3月16日に高畠町指定文化財（名称「観音岩」）に指定されています。",
     "highlights": [
       "慶昌寺境内から続く観音岩コース内の自然洞窟「千畳敷」から縄文遺物を出土",
       "縄文〜弥生時代の土器・石器・貝殻・骨角器を確認した洞窟住居址",
       "巨大線彫り延命観音や十三仏などの岩壁彫刻と先史遺跡が重なる霊場"
     ],
     "tags": [
+      "指定文化財",
       "土器",
-      "石器",
       "骨角器"
     ],
     "hours": "日中見学可（岩巡りコースのため日没前・積雪期以外推奨）",
@@ -63658,13 +63631,13 @@
       "入館無料"
     ],
     "hours": "常時開放（併設の県立うきたむ風土記の丘考古資料館は9:30〜16:30・月曜休）",
-    "url": "https://www.town.takahata.yamagata.jp/soshiki/7/2421.html",
+    "url": "https://www.town.takahata.yamagata.jp/soshiki/14/1017.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "access": {
       "train": "JR山形新幹線「高畠駅」から車で約10分",
       "bus": "JR高畠駅からタクシー約10分・レンタサイクル約30分",
       "car": "東北中央自動車道「南陽高畠IC」から国道113号経由で約10分（無料駐車場約50台完備）",
-      "info": "公園散策は終日自由・無料。園内の県立うきたむ風土記の丘考古資料館は9:30〜16:30（月曜休館）。",
+      "info": "山形県立うきたむ風土記の丘考古資料館（同一敷地内）に隣接する屋外歴史公園です。復元竪穴住居や古墳群を自由に散策できます。",
       "rank": "B"
     },
     "exhibitFacilityIds": [
@@ -63693,7 +63666,7 @@
       "石器"
     ],
     "hours": "現地見学不可（山間部の町指定史跡・出土資料は資料館等で案内）",
-    "url": "https://www.town.takahata.yamagata.jp/soshiki/7/2423.html",
+    "url": "https://www.town.takahata.yamagata.jp/soshiki/14/1016.html",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "train": "JR高畠駅から二井宿方面へ車で約20〜25分圏内（現地立入不可・資料館参照推奨）",
@@ -63909,71 +63882,6 @@
     ]
   },
   {
-    "id": "2210",
-    "name": "八幡西遺跡",
-    "prefecture": "山形県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "山形県東置賜郡川西町大字西大塚556",
-    "lat": 38.04399,
-    "lng": 140.06051,
-    "copy": "縄文遺構から石匙が出土した川西の遺跡",
-    "description": "川西町大字西大塚に所在し、一般国道113号（梨郷道路）建設事業に伴い山形県埋蔵文化財センターが発掘調査を実施した遺跡。主体は奈良・平安時代から近世にかけての集落・屋敷跡であるものの、発掘調査では縄文時代の遺構（SK427）から縄文時代の石器である「石匙」が出土しており、古代以前からこの地に人々の活動があったことを示す。",
-    "highlights": [
-      "縄文時代の遺構（SK427）から縄文石器「石匙」が出土した調査実績",
-      "奈良・平安〜近世の集落跡と重なる川西町北端の複合遺跡",
-      "山形県埋蔵文化財センターによる詳細な発掘調査記録を公開"
-    ],
-    "tags": [
-      "石器"
-    ],
-    "hours": "現地見学不可（道路事業に伴う発掘後に記録保存）",
-    "url": "https://sitereports.nabunken.go.jp/90377",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
-    "access": {
-      "train": "JR米坂線「西大塚駅」周辺（現地遺構非公開）",
-      "bus": "現地見学不可（国道113号梨郷道路整備に伴う発掘調査後に記録保存）",
-      "car": "現地見学不可（山形県埋蔵文化財センターの報告書・WebGISにて記録公開）",
-      "info": "川西町西大塚の道路事業に伴う調査地であり、現在は現地見学不可。"
-    },
-    "exhibitFacilityIds": [
-      "580"
-    ]
-  },
-  {
-    "id": "2211",
-    "name": "中洗2遺跡",
-    "prefecture": "山形県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "山形県東置賜郡川西町大字時田字中洗",
-    "lat": 37.99799,
-    "lng": 140.07095,
-    "copy": "縄文土器や石器も出土した時田の複合遺跡",
-    "description": "川西町大字時田字中洗に位置し、一般国道287号米沢川西バイパス建設事業に伴い山形県埋蔵文化財センターが発掘調査を行った遺跡。中心となる遺構は古墳時代後期初頭の竪穴建物や周溝墓・掘立柱建物等であるが、調査では縄文土器や石器も出土しており、時田地区における縄文時代から古墳・平安時代に至る連続的な土地利用を伝えている。",
-    "highlights": [
-      "山形県埋蔵文化財センター調査報告書第255集（2026年刊）に記録を収録",
-      "古墳〜平安・近世の遺構とともに縄文土器や石器が出土した複合遺跡",
-      "川西町時田地区の平野部における縄文人の痕跡を確認"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "hours": "現地見学不可（バイパス整備に伴う調査後に記録保存）",
-    "url": "https://sitereports.nabunken.go.jp/146896",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
-    "access": {
-      "train": "JR米坂線「中郡駅」北東周辺（現地遺構非公開）",
-      "bus": "現地見学不可（国道287号バイパス整備に伴う発掘調査後に記録保存）",
-      "car": "現地見学不可（調査報告書第255集が全国遺跡報告総覧にて公開）",
-      "info": "米沢川西バイパス建設事業に伴い調査された遺跡で、現在は現地見学不可。"
-    },
-    "exhibitFacilityIds": [
-      "580"
-    ]
-  },
-  {
     "id": "2212",
     "name": "長者屋敷遺跡（長者屋敷遺跡公園）",
     "prefecture": "山形県",
@@ -63994,14 +63902,14 @@
       "土器",
       "指定文化財"
     ],
-    "hours": "終日見学自由（隣接する長井市古代の丘資料館は9:00〜16:00、月曜・冬期休館）",
-    "url": "https://yamagatakanko.com/attractions/detail_2296",
+    "hours": "屋外公園終日見学可（冬季は雪囲い・積雪のため復元住居の見学制限あり）",
+    "url": "https://www.city.nagai.yamagata.jp/soshiki/kankobunka/104/b2/6178.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "access": {
       "train": "山形鉄道フラワー長井線「長井駅」から車で約15分",
       "bus": "JR・フラワー長井線長井駅から長井市営バスまたはタクシー利用",
       "car": "東北中央自動車道南陽高畠ICから国道113号・287号経由で約45分（無料駐車場約20台あり）",
-      "info": "駐車場約20台無料。隣接する長井市古代の丘資料館は月曜休館・冬期休館（12月16日〜4月15日）あり。",
+      "info": "隣接する「長井市古代の丘資料館」と一体で楽しめる縄文遺跡公園です。冬季は積雪・雪囲いにより復元住居の見学が制限されます。",
       "rank": "B"
     },
     "exhibitFacilityIds": [
@@ -64146,7 +64054,7 @@
       "体験可"
     ],
     "hours": "9:00〜17:00（金・土・日曜日のみ開館。休館日：月〜木曜日・年末年始12/29〜1/3、観覧料：一般200円・中学生以下無料）",
-    "url": "https://www.town.shirataka.lg.jp/1/1/6584.html",
+    "url": "http://www.town.shirataka.lg.jp/1352.htm",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "山形鉄道フラワー長井線「荒砥駅」から徒歩約19分",
@@ -64178,7 +64086,7 @@
       "指定文化財"
     ],
     "hours": "7〜8月 9:00〜19:00 / 9〜6月 9:00〜17:00（津島台浄水場敷地内の開放時間に準ずる）",
-    "url": "https://www.town.shirataka.lg.jp/05culture/01/01/p000305.html",
+    "url": "https://www.town.shirataka.lg.jp/1271.htm",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "train": "山形鉄道フラワー長井線「荒砥駅」から約3.1km（車で約7〜10分）",
@@ -64264,12 +64172,12 @@
       "指定文化財"
     ],
     "hours": "終日外観見学自由（屋外遺跡公園）",
-    "url": "https://arcadia-kanko.jp/feature/jomon/",
+    "url": "https://arcadia-kanko.jp/special/2022/12/12/special_016/",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
-      "train": "JR米坂線「萩生駅」から徒歩約15〜20分",
+      "train": "JR米坂線「萩生駅」（※今泉〜坂町間は長期運休中のため代行バス利用）",
       "car": "米沢南陽道路南陽高畠ICから国道113号・県道10号経由でアクセス（専用の大規模駐車場はないため周囲の農作業・交通に配慮が必要）",
-      "info": "県道10号沿いの水田地帯に立地。専用の大規模駐車場や常駐管理者はいないため、見学時は周囲の農地・農作業への配慮が必要。",
+      "info": "県道10号沿いの水田地帯に立地。専用の大規模駐車場や常駐管理者はいないため、見学時は周囲の農地・農作業への配慮が必要。 ※JR米坂線（今泉〜坂町間）は長期運休・代行バス運行中のため最新の交通情報をご確認ください。",
       "rank": "B"
     }
   },
@@ -64351,7 +64259,7 @@
       "石器"
     ],
     "hours": "10:00〜16:00（最終入館15:30。木・金・土曜日のみ開館、日〜水曜・冬季11月下旬〜4月下旬休館。入館料：高校生以上100円・中学生以下無料）",
-    "url": "https://www.town.oguni.yamagata.jp/soshiki/kyoiku/2/3/2652.html",
+    "url": "https://www.town.oguni.yamagata.jp/soshiki/kyouiku/5910.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR米坂線「伊佐領駅」から徒歩約2〜3分（※米坂線代行バス運行状況要確認）",
@@ -64366,7 +64274,7 @@
     "name": "三平岩屋",
     "prefecture": "山形県",
     "region": "Tohoku",
-    "facilityType": "marker",
+    "facilityType": "archive",
     "address": "山形県西置賜郡小国町大字片貝地内",
     "lat": 38.0158,
     "lng": 139.67391,
@@ -64382,13 +64290,12 @@
       "石器",
       "指定文化財"
     ],
-    "hours": "自然地形の史跡のため開放時間設定なし（崖下・私有地周辺のため見学は要事前確認・足元注意）",
-    "url": "https://www.town.oguni.yamagata.jp/kyoiku/bunkazai/shiseki/sanpeiiwaya.html",
+    "hours": "現地見学不可（個人所有地かつ比高約21mの浸食崖のため無断立入不可・事前確認必須）",
+    "url": "https://www.town.oguni.yamagata.jp/soshiki/kyouiku/1051.html",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "car": "小国町中心部から玉川・片貝方面へ車でアクセス（専用駐車場なし）",
-      "info": "玉川沿いの急な浸食崖（高低差約21m）や個人所有地周辺に所在し、観光用の駐車場や案内板は未整備。訪問・見学を希望する場合は事前に小国町教育委員会への確認を推奨、足元の安全と私有地への配慮が必要。",
-      "rank": "C"
+      "info": "個人所有地の急崖に位置するため、無断立入は厳禁です。見学希望時は小国町教育委員会へ事前にご確認ください。"
     }
   },
   {
@@ -64413,7 +64320,7 @@
       "石棒"
     ],
     "hours": "現地見学不可（横川ダム建設事業により調査後水没・記録保存）",
-    "url": "https://www.town.oguni.yamagata.jp/kyoiku/bunkazai/kano_iseki.html",
+    "url": "https://www.town.oguni.yamagata.jp/soshiki/kyouiku/1059.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "info": "横川ダム（白い森おぐに湖）の建設に伴い調査された遺跡で現在は現地見学不可。小国町公式サイトや全国遺跡報告総覧で詳細を公開。"
@@ -64469,7 +64376,7 @@
       "木製品"
     ],
     "hours": "見学自由（現地は埋め戻し保存・案内板設置）",
-    "url": "https://www.town.yuza.yamagata.jp/lifescene/scene2/maizo_koyamazaki.html",
+    "url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-ruins/ruin-koyamazaki",
     "thumbnail": "/images/survivor-icons/yamagata_2228_koyamazaki_water.png",
     "access": {
       "train": "JR羽越本線「吹浦駅」から徒歩約15分",
@@ -64503,7 +64410,7 @@
       "竪穴住居"
     ],
     "hours": "見学自由（屋外に県指定史跡の標柱設置）",
-    "url": "https://www.town.yuza.yamagata.jp/lifescene/scene2/maizo_fukura.html",
+    "url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-ruins/ruin-fukura",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR羽越本線「吹浦駅」から徒歩約15分",
@@ -64519,7 +64426,7 @@
   },
   {
     "id": "2230",
-    "name": "玉川遺跡史料館（玉川遺跡展示場）",
+    "name": "玉川遺跡展示場（玉川遺跡史料館）",
     "prefecture": "山形県",
     "region": "Tohoku",
     "facilityType": "museum",
@@ -64538,8 +64445,8 @@
       "土器",
       "装身具"
     ],
-    "hours": "9:00〜16:30（4月〜10月）、9:00〜16:00（11月〜3月）／年中無休",
-    "url": "https://www.gyokusenji.or.jp/",
+    "hours": "9:00〜16:00（拝観料：大人500円・高校生400円・小中学生200円 / 冬季拝観・最新時間は玉川寺 0235-62-2746 へ確認推奨）",
+    "url": "https://gyokusenji.or.jp/teien/iseki/",
     "thumbnail": "/images/survivor-icons/yamagata_2231_tamagawa_jade.png",
     "access": {
       "train": "JR羽越本線「鶴岡駅」からバスで約30分",
@@ -64581,7 +64488,8 @@
       "rank": "B"
     },
     "exhibitFacilityIds": [
-      "582"
+      "582",
+      "2230"
     ]
   },
   {
@@ -64604,7 +64512,7 @@
       "土器",
       "土偶"
     ],
-    "hours": "9:00〜16:30（4月〜11月）、9:30〜16:00（12月〜3月）／火曜休（祝日の場合は翌平日休）・年末年始休",
+    "hours": "9:00〜16:30（火曜休館［GW・7〜8月は無休］・12月29日〜1月3日休館 / 入館料：一般450円・高大350円・小中250円 / 縄文遺物は企画展時のみ公開）",
     "url": "https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/infomation/haguro/kanko/ideha_bunka_kinenkan.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
@@ -64655,7 +64563,7 @@
     "lat": 38.61213,
     "lng": 139.84221,
     "copy": "東北初の旧石器発掘が行われた市指定史跡",
-    "description": "赤川と梵字川右岸の河岸段丘上に広がる後期旧石器時代の遺跡群（A遺跡・5遺跡・K遺跡など）で、1976年3月31日に鶴岡市指定史跡に指定されました。1958年（昭和33年）にA遺跡で東北地方初となる旧石器時代の本格的な発掘調査が行われた、東北考古学史上の記念碑的な遺跡です。北海道や西日本など遠隔地の石器群と共通するナイフ形石器、槍先形尖頭器、彫器などが出土しており、旧石器時代の広域移動や交流を示しています。A遺跡周辺には解説看板が設置されています。",
+    "description": "東北初の本格的な旧石器発掘調査が行われた後期旧石器時代主体の鶴岡市指定史跡です（2023年度調査では表土から少量の縄文遺物も確認されています）。赤川と梵字川右岸の河岸段丘上に広がる後期旧石器時代の遺跡群（A遺跡・5遺跡・K遺跡など）で、1976年3月31日に鶴岡市指定史跡に指定されました。1958年（昭和33年）にA遺跡で東北地方初となる旧石器時代の本格的な発掘調査が行われた、東北考古学史上の記念碑的な遺跡です。北海道や西日本など遠隔地の石器群と共通するナイフ形石器、槍先形尖頭器、彫器などが出土しており、旧石器時代の広域移動や交流を示しています。A遺跡周辺には解説看板が設置されています。",
     "highlights": [
       "1958年に東北地方初の旧石器時代発掘調査を実施した史跡",
       "北海道や西日本系など遠隔地の特徴をもつ石器群が出土",
@@ -64816,7 +64724,7 @@
     "url": "https://sitereports.nabunken.go.jp/6113",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
-      "info": "酒田沖の離島・飛島の勝浦集落周辺に位置し現地見学施設はない。出土品は酒田市文化資料館光丘文庫（旧酒田市立資料館統合先）の企画展等で公開されることがある。"
+      "info": "酒田沖の離島・飛島の勝浦集落周辺に位置し現地見学施設はない。出土品は酒田市文化資料館光丘文庫（旧酒田市立資料館統合先）の企画展等で公開されることがある。 ※旧酒田市立資料館は酒田市文化資料館光丘文庫へ統合されています。"
     },
     "exhibitFacilityIds": [
       "885"
@@ -64828,7 +64736,7 @@
     "prefecture": "山形県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "山形県酒田市下青沢字蔵台",
+    "address": "山形県酒田市下青沢字蕨台",
     "lat": 38.9612,
     "lng": 139.9894,
     "copy": "鳥海山南麓で調査された縄文中〜後期の集落",
@@ -64843,7 +64751,7 @@
       "石器"
     ],
     "hours": "現地見学不可（周知の埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/86463",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/433146-%E8%95%A8%E5%8F%B0%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "鳥海山南麓の荒瀬川流域に位置する。国営農地開発事業に伴い山形県埋蔵文化財センターが発掘調査を実施し、現地に見学施設はない。"
@@ -64904,7 +64812,7 @@
       "土器"
     ],
     "hours": "現地見学不可（宅地周辺の埋蔵文化財包蔵地）",
-    "url": "https://www.town.yuza.yamagata.jp/lifescene/scene2/maizo_yuzaiseki.html",
+    "url": "https://www.town.yuza.yamagata.jp/genre/maizo/m-ruins/ruin-sugisawa-a",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "info": "宅地周辺に位置するため現地への無断立ち入りは不可。実物の「杉沢の土偶」は奈良国立博物館蔵、レプリカは遊佐町埋蔵文化財調査室（平日の要予約）で見学可能。"
@@ -64938,7 +64846,7 @@
     "url": "https://sitereports.nabunken.go.jp/5455",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
-      "info": "庄内町立川地域の河岸段丘上に位置し、現地に見学施設はない。出土品は庄内町歴史民俗資料館に収蔵・展示されている。"
+      "info": "現地見学不可。出土品は庄内町歴史民俗資料館に収蔵されていますが、同館は現在長期休館中のため一般観覧はできません。"
     }
   },
   {
@@ -64958,16 +64866,16 @@
       "入館無料で気軽に庄内地域の歴史と考古資料を見学可能"
     ],
     "tags": [
-      "入館無料",
+      "休館中",
       "土器"
     ],
-    "hours": "10:00〜16:00／月曜・祝日の翌日・毎月末日・冬季（12月29日〜3月31日）休館",
-    "url": "https://www.navishonai.jp/",
+    "hours": "【長期休館中】消防法上の課題等により2021年頃から一般入館不可（問合せ：庄内町社会教育課社会教育係 0234-43-0194）",
+    "url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/kanko/tateyamapark.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
-      "train": "JR羽越本線・陸羽西線「狩川駅」から徒歩約20分",
+      "train": "JR陸羽西線「狩川駅」（2026年1月運転再開済）※資料館は現在長期休館中",
       "car": "庄内空港から車で約30分、山形自動車道「鶴岡IC」から車で約40分（駐車場あり）",
-      "info": "入館無料。冬季休館（12月29日〜3月31日）ほか臨時休館の場合があるため、来館前に庄内町へ事前確認推奨。問い合わせ：0234-56-2409。",
+      "info": "消防法上の課題等により長期休館中のため一般入館できません。最新の再開状況は庄内町社会教育課社会教育係（0234-43-0194）へお問い合わせください。",
       "rank": "C"
     }
   },
