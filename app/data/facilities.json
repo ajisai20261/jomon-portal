@@ -19410,7 +19410,7 @@
     "address": "栃木県栃木市大平町西山田898-1",
     "description": "旧大平町域の縄文時代から近代までの考古・歴史・民俗資料を常設展示する資料館である。古墳時代の国指定重要文化財「下野七廻り鏡塚古墳出土遺物」（国内最大級の舟形木棺や木装太刀）が中核をなす一方、それに先立つ旧大平町の原始・縄文時代の出土品も展示されており、地域における縄文から古墳時代への連続した人の営みをたどることができる。",
     "url": "https://www.city.tochigi.lg.jp/site/culture/1512.html",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "thumbnail": "/images/survivor-icons/tochigi_goto_dogu.png",
     "tags": [
       "土器"
     ],
@@ -46331,7 +46331,7 @@
       "土製品"
     ],
     "url": "https://www.digitalmuseum.pref.tochigi.lg.jp/museweb/detailLink?cls=collect3b&pkey=%E6%96%87%E8%B3%87-001231",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "thumbnail": "/images/survivor-icons/tochigi_goto_dogu.png",
     "exhibitFacilities": [
       {
         "id": "308",
@@ -46585,7 +46585,7 @@
       "入館無料"
     ],
     "url": "https://www.city.nikko.lg.jp/soshiki/10/1041/3/1960.html",
-    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png"
+    "thumbnail": "/images/survivor-icons/tochigi_nakauchi_jade.png"
   },
   {
     "id": "1581",
@@ -46611,7 +46611,7 @@
       "入館無料"
     ],
     "url": "https://www.library.ichikai.tochigi.jp/html/history.html",
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
+    "thumbnail": "/images/survivor-icons/tochigi_soeno_pot.png"
   },
   {
     "id": "1582",
@@ -46714,7 +46714,7 @@
       "指定文化財"
     ],
     "url": "https://bunkazai.pref.tochigi.lg.jp/cultural/%E3%80%90%E7%9F%B3%E6%A3%92%E3%80%91/",
-    "thumbnail": "/images/survivor-icons/landmark_shrine.png"
+    "thumbnail": "/images/survivor-icons/tochigi_itakura_sekibo.png"
   },
   {
     "id": "1587",
@@ -46906,7 +46906,7 @@
       "装身具"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/25271",
-    "thumbnail": "/images/survivor-icons/landmark_jade_workshop.png",
+    "thumbnail": "/images/survivor-icons/tochigi_nakauchi_jade.png",
     "exhibitFacilities": [
       {
         "id": "1580",
@@ -50381,7 +50381,7 @@
       "石棒"
     ],
     "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000169/000627/p000990.html",
-    "thumbnail": "/images/survivor-icons/generic_village_plaza.png"
+    "thumbnail": "/images/survivor-icons/tochigi_itakura_sekibo.png"
   },
   {
     "id": "1712",
@@ -50820,7 +50820,7 @@
       "土器"
     ],
     "url": "https://www.town.ichikai.tochigi.jp/info/122",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "thumbnail": "/images/survivor-icons/tochigi_soeno_pot.png",
     "exhibitFacilities": [
       {
         "id": "1581",
