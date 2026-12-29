@@ -2450,7 +2450,7 @@
     "copy": "石器時代の夜明け",
     "name_en": "Ina City Creation Museum",
     "description_en": "This museum permanently exhibits artifacts from the Mikoshiba Site (located in Minamiminowa Village), designated as an Important Cultural Property of Japan. Dating from the end of the Paleolithic to the Incipient Jomon period, the large polished stone tools and spearheads are celebrated as among the most refined in Japan.",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "thumbnail": "/images/survivor-icons/nagano_2356_mikoshiba_axes.png",
     "userApproved": true,
     "location_en": "",
     "address_en": "",
@@ -66780,7 +66780,7 @@
     ],
     "hours": "見学自由（屋外モニュメント・模刻）",
     "url": "https://www.town.sakuho.nagano.jp/docs/3067.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "thumbnail": "/images/survivor-icons/nagano_2304_kitazawa_sekibo.png",
     "access": {
       "train": "JR小海線「羽黒下駅」から徒歩約15分",
       "car": "中部横断自動車道「佐久南IC」から約25分（現地周辺は農道のため駐車配慮が必要）",
@@ -66811,7 +66811,7 @@
     ],
     "hours": "9:00〜21:30（休館：月曜・祝日の翌日・年末年始12/28〜1/4、入館無料・予約不要）",
     "url": "https://www.town.sakuho.nagano.jp/soshiki/shogakushu/734.html",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "thumbnail": "/images/survivor-icons/nagano_2304_kitazawa_sekibo.png",
     "access": {
       "train": "JR小海線「海瀬駅」から徒歩約10〜15分",
       "car": "中部横断自動車道「佐久穂IC」または「佐久臼田IC」から車で約5〜10分（無料駐車場144台）",
@@ -67064,7 +67064,7 @@
     ],
     "hours": "現地見学不可（出土品は浅間縄文ミュージアムで常設展示）",
     "url": "https://www.aj-museum.jp/",
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "thumbnail": "/images/survivor-icons/nagano_2313_kawaharada_yakimachi.png",
     "access": {
       "train": "しなの鉄道線「御代田駅」から北へ車で約10分",
       "car": "上信越自動車道「佐久IC」から御代田・塩野方面へ約15分",
@@ -67370,7 +67370,7 @@
     ],
     "hours": "終日見学可能（解説板見学、遺跡本体は水深約2mの湖底）",
     "url": "https://www.city.suwa.lg.jp/soshiki/32/1429.html",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "thumbnail": "/images/survivor-icons/nagano_2322_sone_lake.png",
     "access": {
       "train": "JR中央本線 上諏訪駅から徒歩約15分",
       "bus": "諏訪市かりんちゃんバス 湖岸通り「間欠泉センター」下車すぐ",
@@ -68497,7 +68497,7 @@
     ],
     "hours": "終日見学可（記念碑・解説板設置）",
     "url": "https://www.vill.minamiminowa.lg.jp/",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "thumbnail": "/images/survivor-icons/nagano_2356_mikoshiba_axes.png",
     "access": {
       "train": "JR飯田線「北殿駅」から徒歩約15分",
       "bus": "伊那バス「南殿」バス停から徒歩約6分",
@@ -68626,7 +68626,7 @@
     ],
     "hours": "終日開放（屋外史跡公園・入園無料）",
     "url": "https://www.inacity.jp/shisetsu/library_museum/inashisozokan/tenzisitu/gotenbaiseki.html",
-    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "thumbnail": "/images/survivor-icons/nagano_2360_gotenba_tsuride.png",
     "access": {
       "train": "JR飯田線「伊那市駅」から車で約15分",
       "bus": "伊那市富県方面バス「富県」周辺下車",
