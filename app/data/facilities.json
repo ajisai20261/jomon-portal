@@ -93405,7 +93405,7 @@
   },
   {
     "id": "3190",
-    "name": "丸山遺跡",
+    "name": "丸山遺跡（大平丸山遺跡）",
     "region": "Chubu",
     "prefecture": "静岡県",
     "facilityType": "archive",
@@ -93461,7 +93461,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.izu.shizuoka.jp/soshiki/shakai/rekishi/1/1/1655.html",
+    "url": "https://www.city.izu.shizuoka.jp/soshiki/1013/8/1/1083.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
       "693"
@@ -93493,7 +93493,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.izu.shizuoka.jp/soshiki/shakai/rekishi/1/1/1655.html",
+    "url": "https://www.city.izu.shizuoka.jp/soshiki/1013/8/1/1083.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
       "693"
@@ -93526,7 +93526,7 @@
       "装身具",
       "指定文化財"
     ],
-    "url": "https://www.pref.shizuoka.jp/kyouiku/kk-090/bunkazai/shizuokabunkazainavi/1049755.html",
+    "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041886/1004975/1021144.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "212",
@@ -93538,16 +93538,16 @@
     "name": "千居遺跡",
     "region": "Chubu",
     "prefecture": "静岡県",
-    "facilityType": "park",
+    "facilityType": "marker",
     "copy": "壮大な配石遺構が残る富士山麓の環状集落",
-    "address": "静岡県富士宮市上条",
+    "address": "静岡県富士宮市上条1818他",
     "lat": 35.29125,
     "lng": 138.58669,
-    "hours": "9:00〜17:00（随時・要事前連絡）",
+    "hours": "遺構内立入不可・フェンス外から見学（要事前連絡：大石寺内事部 0544-58-0810 9:00〜17:00）",
     "access": {
       "bus": "JR身延線「富士宮駅」から富士急静岡バス上条行きで約30〜36分、「大石寺入口」下車徒歩約5分",
       "car": "新東名高速道路「新富士IC」または東名高速道路「富士IC」から約30分（専用駐車場なし）",
-      "info": "遺跡一帯は保護のためフェンスで囲われており、見学には事前連絡が必要です（公開対応9:00〜17:00・駐車場なし）。出土資料は富士宮市埋蔵文化財センターで展示されています。",
+      "info": "大石寺所有地内に位置しフェンスで囲まれているため遺構内への立ち入りはできません（柵外からの見学）。見学に関する問い合わせは大石寺内事部（0544-58-0810、9:00〜17:00）へ事前連絡が必要です。",
       "rank": "B",
       "train": "JR身延線「富士宮駅」からバス利用"
     },
@@ -93608,7 +93608,7 @@
     "prefecture": "静岡県",
     "facilityType": "park",
     "copy": "草創期最多の住居跡が並ぶ国内最古級集落",
-    "address": "静岡県富士宮市大鹿窪454",
+    "address": "静岡県富士宮市大鹿窪1556",
     "lat": 35.24824,
     "lng": 138.56056,
     "hours": "終日開放（入園無料・大鹿館トイレ利用は9:00〜18:00）",
@@ -93671,7 +93671,7 @@
   },
   {
     "id": "3198",
-    "name": "まま山遺跡",
+    "name": "儘山遺跡（まま山遺跡）",
     "region": "Chubu",
     "prefecture": "静岡県",
     "facilityType": "archive",
@@ -93695,7 +93695,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.makinohara.shizuoka.jp/soshiki/19/27129.html",
+    "url": "https://www.city.makinohara.shizuoka.jp/site/makinohara-life/1587.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -93757,7 +93757,7 @@
       "竪穴住居",
       "指定文化財"
     ],
-    "url": "https://www.city.shizuoka.lg.jp/s1890/s022519.html",
+    "url": "https://www.city.shizuoka.lg.jp/s6725/s005187.html",
     "thumbnail": "/images/survivor-icons/shizuoka_3200_tennozan_pot.png",
     "exhibitFacilityIds": [
       "213"
@@ -93791,7 +93791,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/69/20240313_setotani_pamphlet.pdf",
+    "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/115/guide-Vol3-2.pdf",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -93836,11 +93836,11 @@
     "address": "静岡県浜松市浜名区細江町中川3144",
     "lat": 34.80361,
     "lng": 137.67683,
-    "hours": "見学自由（屋外案内板）",
+    "hours": "屋外案内板のみ見学可（史跡指定地は私有地のため立入不可／条件付き公開）",
     "access": {
       "bus": "遠鉄バス「気賀駅前」方面路線利用",
       "car": "東名高速道路「浜松西IC」より約20分",
-      "info": "農地や住宅地が広がる一角に遺跡看板が設置されています。専用駐車場やトイレはありませんので周辺環境へご配慮ください。",
+      "info": "屋外案内板のみ見学可能です。史跡指定地は私有地（条件付き公開）のため無断立ち入りは控えてください。出土品は浜松市博物館で収蔵・展示されています。",
       "rank": "B",
       "train": "天竜浜名湖鉄道「気賀駅」より車で約10分"
     },
@@ -93886,9 +93886,9 @@
       "現地に建立された記念石碑と解説板"
     ],
     "tags": [
-      "旧石器"
+      "石器"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/kankou/shigen_hyakusen/51-75.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/documents/106496/honpen_6.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "060"
@@ -93958,7 +93958,7 @@
       "黒曜石",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shiseki/hirashiro.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/tenryu/tenryu/hirashiro.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -93975,7 +93975,7 @@
     "access": {
       "bus": "水窪ふれあいバス「向市場」停留所周辺",
       "car": "三遠南信自動車道・国道152号経由",
-      "info": "JR飯田線向市場駅周辺の道路沿いに案内板が設置されています。専用駐車場やトイレはありません。JR飯田線は運行本数が限られるためご注意ください。",
+      "info": "JR飯田線向市場駅周辺の道路沿いに案内板が設置されています。専用駐車場やトイレはありません。JR飯田線は運行本数が限られるためご注意ください。 個人所有地のため敷地内への無断立ち入りは控えてください。",
       "rank": "S",
       "train": "JR飯田線「向市場駅」より徒歩すぐ"
     },
@@ -93990,7 +93990,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shiseki/mukaichiba.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/misakubo/misakubo/mukai.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -94011,7 +94011,7 @@
       "rank": "A",
       "train": "天竜浜名湖鉄道「岩水寺駅」より徒歩約10〜11分、遠州鉄道「遠州岩水寺駅」より徒歩約15分"
     },
-    "description": "浜松市浜名区根堅（旧・浜北市）の岩水寺西側周辺にあった石灰岩採掘場跡から発見された後期旧石器時代の遺跡です。1961年（昭和36年）にトラやヒョウなど更新世の動物化石とともに人骨が発見され、東京大学などによる発掘調査が行われました。上層からは約1万4千年前の女性と推定される頭骨・上腕骨など、下層からは約1万8千年前の脛骨が出土し「浜北人」と命名されました。本州で唯一、旧石器時代の明確な化石人骨が確認された遺跡として人類学上きわめて重要です。洞窟自体は採掘で失われましたが現地付近に案内板が設置されており、実物は東京大学総合研究博物館に保管、浜松市博物館や市民ミュージアム浜北でレプリカ等が紹介されています。",
+    "description": "浜松市浜名区根堅（旧・浜北市）の岩水寺西側周辺にあった石灰岩採掘場跡から発見された後期旧石器時代の遺跡です。1961年（昭和36年）にトラやヒョウなど更新世の動物化石とともに人骨が発見され、東京大学などによる発掘調査が行われました。上層からは約1万4千年前の女性と推定される頭骨・上腕骨など、下層からは約1万8千年前の脛骨が出土し「浜北人」と命名されました。本州で唯一、旧石器時代の明確な化石人骨が確認された遺跡として人類学上きわめて重要です。当時の洞窟の大部分は石灰岩採掘により失われましたが、現在も一部が残存しており、近年もお茶の水大学等による追加調査が行われています。",
     "highlights": [
       "本州で唯一確認された後期旧石器時代の化石人骨「浜北人」の出土地",
       "約1万4千年前・約1万8千年前の人骨とトラ・ヒョウ等の動物化石",
@@ -94055,7 +94055,7 @@
       "土器",
       "平日のみ"
     ],
-    "url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/dokidoki.html",
+    "url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/maizoubunkazaisenta-dokidoki.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -94119,7 +94119,7 @@
       "竪穴住居",
       "指定文化財"
     ],
-    "url": "https://www.city.izu.shizuoka.jp/soshiki/10/2/3/1051.html",
+    "url": "https://www.city.izu.shizuoka.jp/soshiki/1013/8/1/1051.html",
     "thumbnail": "/images/survivor-icons/shizuoka_3211_kamishiraiwa_circle.png",
     "exhibitFacilityIds": [
       "693"
@@ -94150,7 +94150,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/42866",
+    "url": "https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-24720352/24720352seika.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "693"
@@ -94181,7 +94181,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.city.izu.shizuoka.jp/soshiki/10/2/3/5/1922.html",
+    "url": "https://www.city.izu.shizuoka.jp/soshiki/1013/8/1/1052.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
       "693"
@@ -94241,7 +94241,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/manabi/bunkazai/kenshite/nakamitiasyutudo.html",
+    "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041884/1004956/1020725.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
       "694"
@@ -94320,7 +94320,7 @@
       "rank": "B",
       "train": "JR東海道線「三島駅」よりバス利用"
     },
-    "description": "箱根西麓、大場川と沢地川に挟まれた標高約60〜70mの尾根上に位置する、縄文時代中期から後期にかけての定住集落跡です。明治時代から遺跡として知られ、発掘調査では17軒ほどの竪穴住居跡や埋甕、土偶などが出土しました。特に床面に板状の川原石を丁寧に敷き詰めた縄文時代後期の「敷石住居跡」が複数検出されたことで著名であり、1971年に三島市指定史跡に指定されています。そのうち2軒の敷石住居跡が盛土保存の上で緑地公園（千枚原公園）として整備されており、園内には解説案内板と標柱が設けられています。出土品の一部は三島市郷土資料館に収蔵・展示されています。",
+    "description": "箱根西麓、大場川と沢地川に挟まれた標高約60〜70mの尾根上に位置する、縄文時代中期から後期にかけての定住集落跡です。明治時代から遺跡として知られ、発掘調査では約15軒の竪穴住居跡や埋甕、土偶などが出土しました。特に床面に板状の川原石を丁寧に敷き詰めた縄文時代後期の「敷石住居跡」が複数検出されたことで著名であり、1971年に三島市指定史跡に指定されています。そのうち2軒の敷石住居跡が盛土保存の上で緑地公園（千枚原公園）として整備されており、園内には解説案内板と標柱が設けられています。出土品の一部は三島市郷土資料館に収蔵・展示されています。",
     "highlights": [
       "床に川原石を敷いた縄文時代後期の「敷石住居跡」の保存緑地公園",
       "入れ墨表現のある土偶や埋甕など多様な祭祀・生活遺物が出土",
@@ -94331,7 +94331,7 @@
       "土偶",
       "指定文化財"
     ],
-    "url": "https://www.city.mishima.shizuoka.jp/ipn008892.html",
+    "url": "https://www.city.mishima.shizuoka.jp/page/29696.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "695"
@@ -94383,7 +94383,7 @@
       "car": "JR「三島駅」より国道1号経由で約25分",
       "info": "ゴルフ場開発に伴う発掘調査地であり、敷地内への一般立入や見学はできません。"
     },
-    "description": "箱根山西麓の中ほど、三島市元山中周辺に位置する縄文時代中期を中心とする遺跡群です。ゴルフ場造成などに伴う発掘調査によって、五輪遺跡や元山中C遺跡、陰洞遺跡群などとともに調査が実施され、不正円形の石垣を伴う住居址や石壇・石柱を伴う住居など、縄文時代中期の集落遺構が検出されました。なかでも観音洞B遺跡などから出土した特徴的な「吊手土器」や深鉢などの縄文土器は、祭祀的性格をうかがわせる優品として三島市指定有形文化財に指定されています。現地はゴルフ場敷地内のため非公開ですが、出土品の一部は三島市郷土資料館で展示されています。",
+    "description": "箱根山西麓の中ほど、三島市元山中周辺に位置する縄文時代中期を中心とする遺跡群です。ゴルフ場造成などに伴う発掘調査によって、五輪遺跡や元山中C遺跡、陰洞遺跡群などとともに調査が実施され、不整円形の石垣を伴う住居址や石壇・石柱を伴う住居など、縄文時代中期の集落遺構が検出されました。なかでも観音洞B遺跡などから出土した特徴的な「吊手土器」や深鉢などの縄文土器は、祭祀的性格をうかがわせる優品として三島市指定有形文化財に指定されています。現地はゴルフ場敷地内のため非公開ですが、出土品の一部は三島市郷土資料館で展示されています。",
     "highlights": [
       "石壇・石柱を伴う縄文時代中期の竪穴住居や集落遺構を検出",
       "三島市指定有形文化財を含む吊手土器など祭祀関連土器を出土"
@@ -94452,7 +94452,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/44120",
+    "url": "https://sitereports.nabunken.go.jp/ja/81872",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -94495,7 +94495,7 @@
     "hours": "9:00〜16:30（入館は16:00まで） / 休館日: 毎週月曜日（祝日の場合は翌日）・年末年始",
     "access": {
       "bus": "JR伊東駅より東海バス「内野町」下車 徒歩約3分",
-      "car": "駐車場6台あり（無料、満車時は市役所駐車場等の利用推奨）",
+      "car": "駐車場4台あり（無料、満車時は市役所駐車場等の利用推奨）",
       "info": "入館無料・予約不要で2階展示室を見学できます。竹の台幼稚園との複合施設で、毎週月曜（祝日の場合は翌日）および年末年始は休館です。",
       "rank": "A",
       "train": "JR伊東線「伊東駅」より徒歩約15分"
@@ -94511,7 +94511,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.ito.shizuoka.jp/gyosei/soshiki/28/2376.html",
+    "url": "https://www.city.ito.shizuoka.jp/gyosei/soshikikarasagasu/shogaigakushuka/bunka_supotsu/2/3/2377.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -94567,7 +94567,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/23238",
+    "url": "https://sitereports.nabunken.go.jp/ja/44186",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -94657,36 +94657,6 @@
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
-    "id": "3230",
-    "name": "南伊豆郷土館",
-    "region": "Chubu",
-    "prefecture": "静岡県",
-    "facilityType": "museum",
-    "copy": "南伊豆出土の土器や石器を伝える無料郷土館",
-    "address": "静岡県賀茂郡南伊豆町下賀茂315-1",
-    "lat": 34.65112,
-    "lng": 138.85852,
-    "hours": "9:00〜16:00 / 休館日: 土曜日・日曜日・祝日・年末年始",
-    "access": {
-      "bus": "伊豆急行線「伊豆急下田駅」より東海バス「下賀茂」または「南伊豆町役場前」下車すぐ",
-      "car": "伊豆縦貫自動車道 月ケ瀬ICより国道414号・136号経由で約60分",
-      "info": "南伊豆町役場敷地内にあり入館無料・予約不要ですが、開館は平日のみ（土日祝日・年末年始は休館）です。",
-      "rank": "B"
-    },
-    "description": "南伊豆町役場の敷地内に設けられた町立の歴史・民俗資料館です。館内には、日本最古の消防組織とされる旧三坂村の「非常組」に関する歴史資料や石切場の資料、漁業道具などとともに、下賀茂の日詰遺跡をはじめとする町内の遺跡から出土した縄文時代を含む古代の土器や石器などの考古資料が展示されています。コンパクトな館内ながら伊豆半島最南端における先史時代からの人々の暮らしを学ぶことができ、平日には無料で自由に見学できます。来館の際は土日祝日が休館となっている点にご注意ください。",
-    "highlights": [
-      "南伊豆町内出土の縄文時代を含む土器・石器等の考古資料を展示",
-      "入館無料・予約不要で平日に見学できる町立の郷土資料施設"
-    ],
-    "tags": [
-      "入館無料",
-      "平日のみ",
-      "土器"
-    ],
-    "url": "https://www.town.minamiizu.shizuoka.jp/docs/2013031300252/",
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
-  },
-  {
     "id": "3231",
     "name": "平野山遺跡",
     "region": "Chubu",
@@ -94702,7 +94672,7 @@
       "car": "国道136号 岩科地区方面",
       "info": "農免農道の新設工事に伴う発掘調査後に整備されており、現地に公開遺構はありません。"
     },
-    "description": "西伊豆南部の松崎町、縄文時代から弥生・古墳時代にかけての遺跡が集中する岩科川流域に位置する縄文時代中期の集落遺跡です。1982年11月に農免農道部岩地線の新設工事に先立ち発見され、翌1983年に松崎町教育委員会から発掘調査報告書『伊豆・平野山遺跡』が刊行されました。調査では曽利式期に属する竪穴住居跡群や、住居床面などに埋められた呪術的・儀礼的性格を持つとされる「埋甕」などが確認されており、岩科川周辺の上ノ段遺跡や西ノ段遺跡とともに西伊豆地域の縄文集落の展開を示す重要な遺跡です。",
+    "description": "西伊豆南部の松崎町、縄文時代から弥生・古墳時代にかけての遺跡が集中する岩科川流域に位置する縄文時代中期の集落遺跡です。1982年11月に農免農道道部岩地線の新設工事に先立ち発見され、翌1983年に松崎町教育委員会から発掘調査報告書『伊豆・平野山遺跡』が刊行されました。調査では曽利式期に属する竪穴住居跡群や、住居床面などに埋められた呪術的・儀礼的性格を持つとされる「埋甕」などが確認されており、岩科川周辺の上ノ段遺跡や西ノ段遺跡とともに西伊豆地域の縄文集落の展開を示す重要な遺跡です。",
     "highlights": [
       "曽利式期の竪穴住居跡群や埋甕が検出された縄文時代中期の集落跡",
       "西伊豆南部の岩科川流域における縄文定住生活を示す重要調査地"
@@ -94731,17 +94701,16 @@
       "car": "国道136号 仁科・築地橋付近",
       "info": "仁科川築地橋付近の河床に位置する町指定文化財ですが、河床遺跡のため現地の見学施設や案内板はありません。"
     },
-    "description": "西伊豆町を流れる仁科川の下流、築地橋付近の河床に位置する縄文時代から弥生時代にかけての複合遺跡です。1979年から1981年の橋梁架け替え工事に伴う河床掘削を契機に発見され、西伊豆町の登録文化財に指定されています。発掘調査では縄文時代前期・中期の土器片や石器に加え、縄文時代後・晩期とみられる静岡県内最古級の縄文人骨や、弥生時代中期後半のほぼ完形の木弓などが出土しました。湿地・河床環境ゆえに良好に残された有機質遺物と人骨は、西伊豆地域の先史時代を物語る貴重な資料です。",
+    "description": "西伊豆町を流れる仁科川の下流、築地橋付近の河床に位置する縄文時代から弥生時代にかけての複合遺跡です。1979年から1981年の橋梁架け替え工事に伴う河床掘削を契機に発見され、西伊豆町の西伊豆町の文化財として保護されています。発掘調査では縄文時代前期・中期の土器片や石器に加え、縄文時代後・晩期とみられる静岡県内最古級の縄文人骨や、弥生時代中期後半のほぼ完形の木弓などが出土しました。湿地・河床環境ゆえに良好に残された有機質遺物と人骨は、西伊豆地域の先史時代を物語る貴重な資料です。",
     "highlights": [
       "河床から静岡県内最古級の縄文人骨や前期・中期の土器が出土",
       "西伊豆町の登録文化財として町の文化財総覧にも記録される重要遺跡"
     ],
     "tags": [
       "土器",
-      "石器",
-      "指定文化財"
+      "石器"
     ],
-    "url": "https://www.town.nishiizu.shizuoka.jp/kakuka/kyouiku/bunkazai/2020-0316-1606-25.html",
+    "url": "https://sitereports.nabunken.go.jp/ja/44520",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -94754,11 +94723,11 @@
     "address": "静岡県駿東郡清水町堂庭6-1",
     "lat": 35.10509,
     "lng": 138.90468,
-    "hours": "9:00〜17:00（休館日：毎月第3日曜日、年末年始12/28〜1/3ほか）",
+    "hours": "9:00〜17:00（休館日：毎月第3日曜日、年末年始12/29〜1/3ほか）",
     "access": {
       "bus": "JR三島駅南口またはJR沼津駅南口より東海バス乗車、「清水町地域交流センター」下車すぐ",
       "car": "国道1号線玉川交差点を南へ約300m、駐車場あり",
-      "info": "清水町地域交流センター2階に併設。入場無料。開室時間9:00〜17:00（毎月第3日曜・年末年始12/28〜1/3休館）。",
+      "info": "清水町地域交流センター2階に併設。入場無料。開室時間9:00〜17:00（毎月第3日曜・年末年始12/29〜1/3休館）。",
       "rank": "B"
     },
     "description": "清水町地域交流センターの2階に設けられた町立の郷土資料室です。清水町内では原始・古代・中世にかけて約50か所の遺跡が確認されており、当室では町内の発掘調査で出土した縄文時代の土器片をはじめ、弥生土器、扁平片刃石斧や打製石斧、有頭石錘といった多様な石器類などの考古資料を常設公開しています。狩野川と黄瀬川、柿田川湧水に恵まれた地域の歴史を身近に学べる施設で、入館無料で気軽に見学できます。",
@@ -94772,7 +94741,7 @@
       "石器",
       "入館無料"
     ],
-    "url": "https://www.town.shimizu.shizuoka.jp/kurashi/soshiki/shakaikyoiku/kyodo_shiryoshitsu.html",
+    "url": "https://www.town.shimizu.shizuoka.jp/koryu/syakai00104.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -94789,7 +94758,7 @@
     "access": {
       "bus": "JR御殿場駅富士山口より富士急モビリティ「青少年交流の家線」約10分、「市民交流センター・図書館」下車すぐ",
       "car": "東名高速道路御殿場ICから約8〜15分、新東名高速道路新御殿場ICから約5分",
-      "info": "御殿場市立図書館「ほんてらす」1階の郷土資料展示室。月曜（祝日の場合は翌平日）・年末年始・蔵書点検期間休館。",
+      "info": "御殿場市立図書館「ほんてらす」1階の郷土資料展示室。月曜（祝日の場合は翌平日）・年末年始・蔵書点検期間休館。 2026年7月19日開館。冬季に蔵書点検期間があり、公共交通利用時は御殿場駅行き最終バス時刻にご注意ください。",
       "rank": "B"
     },
     "description": "2026年7月に開館した御殿場市立図書館「ほんてらす」1階に併設された郷土資料展示室です。開架図書エリアとシームレスにつながる空間で、縄文時代から現代に至るまで富士山とともに歩んできた御殿場の通史を常設展示しています。館内には出土した縄文土器や石器などの考古資料を展示するほか、ガラス越しにバックヤードを見学できる「見える収蔵庫」や、デジタル体験展示「御殿場の泉」も備えています。",
@@ -94803,7 +94772,7 @@
       "石器",
       "入館無料"
     ],
-    "url": "https://gotemba-library.jp/",
+    "url": "https://gotemba-library.jp/about/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -94833,7 +94802,7 @@
       "石器",
       "休館中"
     ],
-    "url": "https://www.city.susono.shizuoka.jp/soshiki/kyouiku/fujisandiryokan/shisetsu/1376.html",
+    "url": "https://www.city.susono.shizuoka.jp/soshiki/4/4/1/838.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -94861,7 +94830,7 @@
       "石器",
       "黒曜石"
     ],
-    "url": "https://sitereports.nabunken.go.jp/78831",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/157967-%E4%BA%95%E5%87%BA%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "215"
@@ -95007,7 +94976,7 @@
     "access": {
       "info": "宅地化・開発に伴い複数次にわたり発掘調査を実施。出土品は沼津市文化財センターで保管・公開。"
     },
-    "description": "沼津市大岡から岡一色にかけて位置する、旧石器時代から縄文時代、古墳時代にかけての複合遺跡です。旧石器時代層からはナイフ形石器や角錐状石器、礫群などが検出されました。縄文時代層では竪穴住居跡や敷石住居跡、落とし穴遺構に加え、押型文・撚糸文土器から加曽利E式・称名寺式土器までの幅広い土器、さらにクリやミズキの植物種子まで確認されており、定住集落の豊かな生業を示しています。",
+    "description": "沼津市大岡から岡一色にかけて位置する、旧石器時代から縄文時代、古墳時代にかけての複合遺跡です。旧石器時代層からはナイフ形石器や角錐状石器、礫群などが検出されました。",
     "highlights": [
       "縄文時代の敷石住居跡や竪穴住居跡、落とし穴を検出",
       "押型文から加曽利E式まで各期の土器とクリ種子が出土",
@@ -95018,7 +94987,7 @@
       "竪穴住居",
       "土器"
     ],
-    "url": "https://www.city.numazu.shizuoka.jp/kurashi/kyoiku/kyoiku/bunka/center/kankou/index.htm",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/44741",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "215"
@@ -95049,7 +95018,7 @@
       "旧石器",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/37400",
+    "url": "https://sitereports.nabunken.go.jp/ja/21598",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "212",
@@ -95227,7 +95196,7 @@
     "access": {
       "info": "新東名高速道路建設に伴い発掘調査され記録保存。出土遺物は静岡県埋蔵文化財センター等で保管・紹介。"
     },
-    "description": "愛鷹山東麓の裾野市葛山地区（新東名高速道路建設に伴う第二東名No.150地点等）に位置する、旧石器時代から縄文時代（早期主体〜後期）にかけての遺跡群です（葛山大端ヶⅠ・2・Ⅲ遺跡）。旧石器時代の石器集中・礫群に加え、縄文時代早期を中心とした土器、石鏃、磨石・敲石、石皿・台石、集石遺構や土坑、竪穴住居跡などが検出されており、愛鷹東麓における狩猟キャンプから集落への展開を示しています。",
+    "description": "愛鷹山東麓の裾野市葛山地区（新東名高速道路建設に伴う第二東名No.150地点等）に位置する、旧石器時代から縄文時代（早期主体〜後期）にかけての遺跡群です（葛山大端ヶⅠ・Ⅱ・Ⅲ遺跡）。旧石器時代の石器集中・礫群に加え、縄文時代早期を中心とした土器、石鏃、磨石・敲石、石皿・台石、集石遺構や土坑、竪穴住居跡などが検出されており、愛鷹東麓における狩猟キャンプから集落への展開を示しています。",
     "highlights": [
       "旧石器時代の礫群・遺物集中と縄文の集石遺構を確認",
       "縄文時代早期を主体とする土器や石皿・磨石類が豊富に出土",
@@ -95269,8 +95238,11 @@
       "石器",
       "黒曜石"
     ],
-    "url": "https://www.city.gotemba.lg.jp/museum/collection/1990/",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+    "url": "https://www.city.gotemba.lg.jp/museum/muse-cat-003/179.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "exhibitFacilityIds": [
+      "3234"
+    ]
   },
   {
     "id": "3250",
@@ -95299,12 +95271,13 @@
     "url": "https://sitereports.nabunken.go.jp/21632",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
-      "212"
+      "212",
+      "3234"
     ]
   },
   {
     "id": "3251",
-    "name": "生土御園平遺跡",
+    "name": "御園平遺跡（生土御園平）",
     "region": "Chubu",
     "prefecture": "静岡県",
     "facilityType": "archive",
@@ -95323,10 +95296,9 @@
       "富士山東麓・鮎沢川流域の貴重な埋蔵文化財包蔵地"
     ],
     "tags": [
-      "土器",
-      "石器"
+      "土器"
     ],
-    "url": "https://www.town.fuji-oyama.shizuoka.jp/soshiki/10/4556.html",
+    "url": "https://www.fuji-oyama.jp/uploaded/attachment/1906.pdf",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -95384,7 +95356,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.fuji.shizuoka.jp/kyouiku/c0403/fmervo000000aysq.html",
+    "url": "https://www.city.fuji.shizuoka.jp/4005230000/miryoku/p007620.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
       "398"
@@ -95466,7 +95438,7 @@
     "access": {
       "info": "発掘調査・記録保存済み。調査記録は富士宮市教育委員会刊行の報告書および富士宮市埋蔵文化財センターで保管。"
     },
-    "description": "富士宮市小泉地区（若宮遺跡と同じく潤井川水系周辺の台地エリア）に位置する縄文時代の遺跡です。富士宮市教育委員会による発掘調査が実施され、富士宮市文化財調査報告書第25集『石敷遺跡』として記録がまとめられています。周辺の小泉・大宮地区に広がる縄文時代集落群の一角を担い、配石・集石遺構などを伴う当時の土地利用や生活・祭祀の痕跡を伝える埋蔵文化財です。",
+    "description": "富士宮市小泉地区（若宮遺跡と同じく潤井川水系周辺の台地エリア）に位置する縄文時代から中世にかけての複合遺跡です。富士宮市教育委員会による発掘調査が実施され、富士宮市文化財調査報告書第25集『石敷遺跡』として記録がまとめられています。周辺の小泉・大宮地区に広がる縄文時代集落群の一角を担い、配石・集石遺構などを伴う当時の土地利用や生活・祭祀の痕跡を伝える埋蔵文化財です。",
     "highlights": [
       "富士宮市小泉地区に立地する縄文時代の埋蔵文化財",
       "配石・集石遺構を伴う縄文人の生活・祭祀の痕跡を確認",
@@ -95511,7 +95483,7 @@
       "平日のみ",
       "土器"
     ],
-    "url": "https://www.city.shimada.shizuoka.jp/soshiki/0009/hakubutuka.html",
+    "url": "https://www.city.shimada.shizuoka.jp/shimahaku/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -95558,7 +95530,7 @@
     "lng": 138.55798,
     "hours": "現地見学不可",
     "access": {
-      "info": "神社境内および周辺地が遺跡範囲ですが、文化財解説板等の現地展示はなく見学用設備はありません。",
+      "info": "阿蘇宇神社周辺に「阿僧遺跡住居跡の碑」がありますが、遺跡の整備公開施設はありません。",
       "train": "JR東海道本線由比駅から北へ約2km（徒歩約25〜30分）"
     },
     "description": "由比川と和瀬川に挟まれた海を望む丘陵上、阿蘇宇神社境内および周辺に広がる縄文時代中期を中心とした集落遺跡です。1933年（昭和8年）の台風で境内の杉の大木が倒れた際、根元から縄文土器や石器が見つかったことでその存在が知られるようになりました。1988年（昭和63年）や1996年（平成8年）などの発掘調査では、竪穴住居跡や土坑、配石、埋甕が確認され、有孔鍔付土器などの特徴的な縄文時代中期の遺物が出土しています。",
@@ -95572,7 +95544,7 @@
       "石器",
       "竪穴住居"
     ],
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/45607",
+    "url": "https://sitereports.nabunken.go.jp/ja/44802",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "213"
@@ -95726,7 +95698,7 @@
       "石器",
       "黒曜石"
     ],
-    "url": "https://www.city.yaizu.lg.jp/1723.html",
+    "url": "https://www.city.yaizu.lg.jp/museum/rekimin/guide/floor-guide/joumon.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "696"
@@ -95758,7 +95730,7 @@
       "土器",
       "土偶"
     ],
-    "url": "https://www.city.fujieda.shizuoka.jp/soshiki/shogaku/bunkazai/oshirase/14532.html",
+    "url": "https://www.city.fujieda.shizuoka.jp/kyodomuse/11/14/1445916555475.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "697"
@@ -95948,7 +95920,7 @@
     "lng": 138.0825,
     "hours": "現地見学不可",
     "access": {
-      "info": "学校敷地および周辺段丘地のため現地見学はできません。出土遮光器土偶は東京国立博物館所蔵です。",
+      "info": "学校敷地および周辺段丘地のため現地見学はできません。出土遮光器土偶は東京国立博物館所蔵です。 実物は東京国立博物館所蔵（重要文化財未指定）、静岡県埋蔵文化財センターで3Dモデルが展示されています。",
       "train": "大井川鐵道本線駿河徳山駅または下泉駅から車で約10分"
     },
     "description": "大井川中流域の低位河岸段丘上に位置する縄文時代の遺跡です。1952年（昭和27年）の学校建設に伴う調査で、縄文時代晩期の亀ヶ岡式「遮光器土偶」（東京国立博物館所蔵）が出土したことで全国的に知られています。東海・中部地方で発見された遮光器土偶としては最西端級に位置する極めて希少な例であり、東北地方の亀ヶ岡文化との広域交流を物語る大井川流域の重要遺跡です。1978年には発掘調査概報も刊行されています。",
@@ -95963,7 +95935,10 @@
       "石器"
     ],
     "url": "https://sitereports.nabunken.go.jp/102996",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "exhibitFacilityIds": [
+      "212"
+    ]
   },
   {
     "id": "3273",
@@ -96063,7 +96038,7 @@
     "hours": "24時間（PA利用時間に準じる）",
     "access": {
       "car": "東名高速道路 遠州豊田PA（上り線）内（遠州豊田スマートIC接続）",
-      "info": "東名高速道路（東京方面）の遠州豊田PA上り線敷地内（屋外喫煙所付近）に解説板が設置されています。高速道路利用時のみ見学可能です。",
+      "info": "東名高速道路（東京方面）の遠州豊田PA上り線敷地内（屋外喫煙所付近）に解説板が設置されています。高速道路利用時のみ見学可能です。 なお遠州豊田スマートIC（上り）から流入した場合はPAを利用できないため、浜松IC等から東名上り線をご利用ください（PA利用後のスマートIC流出は可能）。",
       "rank": "C"
     },
     "description": "磐田原台地上に位置する旧石器時代を中心とした大規模な遺跡群です。東名高速道路の磐田原PAから遠州豊田PAへの移設事業や周辺の土地区画整理事業に伴う発掘調査により、2万平方メートルを超える範囲から100基以上の礫群や30カ所の石器ブロック、旧石器時代の土坑などが検出されました。焼けた石を用いた調理跡や石器製作の場など、旧石器時代の人々の居住行動を解明する上で極めて重要な資料をもたらしています。上り線のPA敷地内には遺跡を解説する案内板が設置されており、出土品の一部は磐田市埋蔵文化財センターで公開されています。",
@@ -96135,7 +96110,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/141597",
+    "url": "https://sitereports.nabunken.go.jp/files/attach_mobile/17/17022/12827_1_%E9%81%A0%E6%B1%9F%E8%A6%8B%E6%80%A7%E5%AF%BA%E8%B2%9D%E5%A1%9A%E3%81%AE%E7%A0%94%E7%A9%B6.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "400"
@@ -96177,14 +96152,14 @@
     "prefecture": "静岡県",
     "facilityType": "archive",
     "copy": "約3万年前の台形様石器が出土した台地",
-    "address": "静岡県磐田市大久保",
+    "address": "静岡県磐田市大久保320-12付近",
     "lat": 34.77689,
     "lng": 137.84756,
     "hours": "現地公開なし（埋蔵文化財包蔵地）",
     "access": {
       "info": "現地は農地や山林となっており見学施設はありません。調査資料は磐田市埋蔵文化財センターで管理されています。"
     },
-    "description": "磐田原台地中央部、大藤地区の大久保周辺に位置する旧石器時代から古墳時代にかけての遺跡です。1990年代の送電用鉄塔建替えなどに伴う発掘調査において、火山灰層を含む約3万年前の地層から台形様石器や槍先形石器、礫群などが発見されました。遠州地域の旧石器時代遺跡の大半が集中する磐田原台地においても、初期の段階に位置づけられる貴重な事例であり、道東古墳群の調査とあわせて台地上の長期的な人類活動の変遷を物語る資料となっています。",
+    "description": "磐田原台地中央部、大藤地区の大久保周辺に位置する旧石器時代から古墳時代にかけての遺跡です。1990年代の送電用鉄塔建替えなどに伴う発掘調査において、火山灰層を含む約3万年前の地層から台形様石器や槍先形石器、礫群などが発見されました。遠州地域の旧石器時代遺跡の大半が集中する磐田原台地においても、初期の段階に位置づけられる貴重な事例であり、大道西1古墳群遺跡の調査とあわせて台地上の長期的な人類活動の変遷を物語る資料となっています。",
     "highlights": [
       "約3万年前の地層から台形様石器や礫群が出土した磐田最古級の遺跡",
       "磐田原台地における後期旧石器時代前半の石器群を示す貴重な事例"
@@ -96312,7 +96287,7 @@
       "石器",
       "黒曜石"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/867",
+    "url": "https://www.city.fukuroi.shizuoka.jp/soshiki/syougyou/2/bunkazai/fukuroi_rekishi_kaisetsu/pareolithic.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "698"
@@ -96325,7 +96300,7 @@
     "prefecture": "静岡県",
     "facilityType": "archive",
     "copy": "石囲炉の竪穴住居が見つかった縄文中期集落",
-    "address": "静岡県掛川市吉岡",
+    "address": "静岡県掛川市高田字中原（吉岡周辺）",
     "lat": 34.80278,
     "lng": 137.94722,
     "hours": "現地公開なし（埋蔵文化財包蔵地）",
@@ -96385,7 +96360,7 @@
     "prefecture": "静岡県",
     "facilityType": "archive",
     "copy": "縄文早期の押型文土器を伝える河岸段丘",
-    "address": "静岡県掛川市原里",
+    "address": "静岡県掛川市寺島",
     "lat": 34.83715,
     "lng": 137.96764,
     "hours": "現地公開なし（埋蔵文化財包蔵地）",
@@ -96402,7 +96377,7 @@
       "竪穴住居",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/142430",
+    "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/8189.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "1030"
@@ -96491,7 +96466,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/20819",
+    "url": "https://www.smaibun.jp/digitallibrary/report2/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "1030",
@@ -96522,7 +96497,7 @@
       "石器",
       "石棒"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/142430",
+    "url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/8189.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "1030"
@@ -96535,14 +96510,14 @@
     "prefecture": "静岡県",
     "facilityType": "archive",
     "copy": "旧石器の槍先形石器と縄文注口土器の遺跡",
-    "address": "静岡県菊川市東横地",
+    "address": "静岡県菊川市三沢（旧・菊川町東横地）",
     "lat": 34.72407,
     "lng": 138.08646,
     "hours": "現地公開なし（埋蔵文化財包蔵地）",
     "access": {
       "info": "現地は宅地・農地となっており一般公開設備はありません。出土遺物は菊川市埋蔵文化財センターで保管・紹介されています。"
     },
-    "description": "菊川市東横地（旧小笠町域）に所在する、旧石器時代から縄文時代、弥生・古墳・中世へと続く複合遺跡です。1985年の発掘調査報告書などを通じて内容が明らかにされており、市内では希少な旧石器時代の遺物として、約2万年前に木の棒に装着して狩猟に用いたほぼ完形の槍先形石器や敲石、石核が出土しています。また縄文時代では石鏃・石匙・石錘といった石器類に加え、縄文時代後期の注口土器や壺なども発見されており、菊川流域の先史時代を伝える中核遺跡です。",
+    "description": "菊川市東横地（旧小笠郡菊川町域）に所在する、旧石器時代から縄文時代、弥生・古墳・中世へと続く複合遺跡です。1985年の発掘調査報告書などを通じて内容が明らかにされており、市内では希少な旧石器時代の遺物として、約2万年前に木の棒に装着して狩猟に用いたほぼ完形の槍先形石器や敲石、石核が出土しています。また縄文時代では石鏃・石匙・石錘といった石器類に加え、縄文時代後期の注口土器や壺なども発見されており、菊川流域の先史時代を伝える中核遺跡です。",
     "highlights": [
       "約2万年前のほぼ完形の槍先形石器など旧石器時代の狩猟具が出土",
       "縄文時代の石鏃・石匙や縄文時代後期の注口土器が確認された複合遺跡"
@@ -96569,7 +96544,7 @@
     "access": {
       "info": "現地は茶園となっており観光用の見学施設や案内板はありません。"
     },
-    "description": "御前崎市上朝比奈奥原の台地上に位置する、御前崎市内で最古とされる縄文時代早期後半（約8500〜10000年前）の遺跡です。1995年5月、遺跡範囲内の改植された茶園で遊んでいた2歳の幼児が、縄文時代早期前半に特徴的な「異形局部磨製石器（通称：トロトロ石器）」を発見したことで大きな注目を集めました。この石器は動物の皮革なめしや祭祀などに使われたと考えられており、御前崎台地周辺における早期縄文人の活動を示す貴重な資料となっています。",
+    "description": "御前崎市上朝比奈奥原の台地上に位置する、御前崎市内で最古とされる縄文時代早期前半の遺跡です。1995年5月、遺跡範囲内の改植された茶園で遊んでいた2歳の幼児が、縄文時代早期前半に特徴的な「異形局部磨製石器（通称：トロトロ石器）」を発見したことで大きな注目を集めました。この石器は動物の皮革なめしや祭祀などに使われたと考えられており、御前崎台地周辺における早期縄文人の活動を示す貴重な資料となっています。",
     "highlights": [
       "御前崎市内で最古級となる縄文時代早期後半の遺跡",
       "茶園から発見された希少な「異形局部磨製石器（トロトロ石器）」の出土地"
@@ -96577,7 +96552,7 @@
     "tags": [
       "石器"
     ],
-    "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/shakaikyouiku/bunka_geijyutsu/bunkazai/iseki.html",
+    "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/shakaikyoiku/bunka/kyodo/omaezakishinogaiyoutoenkaku.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -96604,7 +96579,7 @@
       "土器",
       "木製品"
     ],
-    "url": "https://www.city.omaezaki.shizuoka.jp/soshiki/shakaikyouiku/bunka_geijyutsu/bunkazai/iseki.html",
+    "url": "https://www.city.omaezaki.shizuoka.jp/material/files/group/25/syakaikahukudokuhonnrekishi.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -96629,7 +96604,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://www.town.morimachi.shizuoka.jp/soshiki/shakaikyouikuka/bunkashinkoukakari/bunka/zusetsumorichoshi/1410.html",
+    "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/shakaikyoikuka/bunkashinkogakari/2/813.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "699"
@@ -96689,7 +96664,7 @@
       "黒曜石",
       "石器"
     ],
-    "url": "https://www.town.morimachi.shizuoka.jp/soshiki/shakaikyouikuka/bunkashinkoukakari/bunka/zusetsumorichoshi/1410.html",
+    "url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/shakaikyoikuka/bunkashinkogakari/2/813.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "699"
@@ -96709,7 +96684,7 @@
     "access": {
       "bus": "遠鉄バス秋葉線「浜松市春野支所」下車徒歩約7分",
       "car": "国道362号線峰小屋トンネル通過後約10分（春野文化センター共用駐車場あり）",
-      "info": "浜松市立春野図書館に併設されています。山間部のためバスの本数が限られます。入館無料・予約不要です。",
+      "info": "浜松市立春野図書館に併設されています。山間部のためバスの本数が限られます。入館無料・予約不要です。 月曜が祝日の場合は翌日休館（併設春野図書館の休館日に準拠）。",
       "rank": "C",
       "train": "遠州鉄道「西鹿島駅」からバス乗り継ぎ（所要約60分）"
     },
@@ -96724,7 +96699,7 @@
       "石器",
       "入館無料"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/museum/bunkan/haruno.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/09annex/hakubut08.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -96748,7 +96723,7 @@
     "description": "浜松市博物館の分館として、秋葉街道（塩の道）沿いの水窪地域に開館している歴史民俗資料館です。館内2階の常設展示では、水窪川流域などの縄文遺跡から出土した縄文土器や石器をはじめ、象形文字のような刻画がみられる「水窪石」のレプリカなど、北遠山間部の先史資料が紹介されています。あわせて地域の民具や西浦田楽に関する民俗資料も展示されており、山間部における縄文時代からの定住と交易の歴史を入館無料で学ぶことができます。",
     "highlights": [
       "水窪地域の遺跡から出土した縄文土器や石器を常設展示",
-      "水窪町の縄文遺跡出土「水窪石」のレプリカを紹介",
+      "水窪町内で発見された刻画のある「水窪石」（レプリカ・年代未詳）なども紹介",
       "浜松市博物館の分館として入館無料で一般公開"
     ],
     "tags": [
@@ -96756,7 +96731,7 @@
       "石器",
       "入館無料"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/museum/bunkan/misakubo.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/09annex/hakubut05.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -96784,7 +96759,7 @@
       "石器",
       "黒曜石"
     ],
-    "url": "https://bunka.nii.ac.jp/heritages/detail/12353",
+    "url": "https://online.bunka.go.jp/heritages/detail/111164",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "060"
@@ -96813,7 +96788,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunazai/index.html",
+    "url": "https://adeac.jp/hamamatsu-city/texthtml/d100010/mp010010-100010/ht001041",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -96839,7 +96814,7 @@
       "土製品",
       "装身具"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/museum/collection/jomon.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/03kanzo/joumon1.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilityIds": [
       "060"
@@ -96895,7 +96870,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/44909",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/45798",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -96912,7 +96887,7 @@
     "access": {
       "info": "建設予定地内の事前発掘調査後に開発されており、現地見学はできません。"
     },
-    "description": "三方原台地上の初生町に位置し、半田山B古墳群とあわせて発掘調査が行われた縄文時代の遺跡です。1984年に浜松市博物館の編集により報告書が刊行されており、調査によって縄文時代のピット3基および石器などの遺構・遺物が確認されました。三方原台地上における縄文時代の人々の活動痕跡を示す発掘記録として、全国遺跡報告総覧にも調査報告書が公開されています。",
+    "description": "三方原台地上の初生町に位置し、半田山B古墳群とあわせて発掘調査が行われた縄文時代の遺跡です。1983年に浜松市遺跡調査会より報告書が刊行されており、調査によって縄文時代のピット3基および石器などの遺構・遺物が確認されました。三方原台地上における縄文時代の人々の活動痕跡を示す発掘記録として、全国遺跡報告総覧にも調査報告書が公開されています。",
     "highlights": [
       "三方原台地上で縄文時代のピット3基と石器を検出",
       "半田山B古墳群とともに浜松市博物館が調査報告書を刊行"
@@ -97038,7 +97013,7 @@
     "region": "Chubu",
     "prefecture": "静岡県",
     "facilityType": "archive",
-    "copy": "1200点超の磨製石斧が出土した製作拠点",
+    "copy": "1200点超の打製石斧が出土した製作拠点",
     "address": "静岡県浜松市浜名区都田町川山平",
     "lat": 34.8352,
     "lng": 137.7334,
@@ -97046,9 +97021,9 @@
     "access": {
       "info": "山間部の川沿いや台地周辺に位置し、現地に公園や案内板は整備されていません。"
     },
-    "description": "都田川上流の山間部に位置する縄文時代晩期を中心とした集落・石器生産遺跡です。発掘調査では柱穴や土壙墓が検出されたほか、周辺の河川や岩山で得られる硬質な岩石を加工した「磨製石斧」が未製品や製作途中の失敗品を含め1,200点以上も出土しました。石斧の製作工程だけでなく、都田川流域から天竜川東側へ広がる縄文晩期の石器流通ネットワークを解明する上で極めて重要な遺跡です。",
+    "description": "都田川上流の山間部に位置する縄文時代晩期を中心とした集落・石器生産遺跡です。発掘調査では柱穴や土壙墓が検出されたほか、周辺の河川や岩山で得られる硬質な岩石を加工した「打製石斧およびその未製品」が未製品や製作途中の失敗品を含め1,200点以上も出土しました。石斧の製作工程だけでなく、都田川流域から天竜川東側へ広がる縄文晩期の石器流通ネットワークを解明する上で極めて重要な遺跡です。",
     "highlights": [
-      "未製品を含め1,200点超の磨製石斧が出土した石器製作跡",
+      "未製品を含め1,200点超の打製石斧およびその未製品が出土した石器製作跡",
       "柱穴や土壙墓が検出された縄文晩期の山間部集落"
     ],
     "tags": [
@@ -97065,7 +97040,7 @@
     "prefecture": "静岡県",
     "facilityType": "archive",
     "copy": "八ヶ岳産黒曜石原石が出土した環状集落",
-    "address": "静岡県浜松市浜名区都田町新都田",
+    "address": "静岡県浜松市浜名区新都田",
     "lat": 34.8193,
     "lng": 137.732,
     "hours": "現地見学不可（開発地・工業団地内）",
@@ -97083,7 +97058,7 @@
       "黒曜石",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/103221",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/hamahaku/03kanzo/joumon1.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "060"
@@ -97112,7 +97087,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunazai/tenryu/takaradaira.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/misakubo/misakubo/takarabira.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97138,7 +97113,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunazai/tenryu/katsurayama.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/misakubo/misakubo/keizan.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97165,7 +97140,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunazai/tenryu/kanbara.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/misakubo/misakubo/kamihara.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -97192,7 +97167,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunazai/tenryu/tukiyodaira.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/misakubo/misakubo/tsukiyo.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -97218,7 +97193,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.hamamatsu.shizuoka.jp/bunazai/shiseki/shiseki.html",
+    "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/shitei/shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -97235,7 +97210,7 @@
     "access": {
       "info": "電源開発・河川関連工事等に伴い調査された天竜川沿いの遺跡で、現地見学施設はありません。"
     },
-    "description": "浜松市天竜区佐久間町の天竜川沿いに位置する縄文時代後期から晩期を中心とする遺跡です。1982年から1984年にかけて旧佐久間町教育委員会により発掘調査が行われ、調査略報や発掘報告書が刊行されています。出土品には片岩製の石棒や火成岩製の漁労具である石錘などがあり、一部は東京国立博物館にも収蔵されている、天竜川上流域の縄文漁労・祭祀文化を伝える遺跡です。",
+    "description": "浜松市天竜区佐久間町の天竜川沿いに位置する縄文時代後期から晩期を中心とする遺跡です。1981年度から1984年にかけて旧佐久間町教育委員会により発掘調査が行われ、調査略報や発掘報告書が刊行されています。出土品には片岩製の石棒や火成岩製の漁労具である石錘などがあり、一部は東京国立博物館にも収蔵されている、天竜川上流域の縄文漁労・祭祀文化を伝える遺跡です。",
     "highlights": [
       "縄文時代後〜晩期の片岩製石棒や火成岩製石錘が出土",
       "出土遺物の一部が東京国立博物館に収蔵される重要遺跡"
@@ -97272,7 +97247,7 @@
       "骨角器",
       "指定文化財"
     ],
-    "url": "https://www.city.kosai.shizuoka.jp/soshiki/bunkakankouka/bunka/bunkazai/10292.html",
+    "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/1_2/1139.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97289,7 +97264,7 @@
     "access": {
       "info": "浜名湖新居町沖の湖底に位置する水中遺跡のため、現地での直接見学はできません。"
     },
-    "description": "湖西市新居町新居沖の浜名湖底に位置する水中遺跡（散布地）で、スモテ遺跡などとともに「浜名湖新居町沖湖底遺跡群」の一角を成しています。湖底からは縄文土器をはじめ弥生土器、古墳時代、中世の遺物が確認されており、浜名湖西岸・南岸地域が縄文時代以来の水位変化や地形変動を経て現在に至る歴史的経緯を示す貴重な埋蔵文化財包蔵地として全国文化財総覧にも登録されています。",
+    "description": "湖西市新居町新居沖の浜名湖底に位置する水中遺跡（散布地）で、スモテ遺跡などとともに「浜名湖新居町沖湖底遺跡群」の一角を成しています。湖底からは縄文土器をはじめ弥生土器、古墳時代、中世の遺物が確認されており、浜名湖西岸・南岸地域が縄文時代以来の水位変化や地形変動を経て現在に至る歴史的経緯を示す貴重な埋蔵文化財包蔵地として全国文化財総覧にも登録されています。 隣接する西浜名橋地区等の出土品は湖西市指定有形文化財（考古資料）に含まれます。",
     "highlights": [
       "浜名湖底から縄文土器など各時代の遺物が確認された水中遺跡",
       "スモテ遺跡等とあわせ浜名湖の環境変遷を伝える包蔵地"
@@ -97324,7 +97299,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/84918",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/84918-%E4%BB%8A%E5%B7%9D%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
