@@ -18,6 +18,7 @@ interface FacilityPagerProps {
   currentId: string;
   currentIndex: number;
   total: number;
+  variant?: 'full' | 'mobileHint';
 }
 
 interface ActivePagerState {
@@ -35,6 +36,7 @@ export default function FacilityPager({
   currentId,
   currentIndex,
   total,
+  variant = 'full',
 }: FacilityPagerProps) {
   const router = useRouter();
   const touchStartRef = useRef<{ x: number; y: number; time: number } | null>(null);
@@ -49,6 +51,7 @@ export default function FacilityPager({
 
   // 別の遺跡ページへ切り替えた際は必ず画面最上部へスクロールする
   useEffect(() => {
+    if (variant !== 'full') return;
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
     const raf = window.requestAnimationFrame(() => {
       if (window.scrollY > 0) {
@@ -56,7 +59,7 @@ export default function FacilityPager({
       }
     });
     return () => window.cancelAnimationFrame(raf);
-  }, [currentId]);
+  }, [currentId, variant]);
 
   useEffect(() => {
     const ctx = loadBrowseContext();
@@ -93,7 +96,7 @@ export default function FacilityPager({
   const canNavigate = pager.total > 1;
 
   useEffect(() => {
-    if (!canNavigate) return;
+    if (!canNavigate || variant !== 'full') return;
 
     // 前後ページを先読みしてフリック・クリック遷移を高速化
     router.prefetch(`/facility/${pager.prev.id}`);
@@ -151,7 +154,34 @@ export default function FacilityPager({
       window.removeEventListener('touchend', onTouchEnd);
       window.removeEventListener('keydown', onKeyDown);
     };
-  }, [canNavigate, pager.next.id, pager.prev.id, router]);
+  }, [canNavigate, pager.next.id, pager.prev.id, router, variant]);
+
+  if (variant === 'mobileHint') {
+    if (!canNavigate) return null;
+    return (
+      <div className={styles.mobileSwipeHint} aria-label="スワイプ切替ガイド">
+        <Link
+          href={`/facility/${pager.prev.id}`}
+          prefetch={true}
+          className={styles.mobileSwipeArrow}
+          aria-label={`前の遺跡：${pager.prev.name}`}
+        >
+          ‹ 前へ
+        </Link>
+        <span className={styles.mobileSwipeText}>
+          👆 左右スワイプで遺跡を切替（{pager.position}/{pager.total}）
+        </span>
+        <Link
+          href={`/facility/${pager.next.id}`}
+          prefetch={true}
+          className={styles.mobileSwipeArrow}
+          aria-label={`次の遺跡：${pager.next.name}`}
+        >
+          次へ ›
+        </Link>
+      </div>
+    );
+  }
 
   return (
     <>
