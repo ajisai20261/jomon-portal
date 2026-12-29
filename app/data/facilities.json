@@ -98813,7 +98813,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.maibun.com/isects/0000212/",
+    "url": "https://maibun.com/DownData/report_detail.php?SID=0000164",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "216"
@@ -98826,7 +98826,7 @@
     "prefecture": "愛知県",
     "facilityType": "archive",
     "copy": "草創期の有舌尖頭器が出た品野盆地",
-    "address": "愛知県瀬戸市品野町4丁目",
+    "address": "愛知県瀬戸市品野町4丁目・6丁目",
     "lat": 35.24713,
     "lng": 137.12124,
     "hours": "見学不可（発掘調査終了地）",
@@ -98838,7 +98838,7 @@
     "highlights": [
       "縄文時代草創期の有舌尖頭器・木葉形尖頭器の石器集中地点を検出",
       "水野川左岸の品野盆地に立地し旧石器〜縄文草創期の連続性を示す",
-      "瀬戸市文化振興財団調査報告67として調査成果が刊行済み"
+      "縄文草創期の有舌尖頭器から中世遺構まで長期間にわたる複合遺跡"
     ],
     "tags": [
       "石器"
@@ -98872,7 +98872,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.toyoake.lg.jp/11732.htm",
+    "url": "https://www.city.toyoake.lg.jp/3394.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -98888,7 +98888,7 @@
     "hours": "見学不可（ため池周辺・水位変動域）",
     "access": {
       "car": "中央自動車道「小牧東IC」より入鹿池方面へ",
-      "info": "普段は水面下や斜面にあり遺構見学はできません。採集された旧石器・草創期石器資料は名古屋市博物館に収蔵されています。"
+      "info": "普段は水面下や斜面にあり遺構見学はできません。採集された旧石器・草創期石器資料は名古屋市博物館に収蔵されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。"
     },
     "description": "江戸時代（1633年）に築造された入鹿池の周辺、池に向かって張り出す舌状台地や斜面一帯に広がる後期旧石器時代から縄文時代草創期にかけての遺跡です。1970年頃から池の渇水時や水位の増減により土層から洗い出された石器が複数の地点で採集されており、愛知県内でも有数の規模を誇ります。チャートや砂岩を用いたナイフ形石器、木葉形尖頭器、細石刃、細石核、有舌尖頭器など多様な石器が出土しており、資料は名古屋市博物館に収蔵されています。",
     "highlights": [
@@ -98930,7 +98930,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://www.city.inuyama.aichi.jp/kankou/miryoku/1007908/1007914.html",
+    "url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/007/541/02.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -98986,7 +98986,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.kitanagoya.lg.jp/rekimin/1004027.html",
+    "url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/006/463/archaeological_sites_map.pdf",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -99014,7 +99014,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.maibun.com/isects/0000115/",
+    "url": "https://maibun.com/DownData/PDFData/nenpo09%2FH09-02-08mitsui.pdf",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "exhibitFacilityIds": [
       "216"
@@ -99057,7 +99057,7 @@
     "prefecture": "愛知県",
     "facilityType": "archive",
     "copy": "海抜下10mから縄文海進を実証した貝塚",
-    "address": "愛知県知多郡南知多町大字豊浜字貝ケ坪18",
+    "address": "愛知県知多郡南知多町大字内海（字先苅・名鉄内海駅周辺）",
     "lat": 34.74486,
     "lng": 136.875,
     "hours": "見学不可（駅地下に埋没・現地非公開）",
@@ -99105,7 +99105,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/116901",
+    "url": "https://sitereports.nabunken.go.jp/ja/42474",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   },
   {
@@ -99366,7 +99366,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://www.city.obu.aichi.jp/",
+    "url": "https://www.city.obu.aichi.jp/bunka/kanko_rekishi/rekishi/1007290/1007314.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -99397,7 +99397,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.tokai.aichi.jp/",
+    "url": "https://www.city.tokai.aichi.jp/bunka/1002738/1009425/1002768/1005623.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   },
   {
@@ -99424,7 +99424,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/140026",
+    "url": "https://sitereports.nabunken.go.jp/ja/143489",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -99442,7 +99442,7 @@
       "info": "市街地内の埋蔵文化財包蔵地であり、案内板や常設公開遺構はありません。",
       "train": "JR武豊線「乙川駅」または名鉄河和線「住吉町駅」から徒歩圏内（乙川西の宮町周辺）"
     },
-    "description": "乙川の沖積低地を望む標高約5〜8mの台地縁辺に位置する、半田市を代表する縄文時代晩期の貝塚・集落遺跡です。かつてはこの台地の裾まで海岸線が迫っており、海洋資源を活用した縄文人の暮らしを物語っています。1955年の予備調査をはじめ、1966年・1984年に範囲確認調査などが実施され、貝層や動物遺存体のほか、元刈屋式などの縄文土器、土器棺墓や土坑墓といった墓制に関わる遺構、人骨などが検出されています。",
+    "description": "乙川の沖積低地を望む標高約5〜8mの台地縁辺に位置する、半田市を代表する縄文時代晩期の貝塚・集落遺跡です。かつてはこの台地の裾まで海岸線が迫っており、海洋資源を活用した縄文人の暮らしを物語っています。1955年の予備調査をはじめ、1966年・1984年に範囲確認調査などが実施され、貝層や動物遺存体のほか、元刈谷式（元刈屋式）などの縄文土器、土器棺墓や土坑墓といった墓制に関わる遺構、人骨などが検出されています。",
     "highlights": [
       "乙川の沖積低地を望む台地縁辺の縄文時代晩期貝塚・集落跡",
       "元刈屋式などの縄文土器に加え土器棺墓・土坑墓・人骨を検出",
@@ -99452,7 +99452,7 @@
       "貝塚",
       "土器"
     ],
-    "url": "https://www.city.handa.lg.jp/",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/42517",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   },
   {
@@ -99479,7 +99479,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://www.city.handa.lg.jp/",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/267392-%E5%BF%B5%E4%BB%8F%E5%9D%82%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -99492,11 +99492,11 @@
     "address": "愛知県半田市桐ヶ丘4-209-1",
     "lat": 34.89137,
     "lng": 136.91416,
-    "hours": "10:00〜18:00（休館日：月曜日※祝日の場合は開館し翌平日休館、年末年始）",
+    "hours": "10:00〜18:00（休館日：月曜日※祝日の場合は開館し翌日休館、年末年始）",
     "access": {
       "bus": "名鉄「知多半田駅」または「住吉町駅」等から半田市地区路線バス（ごんくる）で「半田図書館・博物館」下車すぐ",
       "car": "知多半島道路「半田IC」から東へ約10分（半田図書館隣接）",
-      "info": "入館無料・予約不要。毎週月曜日（祝日の場合は開館し翌平日休館）と年末年始が休館、気象警報発令時等に臨時休館あり。",
+      "info": "入館無料・予約不要。毎週月曜日（祝日の場合は開館し翌日休館）と年末年始が休館、気象警報発令時等に臨時休館あり。",
       "rank": "A",
       "train": "名鉄河和線「成岩駅」から徒歩約15分、「知多半田駅」西口から徒歩約20分"
     },
@@ -99511,7 +99511,7 @@
       "土器",
       "体験可"
     ],
-    "url": "https://www.city.handa.lg.jp/",
+    "url": "https://www.city.handa.lg.jp/bunka/bunkashisetsu/1002704/index.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -99563,7 +99563,7 @@
       "rank": "A",
       "train": "JR東海道本線・名鉄三河線「刈谷駅」から徒歩約20分"
     },
-    "description": "逢妻川左岸の碧海台地縁辺に位置する、刈谷市内で最も古い縄文時代早期後半の貝塚です。本刈谷貝塚など市内4遺跡とともに「刈谷西部の縄文遺跡」として愛知県指定史跡に一括指定されています。現在は「八ッ崎公園」として整備・保存されており、公園内には市教育委員会による解説板や石碑が設置され、地域の縄文時代の歩みを現地で学ぶことができます。発掘調査では貝層のほか、縄文時代中期から古墳・奈良・平安時代にいたる土器や石器、骨角器などが出土しており、出土資料の一部は刈谷市歴史博物館で展示されています。",
+    "description": "逢妻川左岸の碧海台地縁辺に位置する、刈谷市内で最も古い縄文時代早期後半の貝塚です。本刈谷貝塚など他の市内4遺跡（計5遺跡）とともに「刈谷西部の縄文遺跡」として愛知県指定史跡に一括指定されています。現在は「八ッ崎公園」として整備・保存されており、公園内には市教育委員会による解説板や石碑が設置され、地域の縄文時代の歩みを現地で学ぶことができます。発掘調査では貝層のほか、縄文時代中期から古墳・奈良・平安時代にいたる土器や石器、骨角器などが出土しており、出土資料の一部は刈谷市歴史博物館で展示されています。",
     "highlights": [
       "刈谷市内最古となる縄文時代早期後半の貝塚（県指定史跡）",
       "八ッ崎公園内に解説板と石碑が整備され散策しながら見学可能"
@@ -99573,7 +99573,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai/1006418.html",
+    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai_iseki/1006418.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "389"
@@ -99596,7 +99596,7 @@
       "rank": "A",
       "train": "名鉄三河線「刈谷市駅」から徒歩約18分、JR・名鉄「刈谷駅」から徒歩約20分"
     },
-    "description": "小山町の天子神社境内を中心に広がる縄文時代後期から晩期にかけての貝塚で、「刈谷西部の縄文遺跡」を構成する愛知県指定史跡の一つです。当時は現在よりも奥まで入り江が広がり、干潟で貝類が盛んに採集されていました。発掘調査ではハイガイやマガキ、アカニシなどの貝層や獣骨のほか、屈葬などの埋葬人骨5〜6体、縄文土器、石器、骨角器などが出土しています。神社の境内には刈谷市の史跡標柱や「歴史の小径」の解説板が設置されており、静かな境内で縄文時代の人々の暮らしに思いをはせることができます。",
+    "description": "小山町の天子神社境内を中心に広がる縄文時代後期から晩期にかけての貝塚で、「刈谷西部の縄文遺跡」を構成する愛知県指定史跡の一つです。当時は現在よりも奥まで入り江が広がり、干潟で貝類が盛んに採集されていました。発掘調査ではハイガイやマガキ、アカニシなどの貝層や獣骨のほか、屈葬などの埋葬人骨5体、縄文土器、石器、骨角器などが出土しています。神社の境内には刈谷市の史跡標柱や「歴史の小径」の解説板が設置されており、静かな境内で縄文時代の人々の暮らしに思いをはせることができます。",
     "highlights": [
       "天子神社境内に解説板と標柱が設置された県指定史跡の貝塚",
       "ハイガイやマガキの貝層とともに屈葬人骨や骨角器が出土"
@@ -99606,7 +99606,7 @@
       "骨角器",
       "指定文化財"
     ],
-    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai/1006418.html",
+    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai_iseki/1006418.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "389"
@@ -99637,7 +99637,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai/1006418.html",
+    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai_iseki/1006418.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "389"
@@ -99668,7 +99668,7 @@
       "竪穴住居",
       "石器"
     ],
-    "url": "https://www.city.kariya.lg.jp/shisei/koho/shimindayori/1005741.html",
+    "url": "https://sitereports.nabunken.go.jp/ja/111681",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "389"
@@ -99701,7 +99701,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.okazaki.lg.jp/1100/1107/1145/p006093.html",
+    "url": "https://www.city.okazaki.lg.jp/bunka/torikumi_bunka/1004568/1004592/1004726/1004748.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -99766,7 +99766,7 @@
     "prefecture": "愛知県",
     "facilityType": "park",
     "copy": "復元住居で縄文中期の暮らしを体感する公園",
-    "address": "愛知県豊田市森町3",
+    "address": "愛知県豊田市森町3-71-1",
     "lat": 35.08178,
     "lng": 137.17163,
     "hours": "常時開放（見学自由）",
@@ -99786,7 +99786,7 @@
       "石棒",
       "指定文化財"
     ],
-    "url": "https://www.city.toyota.aichi.jp/museum/toyotahistory/1005230.html",
+    "url": "https://hakubutsukan.city.toyota.aichi.jp/guide/labo/scene/2249",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "402"
@@ -99806,7 +99806,7 @@
     "access": {
       "bus": "名鉄「豊田市駅」から、おいでんバス・どんぐりバス乗り継ぎ「大野瀬口」方面へ",
       "car": "猿投グリーンロード「力石IC」から車で約55分",
-      "info": "大安寺の境内周辺に位置し、解説板・標柱が設置されています。山間部のため車でのアクセスが便利です。寺院境内での参拝マナーを守ってご見学ください。",
+      "info": "大安寺の境内周辺に位置し、解説板・標柱が設置されています。山間部のため車でのアクセスが便利です。寺院境内での参拝マナーを守ってご見学ください。 出土土器は豊田市稲武郷土資料館で展示されています。",
       "rank": "C"
     },
     "description": "豊田市北東部の稲武地区、大安寺の境内周辺に所在する豊田市指定史跡（1984年指定）の縄文遺跡です。1950年（昭和25年）に発見され、1961年（昭和36年）の再発掘調査によって、縄文時代早期末から前期（約6,000年前）の小型竪穴住居跡が確認されました。住居跡は直径約2.26メートルで炉を持たない特徴的な構造を示し、現在は保護のためコンクリートで覆われています。指圧痕や条痕のある薄手の縄文土器や石鏃・石錐が出土し、現地には解説板や標柱が設置されています。",
@@ -99819,11 +99819,8 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://apec.aichi-c.ed.jp/kyouka/shakai/kyouzai/2018/syakai/seisan/sei080/",
-    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
-    "exhibitFacilityIds": [
-      "402"
-    ]
+    "url": "https://apec.aichi-c.ed.jp/kyouka/shakai/kyouzai/2018/syakai/seisan/sei080.htm",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
     "id": "3402",
@@ -99840,13 +99837,12 @@
       "car": "猿投グリーンロード「中山IC」または「藤岡IC」から車で約15分",
       "info": "現地には常設展示施設や案内板はありません。出土した市指定文化財の縄文土器は豊田市博物館等に収蔵・紹介されています。"
     },
-    "description": "旧藤岡町域の矢作川上流域に位置する、旧石器時代から縄文時代草創期・前期〜後期にかけての重要な遺跡です。前期旧石器時代の石器や縄文時代草創期からの痕跡が確認されているほか、出土した縄文時代前期〜後期の深鉢形土器などの一括資料は2012年に豊田市指定有形文化財（考古資料）に指定されました。南東北や関東方面など遠隔地の土器文化の影響や交流を示す造形が特徴で、中山間地域の縄文文化の広がりを物語る基準資料となっています。現在は現地見学施設はありません。",
+    "description": "旧藤岡町域の矢作川上流域に位置する、旧石器時代から縄文時代草創期・前期〜後期にかけての重要な遺跡です。かつて前期旧石器時代の可能性が論じられた採集資料が報告されたほか、縄文時代前期〜後期の土器が出土しています（現在の豊田市公式見解では市内の明確な人類活動は後期旧石器時代以降とされています）。南東北や関東方面など遠隔地の土器文化の影響や交流を示す造形が特徴で、中山間地域の縄文文化の広がりを物語る基準資料となっています。現在は現地見学施設はありません。",
     "highlights": [
       "旧石器時代から縄文草創期〜後期の継続的な痕跡を確認",
       "遠隔地との交流を伝える「水汲遺跡出土縄文土器」が豊田市指定文化財"
     ],
     "tags": [
-      "旧石器",
       "土器",
       "指定文化財"
     ],
@@ -99945,7 +99941,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/s40higasibatakaidukas.html",
+    "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/maibun-sites-higasibata.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1031"
@@ -99979,7 +99975,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/maibun.html",
+    "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/maibun-top.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -100009,7 +100005,7 @@
       "駅チカ",
       "骨角器"
     ],
-    "url": "https://kankou-takahama.gr.jp/history/320/",
+    "url": "https://kankou-takahama.gr.jp/kankou/343/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   },
   {
@@ -100022,7 +100018,7 @@
     "address": "愛知県知立市南新地2-3-3",
     "lat": 35.00136,
     "lng": 137.03881,
-    "hours": "9:00〜17:00 / 休館日: 月曜（祝日の場合は開館）・第4金曜・年末年始（12/29〜1/3）・特別整理期間",
+    "hours": "9:00〜17:00 / 休館日: 月曜（祝日の場合は開館）・第4金曜（祝日の場合はその前日）・年末年始（12/29〜1/3）・特別整理期間",
     "access": {
       "car": "伊勢湾岸自動車道「豊田南IC」または知立バイパス「西中IC」から車で約10分",
       "info": "開館時間9:00〜17:00。休館日は月曜（祝日の場合は開館）・第4金曜・年末年始（12/29〜1/3）・特別整理期間。入館無料・個人予約不要。知立市立図書館と併設されています。",
@@ -100039,7 +100035,7 @@
       "土器",
       "黒曜石"
     ],
-    "url": "https://www.city.chiryu.aichi.jp/soshiki/kyoiku/bunka/gyomu/shiryokan/index.html",
+    "url": "https://www.city.chiryu.aichi.jp/soshiki/kyoiku/bunka/gyomu/1/index.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -100057,17 +100053,21 @@
       "car": "衣浦豊田道路・知立バイパス「西中IC」から車で約5分",
       "info": "ほ場整備や開発に伴う発掘調査の後に埋め戻されており、現地に見学施設はありません。出土品の一部は知立市歴史民俗資料館で紹介されています。"
     },
-    "description": "知立市西部の西中遺跡群を構成する遺跡の一つで、ほ場整備事業などに伴う発掘調査が複数次にわたり実施されました。縄文時代の土器棺墓をはじめとする縄文土器・石器などの遺構・遺物から、弥生時代・古墳時代・中世にかけての複合遺跡であることが確認されています。猿渡川や逢妻川下流域の台地縁辺における縄文時代から古代にかけての集落や墓制の様相を知る上で重要な考古資料を提供しています。調査後は埋め戻されており、現地での公開施設はありません。",
+    "description": "知立市西部の西中遺跡群を構成する遺跡の一つで、ほ場整備事業などに伴う発掘調査が複数次にわたり実施されました。縄文時代の土器棺墓をはじめとする縄文土器・石器などの遺構・遺物から、弥生時代・古墳時代・中世にかけての複合遺跡であることが確認されています。猿渡川や逢妻川下流域の台地縁辺における縄文時代から古代にかけての集落や墓制の様相を知る上で重要な考古資料を提供しています。調査後は埋め戻されており、現地での公開施設はありません。 荒新切遺跡出土土器は知立市指定文化財に指定されています。",
     "highlights": [
       "知立市西中遺跡群の中核をなす縄文時代以降の複合遺跡",
       "ほ場整備事業等の発掘調査で縄文時代の土器棺墓などを検出"
     ],
     "tags": [
       "土器",
-      "石器"
+      "石器",
+      "指定文化財"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/32558",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "exhibitFacilityIds": [
+      "3408"
+    ]
   },
   {
     "id": "3410",
