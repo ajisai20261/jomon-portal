@@ -70893,16 +70893,17 @@
       "骨角器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・低丘陵）",
-    "url": "https://www.town.watari.miyagi.jp/soshiki/kyodoshi/bunka/1003780.html",
+    "url": "https://www.town.watari.miyagi.jp/museum/news/detail.php?news=381",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "access": {
       "train": "JR常磐線「逢隈駅」から車で約5分",
       "bus": "亘理町町民バス「上郡」周辺",
       "car": "常磐自動車道「亘理IC」から約5分",
-      "info": "埋蔵文化財包蔵地のため現地見学不可。出土資料の一部は亘理町立郷土資料館（ID:576）で収蔵・展示。"
+      "info": "埋蔵文化財包蔵地のため現地見学不可。出土資料は亘理町立郷土資料館や東北歴史博物館で収蔵・紹介されている。"
     },
     "exhibitFacilityIds": [
-      "576"
+      "576",
+      "175"
     ]
   },
   {
@@ -70959,13 +70960,13 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/103678",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/281580",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR常磐線「逢隈駅」から車で約5分",
       "bus": "亘理町町民バス「上郡」周辺",
       "car": "常磐自動車道「亘理IC」から約5分",
-      "info": "埋蔵文化財包蔵地のため現地見学不可。町の歴史概要は亘理町立郷土資料館（ID:576）で紹介。"
+      "info": "埋蔵文化財包蔵地のため現地見学不可。町の歴史概要は亘理町立郷土資料館で紹介。"
     },
     "exhibitFacilityIds": [
       "576"
@@ -71012,12 +71013,12 @@
     "address": "宮城県亘理郡山元町山寺字谷原",
     "lat": 37.96823,
     "lng": 140.86795,
-    "copy": "直径35mの環状掘立柱建物群を残す集落",
-    "description": "標高約20mの丘陵上に立地する、縄文時代中期末から後期初頭（約4,500年前）を中心とする中核的集落跡。発掘調査では、五角形や六角形に柱を配した掘立柱建物が直径約35mの円形に立ち並ぶ大規模な環状集落が検出され、注口土器や深鉢形土器、石器、耳飾りなどの遺物が多数出土している。",
+    "copy": "掘立柱建物が環状に並ぶ縄文中後期の集落",
+    "description": "標高約20mの丘陵上に立地する、縄文時代中期末から後期前葉を中心とする集落跡（古墳・平安・中世の遺構も含む複合遺跡）。発掘調査では、五角形や六角形に柱を配した掘立柱建物跡のみで構成される南北約40m・東西約35mの環状集落が検出され、注口土器や深鉢形土器、石器、耳飾りなどの遺物が多数出土している。",
     "highlights": [
-      "五角形・六角形の掘立柱建物が直径約35mの円形に並ぶ大規模環状集落",
-      "縄文中期末〜後期初頭（約4,500年前）の注口土器・深鉢形土器・耳飾り等の出土",
-      "復興関連・町道改良調査で全容が解明された山元町の中核的縄文集落"
+      "五角形・六角形の掘立柱建物跡で構成される南北40m×東西35mの環状集落",
+      "縄文中期末〜後期前葉の注口土器・深鉢形土器・耳飾り等が出土",
+      "古墳・平安・中世遺構も含む山元町の複合遺跡・中核的縄文集落"
     ],
     "tags": [
       "土器",
@@ -71058,13 +71059,13 @@
       "土偶"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・丘陵斜面）",
-    "url": "https://www.town.yamamoto.miyagi.jp/site/history/9546.html",
+    "url": "https://www.town.yamamoto.miyagi.jp/site/museum/23930.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "train": "JR常磐線「山下駅」または「坂元駅」から車で約10分",
       "bus": "山元町町民バス「鷲足」周辺",
       "car": "常磐自動車道「山元IC」または「山元南スマートIC」から約10分",
-      "info": "埋蔵文化財包蔵地のため現地見学不可。関連資料・解説は山元町歴史民俗資料館（ID:575）で紹介。"
+      "info": "埋蔵文化財包蔵地のため現地見学不可。関連資料・解説は山元町歴史民俗資料館で紹介。"
     },
     "exhibitFacilityIds": [
       "575"
@@ -71091,13 +71092,13 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・山麓丘陵）",
-    "url": "https://sitereports.nabunken.go.jp/230",
+    "url": "https://www.pref.miyagi.jp/documents/4208/16089.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "train": "JR常磐線「坂元駅」から車で約12分",
       "bus": "山元町町民バス「高瀬」方面",
       "car": "常磐自動車道「山元IC」または「山元南スマートIC」から約15分",
-      "info": "山間丘陵地のため現地見学不可。町の縄文歴史解説は山元町歴史民俗資料館（ID:575）で観覧可能。"
+      "info": "山間丘陵地のため現地見学不可。町の縄文歴史解説は山元町歴史民俗資料館で観覧可能。"
     },
     "exhibitFacilityIds": [
       "575"
@@ -71108,7 +71109,7 @@
     "name": "梁瀬浦遺跡",
     "prefecture": "宮城県",
     "region": "Tohoku",
-    "facilityType": "archive",
+    "facilityType": "marker",
     "address": "宮城県角田市岡字梁瀬浦",
     "lat": 38.00742,
     "lng": 140.75392,
@@ -71124,13 +71125,14 @@
       "土器",
       "土偶"
     ],
-    "hours": "現地見学不可（農地・民有地等に隣接し案内施設なし。出土品は角田市郷土資料館で展示）",
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00002167",
+    "hours": "見学自由（角田市保存用地・文化財案内板あり）",
+    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki21.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "阿武隈急行線「角田駅」から車で約10〜17分",
       "car": "東北自動車道「村田IC」から車で約30分（専用駐車場なし）",
-      "info": "農地や民有地に隣接する史跡地であり、大規模な観光案内設備はないため見学時は周囲への配慮が必要。出土品は角田市郷土資料館で常設展示"
+      "info": "角田市保存用地として確保され文化財案内板が設置されている（自由見学）。農地や民有地に隣接するため周囲への配慮が必要。出土品は角田市郷土資料館で常設展示。",
+      "rank": "C"
     },
     "exhibitFacilityIds": [
       "571"
@@ -71157,13 +71159,13 @@
       "休館中",
       "土器"
     ],
-    "hours": "9:00〜17:00（資料展示館の入館は16:30まで、月曜・祝翌日・年末年始休館）※展示室「思源閣」は2026年6月1日〜2027年3月31日まで休室中",
-    "url": "https://www.town.shibata.miyagi.jp/index.cfm/72,0,154,html",
+    "hours": "9:00〜17:00（入館は16:30まで、毎週月曜〈祝日の場合は翌日〉・年末年始休館）※思源閣展示室は2026年6月1日〜2027年3月31日まで休室中（令和9年度も改修工事予定）",
+    "url": "https://www.town.shibata.miyagi.jp/index.cfm/87,60721,217,400,html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "train": "JR東北本線「船岡駅」から徒歩約15分",
       "car": "東北自動車道「村田IC」から車で約15分（駐車場あり）",
-      "info": "入館無料・予約不要。ただし資料展示館「思源閣」の展示室は改修工事に向けた資料整理のため2026年6月1日〜2027年3月31日まで休室中（事務室のみ営業）",
+      "info": "入館無料・予約不要。ただし資料展示館「思源閣」の展示室は資料整理のため2026年6月1日〜2027年3月31日まで休室中（令和9年度も引き続き改修工事を予定）。",
       "rank": "A"
     }
   },
@@ -71189,14 +71191,17 @@
       "土器"
     ],
     "hours": "終日見学可（史跡石碑あり・柴田フットパス沿い）",
-    "url": "https://www.town.shibata.miyagi.jp/index.cfm/73,20580,131,162,html",
+    "url": "https://www.town.shibata.miyagi.jp/index.cfm/88,26980,202,418,html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "train": "JR東北本線・阿武隈急行「槻木駅」から徒歩約35〜40分（約2.8km）",
       "car": "東北自動車道「村田IC」から車で約20分（専用駐車場なし）",
-      "info": "現地に史跡石碑が設置されており、柴田フットパスのウォーキングルート沿いとして散策見学が可能。公共交通では槻木駅からタクシー利用も便利",
+      "info": "現地に史跡石碑が設置されており、柴田フットパスのウォーキングルート沿いとして散策見学が可能。個人所有・管理地を含むため見学時は敷地や周辺への配慮が必要。",
       "rank": "B"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2448"
+    ]
   },
   {
     "id": "2450",
@@ -71204,7 +71209,7 @@
     "prefecture": "宮城県",
     "region": "Tohoku",
     "facilityType": "marker",
-    "address": "宮城県柴田郡柴田町大字入間田字金谷前",
+    "address": "宮城県柴田郡柴田町大字入間田字金谷",
     "lat": 38.09688,
     "lng": 140.80431,
     "copy": "厚い貝層と木製品が出土した町指定史跡",
@@ -71225,9 +71230,12 @@
     "access": {
       "train": "JR東北本線・阿武隈急行「槻木駅」から徒歩約40分（約3km）",
       "car": "東北自動車道「村田IC」から車で約20分（専用駐車場なし）",
-      "info": "柴田フットパス「入間田貝塚コース」の見どころポイントとして案内されている。周囲は狭い道や斜面のため歩きやすい靴での訪問を推奨",
+      "info": "柴田フットパス「入間田貝塚コース」の見どころポイントとして案内されている。個人所有の畑地や狭い斜面道を含むため、立ち入りや周辺への配慮・歩きやすい靴での訪問を推奨。",
       "rank": "B"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2448"
+    ]
   },
   {
     "id": "2451",
@@ -71250,14 +71258,14 @@
       "土器",
       "黒曜石"
     ],
-    "hours": "4月〜11月 9:00〜16:30／12月〜3月 9:30〜16:00（毎週月曜休館・祝日の場合は翌日休、12月28日〜2月末日は冬期休館）",
+    "hours": "4月〜11月 9:00〜16:30／12月・3月 9:30〜16:00（毎週月曜休館・祝日の場合は翌日休、12月27日または28日〜2月末は冬期休館）",
     "url": "https://www.town.shichikashuku.miyagi.jp/sightseeing/view/mizutorekishi.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "train": "JR東北新幹線「白石蔵王駅」・JR東北本線「白石駅」からバス約70分",
       "bus": "JR白石蔵王駅・JR白石駅から七ヶ宿町営バスまたはミヤコーバス（関開発センター行等）で約70分、「自然休養公園前」または「七ヶ宿ダム公園」下車すぐ",
       "car": "東北自動車道「白石IC」から国道4号・113号経由で約75分（道の駅七ヶ宿隣接、無料駐車場あり）",
-      "info": "2024年4月より入館無料化・予約不要。ただし12月28日〜2月末日は冬期休館となり、12月〜3月は開館時間が短縮されるため注意",
+      "info": "入館無料・予約不要。年度により12月27日または28日〜2月末は冬期休館となり、12月・3月は開館時間が短縮されるため注意。",
       "rank": "B"
     }
   },
@@ -71283,12 +71291,15 @@
       "土偶"
     ],
     "hours": "現地見学不可（七ヶ宿ダム湖底に水没・出土品は七ヶ宿町水と歴史の館等で公開）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/17759",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/17759",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "東北自動車道「白石IC」から国道4号・113号経由で七ヶ宿ダム周辺まで約70分",
       "info": "七ヶ宿ダム建設に伴い1981〜1982年に発掘調査された後にダム湖底に水没しており、現地での遺構見学は不可。出土品は七ヶ宿町水と歴史の館や東北歴史博物館の企画展等で紹介されている"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2451"
+    ]
   },
   {
     "id": "2453",
@@ -71393,7 +71404,7 @@
       "土偶"
     ],
     "hours": "現地見学不可（発掘調査後に埋め戻し・町道整備）",
-    "url": "https://www.pref.miyagi.jp/site/maizou/index.html",
+    "url": "https://www.dokitan.com/site/02/02/index.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "car": "東北自動車道「村田IC」から車で約10分",
@@ -71476,7 +71487,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（発掘調査後に埋め戻し）",
-    "url": "https://www.city.shiroishi.miyagi.jp/soshiki/machidukuri/3120.html",
+    "url": "https://www.city.shiroishi.miyagi.jp/soshiki/30/55.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "car": "東北自動車道「白石IC」から車で約10分（白石市立深谷小学校南方付近）",
@@ -71532,7 +71543,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・散布地）",
-    "url": "https://www.town.ogawara.miyagi.jp/1995.html",
+    "url": "https://www.town.ogawara.miyagi.jp/1796.htm",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "car": "東北自動車道「村田IC」から車で約15分",
@@ -71597,36 +71608,6 @@
     "access": {
       "car": "東北自動車道「仙台南IC」から国道286号経由で約30分",
       "info": "1970〜1971年の発掘調査完了済みのため、現地に遺構や見学施設はない"
-    }
-  },
-  {
-    "id": "2464",
-    "name": "立石遺跡（立石）",
-    "prefecture": "宮城県",
-    "region": "Tohoku",
-    "facilityType": "marker",
-    "address": "宮城県伊具郡丸森町字泉（羽入地区）",
-    "lat": 37.92964,
-    "lng": 140.64778,
-    "copy": "周囲から縄文土器が出土した高さ12mの巨石",
-    "description": "丸森町羽入地区の山中にそびえる、高さ約12.5メートル・周囲約25メートルの巨大な柱状花崗岩で、1966年（昭和41年）に丸森町指定天然記念物に指定されています。古来より自然崇拝・巨石信仰の対象として崇められてきたと考えられており、巨石の周囲からは縄文土器や弥生土器の破片が発見されています。羽入集会所前の石柱から林道・登山道を辿って現地へアクセスでき、頂上付近からは丸森の山並みを一望できます。",
-    "highlights": [
-      "1966年（昭和41年）に丸森町指定天然記念物に指定された高さ約12.5mの巨石",
-      "巨石の周囲から縄文土器や弥生土器の破片が出土し古代の信仰の場を伝える",
-      "羽入集会所前の石柱・案内看板から登山道を徒歩約15分で到達可能"
-    ],
-    "tags": [
-      "指定文化財",
-      "土器"
-    ],
-    "hours": "終日見学可（山道徒歩約15〜20分・夜間や悪天候時の入山注意）",
-    "url": "https://www.town.marumori.miyagi.jp/ed_culture/bunka/b_t_01.html",
-    "thumbnail": "/images/survivor-icons/miyagi_2464_tateishi_megalith.png",
-    "access": {
-      "train": "阿武隈急行線「丸森駅」からタクシーで約15分（「羽入集会所」前の立石入口まで）",
-      "car": "東北自動車道「白石IC」から車で約45分（羽入集会所前の「立石入口」から林道を進み、路肩の僅かな駐車スペースから登山口を経て徒歩約15分）",
-      "info": "羽入集会所前に石柱と案内看板あり。林道は道幅が狭く専用駐車場もないため注意。登山口から山道を徒歩約15〜20分登るためトレッキング向きの装備が必要",
-      "rank": "C"
     }
   },
   {
@@ -71708,7 +71689,7 @@
       "土器"
     ],
     "hours": "常時見学可（現地説明板あり）",
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00387",
+    "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/10001",
     "thumbnail": "/images/survivor-icons/miyagi_2467_ebisuda_dogu.png",
     "access": {
       "train": "JR東北本線田尻駅から車で約15分",
@@ -71740,11 +71721,11 @@
       "土偶"
     ],
     "hours": "常時見学可（史跡標柱・案内表示あり）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/shiseki-nakazamenaikaizuka.html",
+    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki26.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
-      "train": "JR東北本線田尻駅から車で約20分",
-      "car": "東北自動車道古川ICから約35分",
+      "train": "JR東北本線田尻駅から車で約10分",
+      "car": "東北自動車道古川ICから約30分",
       "info": "自由見学。駐車場や観光案内施設はなく、周辺農地への配慮が必要。",
       "rank": "C"
     }
@@ -71755,7 +71736,7 @@
     "prefecture": "宮城県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "宮城県大崎市田尻小松字明神",
+    "address": "宮城県大崎市田尻小松字明神ほか",
     "lat": 38.61917,
     "lng": 141.00528,
     "copy": "犬の埋葬跡が出土した水辺の大集落",
@@ -71830,7 +71811,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（丘陵地・案内設備なし）",
-    "url": "https://sitereports.nabunken.go.jp/10328",
+    "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/4/2428.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "access": {
       "train": "JR東北本線鹿島台駅から車で約10分",
@@ -71949,7 +71930,7 @@
       "土器"
     ],
     "hours": "9:30～16:30（土日祝休館・令和9年1月31日まで歴史学習室見学一時中止中）",
-    "url": "https://www.city.osaki.miyagi.jp/soshiki/kyouiku/bunkazai/2/18625.html",
+    "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/kyoikuiinkaijimukyoku/bunkazaika/bunkazaitopics/23239.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "train": "JR陸羽東線西大崎駅から車で約10分",
@@ -71980,13 +71961,13 @@
       "骨角器"
     ],
     "hours": "9:00～16:00（入館15:30まで・4月～11月開館、水曜休館・12月～3月冬季休館）",
-    "url": "https://www.town.wakuya.miyagi.jp/sangyo/kanko/mesho/shiroyama.html",
+    "url": "https://www.town.wakuya.miyagi.jp/sangyo/kanko/siryoukan.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR石巻線涌谷駅から徒歩約15分",
       "bus": "町民バス涌谷中学校前停から徒歩約1分",
       "car": "東北自動車道古川ICから約35分（無料駐車場あり）",
-      "info": "入館料一般300円・高校生以下100円（20名以上団体割引あり）。4月～11月のみ開館（12月～3月は冬季休館）。",
+      "info": "入館料：一般300円（団体250円）、高校生100円（団体50円）、小中学生100円（団体50円）。4月〜11月のみ開館（12月〜3月は冬季休館）。",
       "rank": "A"
     }
   },
@@ -72012,14 +71993,17 @@
       "指定文化財"
     ],
     "hours": "常時見学可（史跡標柱・案内板あり）",
-    "url": "https://www.town.wakuya.miyagi.jp/sangyo/kanko/mesho/rensai/naganekaiduka.html",
+    "url": "https://www.town.wakuya.miyagi.jp/sangyo/kanko/mesho/rensai/h2810nagane.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "access": {
       "train": "JR石巻線涌谷駅から車で約15分",
       "car": "三陸自動車道松島北ICから約40分",
       "info": "自由見学。現地に史跡標柱・案内板あり。出土品は涌谷町立史料館（4月～11月開館）で展示。",
       "rank": "C"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2476"
+    ]
   },
   {
     "id": "2478",
@@ -72103,7 +72087,7 @@
       "指定文化財"
     ],
     "hours": "常時開放（史跡公園）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/shiseki-yamamae.html",
+    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki19.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "access": {
       "train": "JR東北本線小牛田駅から徒歩約20分",
@@ -72202,35 +72186,6 @@
     }
   },
   {
-    "id": "2484",
-    "name": "大原A遺跡",
-    "prefecture": "宮城県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "宮城県加美郡色麻町四釜字大原",
-    "lat": 38.5154,
-    "lng": 140.8424,
-    "copy": "縄文草創期の遺物が出土した山麓遺跡",
-    "description": "色麻町南部の大原地区に位置する縄文時代草創期の遺物包含地・散布地。町道改良工事に伴い1999年〜2000年にかけて発掘調査が実施され、縄文時代草創期の遺物や陥し穴（Tピット）などが確認された。宮城県の旧石器検証でも藤村氏不関与の純粋な縄文遺跡等として整理されており、2001年に色麻町文化財調査報告書第2集『大原A遺跡』が刊行された。",
-    "highlights": [
-      "1999〜2000年の町道改良に伴う調査で縄文時代草創期の遺物を確認",
-      "狩猟用の陥し穴（Tピット）などの遺構を検出",
-      "色麻町文化財調査報告書第2集として発掘調査報告書を刊行"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "hours": "現地見学不可（調査後埋め戻し）",
-    "url": "https://sitereports.nabunken.go.jp/61833",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
-    "access": {
-      "train": "JR陸羽東線古川駅から車で約30分",
-      "car": "東北自動車道大衡ICから約20分",
-      "info": "町道改良工事に伴う発掘調査後は埋め戻されており、公開施設はない。"
-    }
-  },
-  {
     "id": "2485",
     "name": "旭壇遺跡",
     "prefecture": "宮城県",
@@ -72282,7 +72237,7 @@
       "竪穴住居"
     ],
     "hours": "常時見学可能（公園内あやめ園は8:30〜17:00、12月29日〜1月3日休園）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/sannoukakoiiseki.html",
+    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki12.html",
     "thumbnail": "/images/survivor-icons/unique_sanno_angin_lacquer.png",
     "access": {
       "train": "JR東北新幹線 くりこま高原駅（車で約20分）",
