@@ -449,18 +449,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 <header className={styles.header}>
                     <div className={styles.titleRow}>
                         <h1 className={styles.title}>{facility.name}</h1>
-                        {facility.url ? (
-                            <a
-                                href={facility.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className={styles.officialBtnInline}
-                            >
-                                公式サイト ↗
-                            </a>
-                        ) : (
-                            <span className={styles.officialBtnDisabled}>公式サイト準備中</span>
-                        )}
                     </div>
                 </header>
 
@@ -760,10 +748,9 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         <p className={styles.description}>{facility.description}</p>
 
                         {(() => {
-                            const eraLinks = detectJomonEraLinks(`${facility.copy || ""} ${facility.description || ""}`);
+                            const eraLinks = detectJomonEraLinks(`${facility.copy || ""} ${facility.description || ""}`).slice(0, 2);
                             return (
                                 <div className={styles.historyLinkBar}>
-                                    <span className={styles.historyLinkLabel}>📚 時代背景を知る：</span>
                                     {eraLinks.length > 0 ? (
                                         eraLinks.map((era) => (
                                             <Link
@@ -771,25 +758,27 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                                 href={`/history#${era.id}`}
                                                 className={styles.historyLinkPill}
                                             >
-                                                {era.label}の詳しい特徴を見る →
+                                                📚 時代背景を知る（{era.label}） →
                                             </Link>
                                         ))
                                     ) : (
                                         <Link href="/history" className={styles.historyLinkPill}>
-                                            縄文時代6時期の年表・地域差を見る →
+                                            📚 時代背景を知る →
                                         </Link>
                                     )}
                                 </div>
                             );
                         })()}
 
-                        <StampActionBar
-                            facilityId={facility.id}
-                            totalFacilities={facilitiesData.length}
-                            isArchive={isArchive}
-                            exhibitHref={exhibitLinkedFacilities[0] ? `/facility/${exhibitLinkedFacilities[0].id}` : undefined}
-                            exhibitName={exhibitLinkedFacilities[0]?.name}
-                        />
+                        <div className={styles.desktopStampWrap}>
+                            <StampActionBar
+                                facilityId={facility.id}
+                                totalFacilities={facilitiesData.length}
+                                isArchive={isArchive}
+                                exhibitHref={exhibitLinkedFacilities[0] ? `/facility/${exhibitLinkedFacilities[0].id}` : undefined}
+                                exhibitName={exhibitLinkedFacilities[0]?.name}
+                            />
+                        </div>
 
                         {facility.access ? (
                             <div className={styles.accessSection}>
@@ -841,6 +830,74 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                 <h2 className={styles.sectionTitle}>アクセス情報</h2>
                                 <p className={styles.fallbackText}>現在、詳細なアクセス情報を準備中です。</p>
                             </div>
+                        )}
+
+                        {/* 関連遺跡セクション（アクセス情報直下・展示先を最優先＋距離順） */}
+                        {relatedFacilities.length > 0 && (
+                            <section className={styles.relatedSection}>
+                                <h2 className={styles.relatedTitle}>
+                                    {exhibitLinkedFacilities.length > 0
+                                        ? "出土品の展示先・近くの縄文遺跡・展示施設"
+                                        : "近くの縄文遺跡・展示施設"}
+                                </h2>
+                                <div className={hasSidebarContent ? styles.relatedGridInMain : styles.relatedGrid}>
+                                    {relatedFacilities.map(rel => {
+                                        const isExhibit = exhibitIdSet.has(rel.id);
+                                        const distKm =
+                                            facility.lat != null &&
+                                            facility.lng != null &&
+                                            rel.lat != null &&
+                                            rel.lng != null
+                                                ? haversine(facility.lat, facility.lng, rel.lat, rel.lng)
+                                                : null;
+                                        const regShort = (REGION_LABELS[rel.region] ?? "").replace(/・/g, "");
+                                        const prefShort = rel.prefecture.replace(/[都府県]$/, "");
+                                        const areaLabel =
+                                            regShort === prefShort || !regShort ? rel.prefecture : `${regShort}・${prefShort}`;
+                                        const ftMeta = getFacilityTypeMeta(rel.facilityType);
+                                        return (
+                                            <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
+                                                <div className={styles.relatedImageWrapper}>
+                                                    <span
+                                                        className={styles.relatedRegionCorner}
+                                                        style={{ backgroundColor: REGION_COLORS[rel.region] ?? "#666" }}
+                                                    >
+                                                        {distKm !== null ? `${areaLabel} ${distKm.toFixed(1)}km` : areaLabel}
+                                                    </span>
+                                                    <span
+                                                        className={styles.relatedTypeBadge}
+                                                        style={{
+                                                            backgroundColor: ftMeta.bg,
+                                                            color: ftMeta.color,
+                                                            borderColor: ftMeta.border,
+                                                        }}
+                                                    >
+                                                        {ftMeta.icon} {ftMeta.shortLabel}
+                                                    </span>
+                                                    <Image
+                                                        src={rel.thumbnail || ''}
+                                                        alt={rel.name}
+                                                        fill
+                                                        sizes="(max-width: 768px) 100vw, 320px"
+                                                        className={styles.relatedImage}
+                                                    />
+                                                </div>
+                                                <div className={styles.relatedCardBody}>
+                                                    <p className={styles.relatedName}>{rel.name}</p>
+                                                    <div className={styles.relatedMeta}>
+                                                        {isExhibit && (
+                                                            <span className={styles.relatedExhibitBadge}>展示先</span>
+                                                        )}
+                                                        {rel.tags.slice(0, isExhibit ? 1 : 2).map(tag => (
+                                                            <span key={tag} className={styles.relatedTag}>{tag}</span>
+                                                        ))}
+                                                    </div>
+                                                </div>
+                                            </Link>
+                                        );
+                                    })}
+                                </div>
+                            </section>
                         )}
 
                     </section>
@@ -912,74 +969,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 </div>
             </article>
 
-            {/* 関連遺跡セクション（展示先を最優先＋距離順） */}
-            {relatedFacilities.length > 0 && (
-                <section className={styles.relatedSection}>
-                    <h2 className={styles.relatedTitle}>
-                        {exhibitLinkedFacilities.length > 0
-                            ? "出土品の展示先・近くの縄文遺跡・展示施設"
-                            : "近くの縄文遺跡・展示施設"}
-                    </h2>
-                    <div className={styles.relatedGrid}>
-                        {relatedFacilities.map(rel => {
-                            const isExhibit = exhibitIdSet.has(rel.id);
-                            const distKm =
-                                facility.lat != null &&
-                                facility.lng != null &&
-                                rel.lat != null &&
-                                rel.lng != null
-                                    ? haversine(facility.lat, facility.lng, rel.lat, rel.lng)
-                                    : null;
-                            const regShort = (REGION_LABELS[rel.region] ?? "").replace(/・/g, "");
-                            const prefShort = rel.prefecture.replace(/[都府県]$/, "");
-                            const areaLabel =
-                                regShort === prefShort || !regShort ? rel.prefecture : `${regShort}・${prefShort}`;
-                            const ftMeta = getFacilityTypeMeta(rel.facilityType);
-                            return (
-                                <Link key={rel.id} href={`/facility/${rel.id}`} className={styles.relatedCard}>
-                                    <div className={styles.relatedImageWrapper}>
-                                        <span
-                                            className={styles.relatedRegionCorner}
-                                            style={{ backgroundColor: REGION_COLORS[rel.region] ?? "#666" }}
-                                        >
-                                            {distKm !== null ? `${areaLabel} ${distKm.toFixed(1)}km` : areaLabel}
-                                        </span>
-                                        <span
-                                            className={styles.relatedTypeBadge}
-                                            style={{
-                                                backgroundColor: ftMeta.bg,
-                                                color: ftMeta.color,
-                                                borderColor: ftMeta.border,
-                                            }}
-                                        >
-                                            {ftMeta.icon} {ftMeta.shortLabel}
-                                        </span>
-                                        <Image
-                                            src={rel.thumbnail || ''}
-                                            alt={rel.name}
-                                            fill
-                                            sizes="(max-width: 768px) 100vw, 320px"
-                                            className={styles.relatedImage}
-                                        />
-                                    </div>
-                                    <div className={styles.relatedCardBody}>
-                                        <p className={styles.relatedName}>{rel.name}</p>
-                                        <div className={styles.relatedMeta}>
-                                            {isExhibit && (
-                                                <span className={styles.relatedExhibitBadge}>展示先</span>
-                                            )}
-                                            {rel.tags.slice(0, isExhibit ? 1 : 2).map(tag => (
-                                                <span key={tag} className={styles.relatedTag}>{tag}</span>
-                                            ))}
-                                        </div>
-                                    </div>
-                                </Link>
-                            );
-                        })}
-                    </div>
-                </section>
-            )}
-
             {/* 関連ガイド・都道府県一覧への文脈リンク */}
             <nav aria-label="関連ガイド" className={styles.guideNav}>
                 {prefInfo && (
@@ -992,9 +981,6 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                         🏺 国宝・重要文化財の土偶図鑑を見る →
                     </Link>
                 )}
-                <Link href="/history" className={styles.guidePill}>
-                    📚 縄文時代とは（6時期・地域差解説） →
-                </Link>
             </nav>
             {/* 前後の遺跡ナビ（下部配置・PCフローティング矢印・スワイプ対応） */}
             <div className={styles.pagerBottomWrap}>

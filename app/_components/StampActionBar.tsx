@@ -66,7 +66,7 @@ export default function StampActionBar({
         style={{
           display: 'flex',
           alignItems: 'center',
-          gap: '8px',
+          gap: '6px',
           width: '100%',
         }}
       >
@@ -81,7 +81,7 @@ export default function StampActionBar({
                   alignItems: 'center',
                   justifyContent: 'center',
                   minHeight: '44px',
-                  padding: '8px 12px',
+                  padding: '8px 10px',
                   borderRadius: '10px',
                   background: '#2E4A22',
                   color: '#ffffff',
@@ -103,7 +103,7 @@ export default function StampActionBar({
               style={{
                 flex: '1 1 0',
                 minHeight: '44px',
-                padding: '8px 12px',
+                padding: '8px 10px',
                 borderRadius: '10px',
                 border: isWant ? '1.5px solid #d97706' : '1.5px solid rgba(217, 119, 6, 0.55)',
                 background: isWant ? '#d97706' : '#fffbeb',
@@ -125,22 +125,23 @@ export default function StampActionBar({
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  flex: '1.1 1 0',
+                  flex: '1.28 1 0',
                   display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   minHeight: '44px',
-                  padding: '8px 12px',
+                  padding: '8px 5px',
                   borderRadius: '10px',
                   background: '#2E4A22',
                   color: '#ffffff',
                   fontWeight: 800,
-                  fontSize: '13.5px',
+                  fontSize: '11.5px',
                   textDecoration: 'none',
                   whiteSpace: 'nowrap',
+                  letterSpacing: '-0.02em',
                 }}
               >
-                🗺️ 地図を開く ↗
+                🗺️ Googleマップ ↗
               </a>
             )}
             <button
@@ -150,18 +151,40 @@ export default function StampActionBar({
               style={{
                 flex: '1 1 0',
                 minHeight: '44px',
-                padding: '8px 12px',
+                padding: '8px 5px',
                 borderRadius: '10px',
                 border: isVisited ? '1.5px solid #15803d' : '1.5px solid rgba(21, 128, 61, 0.5)',
                 background: isVisited ? '#15803d' : '#f0fdf4',
                 color: isVisited ? '#fff' : '#166534',
                 fontWeight: 800,
-                fontSize: '13.5px',
+                fontSize: '12px',
                 whiteSpace: 'nowrap',
+                letterSpacing: '-0.02em',
                 cursor: 'pointer',
               }}
             >
               {isVisited ? '✅ 行った済' : '✅ 行った！'}
+            </button>
+            <button
+              type="button"
+              onClick={handleWantClick}
+              aria-pressed={isWant}
+              style={{
+                flex: '1 1 0',
+                minHeight: '44px',
+                padding: '8px 5px',
+                borderRadius: '10px',
+                border: isWant ? '1.5px solid #d97706' : '1.5px solid rgba(217, 119, 6, 0.55)',
+                background: isWant ? '#d97706' : '#fffbeb',
+                color: isWant ? '#fff' : '#92400e',
+                fontWeight: 800,
+                fontSize: '12px',
+                whiteSpace: 'nowrap',
+                letterSpacing: '-0.02em',
+                cursor: 'pointer',
+              }}
+            >
+              {isWant ? '⭐ 行きたい済' : '⭐ 行きたい'}
             </button>
           </>
         )}

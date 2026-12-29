@@ -786,9 +786,16 @@
     display: none;
 }
 
+.desktopStampWrap {
+    display: block;
+}
+
 @media (max-width: 768px) {
     .container {
         padding-bottom: 5.2rem;
+    }
+    .desktopStampWrap {
+        display: none;
     }
     .mobileStickyWrap {
         display: block;
@@ -1684,34 +1691,37 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 8px;
-    margin: 14px 0 6px;
-    padding: 10px 12px;
-    border-radius: 10px;
-    background: #faf5ec;
-    border: 1px solid rgba(139, 98, 52, 0.22);
-}
-
-.historyLinkLabel {
-    font-size: 12.5px;
-    font-weight: 700;
-    color: #5c4932;
+    margin: 14px 0 18px;
 }
 
 .historyLinkPill {
     display: inline-flex;
     align-items: center;
-    padding: 4px 10px;
-    border-radius: 999px;
-    background: #fff;
-    border: 1px solid rgba(184, 64, 26, 0.35);
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: #faf5ec;
+    border: 1.5px solid rgba(184, 64, 26, 0.38);
     color: #9a3412;
-    font-size: 12.5px;
-    font-weight: 700;
+    font-size: 13px;
+    font-weight: 800;
     text-decoration: none;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
+    transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
 .historyLinkPill:hover {
     background: #fff7ed;
     border-color: #b8401a;
+    transform: translateY(-1px);
+}
+
+.relatedGridInMain {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .relatedGridInMain {
+        gap: 0.65rem;
+    }
 }
