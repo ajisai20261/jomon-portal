@@ -97330,7 +97330,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://toyohashi-bihaku.jp/archives/history/jomon/ishidukakaizuka",
+    "url": "https://toyohashi-bihaku.jp/%E3%81%A8%E3%82%88%E3%81%AF%E3%81%97%E3%81%AE%E7%BE%8E%E8%A1%93%E3%83%BB%E6%AD%B4%E5%8F%B2%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E3%82%92%E7%9F%A5%E3%82%8B/%E9%83%B7%E5%9C%9F%E3%81%AE%E6%AD%B4%E5%8F%B2%E8%B3%87%E6%96%99/%E7%B8%84%E6%96%87%E6%99%82%E4%BB%A3/%E7%9F%B3%E5%A1%9A%E8%B2%9D%E5%A1%9A/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "390"
@@ -97365,7 +97365,7 @@
       "土偶",
       "土器"
     ],
-    "url": "https://toyohashi-bihaku.jp/collection/1120/",
+    "url": "https://toyohashi-bihaku.jp/bihaku02/bihaku02/%E5%9C%9F%E5%81%B6%EF%BC%88%E5%A4%A7%E8%9A%8A%E9%87%8C%E8%B2%9D%E5%A1%9A%EF%BC%89/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "390"
@@ -97399,7 +97399,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.toyokawa.lg.jp/kankoh/rekishi/toyokawarekishikaido/shiseki/hiraiinariyama.html",
+    "url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/rekishi/2/2/11748.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   },
   {
@@ -97459,7 +97459,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shitei/shiseki.html",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -97487,7 +97487,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shitei/shiseki.html",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97548,7 +97548,7 @@
       "土偶",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/14882",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/410023-%E7%A5%9E%E3%83%8E%E5%89%8D%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97558,7 +97558,7 @@
     "prefecture": "愛知県",
     "facilityType": "marker",
     "copy": "湧き水「お井戸」の上に眠る縄文跡",
-    "address": "愛知県新城市大野下林",
+    "address": "愛知県新城市大野字榎下",
     "lat": 34.94808,
     "lng": 137.60315,
     "hours": "終日見学可（屋外案内標識・畑への無断立入不可）",
@@ -97578,7 +97578,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://kobunshokan.pref.aichi.jp/",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/53341-%E6%A6%8E%E4%B8%8B%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -97606,7 +97606,7 @@
       "黒曜石",
       "指定文化財"
     ],
-    "url": "https://www.town.shitara.lg.jp/soshiki/6/1253.html",
+    "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97616,7 +97616,7 @@
     "prefecture": "愛知県",
     "facilityType": "park",
     "copy": "日本最古の復元住居が残る縄文集落",
-    "address": "愛知県北設楽郡設楽町津具鞍船",
+    "address": "愛知県北設楽郡設楽町津具鞍船9",
     "lat": 35.17378,
     "lng": 137.62378,
     "hours": "9:00〜16:00（通年・無休、見学無料）",
@@ -97638,7 +97638,7 @@
       "黒曜石",
       "指定文化財"
     ],
-    "url": "https://www.kankoshitara.jp/spot/detail/139/",
+    "url": "https://www.kankoshitara.jp/experience/detail/87/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97648,7 +97648,7 @@
     "prefecture": "愛知県",
     "facilityType": "marker",
     "copy": "標高740m尾根上の縄文・弥生遺跡",
-    "address": "愛知県北設楽郡設楽町津具見出",
+    "address": "愛知県北設楽郡設楽町津具字中口",
     "lat": 35.16803,
     "lng": 137.62906,
     "hours": "常時見学可（山林内の未舗装路あり・日没前推奨）",
@@ -97670,7 +97670,7 @@
       "竪穴住居",
       "指定文化財"
     ],
-    "url": "https://www.aichi-c.ed.jp/contents/kyoka/syakai/chiri/221014/index.html",
+    "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -97701,7 +97701,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.town.shitara.lg.jp/soshiki/6/1253.html",
+    "url": "https://www.town.shitara.lg.jp/soshiki/13/1253.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97733,7 +97733,7 @@
       "骨角器",
       "指定文化財"
     ],
-    "url": "https://online.bunka.go.jp/heritage/166873/",
+    "url": "https://online.bunka.go.jp/db/heritages/detail/215157",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "186",
@@ -97800,7 +97800,7 @@
       "土偶",
       "指定文化財"
     ],
-    "url": "https://www.city.okazaki.lg.jp/1550/1563/1200/p007901.html",
+    "url": "https://www.city.okazaki.lg.jp/bunka/torikumi_bunka/1004568/1004592/1004726/1004730.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -97831,7 +97831,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/horiuchikaizuka.html",
+    "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/maibun-sites-horiutism.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1031"
@@ -97855,7 +97855,7 @@
       "rank": "C",
       "train": "名鉄三河線「豊田市駅」から約5km以上（車・バス利用）"
     },
-    "description": "豊田市幸海町の巴川中流域左岸の段丘上に位置する豊田市指定史跡（1975年指定）です。1966年と1968年に名古屋大学考古学研究室によって発掘調査が行われ、縄文時代草創期（約9,000〜1万年前）の遺構・遺物が確認された愛知県内最古級の縄文遺跡として知られています。表面に粘土紐を巡らせた隆起線文土器や爪形文土器に加え、局部磨製石斧、木葉形尖頭器、有茎尖頭器など旧石器文化から縄文文化への移行期を示す重要な石器類が出土しました。木々に囲まれた段丘上の現地には、調査の経緯や出土品について記した市指定史跡の石碑（解説付き案内板）が建っています。",
+    "description": "豊田市幸海町の巴川に注ぐ白山川中流域北側段丘上の段丘上に位置する豊田市指定史跡（1975年指定）です。1966年と1968年に名古屋大学考古学研究室によって発掘調査が行われ、縄文時代草創期（約9,000〜1万年前）の遺構・遺物が確認された愛知県内最古級の縄文遺跡として知られています。表面に粘土紐を巡らせた隆起線文土器や爪形文土器に加え、局部磨製石斧、木葉形尖頭器、有茎尖頭器など旧石器文化から縄文文化への移行期を示す重要な石器類が出土しました。木々に囲まれた段丘上の現地には、調査の経緯や出土品について記した市指定史跡の石碑（解説付き案内板）が建っています。",
     "highlights": [
       "愛知県内最古級となる縄文時代草創期の遺跡",
       "隆起線文土器・爪形文土器と有茎尖頭器が出土",
@@ -97935,7 +97935,7 @@
       "土偶",
       "指定文化財"
     ],
-    "url": "https://www.city.nishio.aichi.jp/sports/bunkazai/bunkazai/ken/shiseki/1002757.html",
+    "url": "https://www.city.nishio.aichi.jp/sportskanko/bunkazai/1001485/1001609/1001672/1002757.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "703"
@@ -97943,7 +97943,7 @@
   },
   {
     "id": "3341",
-    "name": "縄文二又遺跡跡",
+    "name": "里ニタ股遺跡（縄文二タ股遺跡）",
     "region": "Chubu",
     "prefecture": "愛知県",
     "facilityType": "marker",
@@ -97966,11 +97966,8 @@
     "tags": [
       "石器"
     ],
-    "url": "https://www.pref.aichi.jp/uploaded/attachment/274483.pdf",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
-    "exhibitFacilityIds": [
-      "1031"
-    ]
+    "url": "https://heritagemap.nabunken.go.jp/statistic/51956-%E9%87%8C%E3%83%8B%E3%82%BF%E8%82%A1%E9%81%BA%E8%B7%A1_%E9%87%8C%E4%BA%8C%E5%A4%95%E8%82%A1%E9%81%BA%E8%B7%A1.html",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
     "id": "3342",
@@ -97999,7 +97996,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai/1006418.html",
+    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai_iseki/1006418.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "389"
@@ -98021,10 +98018,10 @@
       "rank": "A",
       "train": "名鉄三河線「刈谷市駅」から徒歩約15分"
     },
-    "description": "刈谷市天王町の本刈谷神社境内を中心に広がる縄文時代晩期の貝塚で、愛知県指定史跡「刈谷西部の縄文遺跡」を構成する遺跡の一つです。当時の衣浦湾に面した台地縁辺に形成され、ハイガイを主体とする貝層から十数体の埋葬人骨（盤状集積葬を含む）やシカ・イノシシの骨、多彩な骨角器が出土しました。ここで発見された特徴的な土器は西三河地方の縄文時代晩期前葉の指標となる「元刈谷式土器」の由来となり、出土品一式は県の有形文化財に指定されています。境内には石碑と解説案内板が建てられています。",
+    "description": "刈谷市天王町の本刈谷神社境内を中心に広がる縄文時代晩期の貝塚で、愛知県指定史跡「刈谷西部の縄文遺跡」を構成する遺跡の一つです。当時の衣浦湾に面した台地縁辺に形成され、ハイガイを主体とする貝層から十数体の埋葬人骨（盤状集骨墓（盤状集骨葬）を含む）やシカ・イノシシの骨、多彩な骨角器が出土しました。ここで発見された特徴的な土器は西三河地方の縄文時代晩期前葉の指標となる「元刈谷式土器」の由来となり、出土品一式は県の有形文化財に指定されています。境内には石碑と解説案内板が建てられています。",
     "highlights": [
       "縄文晩期前葉の指標「元刈谷式土器」の標式遺跡",
-      "盤状集積葬など十数体の埋葬人骨と多彩な骨角器が出土",
+      "盤状集骨墓など十数体の埋葬人骨と多彩な骨角器が出土",
       "本刈谷神社境内に設置された貝塚の碑と史跡案内板"
     ],
     "tags": [
@@ -98032,7 +98029,7 @@
       "骨角器",
       "指定文化財"
     ],
-    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai/1006418.html",
+    "url": "https://www.city.kariya.lg.jp/kankobunka/rekishibunka/bunkazai_iseki/1006418.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "389"
@@ -98050,7 +98047,7 @@
     "lng": 136.93702,
     "hours": "24時間見学可（屋外史跡標札）",
     "access": {
-      "info": "宅地化等により貝塚は消滅していますが、粕畑観音付近に名古屋市教育委員会の史跡名勝標札があります。",
+      "info": "宅地化等により貝塚は消滅していますが、粕畑観音付近に名古屋市教育委員会の史跡名勝標札があります。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "rank": "A",
       "train": "名鉄名古屋本線「本星崎駅」から徒歩約10〜12分、または「本笠寺駅」から徒歩約12〜14分"
     },
@@ -98065,7 +98062,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.nagoya.jp/minami/page/0000008581.html",
+    "url": "https://www.city.nagoya.jp/minami/miryoku/1023909/1023959/1023961.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98083,7 +98080,7 @@
     "lng": 136.95366,
     "hours": "24時間見学可（屋外史跡標札）",
     "access": {
-      "info": "住宅街内の鳴海小学校北側付近に名古屋市教育委員会の史跡名勝標札が建っています。",
+      "info": "住宅街内の鳴海小学校北側付近に名古屋市教育委員会の史跡名勝標札が建っています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "rank": "A",
       "train": "名鉄名古屋本線「鳴海駅」から北東へ徒歩約10〜12分"
     },
@@ -98098,7 +98095,7 @@
       "土器",
       "装身具"
     ],
-    "url": "https://www.city.nagoya.jp/midori/page/0000108253.html",
+    "url": "https://www.city.nagoya.jp/midori/miryoku/1024793/1024801/1024805.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98117,7 +98114,7 @@
     "hours": "24時間見学可（屋外史跡標札）",
     "access": {
       "bus": "名古屋市営バス（小幡11系統等）「牛牧住宅」または「小幡緑地」下車",
-      "info": "県営守山住宅や小幡緑地西園の南西周辺に名古屋市の史跡名勝標札が設置されています。",
+      "info": "県営守山住宅や小幡緑地西園の南西周辺に名古屋市の史跡名勝標札が設置されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "rank": "B",
       "train": "ガイドウェイバス（ゆとりーとライン）「小幡緑地駅」または「白沢渓谷駅」から徒歩約10〜15分"
     },
@@ -98146,7 +98143,7 @@
     "prefecture": "愛知県",
     "facilityType": "marker",
     "copy": "猿投山麓の広域交流を物語る縄文晩期の史跡",
-    "address": "愛知県豊田市猿投町畑中77",
+    "address": "愛知県豊田市猿投町神郷下8",
     "lat": 35.16597,
     "lng": 137.17078,
     "hours": "24時間見学可（屋外史跡）",
@@ -98168,7 +98165,7 @@
       "土偶",
       "指定文化財"
     ],
-    "url": "https://www.city.toyota.aichi.jp/shisei/chiiki/sanage/1051773.html",
+    "url": "https://www.city.toyota.aichi.jp/shisei/jichiku/1036902/chiikikaigi/1006325/1051765/1051773/1051804.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "402"
@@ -98203,7 +98200,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1705",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1448",
     "thumbnail": "/images/survivor-icons/aichi_3348_irimi_shrine_mound.png",
     "exhibitFacilityIds": [
       "403"
@@ -98254,7 +98251,7 @@
     "hours": "9:00〜18:00（入館は17:30まで）。休館日：毎週月曜日（祝日の場合は翌平日）、毎月最終金曜日、年末年始（12/28〜1/4）、特別整理期間",
     "access": {
       "bus": "大府市循環バス（ふれあいバス）中央コース「大倉公園」停留所下車すぐ",
-      "car": "知多半島道路「大府東海IC」から約10分（大倉公園駐車場あり、満車時は大府市役所駐車場を利用）",
+      "car": "知多半島道路「大府東海IC」から約20分（大倉公園駐車場あり、満車時は大府市役所駐車場を利用）",
       "info": "JR東海道本線・武豊線「大府駅」から徒歩約10分。大倉公園内に所在し、入館無料・予約不要で見学できます。毎週月曜（祝日の場合は翌平日）・毎月最終金曜・年末年始等は休館。",
       "rank": "S",
       "train": "JR東海道本線・武豊線「大府駅」から徒歩約10分"
@@ -98303,7 +98300,10 @@
       "竪穴住居"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/111750",
-    "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "exhibitFacilityIds": [
+      "3357"
+    ]
   },
   {
     "id": "3352",
@@ -98334,7 +98334,7 @@
       "石棒",
       "指定文化財"
     ],
-    "url": "https://www.city.ichinomiya.aichi.jp/kankou/bunkazai/1000030/index.html",
+    "url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/hakubutsukan/1044092/1024202/1036232.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "702"
@@ -98354,7 +98354,7 @@
     "access": {
       "bus": "名古屋市営バス「瑞穂運動場東」停すぐ",
       "car": "瑞穂公園有料駐車場利用可",
-      "info": "パロマ瑞穂スポーツパーク内の史跡広場として一般開放されており、近接するおおぐるわ縄文ミュージアムと併せて見学できます。",
+      "info": "パロマ瑞穂スポーツパーク内の史跡広場として一般開放されており、近接するおおぐるわ縄文ミュージアムと併せて見学できます。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "rank": "S",
       "train": "名古屋市営地下鉄名城線「瑞穂運動場東」駅3番出口より徒歩約6分"
     },
@@ -98369,7 +98369,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/000043967",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1440",
     "thumbnail": "/images/survivor-icons/aichi_3353_oguruwa_mound.png",
     "exhibitFacilityIds": [
       "401",
@@ -98390,7 +98390,7 @@
     "access": {
       "bus": "名古屋市営バス「瑞穂運動場東」停より徒歩約10分",
       "car": "瑞穂公園有料駐車場利用可",
-      "info": "瑞穂公園内の瑞穂橋北側、レクリエーション広場入口付近に名古屋市教育委員会の瑞穂区名勝標札（№11）が設置されています。",
+      "info": "瑞穂公園内の瑞穂橋北側、レクリエーション広場入口付近に名古屋市教育委員会の瑞穂区名勝標札（№11）が設置されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "rank": "S",
       "train": "名古屋市営地下鉄名城線「瑞穂運動場東」駅より徒歩約10分"
     },
@@ -98405,7 +98405,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.nagoya.jp/mizuho/page/0000114092.html",
+    "url": "https://www.city.nagoya.jp/mizuho/miryoku/1021908/1021909/1021915.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98425,7 +98425,7 @@
     "access": {
       "bus": "名古屋市営バス「鉾ノ木」周辺下車",
       "car": "専用駐車場なし（周辺コインパーキング利用）",
-      "info": "一部が名古屋市有地として残り、名古屋市教育委員会による緑区名勝標札（№2）が設置されています。",
+      "info": "一部が名古屋市有地として残り、名古屋市教育委員会による緑区名勝標札（№2）が設置されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "rank": "A",
       "train": "名鉄名古屋本線「鳴海」駅または「左京山」駅より徒歩約15〜20分"
     },
@@ -98439,7 +98439,7 @@
       "貝塚",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/119774",
+    "url": "https://www.city.nagoya.jp/kankou/bunka/1034457/1016040/1016042/1016055/1016057.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98506,7 +98506,7 @@
       "駅チカ",
       "土器"
     ],
-    "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazaikka/1/5/52305.html",
+    "url": "https://www.city.komaki.aichi.jp/admin/soshiki/kyoiku/bunkazai/52305.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -98538,7 +98538,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://www.city.toyoake.lg.jp/10850.htm",
+    "url": "https://www.city.toyoake.lg.jp/3355.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -98570,7 +98570,7 @@
       "駅チカ",
       "土器"
     ],
-    "url": "https://www.city.konan.lg.jp/shisetsu/shougai/1003920.html",
+    "url": "https://www.city.konan.lg.jp/kurashi/kankou/1004830/1004938/1004939/1004878.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -98585,7 +98585,7 @@
     "lng": 136.95259,
     "hours": "見学不可（宅地・市街地化）",
     "access": {
-      "info": "現地に遺構展示や案内板はなく、出土資料の一部（鈴村秋一収集資料など）は名古屋市博物館に収蔵されています。",
+      "info": "現地に遺構展示や案内板はなく、出土資料の一部（鈴村秋一収集資料など）は名古屋市博物館に収蔵されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "train": "名鉄名古屋本線「鳴海」駅周辺エリア"
     },
     "description": "鳴海丘陵西縁の斜面に立地する、縄文時代早期後葉から前期初頭にかけて形成された貝塚遺跡です。昭和初期に野村三郎氏らによって見出され、1937年に研究報告が公表されました。東海地方における縄文時代早期後葉の土器型式「上ノ山式土器」の標識遺跡として考古学史上極めて重要です。貝層からはハイガイ、イタボガキ、ハマグリ、アサリ、カキなどの海産貝類が出土し、石鏃や石錘などの石器も確認されており、縄文海進期の奥深い内湾環境と暮らしを物語っています。",
@@ -98617,7 +98617,7 @@
     "lng": 136.95201,
     "hours": "見学不可（市街地化）",
     "access": {
-      "info": "現地に常設の解説板・遺構展示はなく、出土資料の一部は名古屋市博物館に収蔵されています。",
+      "info": "現地に常設の解説板・遺構展示はなく、出土資料の一部は名古屋市博物館に収蔵されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "train": "名鉄名古屋本線「左京山」駅・「鳴海」駅周辺エリア"
     },
     "description": "緑区鳴海町の台地周辺に所在する、縄文時代中期や晩期を中心とし弥生・古墳時代以降にも及ぶ複合遺跡・貝塚です。貝層からはハイガイやシジミなどの貝類とともに動物骨が確認されており、縄文土器片や石鏃・石斧・石匙といった石器類に加え、遠隔地との交流や交易を示す黒曜石片も出土しています。かつての鳴海潟に面した丘陵地帯で展開された縄文時代の生業と広域ネットワークを知る上で欠かせない遺跡です。",
@@ -98631,7 +98631,7 @@
       "土器",
       "黒曜石"
     ],
-    "url": "https://www.city.nagoya.jp/midori/page/0000102479.html",
+    "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/024/543/4.2bu1syou-1.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98649,7 +98649,7 @@
     "lng": 136.95326,
     "hours": "見学不可（宅地化により滅失）",
     "access": {
-      "info": "現在は宅地化により滅失しており現地見学不可。出土した石匙などの資料は名古屋市博物館に収蔵されています。",
+      "info": "現在は宅地化により滅失しており現地見学不可。出土した石匙などの資料は名古屋市博物館に収蔵されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "train": "名鉄名古屋本線「鳴海」駅周辺エリア"
     },
     "description": "天白川左岸に迫る丘陵端の標高約5mの谷口に位置していた、縄文時代前期を中心とする小規模な貝塚です。1958年頃に調査され、マガキ、ハイガイ、アカニシなどの貝類とともに約300点の縄文土器片、鹿角の小片が出土しました。とりわけチャート製とサヌカイト製の2点の「石匙（いしさじ）」は、切る・削る・掻き取るといった多様な加工に用いられた特徴的な縄文石器として名古屋市博物館に収蔵・紹介されています。現在は宅地化が進み遺構は失われています。",
@@ -98663,7 +98663,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/111775",
+    "url": "https://www.museum.city.nagoya.jp/collection/data/data_51/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98681,7 +98681,7 @@
     "lng": 136.92333,
     "hours": "見学不可（市街地化）",
     "access": {
-      "info": "現地は市街地化しており案内板等はありません。出土資料（坪井邦夫コレクション等）は名古屋市博物館に収蔵されています。",
+      "info": "現地は市街地化しており案内板等はありません。出土資料（坪井邦夫コレクション等）は名古屋市博物館に収蔵されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "train": "名鉄名古屋本線「堀田」駅・地下鉄名城線「堀田」駅周辺エリア"
     },
     "description": "瑞穂区の大喜町・田光町・上坂町一帯（大喜遺跡群）に広がる、縄文時代早期から弥生・古墳・中世にかけての貝塚・複合遺跡です。最下層にあたる縄文時代早期の包含層や貝層からは、ハイガイ、カキ、オキシジミなどの貝類とともに、粕畑式・上ノ山式・石山式といった東海地方の早期を代表する縄文土器や石鏃などが出土しています。上層からは弥生時代の遺物も確認されており、長期間にわたる人々の定住と環境変化の記録を伝える遺跡です。",
@@ -98695,7 +98695,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/112326",
+    "url": "https://www.museum.city.nagoya.jp/collection/data/data_01/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1033"
@@ -98713,7 +98713,7 @@
     "lng": 137.03591,
     "hours": "見学不可（宅地・市街地）",
     "access": {
-      "info": "現地は市街地となっており遺構表示や案内板はありません。採集資料は名古屋市博物館に収蔵されています。",
+      "info": "現地は市街地となっており遺構表示や案内板はありません。採集資料は名古屋市博物館に収蔵されています。 名古屋市博物館はリニューアル改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
       "train": "JR中央本線「高蔵寺」駅周辺エリア"
     },
     "description": "東谷山の丘陵が庄内川に落ち込む標高約40mの河岸段丘縁辺に位置する、後期旧石器時代から縄文時代にかけての遺物散布地です。1961年に個人宅の花壇から1点の木葉形尖頭器（槍先形尖頭器）が発見されたことを契機として注目され、その後の調査・採集により細石器や石鏃、剥片などが確認されています。志段味古墳群で知られる庄内川上流域において、それより遥かに遡る旧石器時代の人々の足跡を実証する貴重な遺跡です。",
@@ -98757,7 +98757,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://www.city.nagoya.jp/ryokuseidoboku/page/0000100438.html",
+    "url": "https://www.city.nagoya.jp/shisei/keikaku/1010305/1010443/1010451/1032484.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
