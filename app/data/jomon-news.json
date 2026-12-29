@@ -33,6 +33,17 @@
     "category": "トピック"
   },
   {
+    "id": "news-cb388bf094d2",
+    "title": "90年前に岡谷市の遺跡から出土 京都大の博物館所蔵の縄文土器が“里帰り”",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSndPZGVVdVZXd2I0UExzaHNROW1BNjlaYU1SdndiMmc3bUJITnpjNUFMdTQ2TmRRYzM0MUVlbnRlNXFmSUU1Y2Jxdi1nX0FDWWxTQ0MwOVY0SWRISVRENG9Zeks0TGZyeHhPa3U2S3c?oc=5",
+    "source_name": "信濃毎日新聞デジタル",
+    "published_at": "2026-12-24",
+    "category": "発掘・新発見",
+    "prefecture": "京都府",
+    "region": "Kinki"
+  },
+  {
     "id": "news-ccf64a672dbf",
     "title": "富山出土の縄文石器は北海道産 国内最長級９８０キロ移動 黒曜石分析し判明",
     "summary": "",
@@ -109,7 +120,11 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZld1aFYzN2xfNzRpVlVqRjUxT1ltbS1pLWJXaHlTQ2FFM3dvMDk1d19SajZGLTA1eUhUMUp1SFk5MThzanF1RVVldXp3LUVCRGQ4WUd2ekcwblU?oc=5",
     "source_name": "下野新聞社",
     "published_at": "2026-12-19",
-    "category": "発掘・新発見"
+    "category": "発掘・新発見",
+    "prefecture": "栃木県",
+    "region": "Kanto",
+    "facility_id": "1595",
+    "facility_name": "湯坂遺跡"
   },
   {
     "id": "news-6ea9ea82d47d",
@@ -180,10 +195,10 @@
     "region": "Hokkaido"
   },
   {
-    "id": "news-69d401450900",
+    "id": "news-591a8db8801a",
     "title": "北海道産の縄文石器、富山で出土",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lWEsxVzZJalFWNWlMMGk5bHJvTF94WTFGV3NZTlVOZnZ3UVE2VE1aSW9POUpmaHZwU0stTHhzeTlBVG9LVTFKRVFEenRIYmNkWXhVTDBnNA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRUdVaExpX0h1MzVzWFNTSDRvNTRFZ2d3ekFJZ0VpZkZGemtHZG5JdVRhSGh5RnYxNzNISzhVb3MxYzN1bTI3S3ZIZVdLeU9fUlFyc0JhWnR4RXBwYWlaaU5ta18?oc=5",
     "source_name": "埼玉新聞",
     "published_at": "2026-12-16",
     "category": "発掘・新発見",
@@ -818,7 +833,9 @@
     "published_at": "2026-11-01",
     "category": "発掘・新発見",
     "prefecture": "群馬県",
-    "region": "Kanto"
+    "region": "関東",
+    "facility_id": "1819",
+    "facility_name": "居家以岩陰遺跡"
   },
   {
     "id": "news-7c7a305c48da",
@@ -1235,6 +1252,17 @@
     "region": "Chubu"
   },
   {
+    "id": "news-f79d4d26d2c2",
+    "title": "続縄文期の史跡を歩く サルフト調査隊 「門別富仁家盛土墳墓群」を探訪【日高】",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1STGxVeFloM0xjQi0wOVprODdCelZpajM3OWtPLWJ1M0U1SXRRSmROM1BuZ3E1ZldkY2diWEU4UjJ2M1M2ckpGOWplUUk?oc=5",
+    "source_name": "北海道ニュースリンク",
+    "published_at": "2026-10-01",
+    "category": "文化財・指定",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
+  },
+  {
     "id": "news-013ae575c0d9",
     "title": "変わらない景色に感動 世界遺産「縄文遺跡群」登録5周年記念イベント ／北海道",
     "summary": "",
@@ -1603,30 +1631,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oa3NDWWVlSzRWdldPcVhrSW9LUlkwalBTM3VIOEd3aDNqeGtnZkVhT0NWd2dEajBCd0NuSjFUNVBQUlJ0b282cVR0Sml1aFlFNF8zdTJQVzRKSi1iY19TSmszaVFEZms?oc=5",
     "source_name": "朝日新聞",
     "published_at": "2026-08-28",
-    "category": "文化財・指定",
-    "prefecture": "青森県",
-    "region": "Tohoku"
-  },
-  {
-    "id": "news-7b8792334b0c",
-    "title": "縄文から室町の土器や埴輪など展示 鈴鹿市考古博物館",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4VW82cV84d0E4RUdmVVBEMEppUzlTdVFzbWN2QXFsU3E2YXlQa05tNktMR0FRZ1ZYejBrNGthNWdTUWQ1eUd6Y0NTcw?oc=5",
-    "source_name": "47NEWS",
-    "published_at": "2026-08-27",
-    "category": "文化財・指定",
-    "prefecture": "三重県",
-    "region": "Kinki",
-    "facility_id": "407",
-    "facility_name": "鈴鹿市考古博物館"
-  },
-  {
-    "id": "news-66bd41fd13a3",
-    "title": "これかわ縄文まつり 「節目の年」にぎわう／八戸｜世界遺産,文化・歴史｜青森ニュース｜Web東奥",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kU3RQaXBidTRlRVVIRW5LWGNNVEg5eVE2cUlpSl9Ocm9Sd05MeHp6U2xsaGdZSVF5dHBUa3pJbW1XZlAxUVFaek1LbE0zNDFsaER3UkVUQXg?oc=5",
-    "source_name": "東奥日報社",
-    "published_at": "2026-08-26",
     "category": "文化財・指定",
     "prefecture": "青森県",
     "region": "Tohoku"
