@@ -77992,7 +77992,7 @@
       "竪穴住居"
     ],
     "hours": "終日見学可（標柱あり・住宅地周辺のため配慮が必要）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002229.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002231.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "bus": "JR秋田駅西口から秋田中央交通バス「手形山経由大学病院線」等で手形山団地方面下車徒歩約5分",
@@ -78055,7 +78055,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002229.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002231.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR秋田駅から秋田中央交通バス「太平線」で太平中関方面へ",
@@ -78176,7 +78176,7 @@
       "指定文化財"
     ],
     "hours": "現地整備施設なし（出土品は本荘郷土資料館で展示）",
-    "url": "https://sitereports.nabunken.go.jp/ja/49359",
+    "url": "https://www.city.yurihonjo.lg.jp/1001503/1002098/1002113/1002129/1003585.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "car": "日本海東北自動車道「本荘IC」から車で約10分",
@@ -78208,12 +78208,12 @@
       "石器"
     ],
     "hours": "常時開放（積雪期12月〜3月頃は見学困難）",
-    "url": "https://yurihonjo-kanko.jp/%e6%b9%af%e5%87%ba%e9%87%8e%e9%81%ba%e8%b7%a1/",
+    "url": "https://yurihonjo-kanko.jp/yrdb/yudenoiseki/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "bus": "羽後交通バス東由利線「老方」方面へ乗車し約50分",
       "car": "日本海東北自動車道「本荘IC」から国道107号経由で約40分",
-      "info": "専用の大規模駐車場はなく、農道沿いの立地となっています。豪雪地帯のため、冬季の積雪期（12月〜3月頃）は立ち入りや見学が困難です。",
+      "info": "専用の大規模駐車場はなく、農道沿いの立地となっています。豪雪地帯のため、冬季の積雪期（12月〜3月頃）は立ち入りや見学が困難です。（※出土品の一部は八塩生涯学習センターでも展示）",
       "rank": "C",
       "train": "JR羽越本線「羽後本荘駅」から車で約45分"
     }
@@ -78240,14 +78240,17 @@
       "土器"
     ],
     "hours": "終日見学可（屋外史跡・積雪期は見学困難）",
-    "url": "https://bunka.nii.ac.jp/heritages/detail/43967",
+    "url": "https://online.bunka.go.jp/heritages/detail/209570",
     "thumbnail": "/images/survivor-icons/akita_2684_sugisawadai_longhouse.png",
     "access": {
       "car": "秋田自動車道「能代東IC」から車で約15分",
       "info": "現地は畑地帯に囲まれており専用駐車場はありません。12月〜3月頃は積雪のため案内板周辺の見学が困難になります。",
       "rank": "B",
       "train": "JR五能線「北能代駅」から徒歩約15分（東へ約1km）"
-    }
+    },
+    "exhibitFacilityIds": [
+      "197"
+    ]
   },
   {
     "id": "2685",
@@ -78259,7 +78262,7 @@
     "lat": 40.34434,
     "lng": 140.74285,
     "copy": "墳墓と判明した小坂の縄文環状列石",
-    "description": "小坂町小坂鉱山杉沢の旧曹源院裏手の丘陵上に位置する、縄文時代後期（約4,000年前）の環状列石を伴う遺跡（小坂町指定史跡）です。1969年（昭和44年）の小坂町教育委員会等による調査により、北東北の環状列石として早い段階で「墳墓」であることが確認されました。日時計形などの配石遺構とともに土偶などの副葬品や土器・石器が出土しています。現地には標識板が設置されており、市街地の小坂町立総合博物館「郷土館」でも関連資料が展示されています。",
+    "description": "小坂町小坂鉱山杉沢の曹源院裏手の丘陵上に位置する、縄文時代後期（約4,000年前）の環状列石を伴う遺跡（小坂町指定史跡）です。1969年（昭和44年）の小坂町教育委員会等による調査により、北東北の環状列石として早い段階で「墳墓」であることが確認されました。日時計形などの配石遺構とともに土偶などの副葬品や土器・石器が出土しています。現地には標識板が設置されており、市街地の小坂町立総合博物館「郷土館」でも関連資料が展示されています。",
     "highlights": [
       "北東北の環状列石で早期に墳墓と判明した重要遺跡",
       "日時計形などの配石遺構と土偶などの副葬品を出土",
@@ -78271,12 +78274,12 @@
       "指定文化財"
     ],
     "hours": "屋外のため終日見学可（12月〜3月頃は積雪により見学困難）",
-    "url": "https://sitereports.nabunken.go.jp/ja/1012",
+    "url": "https://sitereports.nabunken.go.jp/ja/list/05/05303",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "bus": "小坂町市街地方面行き路線バス利用",
       "car": "東北自動車道「小坂IC」から車で約10分（専用駐車場なし）",
-      "info": "旧曹源院裏手の丘陵上に位置し標識板が設置されていますが、草地・山林内のため長靴等の装備と熊などの野生動物への警戒が必要です。12月〜3月は積雪のため見学困難で、小坂町立総合博物館「郷土館」は12月20日〜3月10日が冬季休館です。",
+      "info": "曹源院裏手の丘陵上に位置し標識板が設置されていますが、草地・山林内のため長靴等の装備と熊などの野生動物への警戒が必要です。12月〜3月は積雪のため見学困難で、小坂町立総合博物館「郷土館」は12月20日〜3月10日が冬季休館です。",
       "rank": "C",
       "train": "JR花輪線「十和田南駅」からバス・車利用"
     },
@@ -78294,7 +78297,7 @@
     "lat": 39.35198,
     "lng": 140.00476,
     "copy": "大山祇神社脇に眠る県内2番目の貝塚",
-    "description": "由利本荘市西目町出戸の坊主森中腹、大山祇神社の脇に位置する縄文時代前期中頃（約4,500年前）の貝塚遺跡です。土花貝塚とも呼ばれ、1923年（大正12年）に男鹿市の角間崎貝塚に次いで秋田県内で2番目に発見された貝塚として知られています。これまでにヤマトシジミなどの貝類のほか、縄文土器片や石鏃・石匙・石錘などの石器類、動物遺存体が確認されています。大山祇神社境内の脇には、1933年（昭和8年）に建立された石碑が今に残されており、日本海沿岸における縄文人の暮らしをしのぶことができます。",
+    "description": "由利本荘市西目町出戸の坊主森中腹、大山祇神社の脇に位置する縄文時代前期〜中期の貝塚遺跡です。土花貝塚とも呼ばれ、1923年（大正12年）に男鹿市の角間崎貝塚に次いで秋田県内で2番目に発見された貝塚として知られています。これまでにヤマトシジミなどの貝類のほか、縄文土器片や石鏃・石匙・石錘などの石器類、動物遺存体が確認されています。大山祇神社境内の脇には、1933年（昭和8年）に建立された石碑が今に残されており、日本海沿岸における縄文人の暮らしをしのぶことができます。",
     "highlights": [
       "1923年に秋田県内で2番目に発見された縄文時代の貝塚",
       "ヤマトシジミの貝層や縄文土器・石鏃・石匙などを確認",
@@ -78306,7 +78309,7 @@
       "石器"
     ],
     "hours": "見学自由（冬季積雪期は足元に注意）",
-    "url": "https://sitereports.nabunken.go.jp/ja/site",
+    "url": "https://www.city.yurihonjo.lg.jp/1001503/1002098/1002113/1002128/1003578.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "bus": "JR羽越本線 西目駅から羽後交通バス「道の駅にしめ」方面乗車後、徒歩約10分",
@@ -78340,7 +78343,7 @@
       "竪穴住居"
     ],
     "hours": "見学自由（冬季積雪期は足元に注意）",
-    "url": "https://sitereports.nabunken.go.jp/ja/site",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/94090-%E8%9D%A6%E5%A4%B7%E5%80%89%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "car": "秋田自動車道 能代南ICから国道101号経由で約25分",
@@ -78371,7 +78374,7 @@
       "指定文化財"
     ],
     "hours": "見学自由（冬季積雪期は足元に注意）",
-    "url": "https://www.city.odate.lg.jp/museum",
+    "url": "https://www.city.odate.lg.jp/museum/culture/culture-46",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "秋田自動車道 二ツ井白神ICまたは大館北ICから車で約15〜20分",
@@ -78406,47 +78409,46 @@
       "指定文化財"
     ],
     "hours": "見学自由（12月〜春頃の積雪期は見学困難）",
-    "url": "https://www.vill.kamikoani.akita.jp/div/kikaku/machi-gaiyou/gaiyou.html",
+    "url": "https://www.vill.kamikoani.akita.jp/Link/Pdf/166",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "秋田自動車道 五城目八郎潟ICから車で約40分、秋田内陸縦貫鉄道 米内沢駅から車で約40分",
       "info": "山間部の細い林道を進んだ入口付近に村指定史跡の標柱・案内板があります。12月〜春頃の積雪期は現地へのアクセス・見学が困難です。",
       "rank": "C",
       "train": "秋田内陸縦貫鉄道 米内沢駅から車で約40分"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2713"
+    ]
   },
   {
     "id": "2690",
-    "name": "宮野平縄文遺跡",
+    "name": "宮野平遺跡",
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "marker",
     "address": "秋田県鹿角市十和田大湯宮野平82",
     "lat": 40.28379,
     "lng": 140.82166,
-    "copy": "大湯環状列石を望む円錐形の山岳祭祀遺跡",
-    "description": "鹿角市十和田大湯宮野平にある標高約280mの円錐形の山「黒又山（通称：クロマンタ）」とその山頂周辺に広がる遺跡です。1992〜1994年の調査により、山斜面の階段状加工や山頂付近からの縄文・続縄文時代の土器片、剥片石器、石組や立石などが確認され、1993年に「宮野平遺跡」として認定されました。南西約2kmには世界遺産の特別史跡「大湯環状列石」が位置し、周辺の祭祀空間との関連が注目されています。山麓の本宮神社鳥居周辺に案内板があり、山頂の神社境内へ続く参道から見学できます。",
+    "copy": "黒又山麓に広がる縄文・続縄文の包含地",
+    "description": "鹿角市十和田大湯の黒又山（クロマンタ）麓に位置する遺物包含地（県遺跡台帳名：宮野平）。縄文土器や続縄文土器・石器が確認されており、近隣の大湯環状列石とともに米代川上流域の縄文時代から続縄文期にかけての文化圏を伝える遺跡として知られている。",
     "highlights": [
-      "円錐形の黒又山山頂付近から縄文土器片や石組・立石を確認",
-      "大湯環状列石から北東約2kmに位置する山岳祭祀遺跡",
-      "山麓の本宮神社鳥居付近に案内板と駐車スペースあり"
+      "大湯環状列石の北方に位置する黒又山麓の縄文・続縄文遺物包含地",
+      "縄文土器・続縄文土器や石器が確認されている"
     ],
     "tags": [
       "土器",
       "石器"
     ],
     "hours": "見学自由（冬季積雪期は登山道通行困難）",
-    "url": "https://sitereports.nabunken.go.jp/ja/site",
+    "url": "https://common3.pref.akita.lg.jp/heritage-map/map/index.html?id=228&city=7&area=1&x=140.82176&y=40.283693",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "car": "東北自動車道 十和田ICから車で約20分（大湯環状列石から北東へ車で約5分）",
       "info": "山麓の本宮神社鳥居脇に数台分の駐車スペースと案内板があります。山頂まで徒歩10〜20分程度です。冬季積雪期は登山道の通行が困難です。",
       "rank": "C",
       "train": "JR花輪線 十和田南駅から車で約15〜20分"
-    },
-    "exhibitFacilityIds": [
-      "011"
-    ]
+    }
   },
   {
     "id": "2691",
@@ -78469,7 +78471,7 @@
       "指定文化財"
     ],
     "hours": "終日見学自由（野外史跡、積雪期12月〜4月頃は見学困難）",
-    "url": "https://www.city.yokote.lg.jp/kurashi/bunkazai/shiseki/1001825.html",
+    "url": "https://www.city.yokote.lg.jp/faq/1001676/1001679/1001825.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "car": "東北中央自動車道十文字ICから国道342号経由で約20分",
@@ -78484,7 +78486,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県雄勝郡東成瀬村田子内72-6",
+    "address": "秋田県雄勝郡東成瀬村田子内字上掵",
     "lat": 39.19059,
     "lng": 140.63023,
     "copy": "北海道産石材で磨いた重文の大形磨製石斧",
@@ -78500,7 +78502,7 @@
       "竪穴住居"
     ],
     "hours": "現地公開なし（農地・見学施設なし）",
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/43967",
+    "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/10050",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR奥羽本線 十文字駅から羽後交通バス岩井川線「東成瀬役場前」方面利用",
@@ -78545,11 +78547,11 @@
   },
   {
     "id": "2694",
-    "name": "美郷町歴史民俗資料館･佐々木毅記念室",
+    "name": "美郷町歴史民俗資料館・佐々木毅記念室",
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "museum",
-    "address": "秋田県仙北郡美郷町畑屋高野5-1",
+    "address": "秋田県仙北郡美郷町畑屋字高野5-1",
     "lat": 39.43457,
     "lng": 140.5635,
     "copy": "旧校舎で出会う美郷の縄文土器と民俗文化",
@@ -78563,7 +78565,7 @@
       "土器"
     ],
     "hours": "10:00〜16:00（休館日：月・火曜日〈祝日の場合は翌日等〉、年末年始12/29〜1/3／一般300円・高校生以下無料）",
-    "url": "https://www.town.misato.akita.jp/gakuyu/2855",
+    "url": "https://www.town.misato.akita.jp/archive/contents-2855",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "bus": "羽後交通バス 角館六郷線「畑屋」下車徒歩約4分",
@@ -78579,7 +78581,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県仙北郡美郷町土崎上野際72",
+    "address": "秋田県仙北郡美郷町土崎字上野乙",
     "lat": 39.4682,
     "lng": 140.58339,
     "copy": "縄文から弥生へ移ろう時代の完形土器墓",
@@ -78594,7 +78596,7 @@
       "竪穴住居"
     ],
     "hours": "現地公開なし（埋蔵文化財包蔵地・見学施設なし）",
-    "url": "https://www.pref.akita.lg.jp/pages/archive/78572",
+    "url": "https://common3.pref.akita.lg.jp/maibun/html/documents/yearbook/%E5%B9%B4%E5%A0%B143%E3%80%80R06%E5%B9%B4%E5%BA%A6.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "car": "秋田自動車道 大曲ICから車で約25分",
@@ -78624,7 +78626,7 @@
       "土器"
     ],
     "hours": "現地公開なし（埋蔵文化財包蔵地・見学施設なし）",
-    "url": "https://www.city.daisen.lg.jp/docs/3421118.html",
+    "url": "https://www.city.daisen.lg.jp/uploads/contents/archive_0000003752_00/102_%E3%80%90%E7%A7%8B%E7%94%B0%E7%9C%8C%E5%A4%A7%E4%BB%99%E5%B8%82%E3%80%91%E6%96%87%E5%8C%96%E8%B2%A1%E4%BF%9D%E5%AD%98%E6%B4%BB%E7%94%A8%E5%9C%B0%E5%9F%9F%E8%A8%88%E7%94%BB.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "秋田自動車道 西仙北スマートICまたは大曲ICから車で約15〜20分",
@@ -78657,11 +78659,8 @@
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "car": "秋田自動車道 協和ICから国道46号経由で約5分（「道の駅協和」付近の丘陵）",
-      "info": "遺跡現地は杉林に覆われており見学施設や大型案内板はありません（県指定文化財の標柱は大仙市協和境字野田地内に管理設置）。出土品は秋田県立博物館等に収蔵されています。"
-    },
-    "exhibitFacilityIds": [
-      "176"
-    ]
+      "info": "後期旧石器時代の埋蔵文化財包蔵地のため現地見学不可。県指定有形文化財「米ケ森遺跡出土品（一括）」は大仙市協和支所（管理：大仙市教育委員会）にて保管されている。"
+    }
   },
   {
     "id": "2698",
@@ -78673,7 +78672,7 @@
     "lat": 40.23537,
     "lng": 140.80645,
     "copy": "百四十軒の竪穴住居が営まれた縄文集落跡",
-    "description": "米代川右岸の舌状台地（標高約170m）に位置する縄文時代中期から後期の大規模な集落跡です。1981年の中学校建設に伴う調査で発見され、140軒もの竪穴住居跡や屋外炉、配石遺構、土壙などが確認されました。多量の円筒土器や大木式土器、石器、土製品が出土しており、出土資料は「天戸森遺跡出土資料」として秋田県指定有形文化財（考古資料）に指定されています。かつて校庭に復元住居や記念碑が整備されましたが、2020年3月に同校は閉校しています。",
+    "description": "米代川右岸の舌状台地（標高約170m）に位置する縄文時代中期から後期の大規模な集落跡です。1981年の中学校建設に伴う調査で発見され、140軒もの竪穴住居跡や屋外炉、配石遺構、土壙などが確認されました。多量の円筒土器や大木式土器、石器、土製品が出土しており、出土資料は「天戸森遺跡出土品（705点）」として秋田県指定有形文化財（考古資料）に指定されています。かつて校庭に復元住居や記念碑が整備されましたが、2020年3月に同校は閉校しています。",
     "highlights": [
       "140軒の竪穴住居跡が確認された縄文時代中期〜後期の大規模集落",
       "秋田県指定有形文化財「天戸森遺跡出土資料」の豊富な土器群"
@@ -78687,7 +78686,7 @@
     "url": "https://sitereports.nabunken.go.jp/98313",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
-      "info": "旧鹿角市立花輪第二中学校敷地内に所在。同校は2020年3月末で閉校しており、敷地内への無断立ち入りは不可。出土品は市教育委員会・大湯ストーンサークル館等で管理。"
+      "info": "旧鹿角市立花輪第二中学校敷地内に所在。同校は2020年3月末で閉校しており、敷地内への無断立ち入りは不可。出土品は市教育委員会・大湯ストーンサークル館等で管理。（県指定「天戸森遺跡出土品」705点は鹿角市出土文化財管理センター管理）"
     },
     "exhibitFacilityIds": [
       "011"
@@ -78794,7 +78793,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（道路用地・埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/10738",
+    "url": "https://www.pref.akita.lg.jp/pages/archive/65651",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "東北自動車道建設に伴う事前調査地であり、現地は道路用地等のため見学不可。"
@@ -78823,7 +78822,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.pref.akita.lg.jp/pages/map/",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/428668-%E5%86%85%E3%81%AE%E5%B2%B1%E7%8B%B8%E5%B4%8E%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "鉱山周辺地域の埋蔵文化財包蔵地であり、現地に観光用案内板等は未設置。"
@@ -78881,7 +78880,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（山林・埋蔵文化財包蔵地）",
-    "url": "https://www.city.odate.lg.jp/city/kanko/bunkazai/odate-to-iu-tokoro/senshi",
+    "url": "https://www.city.odate.lg.jp/museum/virtual/2f/prehistoric_age",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "民有地の山林・河岸段丘上に位置する埋蔵文化財包蔵地であり、現地案内施設は未設置。大型ナイフ形石器は大館郷土博物館等で収蔵・紹介。"
@@ -79029,7 +79028,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（農地・埋蔵文化財包蔵地）",
-    "url": "https://www.city.kitaakita.akita.jp/page/page17628.html",
+    "url": "https://www.city.kitaakita.akita.jp/news/news-500",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "現地は阿仁川沿いの河岸段丘上の農地（圃場整備区域）であり、常設の大型展示施設等は未設置。出土品「笑う岩偶」等は伊勢堂岱縄文館等で展示・紹介。"
@@ -79037,33 +79036,6 @@
     "exhibitFacilityIds": [
       "012"
     ]
-  },
-  {
-    "id": "2711",
-    "name": "大野台下遺跡",
-    "prefecture": "秋田県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "秋田県北秋田市脇神字からむし岱ほか",
-    "lat": 40.19552,
-    "lng": 140.37213,
-    "copy": "旧石器から縄文晩期まで続く段丘上の遺跡",
-    "description": "鷹巣盆地南部の河岸段丘「大野台地」に所在する、旧石器時代から縄文時代、平安・中世にかけての複合遺跡です。旧石器時代のナイフ形石器をはじめ、縄文時代前期の円筒下層d式土器や後期後葉・晩期の土器、石鏃・石匙・スクレイパー・凹石などの石器群が確認されています。同じ大野台地の段丘上に立地する世界遺産・伊勢堂岱遺跡周辺における、旧石器時代からの長い人類活動の連なりを示す重要な遺物包含地です。",
-    "highlights": [
-      "旧石器時代のナイフ形石器から縄文晩期までの遺物を包含",
-      "伊勢堂岱遺跡周辺の大野台地における先史時代の連なりを伝える遺跡"
-    ],
-    "tags": [
-      "旧石器",
-      "土器",
-      "石器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.pref.akita.lg.jp/pages/map/",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
-    "access": {
-      "info": "大館能代空港周辺の大野台台地に所在する埋蔵文化財包蔵地であり、現地案内施設は未設置。"
-    }
   },
   {
     "id": "2712",
@@ -79089,7 +79061,7 @@
     "url": "https://sitereports.nabunken.go.jp/11455",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
-      "info": "森吉山ダム建設事業に伴い調査された遺跡群であり、ダム湖（太平湖・小又川流域）の関連区域のため現地見学不可。"
+      "info": "森吉山ダム建設事業に伴い調査された遺跡群であり、ダム湖（森吉四季美湖・小又川流域）の関連区域のため現地見学不可。"
     }
   },
   {
@@ -79114,12 +79086,12 @@
       "入館無料"
     ],
     "hours": "9:00〜21:00（休館日：祝日・年末年始12/29〜1/3）",
-    "url": "https://www.vill.kamikoani.akita.jp/div/",
+    "url": "https://www.vill.kamikoani.akita.jp/info/12",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "bus": "秋北バス「道の駅かみこあに」周辺下車すぐ",
       "car": "国道285号沿い「道の駅かみこあに」隣接、駐車スペースあり",
-      "info": "生涯学習センター開館中（9:00〜21:00）はいつでも無料見学可能。祝日・年末年始（12/29〜1/3）休館。冬季積雪期も通常開館だが荒天時は事前確認推奨。",
+      "info": "生涯学習センター開館中（9:00〜21:00）はいつでも無料見学可能。祝日・年末年始（12/29〜1/3）休館。冬季積雪期も通常開館だが荒天時は事前確認推奨。（※夕刻以降の見学や臨時休館については事前確認推奨）",
       "rank": "C",
       "train": "秋田内陸縦貫鉄道「阿仁前田温泉駅」またはJR「鷹ノ巣駅」から車で約25〜30分"
     }
@@ -79146,17 +79118,14 @@
       "指定文化財"
     ],
     "hours": "終日見学可（屋外史跡・積雪期は足元注意）",
-    "url": "https://sitereports.nabunken.go.jp/11767",
+    "url": "https://www.city.noshiro.lg.jp/res/rekishi/bunkazai/16675",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "car": "秋田自動車道「能代南IC」から車で約10分",
-      "info": "現地周辺に解説用の案内看板が整備されています。冬季（12月〜3月頃）は積雪により足元が悪くなります。",
+      "info": "現地周辺に解説用の案内看板が整備されています。冬季（12月〜3月頃）は積雪により足元が悪くなります。（県指定有形文化財「柏子所貝塚出土骨角製品及び貝製品」は能代市教育委員会保管）",
       "rank": "B",
       "train": "JR奥羽本線「東能代駅」から車で約10分"
-    },
-    "exhibitFacilityIds": [
-      "176"
-    ]
+    }
   },
   {
     "id": "2715",
@@ -79179,7 +79148,7 @@
       "土製品",
       "土器"
     ],
-    "hours": "9:00〜18:00（休館日：1月1日・1月2日）",
+    "hours": "9:00〜18:00（12月31日は9:00〜15:00短縮営業／1月1日・2日休館）",
     "url": "https://michinoeki-futatsui.jp/",
     "thumbnail": "/images/survivor-icons/akita_2716_aso_mask.png",
     "access": {
@@ -79211,11 +79180,14 @@
       "土器"
     ],
     "hours": "現地見学不可（出土品・関連資料は施設等で公開）",
-    "url": "https://bunka.nii.ac.jp/heritages/detail/14321",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9764",
     "thumbnail": "/images/survivor-icons/akita_2716_aso_mask.png",
     "access": {
-      "info": "現地は山林・集落域のため見学施設や案内板はありません。土面のレプリカや関連資料は道の駅ふたつい「歴史・民俗資料コーナー」で展示されています。"
-    }
+      "info": "現地見学不可。国指定重要文化財「土面」の実物は東京大学総合研究博物館所蔵、レプリカは道の駅ふたつい「歴史・民俗資料コーナー」で展示されている。"
+    },
+    "exhibitFacilityIds": [
+      "2715"
+    ]
   },
   {
     "id": "2717",
@@ -79275,19 +79247,18 @@
   },
   {
     "id": "2719",
-    "name": "寒川2遺跡（寒川遺跡）",
+    "name": "寒川Ⅰ・Ⅱ遺跡",
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
     "address": "秋田県能代市浅内字寒川家の上48",
     "lat": 40.1508,
     "lng": 140.01821,
-    "copy": "縄文早期の住居と北方交流を伝える複合遺跡",
-    "description": "米代川河口近くの台地に展開する、縄文時代から続縄文時代・平安時代にかけての複合遺跡です。1986年の調査では秋田県内で初例となる縄文時代早期末の竪穴建物跡が確認され、早期研究において重要な位置を占めます。さらに続縄文文化期の土壙墓からは、北海道方面で流行した「後北式土器」や鉄斧・刀子などの鉄製品が出土し、北方文化圏との交流や南限を物語る資料として高く評価されています。なお、土壙墓出土品は秋田県指定有形文化財に指定されています。",
+    "copy": "縄文早期住居と続縄文土坑墓の複合遺跡群",
+    "description": "能代市の米代川流域に近接して立地する「寒川Ⅰ遺跡」「寒川Ⅱ遺跡」の遺跡群。1986年の調査では寒川Ⅰ遺跡から秋田県初例となる縄文時代早期の竪穴建物跡が検出され、寒川Ⅱ遺跡からは続縄文文化期（弥生〜古墳並行期）の土坑墓群と後北式土器・鉄斧・刀子など107点（秋田県指定有形文化財）が出土した。",
     "highlights": [
-      "秋田県内で早期末の竪穴建物跡がいち早く確認された重要遺跡",
-      "北海道系の「後北式土器」や鉄製品を伴う続縄文時代の土壙墓を検出",
-      "土壙墓出土品は秋田県指定有形文化財として保存・評価されている"
+      "寒川Ⅰ遺跡で秋田県初例となる縄文時代早期の竪穴建物跡を検出",
+      "寒川Ⅱ遺跡の続縄文土坑墓出土品107点が秋田県指定有形文化財（県埋文センター収蔵）"
     ],
     "tags": [
       "竪穴住居",
@@ -79295,11 +79266,14 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋め戻し保存・調査記録のみ）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/10709",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/10709",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "浅内地区の台地上に位置し、調査後は埋め戻されているため現地見学設備はありません。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "197"
+    ]
   },
   {
     "id": "2720",
@@ -79339,7 +79313,7 @@
     "lat": 40.16483,
     "lng": 140.04694,
     "copy": "縄文時代の竪穴遺構が残る能代南部の遺跡",
-    "description": "能代市南部の浅内・柏子所貝塚にも近い台地上に位置する縄文時代の遺跡です。国道関連事業等に伴う埋蔵文化財調査および『秋田県文化財調査報告書第358集』によって発掘成果が報告されており、縄文時代の竪穴遺構や関連する土器・石器が確認されています。能代平野南部の海岸砂丘や台地縁辺に展開した縄文集落の分布や立地環境を理解する上で、周辺の柏子所貝塚や上の山遺跡群とともに重要な位置を占めています。",
+    "description": "能代市南部の浅内・柏子所貝塚にも近い台地上に位置する縄文時代の遺跡です。国道関連事業等に伴う埋蔵文化財調査および『秋田県文化財調査報告書第358集』によって発掘成果が報告されており、縄文時代の竪穴遺構や関連する土器・石器が確認されています。能代平野南部の海岸砂丘や台地縁辺に展開した縄文集落の分布や立地環境を理解する上で、周辺の柏子所貝塚や上の山遺跡群とともに重要な位置を占めています。（縄文時代晩期を中心とし、平安時代遺構も含む複合集落跡。）",
     "highlights": [
       "柏子所貝塚に近接する能代平野南部の縄文時代遺跡",
       "発掘調査により縄文時代の竪穴遺構や土器・石器を確認"
@@ -79376,7 +79350,7 @@
       "土器",
       "指定文化財"
     ],
-    "hours": "4月〜10月 9:30〜16:30、11月 9:30〜16:00（12月〜3月は冬期閉館、毎週月曜・祝日の翌日休館）",
+    "hours": "4月〜10月 9:30〜16:30、11月 9:30〜16:00（12月〜3月は冬期閉館、毎週月曜〈祝日の場合は翌日〉休館）",
     "url": "https://www.town.fujisato.akita.jp/bunka/c135/geibunsisetu/853",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
@@ -79407,11 +79381,14 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（出土品は藤里町歴史民俗資料館で公開）",
-    "url": "https://www.town.fujisato.akita.jp/bunka/c135/geibunsisetu/853",
+    "url": "https://online.bunka.go.jp/heritages/detail/366807",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "現地に見学施設や案内板はありません。出土した石棒は藤里町歴史民俗資料館（12月〜3月冬期閉館）にて常設展示されています。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2722"
+    ]
   },
   {
     "id": "2724",
@@ -79435,7 +79412,7 @@
       "指定文化財"
     ],
     "hours": "終日見学可（屋外史跡・積雪期は足元注意）",
-    "url": "https://sitereports.nabunken.go.jp/11372",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/99001441-%E8%90%B1%E5%88%88%E6%B2%A2%E8%B2%9D%E5%A1%9A%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "car": "秋田自動車道「琴丘森岳IC」から車で約15分",
@@ -79457,7 +79434,7 @@
     "lat": 40.02089,
     "lng": 140.08059,
     "copy": "海獣を模した土笛が出土した縄文晩期の集落",
-    "description": "三種町琴丘地域に位置し、1982年（昭和57年）に発掘調査された縄文時代中〜晩期（主体は後期〜晩期）の海浜集落遺跡です。全国的にも極めて珍しい縄文時代の「土笛」4点が出土したことで知られ、なかでもアザラシやアシカなどの海獣を模した造形や、実際に音階を響かせることができる精巧な作りは高い学術的価値を誇ります。石鏃・石匙・磨製石斧・石棒・石刀なども多数出土しており、遺物は町内の「縄文の館」で常設展示されています。",
+    "description": "三種町琴丘地域に位置し、1982年（昭和57年）に発掘調査された縄文時代中〜晩期（主体は後期〜晩期）の海浜集落遺跡です。全国的にも極めて珍しい縄文時代の「土笛」4点が出土したことで知られ、なかでもアザラシやアシカなどの海獣を模した造形や、実際に音階を響かせることができる精巧な作りは高い学術的価値を誇ります。石鏃・石匙・磨製石斧・石棒・石刀なども多数出土しており、遺物は町内の「縄文の館」で常設展示されています。（出土した海獣形土笛は三種町指定有形文化財に指定されている。）",
     "highlights": [
       "アザラシやアシカ等を模した希少な縄文時代の「土笛」4点を出土",
       "音階を響かせられる縄文時代の音文化・祭祀を伝える資料群",
@@ -79465,14 +79442,14 @@
     ],
     "tags": [
       "土製品",
-      "石棒",
+      "指定文化財",
       "土器"
     ],
     "hours": "現地見学不可（出土品は「縄文の館」で常設展示）",
     "url": "https://sitereports.nabunken.go.jp/98366",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
-      "info": "遺跡地は農地・周辺地となっており現地見学設備はありません。出土した土笛や石器は三種町琴丘歴史民俗資料館「縄文の館」（ID:286）で常設展示されています。"
+      "info": "遺跡地は農地・周辺地となっており現地見学設備はありません。出土した土笛や石器は三種町琴丘歴史民俗資料館「縄文の館」（ID:286）で常設展示されています。（※展示先の縄文の館は12〜3月冬季休館・木金は事前連絡要）"
     },
     "exhibitFacilityIds": [
       "286"
@@ -79591,31 +79568,6 @@
     }
   },
   {
-    "id": "2730",
-    "name": "十八石遺跡",
-    "prefecture": "秋田県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "秋田県山本郡八峰町峰浜沼田字十八石",
-    "lat": 40.28128,
-    "lng": 140.03021,
-    "copy": "峰浜の砂丘と山林に残る縄文後期の包含地",
-    "description": "八峰町峰浜沼田の砂丘および山林域に位置する埋蔵文化財包蔵地（遺物包含地）です。秋田県遺跡地図情報に登録されており、縄文時代後期の土器片をはじめ、平安時代以降の土師器や須恵器片などが確認されています。八峰白神ジオパークの砂丘ジオサイトにも連なる海岸砂丘帯の背後に立地し、縄文時代以降に日本海沿岸の砂丘と内陸丘陵の境目で営まれた人々の暮らしの痕跡をとどめています。",
-    "highlights": [
-      "八峰町峰浜沼田の砂丘・山林域に位置する埋蔵文化財包蔵地",
-      "縄文時代後期の土器片や古代の土師器・須恵器片を確認"
-    ],
-    "tags": [
-      "土器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "http://common3.pref.akita.lg.jp/heritage-map/",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
-    "access": {
-      "info": "山林・宅地等に含まれる埋蔵文化財包蔵地であり、現地に案内板等の公開設備はありません。"
-    }
-  },
-  {
     "id": "2731",
     "name": "角間崎貝塚",
     "prefecture": "秋田県",
@@ -79672,7 +79624,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/ja/article/75418",
+    "url": "https://www.city.oga.akita.jp/soshik/bunkasportska/bunkazai/3/1468.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "access": {
       "bus": "JR男鹿線男鹿駅周辺から路線バス利用（現地は製油所・工業用地周辺）",
@@ -79734,7 +79686,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/ja/15723",
+    "url": "https://sitereports.nabunken.go.jp/ja/11746",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "bus": "JR男鹿線男鹿駅から男鹿北線バス（北浦・西黒沢方面）利用",
@@ -79811,7 +79763,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県男鹿市鵜木",
+    "address": "秋田県男鹿市鵜木道村113-2ほか",
     "lat": 39.97397,
     "lng": 139.9161,
     "copy": "円筒下層式土器と石器が見つかった遺跡",
@@ -79860,7 +79812,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/43967",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9976",
     "thumbnail": "/images/survivor-icons/akita_2738_kitsunemori_pot.png",
     "access": {
       "bus": "JR奥羽本線大久保駅周辺から路線バス利用",
@@ -79909,7 +79861,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県潟上市昭和大久保字元木山根",
+    "address": "秋田県潟上市飯田川飯塚字元木山根35-1外",
     "lat": 39.86692,
     "lng": 140.06812,
     "copy": "旧石器とアスファルト塊が見つかった遺跡",
@@ -79925,7 +79877,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/ja/98192",
+    "url": "https://sitereports.nabunken.go.jp/ja/11359",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "bus": "JR奥羽本線大久保駅周辺から車で約5分",
@@ -80049,7 +80001,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/ja/145452",
+    "url": "https://ci.nii.ac.jp/ncid/BB25809319",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR八郎潟駅から五城目方面バス乗り換え馬場目方面利用",
@@ -80165,7 +80117,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県秋田市新屋浜",
+    "address": "秋田県秋田市新屋浜雄物川河川緑地",
     "lat": 39.6852,
     "lng": 140.0677,
     "copy": "雄物川河口砂丘に眠る日本海側の縄文貝塚",
@@ -80180,7 +80132,7 @@
       "骨角器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002230.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002230.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "bus": "JR新屋駅から羽後交通または秋田中央交通バスで「新屋案内所」方面へ",
@@ -80198,7 +80150,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県秋田市添川字戸平川12-3ほか",
+    "address": "秋田県秋田市添川字戸平川142-3外",
     "lat": 39.7536,
     "lng": 140.1425,
     "copy": "籃胎漆器や県指定土面が出土した晩期墓域",
@@ -80222,7 +80174,8 @@
       "train": "JR奥羽本線「秋田駅」から車で約15分"
     },
     "exhibitFacilityIds": [
-      "176"
+      "176",
+      "197"
     ]
   },
   {
@@ -80251,12 +80204,9 @@
     "access": {
       "bus": "JR四ツ小屋駅から車で約10分",
       "car": "秋田自動車道「秋田南IC」から約10分",
-      "info": "御所野丘陵周辺に位置し、調査後は開発・緑地等となっており現地見学施設はありません。",
+      "info": "現地見学不可。県指定「地方遺跡出土土面」や市指定出土品89点は秋田市埋蔵文化財収蔵施設保管（企画展等で公開される場合あり）。",
       "train": "JR奥羽本線「四ツ小屋駅」から車で約10分"
-    },
-    "exhibitFacilityIds": [
-      "176"
-    ]
+    }
   },
   {
     "id": "2751",
@@ -80294,7 +80244,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県秋田市四ツ小屋小阿地字坂ノ上",
+    "address": "秋田県秋田市御所野地蔵田四丁目（旧：四ツ小屋小阿地字坂ノ上）",
     "lat": 39.6617,
     "lng": 140.165,
     "copy": "県指定の縄文中期土偶が出土した御所野の遺跡",
@@ -80309,12 +80259,12 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002231.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002229.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "bus": "JR四ツ小屋駅から御所野方面行きバス利用",
       "car": "秋田自動車道「秋田南IC」から約6分",
-      "info": "御所野地蔵田2・4丁目付近の開発地内に位置し、現地に遺構の露出展示はありません。",
+      "info": "現地見学不可。県指定土偶は秋田市埋蔵文化財収蔵施設へ所在変更・保管されている。",
       "train": "JR奥羽本線「四ツ小屋駅」から車で約7分"
     }
   },
@@ -80324,7 +80274,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県秋田市豊岩石田坂上野",
+    "address": "秋田県秋田市豊岩石田坂字上野",
     "lat": 39.6666,
     "lng": 140.1051,
     "copy": "豊岩の丘陵台地から土器と石器が出土した遺跡",
@@ -80338,7 +80288,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002230.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002230.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR新屋駅から羽後交通・秋田中央交通バスで豊岩方面へ",
@@ -80356,11 +80306,11 @@
     "address": "秋田県秋田市河辺松渕字風無台",
     "lat": 39.6395,
     "lng": 140.2192,
-    "copy": "岩見川左岸の台地に築かれた縄文の住居と土壙",
-    "description": "旧河辺町の岩見川南岸・標高約40メートル前後の段丘上に展開する「七曲台遺跡群」の一角を占める、旧石器時代と縄文時代の複合遺跡です。七曲臨空港工業団地造成工事および東北横断自動車道秋田線建設に伴い、秋田県埋蔵文化財センターによって発掘調査が実施され、『七曲台遺跡群発掘調査報告書』（1985年）に報告されました。調査では、旧石器時代の石器に加えて縄文時代の竪穴住居跡や土壙群が多数検出されており、岩見川流域における縄文時代の定住集落の様相を示す重要な遺跡です。",
+    "copy": "岩見川右岸の台地に築かれた縄文の住居と土壙",
+    "description": "旧河辺町の岩見川下流域の右岸・標高約40メートル前後の段丘上に展開する「七曲台遺跡群」の一角を占める、旧石器時代と縄文時代の複合遺跡です。七曲臨空港工業団地造成工事および東北横断自動車道秋田線建設に伴い、秋田県埋蔵文化財センターによって発掘調査が実施され、『七曲台遺跡群発掘調査報告書』（1985年）に報告されました。調査では、旧石器時代の石器に加えて縄文時代の竪穴住居跡や土壙群が多数検出されており、岩見川流域における縄文時代の定住集落の様相を示す重要な遺跡です。",
     "highlights": [
       "七曲台遺跡群を構成し旧石器時代と縄文時代の遺構が重なる複合遺跡",
-      "縄文時代の竪穴住居跡や土壙群が岩見川左岸の台地上で検出された"
+      "縄文時代の竪穴住居跡や土壙群が岩見川下流域の右岸の台地上で検出された"
     ],
     "tags": [
       "土器",
@@ -80401,7 +80351,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://sitereports.nabunken.go.jp/ja/15990",
+    "url": "https://sitereports.nabunken.go.jp/ja/report-type/a20-A/p/514?pdf=t&sort=none",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR和田駅から車で約10分",
@@ -80433,7 +80383,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1009803.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002228.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR和田駅・四ツ小屋駅から車で約10分",
@@ -80557,7 +80507,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002232.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002232.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "bus": "JR四ツ小屋駅から雄和方面へ車で約15分",
@@ -80586,7 +80536,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・記録保存）",
-    "url": "https://www.city.akita.lg.jp/kurashi/bunkazai/1002232.html",
+    "url": "https://www.city.akita.lg.jp/kurashi/1009803/1002232.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "bus": "JR和田駅から雄和種沢方面へ車で約15分",
@@ -80605,7 +80555,7 @@
     "lat": 39.34841,
     "lng": 140.01823,
     "copy": "螺旋渦巻文の名品縄文土器を展示",
-    "description": "由利本荘市西目総合支所の庁舎内入り口付近で、西目町の根子ノ沢遺跡（評定森地点）から出土した「根子ノ沢遺跡出土土器」を常設公開しています。この土器は1994年（平成6年）に農作業中に偶然発見された縄文時代中期後半（大木9式期、約4,500年前）の深鉢形土器で、2019年3月に秋田県指定有形文化財（考古資料）に指定されました。破片で見つかることが多い立体的な装飾土器の中で全体形を綺麗にとどめており、大きく四つに波立つ口縁部と緻密な螺旋状の渦巻文様が見どころです。",
+    "description": "由利本荘市西目総合支所の庁舎内入り口付近で、西目町の根子ノ沢遺跡（評定森地点）から出土した「根子ノ沢遺跡出土土器」を常設公開しています。この土器は1994年（平成6年）に農作業中に偶然発見された縄文時代中期後半（大木9式期、約4,200年前）の深鉢形土器で、2019年3月に秋田県指定有形文化財（考古資料）に指定されました。破片で見つかることが多い立体的な装飾土器の中で全体形を綺麗にとどめており、大きく四つに波立つ口縁部と緻密な螺旋状の渦巻文様が見どころです。",
     "highlights": [
       "2019年に秋田県指定有形文化財となった「根子ノ沢遺跡出土土器」を庁舎内で間近に見学できます。",
       "大きく波打つ口縁部と立体的な螺旋渦巻文を持つ、縄文時代中期後半（大木9式期）の完形深鉢です。"
@@ -80616,7 +80566,7 @@
       "平日のみ"
     ],
     "hours": "平日 8:30〜17:15（土日祝・12月29日〜1月3日休庁）",
-    "url": "https://www.city.yurihonjo.lg.jp/1001693.html",
+    "url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002005/1005602/1006193.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "car": "日本海東北自動車道「本荘IC」から国道7号経由で約12分",
@@ -80756,7 +80706,7 @@
       "石器"
     ],
     "hours": "現地整備施設なし（調査地）",
-    "url": "https://www.city.yurihonjo.lg.jp/yashima/kinenkan/kodai01.html",
+    "url": "https://sitereports.nabunken.go.jp/ja/49360",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "日本海東北自動車道「本荘IC」から国道108号・県道経由で約40分",
@@ -80951,7 +80901,7 @@
       "石器"
     ],
     "hours": "現地整備施設なし（市指定史跡）",
-    "url": "https://www.city.nikaho.akita.jp/administration/detail.html?id=3190",
+    "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/bunkazaihogoka/gyomuannai/2/1/1585.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "car": "日本海東北自動車道「仁賀保IC」から車で約15分",
@@ -80980,11 +80930,11 @@
       "駅チカ"
     ],
     "hours": "9:00〜17:00（施設全体は9:00〜21:30）、休館日：年末年始（12月29日〜1月3日）",
-    "url": "https://www.city-yuzawa.jp/site/fukugo-shisetsu/",
+    "url": "https://yuinas.net/",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "car": "湯沢横手道路湯沢ICから約5分",
-      "info": "JR湯沢駅東側すぐの複合公共施設内。駐車場あり。",
+      "info": "2026年11月22日開館・観覧無料。2階歴史資料展示室（9:00〜17:00）にて県指定「東福寺村上出土土偶（とうふくくん）」の実物を常設展示。",
       "rank": "S",
       "train": "JR奥羽本線「湯沢駅」から徒歩約2分"
     }
@@ -81011,7 +80961,7 @@
       "駅チカ"
     ],
     "hours": "9:00〜16:30、休館日：毎週月曜日（祝日の場合は翌日）・年末年始（12月29日〜1月3日）",
-    "url": "https://www.city-yuzawa.jp/soshiki/shogai/1149.html",
+    "url": "https://www.city-yuzawa.jp/site/yuzawatrip/733.html",
     "thumbnail": "/images/survivor-icons/akita_2780_iwaido_cave.png",
     "access": {
       "car": "湯沢横手道路雄勝こまちICから国道13号経由で約10分",
@@ -81041,11 +80991,11 @@
       "石器"
     ],
     "hours": "展示見学：火曜日〜土曜日 9:00〜16:00、休館日：日曜日・月曜日・年末年始（12月29日〜1月3日）",
-    "url": "https://www.city.yokote.lg.jp/kurashi/chiiki/masuda/1001539/1002554.html",
+    "url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001539/1006490.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "car": "東北中央自動車道十文字ICから国道342号経由で約20分",
-      "info": "旧西成瀬小学校校舎。展示室の見学可能時間は火〜土曜日の日中のみ（日月休）。",
+      "info": "旧西成瀬小学校校舎。展示室の見学可能時間は火〜土曜日の日中のみ（日月休）。（※展示室の見学時間・公開状況は事務局へ事前確認推奨）",
       "rank": "C",
       "train": "JR奥羽本線「十文字駅」から路線バスまたは車利用"
     }
@@ -81071,8 +81021,8 @@
       "石器",
       "入館無料"
     ],
-    "hours": "9:00〜16:30、休館日：毎週月曜日・火曜日（祝祭日の場合は次の平日）・年末年始",
-    "url": "https://www.town.ugo.lg.jp/contents/rekishiminzoku/index.html",
+    "hours": "9:00〜16:30（月・火休館、祝日が連休となる場合は連休最終日の翌日休館・年末年始休）",
+    "url": "https://www.town.ugo.lg.jp/administration/detail.html?id=138&category_id=47",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "東北中央自動車道湯沢ICから車で約15分",
@@ -81122,7 +81072,7 @@
     "lat": 39.04763,
     "lng": 140.40255,
     "copy": "縄文早期の押型文土器が出土した国史跡",
-    "description": "雄勝川右岸の全長約80mに及ぶ凝灰岩の露頭に形成された、大小4か所の洞窟（岩陰）からなる国指定史跡です。1978年に国の史跡に指定されました。縄文時代から弥生・平安時代にかけての複合遺跡であり、第2・第4洞窟などの下層からは縄文時代早期の尖底土器や東北地方では貴重な押型文土器、石鏃・磨製石斧・石匙などが層位的に出土しています。現地には散策路や駐車場、解説案内板が整備されています。",
+    "description": "雄物川右岸の全長約80mに及ぶ凝灰岩の露頭に形成された、大小4か所の洞窟（岩陰）からなる国指定史跡です。1978年に国の史跡に指定されました。縄文時代から弥生・平安時代にかけての複合遺跡であり、第2・第4洞窟などの下層からは縄文時代早期の尖底土器や東北地方では貴重な押型文土器、石鏃・磨製石斧・石匙などが層位的に出土しています。現地には散策路や駐車場、解説案内板が整備されています。",
     "highlights": [
       "凝灰岩の岩壁に並ぶ4つの洞窟からなる国指定史跡",
       "縄文時代早期の尖底土器・押型文土器が層位的に出土",
@@ -81134,14 +81084,17 @@
       "指定文化財"
     ],
     "hours": "終日見学自由（野外史跡・無料、冬期12月〜4月頃は積雪のため見学困難）",
-    "url": "https://www.city-yuzawa.jp/soshiki/shogai/1641.html",
+    "url": "https://www.city-yuzawa.jp/site/bunkazai/2176.html",
     "thumbnail": "/images/survivor-icons/akita_2780_iwaido_cave.png",
     "access": {
       "car": "東北中央自動車道院内ICから国道13号・108号経由で約5分",
       "info": "国道108号沿いに駐車場・案内板あり。豪雪地帯のため12月〜4月頃は積雪・落石等により見学困難。",
       "rank": "B",
       "train": "JR奥羽本線「院内駅」から車・レンタサイクル等で約5分（約2km）"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2776"
+    ]
   },
   {
     "id": "2781",
@@ -81165,13 +81118,13 @@
       "指定文化財"
     ],
     "hours": "終日見学自由（野外史跡、積雪期12月〜4月頃は見学困難）",
-    "url": "https://www.city.semboku.akita.jp/sightseeing/travel/history/shishitei.html",
+    "url": "https://www.city.semboku.akita.jp/citizens/12_07shi.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "car": "秋田内陸縦貫鉄道上桧木内駅または西明寺駅周辺から車でアクセス",
       "info": "山間集落内に立地し車推奨。積雪期（12月〜4月頃）は積雪により見学困難。",
       "rank": "C",
-      "train": "秋田内陸縦貫鉄道「上桧木内駅」から車利用"
+      "train": "秋田内陸縦貫鉄道「西明寺駅」から車で約10分"
     }
   },
   {
@@ -81251,7 +81204,7 @@
     "description": "大仙市仙北地域の水田・微高地帯に所在する、縄文時代晩期（亀ヶ岡文化）を中心とした遺跡です。土器捨て場からうつぶせの状態で発見された高さ約24cmの「遮光器土偶」は、王冠状の突起や緻密な文様に加え赤色顔料が明瞭に残る優品で、2011年に秋田県指定有形文化財に指定されました。ほかに土器や石器など137点が出土品として大仙市指定有形文化財となっています。現地は農地のため見学設備はありませんが、土偶の3Dモデルが市・県から公開されています。",
     "highlights": [
       "赤色顔料が残る完形に近い遮光器土偶（県指定文化財）が出土",
-      "亀ヶ岡文化の土器・石器137点が市指定有形文化財",
+      "亀ヶ岡文化の土器・石器出土品一括（市指定第137号）が市指定有形文化財",
       "大仙市・秋田県により出土土偶の3Dモデルを公開中"
     ],
     "tags": [
@@ -81260,7 +81213,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・農地）",
-    "url": "https://www.city.daisen.lg.jp/soshiki/39/18973.html",
+    "url": "https://www.city.daisen.lg.jp/genre/soshiki/kankobunkasports/bunkazai",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "car": "秋田自動車道大曲ICから車で約15分",
@@ -81320,7 +81273,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.semboku.akita.jp/sightseeing/travel/history/kenshitei.html",
+    "url": "https://www.city.semboku.akita.jp/citizens/12_07ken.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "car": "JR田沢湖線「刺巻駅」または「田沢湖駅」から車で約10〜15分",
@@ -81400,7 +81353,7 @@
     "lat": 39.27889,
     "lng": 140.61028,
     "copy": "晩期の大規模墓域と線刻礫が見つかった遺跡",
-    "description": "横手川に隣接する低位段丘上に立地し、縄文時代早期後葉から晩期中葉まで営まれた複合遺跡です。秋田自動車道建設等に伴う発掘調査では、後期後葉〜晩期前葉にかけての土坑墓や袋状土坑転用墓を含む大規模な墓域と、晩期中葉の竪穴建物跡・貯蔵穴が確認されました。出土した土偶や線刻礫は秋田県指定有形文化財に指定されています。現地には案内板等はありませんが、出土資料の一部は秋田県立博物館等に収蔵・寄託されています。",
+    "description": "横手川に隣接する低位段丘上に立地し、縄文時代早期後葉から晩期中葉まで営まれた複合遺跡です。秋田自動車道建設等に伴う発掘調査では、後期後葉〜晩期前葉にかけての土坑墓や袋状土坑転用墓を含む大規模な墓域と、晩期中葉の竪穴建物跡・貯蔵穴が確認されました。出土した土偶が秋田県指定有形文化財に指定されており、線刻礫とともに県公式3Dモデルが公開されているに指定されています。現地には案内板等はありませんが、出土資料の一部は秋田県立博物館等に収蔵・寄託されています。",
     "highlights": [
       "後期〜晩期の大規模な土坑墓・袋状土坑転用墓域を検出",
       "県指定文化財の土偶・線刻礫が出土した重要遺跡",
@@ -81418,7 +81371,10 @@
       "car": "秋田自動車道横手ICから国道107号経由で山内方面へ約15分",
       "info": "横手川沿いの低位段丘上に所在する埋蔵文化財包蔵地。現地見学施設なし。",
       "train": "JR北上線「相野々駅」から車で約10分"
-    }
+    },
+    "exhibitFacilityIds": [
+      "176"
+    ]
   },
   {
     "id": "2790",
@@ -81441,7 +81397,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・農地）",
-    "url": "https://sitereports.nabunken.go.jp/118809",
+    "url": "https://sitereports.nabunken.go.jp/ja/12010",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "car": "東北中央自動車道十文字ICから増田方面へ車で約10分",
@@ -81455,7 +81411,7 @@
     "prefecture": "秋田県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "秋田県湯沢市松岡鐙田127ほか",
+    "address": "秋田県湯沢市松岡字鐙田127",
     "lat": 39.15439,
     "lng": 140.43936,
     "copy": "髪を結う特徴的土偶が出土した縄文晩期遺跡",
@@ -81470,13 +81426,16 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/426082",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/11099",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "car": "東北中央自動車道湯沢ICから車で約10分",
       "info": "湯沢市松岡・山田地区に所在する埋蔵文化財包蔵地。現地見学設備なし。",
       "train": "JR奥羽本線「湯沢駅」から車で約10分"
-    }
+    },
+    "exhibitFacilityIds": [
+      "176"
+    ]
   },
   {
     "id": "2792",
