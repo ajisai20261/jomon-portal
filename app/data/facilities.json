@@ -69509,7 +69509,7 @@
       "石器"
     ],
     "hours": "24時間見学自由（園内に解説板あり）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=147",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00147.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "train": "仙台市営地下鉄南北線「長町南駅」西3出口より徒歩約19分",
@@ -69571,7 +69571,7 @@
       "土器"
     ],
     "hours": "9:00〜21:00（市民センター開館時間に準ずる）",
-    "url": "https://www.city.sendai.jp/sebikatsuyo/kurashi/manabu/kyoiku/inkai/bunkazai/tenjishisetsu/index.html",
+    "url": "https://www.city.sendai.jp/sebikatsuyo/kurashi/manabu/kyoiku/inkai/bunkazai/tenjishisetsu/tenjishitsu.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "bus": "仙台市営バス・宮城交通バス「秋保中学校前」下車、徒歩約3分",
@@ -69601,7 +69601,7 @@
       "休館中"
     ],
     "hours": "9:00〜21:00（※2026年11月1日〜2027年2月9日は空調工事のため臨時休館中、2月10日再開予定）",
-    "url": "https://www.city.sendai.jp/sebikatsuyo/kurashi/manabu/kyoiku/inkai/bunkazai/tenjishisetsu/index.html",
+    "url": "https://www.sendai-shimincenter.jp/izumichuou/index.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "仙台市営地下鉄南北線「泉中央駅」より徒歩約15分",
@@ -69632,7 +69632,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=128",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00076.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "現地は市街地のため遺構見学不可。出土品は仙台市博物館や東北歴史博物館等で展示・紹介されることがある"
@@ -69664,7 +69664,7 @@
       "装身具"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=149",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00077.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "現地は市街地のため遺構見学不可。出土品は仙台市縄文の森広場等で展示・紹介されることがある"
@@ -69695,7 +69695,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・宅地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=145",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00056.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "現地は宅地等のため遺構見学不可。出土資料は仙台市文化財施設等で保管"
@@ -69723,7 +69723,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.sendai.jp/bunkazai/oshirase/kohon14/kaminoharayama.html",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00028.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "現地見学不可。出土した旧石器資料は仙台市博物館の常設展等で展示されている"
@@ -69754,36 +69754,10 @@
       "土製品"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=150",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00164.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "info": "現地は市街地のため遺構見学不可。出土資料は仙台市文化財施設等で保管"
-    }
-  },
-  {
-    "id": "2400",
-    "name": "西台畑遺跡",
-    "prefecture": "宮城県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "宮城県仙台市太白区郡山2丁目",
-    "lat": 38.22434,
-    "lng": 140.8909,
-    "copy": "自然堤防上に縄文後期〜晩期の痕跡が残る場",
-    "description": "広瀬川右岸の自然堤防から後背湿地にかけて立地する遺跡で、JR長町駅東側のあすと長町エリアに広がっています。度重なる発掘調査により、下層から縄文時代後期〜晩期後葉にかけての土坑や縄文土器・石器が確認されており、仙台平野南部の低地において縄文時代から継続して人々の生活基盤が築かれていたことを示す重要な調査成果が得られています。",
-    "highlights": [
-      "広瀬川右岸の自然堤防上で縄文時代後期〜晩期後葉の遺構を検出",
-      "縄文時代の土坑や縄文土器・石器など低地利用の痕跡を確認"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=383",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
-    "access": {
-      "info": "現地は市街地（あすと長町周辺）のため遺構見学不可"
     }
   },
   {
@@ -69808,7 +69782,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://www.city.sendai.jp/bunkazai/shise/kyoiku/bunkazai/shise/bunkazai/shise/shibun/yukei/ikoda.html",
+    "url": "https://bunkazai.city.sendai.jp/shiteidb/c02114.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "info": "現地は市街地のため遺構見学不可。仙台市指定有形文化財の出土土偶は仙台市博物館にて保管・展示"
@@ -69839,7 +69813,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・宅地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00133.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "現地は住宅地等のため遺構見学不可。出土資料は仙台市文化財施設等で保管"
@@ -69858,7 +69832,7 @@
     "description": "仙台市太白区秋保町に所在する縄文時代中期の遺跡です。林道工事の際に縄文時代中期（大木8b式期）の「皮袋形土器」が出土したことで広く知られています。動物の皮袋を模したつぶれた壺のような特異な形態と、渦巻や蔓状に貼り付けた粘土紐文様は東北地方でも類例が少なく、宮城県指定有形文化財に指定されて秋保・里センターに常設展示されています。",
     "highlights": [
       "宮城県指定有形文化財「皮袋形土器」（縄文中期・大木8b式）の出土地",
-      "東北地方でも唯一とされる皮袋形の完形土器を出土",
+      "東北地方でも類例が極めて少ない皮袋形の完形土器を出土",
       "実物は秋保・里センター（秋保ふるさと生活ギャラリー）で常設公開"
     ],
     "tags": [
@@ -69866,11 +69840,14 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.sendai.jp/bunkazai/",
+    "url": "https://bunkazai.city.sendai.jp/shiteidb/c02113.html",
     "thumbnail": "/images/survivor-icons/miyagi_2403_uenohara_bagpot.png",
     "access": {
       "info": "現地見学不可。出土した宮城県指定有形文化財「皮袋形土器」は秋保・里センターで常設展示"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2392"
+    ]
   },
   {
     "id": "2404",
@@ -69894,7 +69871,7 @@
       "土製品"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=95",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00095.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "info": "現地は市街地のため遺構見学不可。出土品は仙台市博物館の常設展や仙台市縄文の森広場、東北歴史博物館等で展示・紹介されることがある"
@@ -69925,7 +69902,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・市街地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=330",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00124.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "現地は市街地のため遺構見学不可"
@@ -69978,7 +69955,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=54",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00054.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "現地見学不可。出土資料は仙台市文化財施設等で保管"
@@ -70006,7 +69983,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=55",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00129.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "現地見学不可。宮城県指定有形文化財の出土品は仙台市博物館の常設展等で展示されている"
@@ -70036,7 +70013,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・宅地）",
-    "url": "https://bunkazai.city.sendai.jp/isekidb/detail.php?id=46",
+    "url": "https://bunkazai.city.sendai.jp/isekidb/c00046.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "現地は住宅団地等のため遺構見学不可"
@@ -70064,7 +70041,7 @@
       "指定文化財"
     ],
     "hours": "常時開放（見学自由）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/nishinohama-kaizuka.html",
+    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki15.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_ring.png",
     "access": {
       "train": "JR仙石線「高城町駅」から徒歩約15〜20分",
@@ -70193,8 +70170,8 @@
       "駅チカ",
       "入館無料"
     ],
-    "hours": "9:00〜20:00（休館日：第4月曜を除く月曜・最終木曜・祝日の翌日・年末年始・特別整理期間）",
-    "url": "https://shiomo.jp/",
+    "hours": "9:00〜20:00（休館日：毎週月曜・毎月最終木曜［12月を除く］・国民の祝日［月曜を除く］の翌日・年末年始 / 入館無料）",
+    "url": "https://shiomo.jp/time-ship-shiogama",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR仙石線「本塩釜駅」から徒歩約5分",
@@ -70212,7 +70189,7 @@
     "address": "宮城県塩竈市浦戸桂島字台",
     "lat": 38.33472,
     "lng": 141.095,
-    "copy": "浦戸諸島に原形をとどめる塩竈市指定の環状貝",
+    "copy": "浦戸諸島に原形を残す塩竈市指定の環状貝塚",
     "description": "浦戸諸島の桂島（旧浦戸第二小学校付近）に所在する縄文時代前期〜中期の環状貝塚で、1969年9月18日に塩竈市指定史跡に指定された。浦戸地区に分布する37か所の貝塚のうち船入島貝塚と並び原形をよく留めており、前期の上川名II式や中期の大木式などの縄文土器、石鏃・石匙・石斧、銛や釣針などの骨角器、貝輪・貝刃、タイ類などの魚骨が出土している。",
     "highlights": [
       "1969年指定の塩竈市指定史跡（環状貝塚）",
@@ -70258,7 +70235,10 @@
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "info": "浦戸諸島の無人島（船入島）に所在するため一般の現地見学は困難。出土資料は市内の関係施設で保管・紹介される。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2414"
+    ]
   },
   {
     "id": "2417",
@@ -70314,11 +70294,11 @@
       "入館無料"
     ],
     "hours": "7:00〜20:00（年中無休）",
-    "url": "https://www.miyagi-dourokousha.or.jp/",
+    "url": "https://www.miyagi-dourokousha.or.jp/kasugaparking2.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "car": "E45三陸自動車道（仙台松島道路）下り線 むすび丸春日パーキングエリア内（一般道からの直接入場不可）",
-      "info": "入場無料・予約不要。下り線PA利用者のみ見学可能。近隣3市3町との連携により桂島貝塚や里浜貝塚等の縄文資料を定期入替展示。",
+      "info": "入場無料・予約不要。下り線PA利用者のみ見学可能。近隣3市3町との連携により桂島貝塚や里浜貝塚等の縄文資料を定期入替展示。 ※周辺自治体持ち回りの定期入替展示のため、時期により縄文以外の展示となる場合があります。",
       "rank": "C"
     }
   },
@@ -70343,7 +70323,7 @@
       "土器"
     ],
     "hours": "常時見学可能（屋外散策路・足元注意）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/151153",
+    "url": "https://www.town.rifu.miyagi.jp/kankouguide_1/miruasobu/7852.html",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "train": "JR仙石線「陸前浜田駅」から徒歩約10〜15分",
@@ -70439,7 +70419,10 @@
     "access": {
       "car": "東北自動車道「泉IC」から北へ約10分",
       "info": "現地に公開施設や案内板はない。出土したイノシシ形土製品は富谷市民俗ギャラリーで常設展示。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2421"
+    ]
   },
   {
     "id": "2423",
@@ -70462,7 +70445,7 @@
       "石器"
     ],
     "hours": "9:00〜16:00（休館日：月曜〈祝日は開館〉・祝日の翌日〈土日祝除く〉・年末年始12/28〜1/4）",
-    "url": "https://www.town.taiwa.miyagi.jp/",
+    "url": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/bunkazai/145.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "bus": "大和町町民バス「宮床線」で「原阿佐緒記念館前」下車（月〜土曜運行、日祝・年末年始運休）",
@@ -70519,7 +70502,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（大部分が民有地のため無断立入禁止）",
-    "url": "https://www.town.miyagi-osato.lg.jp/soshiki/shakyo/859.html",
+    "url": "https://www.town.miyagi-osato.lg.jp/soshiki/kaiyou/oomatuzawakaiduka.html",
     "thumbnail": "/images/survivor-icons/landmark_shrine.png",
     "access": {
       "car": "三陸自動車道「松島大郷IC」から北西へ約15分",
@@ -70554,34 +70537,6 @@
     }
   },
   {
-    "id": "2427",
-    "name": "平林B遺跡",
-    "prefecture": "宮城県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "宮城県黒川郡大衡村大衡字平林",
-    "lat": 38.46723,
-    "lng": 140.88008,
-    "copy": "石刃や剥片が出土した大衡村の旧石器時代遺跡",
-    "description": "大衡村中心部近くの丘陵斜面に所在する旧石器時代の遺跡（散布地・包含地）。これまでの調査・採集により石刃や剥片などの旧石器資料が確認されており、1万年以上前の大衡村域における狩猟・移動生活の痕跡を今に伝えている。",
-    "highlights": [
-      "1万年以上前の痕跡を示す旧石器時代の散布地",
-      "石刃や剥片などの旧石器資料を確認",
-      "大衡村大衡字平林の丘陵斜面に立地"
-    ],
-    "tags": [
-      "旧石器",
-      "石器"
-    ],
-    "hours": "現地見学不可（山林・埋蔵文化財包蔵地）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/278185",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
-    "access": {
-      "car": "東北自動車道「大衡IC」から約5分",
-      "info": "現況は山林の埋蔵文化財包蔵地であり、現地に展示・公開施設はない。"
-    }
-  },
-  {
     "id": "2428",
     "name": "岩沼市民図書館 ふるさと展示室",
     "prefecture": "宮城県",
@@ -70602,8 +70557,8 @@
       "土器",
       "体験可"
     ],
-    "hours": "10:00〜17:00（休館日：毎週月曜・祝日の翌日・月末館内整理日・年末年始・特別整理期間）",
-    "url": "https://iwanuma-lib.jp/",
+    "hours": "9:00〜18:00（休館日：毎週月曜［祝日の場合は開館し翌火曜休館］・館内整理日・特別整理期間・12月28日〜1月4日 / 入館無料）",
+    "url": "https://iwanuma-lib.jp/furusato/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR東北本線・常磐線「岩沼駅」東口から徒歩約7分",
@@ -70635,7 +70590,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・医療機関敷地）",
-    "url": "https://www.city.natori.miyagi.jp/soshiki/kyouiku/bunkazai/shoukai/257.html",
+    "url": "https://www.city.natori.miyagi.jp/site/bunkazai/4478.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "train": "JR東北本線「名取駅」から車・バスで約10分",
@@ -70657,11 +70612,11 @@
     "lat": 38.17797,
     "lng": 140.85447,
     "copy": "大木式土器や土偶が出土した前期集落跡",
-    "description": "高舘丘陵東端の箕輪丘陵上に位置し、今熊野神社周辺に広がる東北有数の複合遺跡。縄文時代前期（大木1式など）を中心とする大規模な集落跡が確認され、多数の竪穴住居跡とともに押型文土器（日計式）、大木式土器、土偶や土製耳飾りなどが出土している。後の弥生時代には東北地方で初めて「方形周溝墓」が発見された遺跡としても考古学史に残る。",
+    "description": "高舘丘陵東端の箕輪丘陵上に位置し、今熊野神社周辺に広がる東北有数の複合遺跡。縄文時代前期（大木1式など）を中心とする大規模な集落跡が確認され、多数の竪穴住居跡とともに押型文土器（日計式）、大木式土器、土偶や土製耳飾りなどが出土している。後の古墳時代前期（塩釜式期）には東北地方で初めて「方形周溝墓」が発見された遺跡としても考古学史に残る。",
     "highlights": [
       "縄文時代前期（大木式期）を中心とする多数の竪穴住居跡と大規模集落",
       "刺突文や沈線文を施した板状土偶などの土偶・土製耳飾りの出土",
-      "弥生時代の方形周溝墓が東北地方で初めて確認された重要複合遺跡"
+      "古墳時代前期（塩釜式期）の方形周溝墓が東北地方で初めて確認された重要複合遺跡"
     ],
     "tags": [
       "土器",
@@ -70803,44 +70758,13 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・宅地等）",
-    "url": "https://natori-shiryokan.jp/permanent/",
+    "url": "https://natori-shiryokan.jp/tenji/145/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR東北本線「名取駅」から車で約10分",
       "bus": "名取市乗合バス「なとりん号」愛島線「愛島台」または「愛島塩手」周辺",
       "car": "仙台東部道路「名取IC」から約15分",
       "info": "宅地等のため現地見学不可。複式炉等の出土資料は名取市歴史民俗資料館（ID:292）で紹介。"
-    },
-    "exhibitFacilityIds": [
-      "292"
-    ]
-  },
-  {
-    "id": "2435",
-    "name": "飯野坂東遺跡",
-    "prefecture": "宮城県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "宮城県名取市飯野坂5丁目",
-    "lat": 38.16138,
-    "lng": 140.88144,
-    "copy": "愛島丘陵東麓に広がる縄文からの包含地",
-    "description": "愛島丘陵北東部の丘陵斜面に立地する、縄文時代から弥生時代、古代にかけての遺物包含地（散布地）。表面採集や調査によって縄文土器をはじめ、弥生土器、土師器、勾玉などが確認されている。隣接する丘陵上には後世の国指定史跡・飯野坂古墳群が築かれており、縄文期以降長く人々の足跡が重なった地域であることを示している。",
-    "highlights": [
-      "愛島丘陵北東端の斜面に広がる縄文土器を含む遺物散布地",
-      "縄文から弥生・古墳・古代まで連続する地域居住の痕跡"
-    ],
-    "tags": [
-      "土器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地・丘陵斜面）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/152436",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
-    "access": {
-      "train": "JR東北本線「名取駅」または「館腰駅」から車で約8分",
-      "bus": "名取市乗合バス「なとりん号」愛島線「飯野坂」周辺",
-      "car": "仙台東部道路「名取IC」から約10分",
-      "info": "現地に縄文遺構の公開施設はなし。周辺の出土資料は名取市歴史民俗資料館（ID:292）で展示。"
     },
     "exhibitFacilityIds": [
       "292"
@@ -70867,14 +70791,17 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・農地等）",
-    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/jomon.html",
+    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/historyandculture.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "train": "JR東北本線「岩沼駅」から車で約10分",
       "bus": "岩沼市民バス「北長谷」周辺",
       "car": "仙台東部道路「岩沼IC」から約15分",
       "info": "農地等のため現地見学不可。関連解説や市内考古資料は岩沼市民図書館ふるさと展示室で公開。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2428"
+    ]
   },
   {
     "id": "2437",
@@ -70898,14 +70825,17 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・丘陵斜面）",
-    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/jomon.html",
+    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/historyandculture.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "train": "JR東北本線「岩沼駅」から車で約10分",
       "bus": "岩沼市民バス「小川」下車周辺",
       "car": "仙台東部道路「岩沼IC」から約15分",
       "info": "丘陵斜面のため現地見学不可。関連資料・解説は岩沼市民図書館ふるさと展示室で紹介。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2428"
+    ]
   },
   {
     "id": "2438",
@@ -70929,42 +70859,17 @@
       "装身具"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・山間河川沿い）",
-    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/jomon.html",
+    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/historyandculture.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "train": "JR東北本線「岩沼駅」から車で約15分",
       "bus": "岩沼市民バス「志賀」方面",
       "car": "仙台東部道路「岩沼IC」または東北自動車道「村田IC」から約15〜20分",
       "info": "山間部のため現地見学不可。岩沼の縄文変遷については岩沼市民図書館ふるさと展示室で紹介。"
-    }
-  },
-  {
-    "id": "2439",
-    "name": "台遺跡",
-    "prefecture": "宮城県",
-    "region": "Tohoku",
-    "facilityType": "archive",
-    "address": "宮城県岩沼市南長谷字台",
-    "lat": 38.09648,
-    "lng": 140.84195,
-    "copy": "南長谷の台地縁辺に連なる縄文の散布地",
-    "description": "阿武隈川左岸に近接する岩沼市南長谷の台地・丘陵縁辺部に立地する、縄文時代・弥生時代などの遺物散布地。周辺の北長谷・南長谷一帯には縄文海進期以来の貝塚や集落遺跡が集中しており、発掘調査では縄文・弥生時代の遺物散布が確認されているほか、一帯の調査では古代の竪穴建物跡や大溝などの遺構も見つかっている。",
-    "highlights": [
-      "阿武隈川北岸に近い南長谷の台地縁辺に位置する縄文・弥生時代の散布地",
-      "縄文海進期の遺跡が密集する岩沼西部丘陵群を構成する一遺跡"
-    ],
-    "tags": [
-      "土器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地・農地等）",
-    "url": "https://www.city.iwanuma.miyagi.jp/kanko/rekishi/jomon.html",
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
-    "access": {
-      "train": "JR東北本線「岩沼駅」から車で約10分",
-      "bus": "岩沼市民バス「南長谷」方面",
-      "car": "仙台東部道路「岩沼IC」から約15分",
-      "info": "埋蔵文化財包蔵地のため現地見学不可。市内の出土資料は岩沼市民図書館ふるさと展示室で公開。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2428"
+    ]
   },
   {
     "id": "2440",
