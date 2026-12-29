@@ -18,6 +18,7 @@ const IS_STRICT = process.argv.includes('--strict');
 
 const VALID_TYPES = new Set(['both', 'museum', 'maibun', 'park', 'marker', 'archive']);
 const VALID_ACCESS_RANKS = new Set(['S', 'A', 'B', 'C']);
+const VALID_REGIONS = new Set(['Hokkaido', 'Tohoku', 'Kanto', 'Chubu', 'Kinki', 'ChugokuShikoku', 'KyushuOkinawa']);
 
 const OFFICIAL_TAGS = new Set([
   '土器', '入館無料', '石器', '貝塚', '土偶', '駅チカ', '体験可', '重要文化財',
@@ -40,9 +41,12 @@ const copyMap = new Map();
 for (const f of facs) {
   const tag = `[${f.id} ${f.name}]`;
 
-  // 1. facilityType
+  // 1. facilityType & region
   if (!VALID_TYPES.has(f.facilityType)) {
     errors.push(`${tag} 無効な facilityType: ${f.facilityType}`);
+  }
+  if (!VALID_REGIONS.has(f.region)) {
+    errors.push(`${tag} 無効な region: "${f.region}" (Hokkaido/Tohoku/Kanto/Chubu/Kinki/ChugokuShikoku/KyushuOkinawa のみ)`);
   }
 
   // 2. copy length <= 21 & uniqueness tracking
