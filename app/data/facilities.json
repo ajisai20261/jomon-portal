@@ -73905,14 +73905,14 @@
       "平日のみ"
     ],
     "hours": "9:30〜17:00（土日祝・年末年始休館・要事前予約）",
-    "url": "https://www.city.shibata.lg.jp/shisetsu/kyoiku/1005025.html",
+    "url": "https://www.city.shibata.lg.jp/shisetsu/kyoiku/tenjishitsu/1005025.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
-      "train": "JR羽越本線加治駅から車で約5分",
+      "train": "JR羽越本線「金塚駅」から徒歩約5分",
       "bus": "新発田市コミュニティバス下小中山付近下車",
-      "car": "日本海東北自動車道聖籠新発田ICから車で約20分",
+      "car": "日本海東北自動車道聖籠新発田ICから車で約20分（駐車場15台あり）",
       "info": "開館時間は平日9:30〜17:00（土日祝・年末年始休館）。入館無料。見学には事前に新発田市文化行政課埋蔵文化財係（0254-26-2163 / FAX 0254-26-2352）への事前予約が必要。",
-      "rank": "C"
+      "rank": "B"
     }
   },
   {
@@ -73925,10 +73925,10 @@
     "lat": 37.90353,
     "lng": 139.40417,
     "copy": "注口土器と土偶が出土した山麓のムラ",
-    "description": "新発田市板山地区の山麓に位置する縄文時代後期末〜晩期の集落遺跡。市道造成等に伴う発掘調査で精巧な注口土器や土偶などが出土し、出土品は新発田市指定有形文化財に指定されている。",
+    "description": "新発田市板山地区の山麓に位置する縄文時代後期末〜晩期の集落遺跡。市道造成等に伴う発掘調査で精巧な注口土器や土偶などが出土し、「板山中野遺跡出土品 5個（縄文後期・昭和49年3月30日指定）」が新発田市指定有形文化財（考古資料）に指定されている。",
     "highlights": [
       "縄文時代後期末〜晩期の注口土器や土偶が出土",
-      "出土品は新発田市指定有形文化財に指定"
+      "「板山中野遺跡出土品 5個」が新発田市指定有形文化財（考古資料）に指定"
     ],
     "tags": [
       "指定文化財",
@@ -73936,11 +73936,14 @@
       "土偶"
     ],
     "hours": "現地見学不可（発掘調査後埋め戻し）",
-    "url": "https://sitereports.nabunken.go.jp/22407",
+    "url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/545/r806bunkazaiitirann.pdf",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "info": "発掘調査後は現地非公開。出土品の一部は新発田市加治川展示室で公開されている。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2540"
+    ]
   },
   {
     "id": "2542",
@@ -74006,8 +74009,8 @@
     "region": "Chubu",
     "facilityType": "archive",
     "address": "新潟県胎内市八幡字野地",
-    "lat": 38.02417,
-    "lng": 139.35767,
+    "lat": 38.08694,
+    "lng": 139.3925,
     "copy": "編物敷土坑が残る胎内の低湿地遺跡",
     "description": "胎内川扇状地の低地に立地する縄文時代後期中葉〜晩期前葉の重層遺跡。地下水の豊かな環境により、クリの大型加工材や漆製品、トチノキ・オニグルミのアク抜きや貯蔵に関わるとみられる「編物敷土坑」など、希少な有機質遺物が良好に出土した。",
     "highlights": [
@@ -74023,8 +74026,11 @@
     "url": "https://sitereports.nabunken.go.jp/30871",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
-      "info": "日本海東北自動車道建設に伴い発掘調査された低地遺跡で現地見学不可。"
-    }
+      "info": "日本海東北自動車道建設に伴い発掘調査された低地遺跡で現地見学不可。編物敷土坑は新潟県埋蔵文化財センター常設展示室で公開されている。"
+    },
+    "exhibitFacilityIds": [
+      "206"
+    ]
   },
   {
     "id": "2545",
@@ -74036,10 +74042,10 @@
     "lat": 38.03194,
     "lng": 139.39108,
     "copy": "音色を響かせた縄文前期の土鈴が出土",
-    "description": "縄文時代前期（約6,000年前）を中心とする集落遺跡。掘立柱建物跡などの遺構とともに、振ると音を立てる鶏卵大の希少な「土鈴」を含む出土品110点が出土し、新潟県指定有形文化財（考古資料）に指定されている。",
+    "description": "縄文時代前期（約6,000年前）を中心とする集落遺跡。掘立柱建物跡などの遺構とともに、振ると音を立てる鶏卵大の希少な「土鈴」を含む出土品248点が出土し、2013年に新潟県指定有形文化財（考古資料）に指定されている。",
     "highlights": [
       "振ると音の鳴る縄文時代前期の希少な「土鈴」が出土",
-      "出土品110点が新潟県指定有形文化財に指定"
+      "出土品248点が新潟県指定有形文化財（考古資料）に指定"
     ],
     "tags": [
       "指定文化財",
@@ -74051,7 +74057,10 @@
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "info": "発掘調査後は埋め戻されており現地見学不可。出土品一括は新潟県指定有形文化財。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "720"
+    ]
   },
   {
     "id": "2546",
@@ -74074,7 +74083,7 @@
       "土器"
     ],
     "hours": "要事前予約（胎内市教育委員会へ事前連絡）",
-    "url": "https://www.city.tainai.niigata.jp/kurashi/kyoiku/bunka/shisetsu.html",
+    "url": "https://www.city.tainai.niigata.jp/kurashi/kyoiku/bunkazai/index.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR羽越本線中条駅から車で約8分",
@@ -74122,8 +74131,8 @@
     "address": "新潟県村上市猿沢・檜原",
     "lat": 38.2846,
     "lng": 139.523,
-    "copy": "焼人骨土坑と大型建物が示す縄文祭祀",
-    "description": "高根川右岸の扇状地に立地する縄文時代後期前葉（約4,000年前）の大規模集落・墓跡遺跡。270棟以上の建物跡とともに、軸線上に「焼人骨集積土坑」を伴う「凸」字状の大型掘立柱建物跡が検出され、当時の葬送儀礼を示す重要遺跡として注目されている。",
+    "copy": "270棟超の建物跡と焼人骨土坑の大集落",
+    "description": "高根川右岸の扇状地に立地する縄文時代後期前葉（約4,000年前）の大規模集落遺跡。270棟以上の建物跡とともに、複数人の焼人骨が納められた「焼人骨集積土坑」や大型掘立柱建物跡が検出され、当時の集落構造や葬送のあり方を考える重要遺跡として注目されている。",
     "highlights": [
       "270棟以上の建物跡を検出した縄文時代後期の大規模集落",
       "複数人の焼人骨を納めた「焼人骨集積土坑」と大型掘立柱建物跡"
@@ -74204,10 +74213,10 @@
     "lat": 38.52344,
     "lng": 139.54953,
     "copy": "巻貝形と足形付土製品が語る縄文祈り",
-    "description": "旧山北町の大川右岸段丘上に位置する縄文時代後期後半〜晩期の集落遺跡。1960年・1968年の発掘調査で幼児の足型を押した「足形付土製品」や精巧な「巻貝形土製品」、耳栓などが出土し、国の重要文化財に指定されている。",
+    "description": "旧山北町の大川右岸段丘上に位置する縄文時代後期後半〜晩期の集落遺跡。1960年・1968年の発掘調査で幼児の足型を押した「足形付土製品」や精巧な「巻貝形土製品」（いずれも国の重要文化財）のほか、耳栓などの遺物が出土した。",
     "highlights": [
       "幼児の足型を押した「足形付土製品」や「巻貝形土製品」が出土",
-      "出土品は国の重要文化財に指定"
+      "「足形付土製品」「巻貝形土製品」は国の重要文化財に指定（東京国立博物館蔵）"
     ],
     "tags": [
       "重要文化財",
@@ -74234,7 +74243,7 @@
     "description": "道の駅関川に隣接し、重要文化財「渡邉邸」をイメージした伝統的意匠を持つ関川村の歴史博物館。1万年以上にわたる村の歴史を紹介しており、原始・古代コーナーでは村内で出土した縄文土器や石斧・黒曜石などの石器を展示している。",
     "highlights": [
       "関川村内出土の縄文土器や石斧・黒曜石などの石器を展示",
-      "JR越後下関駅から徒歩約8分・道の駅関川に隣接"
+      "道の駅関川に隣接し村の歴史を通観できる（※JR米坂線は運休中・代行バス運行）"
     ],
     "tags": [
       "土器",
@@ -74242,12 +74251,12 @@
       "黒曜石"
     ],
     "hours": "10:00〜16:00（月曜休館・祝日の場合は翌日、年末年始休）",
-    "url": "https://sekikawa-kankou.com/spot/rekishitomichinoyakata/",
+    "url": "https://sekikawa-kankou.com/highlights/rekishitomichinoyakata/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
-      "train": "JR米坂線越後下関駅から徒歩約8分",
+      "train": "JR米坂線「越後下関駅」から徒歩約8分（※坂町〜今泉駅間は2022年8月豪雨以来運休中・代行バス運行中）",
       "car": "日本海東北自動車道荒川胎内ICから車で約15分",
-      "info": "開館時間10:00〜16:00、月曜休館（祝日の場合は翌日）・年末年始休。入館料：大人300円、小・中・高生150円（20名以上団体割引あり）。駅チカかつ道の駅関川隣接でアクセス良好。",
+      "info": "開館時間10:00〜16:00、月曜休館（祝日の場合は翌日）・年末年始休。入館料：大人300円、小・中・高生150円（20名以上団体割引あり）。道の駅関川隣接。※JR米坂線は長期運休中のため代行バスまたは車利用を推奨。",
       "rank": "B"
     }
   },
@@ -74271,7 +74280,7 @@
       "石器"
     ],
     "hours": "現地見学不可（散布地）",
-    "url": "https://sitereports.nabunken.go.jp/ar/62695",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/62695-%E4%B8%8A%E5%9C%9F%E6%B2%A2%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "散布地であり展示施設等はなく現地見学不可。"
@@ -74296,13 +74305,13 @@
       "土器",
       "石器"
     ],
-    "hours": "10:00〜15:00（季節により休館日変動・冬季は原則土日祝のみ開館）",
-    "url": "https://www.vill.awashimaura.lg.jp/sightseeing/attractions/",
+    "hours": "利用時間・休館日は季節により変動（要事前問い合わせ）",
+    "url": "https://awa-isle.jp/map/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR羽越本線村上駅からタクシーで約15分で岩船港、粟島汽船で粟島港下船後徒歩約5分",
       "car": "（離島のためフェリー利用）日本海東北自動車道神林岩船港ICから岩船港まで車で約5分",
-      "info": "入館料：大人（高校生以上）200円、小・中学生100円、村民無料。開館時間は10:00〜15:00だが、季節により休館日が変動（4〜6・9〜10月水曜休、7〜8月無休、11〜3月は土日祝のみ開館など）するため事前確認推奨（粟島浦村教育委員会：0254-55-2111）。",
+      "info": "入館料：大人（高校生以上）200円、小・中学生100円、村民無料。利用時間や休館日は季節により変動するため、来館前に粟島浦村教育委員会（0254-55-2111）へ要確認。",
       "rank": "C"
     }
   },
@@ -74326,7 +74335,7 @@
       "石器"
     ],
     "hours": "現地見学不可（発掘調査後埋め戻し）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/69878",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/69878-%E8%93%AE%E9%87%8EI%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "発掘調査後は埋め戻されており現地見学不可。"
@@ -74354,13 +74363,13 @@
       "石器"
     ],
     "hours": "現地見学自由（冬季積雪時注意）",
-    "url": "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/373.html",
+    "url": "https://www.town.aga.niigata.jp/agamachi_soshiki/shakai_kyoiku/rekishi_bunkazai/381.html",
     "thumbnail": "/images/survivor-icons/niigata_2556_muroya_cave.png",
     "access": {
       "train": "JR磐越西線「津川駅」から車で約30分",
       "bus": "JR磐越西線津川駅前から上川コミュニティバス（室谷方面）で「室谷」下車すぐ（本数少・要確認）",
       "car": "磐越自動車道「津川IC」から国道49号・県道227号経由で約30分（専用駐車場なし、付近の退避所に配慮）",
-      "info": "県指定・国指定史跡の現地見学自由（冬期は積雪により通行困難・野生動物に注意）。出土品は長岡市立科学博物館と阿賀町郷土資料館で収蔵・展示。",
+      "info": "国指定史跡（1980年指定）の現地見学自由（冬期は積雪により通行困難・野生動物に注意）。出土品は長岡市立科学博物館等で収蔵・展示。",
       "rank": "C"
     },
     "exhibitFacilityIds": [
@@ -74416,7 +74425,7 @@
     "copy": "複式炉から靴形土製品が出土した阿賀の集落",
     "description": "阿賀町（旧・津川町）清川地区に位置する縄文時代中期から後期の大規模な集落遺跡です。発掘調査では多数の竪穴住居跡や縄文土器とともに、縄文時代の囲炉裏である「複式炉」が検出されました。なかでも複式炉内から出土した「靴形土製品」は東日本を中心に数例しか確認されていない極めて珍しい遺物として知られ、阿賀野川上・中流域における阿賀の縄文文化を語る上で欠かせない遺跡となっています。",
     "highlights": [
-      "縄文時代中・後期にかけて営まれた阿賀川流域の大規模集落跡",
+      "縄文時代中・後期にかけて営まれた阿賀野川流域の大規模集落跡",
       "東日本でも極めて珍しい「靴形土製品」が複式炉から出土",
       "阿賀野市と阿賀町の連携企画展等でも注目された代表的遺跡"
     ],
@@ -74487,7 +74496,7 @@
       "土器"
     ],
     "hours": "現地見学不可（発掘調査後道路等として整備）",
-    "url": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/rekishi_bunkazai/3084.html",
+    "url": "https://www.city.agano.niigata.jp/soshiki/shogaigakushuka/rekishi_bunkazai/1/7459.html",
     "thumbnail": "/images/survivor-icons/unique_agano_dobashi_heart_dogu_v3.png",
     "access": {
       "info": "県道新関水原停車場線の土橋交差点周辺で調査され、現地は道路等として整備済み。出土したハート形土偶や焼人骨の資料は「阿賀野市歴史民俗資料館」で公開されています。"
@@ -74565,7 +74574,7 @@
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "museum",
-    "address": "新潟県五泉市村松乙2-1（城跡公園内）",
+    "address": "新潟県五泉市村松城跡1-48（村松城跡公園内）",
     "lat": 37.693,
     "lng": 139.16896,
     "copy": "矢津遺跡の縄文土器を伝える城跡の資料館",
@@ -74579,8 +74588,8 @@
       "土器",
       "石器"
     ],
-    "hours": "10:00〜16:00（休館：毎週木曜・祝日翌日・12/29〜1/3・2月冬期休館）",
-    "url": "https://www.city.gosen.lg.jp",
+    "hours": "10:00〜16:00（休館：毎週木曜〈祝日の場合は翌日〉・12/29〜1/3・2月冬期休館）",
+    "url": "https://www.city.gosen.lg.jp/organization/21/3/828.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR磐越西線「五泉駅」からタクシーで約20分",
@@ -74612,12 +74621,12 @@
       "指定文化財"
     ],
     "hours": "9:00〜22:00（休館：12/29〜1/3・臨時休館日あり）",
-    "url": "https://www.city.gosen.lg.jp",
+    "url": "https://www.city.gosen.lg.jp/organization/21/7/1/1/1795.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "train": "JR磐越西線「北五泉駅」から徒歩約15分、または「五泉駅」から徒歩約17分・車約5分",
       "car": "磐越自動車道「安田IC」から車で約12〜15分（無料駐車場約280台あり）",
-      "info": "開館9:00〜22:00（窓口受付8:30〜17:15）。休館：12/29〜1/3ほか臨時休館日あり。入館・展示見学無料、予約不要。大蔵遺跡の出土遺物を一部常設展示。",
+      "info": "開館9:00〜22:00（窓口受付8:30〜17:15）。休館：12/29〜1/3ほか臨時休館日あり。入館・展示見学無料、予約不要。大蔵遺跡の出土遺物を一部常設展示。（※専業博物館ではなく、複合施設内の一部展示コーナーでの公開）",
       "rank": "A"
     }
   },
@@ -74662,10 +74671,10 @@
     "lat": 37.76456,
     "lng": 138.89016,
     "copy": "旧巻町の歩みと角田山麓の考古資料を収蔵",
-    "description": "旧巻町の消防庁舎を活用し、西蒲区巻地域の歴史・民俗・考古資料を保存・公開する資料館です。角田山麓や周辺の砂丘地帯で育まれた縄文時代からの歴史資料や民俗資料などを紹介しており、地域の暮らしと文化の変遷を辿ることができます（なお、旧巻町域の主要な出土文化財の多くは市合併後に新潟市文化財センター「まいぶんポート」へ移管・収蔵されています）。JR巻駅から徒歩約10分とアクセスも良好です。",
+    "description": "旧巻町の消防庁舎を活用し、西蒲区巻地域の近世・民俗資料（「のぞきからくり」・巻菱湖関係など）を主力に展示・公開する地域資料館です。縄文・考古資料の常設展示は限定的であり、旧巻町域の主要な出土文化財の多くは新潟市文化財センター「まいぶんポート」へ移管・収蔵されています。JR巻駅から徒歩約10分とアクセスは良好です。",
     "highlights": [
-      "旧巻町域の考古・歴史・民俗資料を展示する地域資料館",
-      "角田山麓の豊かな自然とともに歩んだ地域の歴史を紹介",
+      "旧巻町域の近世・民俗資料を中心に地域の歩みを紹介する資料館",
+      "縄文・考古資料の常設展示は限定的（主要出土品はまいぶんポートへ移管）",
       "JR越後線「巻駅」から徒歩約10分の好アクセス"
     ],
     "tags": [
@@ -74673,7 +74682,7 @@
       "土器"
     ],
     "hours": "9:00〜16:30（休館：月曜・祝日翌日・12/28〜1/3）",
-    "url": "https://www.city.niigata.lg.jp/nishikanku/shisetsu/kyodo/maki_kyodo.html",
+    "url": "https://www.city.niigata.lg.jp/nishikan/shisetsu/yoka/bunka/makikyodo.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR越後線「巻駅」から徒歩約10分",
@@ -74692,7 +74701,7 @@
     "lat": 37.85642,
     "lng": 139.09595,
     "copy": "亀田砂丘に暮らした約6000年前の縄文展示",
-    "description": "新潟市江南区文化会館内に設けられた郷土資料館です。「郷土の水と人々のあゆみ」をテーマに常設展示を行っており、「砂丘上で暮らした日々」のコーナーでは約6,000年前（縄文時代前期）に亀田砂丘の小砂丘上で人々が生活を始めた歴史を紹介しています。区内の笹山前遺跡などから発掘された深鉢形土器などの考古資料を無料でじっくり見学できます。",
+    "description": "新潟市江南区文化会館内に設けられた郷土資料館です。「芦沼の世界」や「砂丘上で暮らした日々」などの常設展示コーナーでは、約6,000年前（縄文時代前期）に亀田砂丘の小砂丘上で人々が生活を始めた歴史を紹介しています。区内の笹山前遺跡などから発掘された深鉢形土器などの考古資料を無料でじっくり見学できます。",
     "highlights": [
       "約6,000年前の亀田砂丘での縄文時代の暮らしを紹介する常設展",
       "区内の笹山前遺跡などから出土した深鉢形土器等の考古資料を展示",
@@ -74703,7 +74712,7 @@
       "土器"
     ],
     "hours": "月〜木・土10:00〜19:00、日祝10:00〜17:00（休館：金曜・12/29〜1/3）",
-    "url": "https://www.city.niigata.lg.jp/konan/shisetsu/bunka/kyodo_shiryokan.html",
+    "url": "https://www.city.niigata.lg.jp/konan/shisetsu/yoka/bunka/kounankyodo.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR信越本線「亀田駅」からバス利用（アスパーク亀田下車すぐ）",
@@ -74712,41 +74721,6 @@
       "info": "開館：月〜木・土10:00〜19:00、日祝10:00〜17:00。休館：毎週金曜、12/29〜1/3。入館無料、予約不要。",
       "rank": "A"
     }
-  },
-  {
-    "id": "2568",
-    "name": "緒立遺跡",
-    "prefecture": "新潟県",
-    "region": "Chubu",
-    "facilityType": "marker",
-    "address": "新潟県新潟市西区緒立流通2丁目ほか（緒立八幡宮周辺）",
-    "lat": 37.8594,
-    "lng": 138.98689,
-    "copy": "縄文晩期から古代まで続く県指定史跡の八幡宮",
-    "description": "緒立八幡宮の境内一帯に広がる、縄文時代晩期から中世にかけての新潟県指定史跡（指定名称「緒立遺跡・的場遺跡」）です。1952年に社殿脇から壺形土器が発見されたのを契機に知られ、東北南部の影響を受けた縄文晩期〜弥生前期の「緒立土器」や大型のヒノキ製「網代」などが出土しました。社殿下は古墳時代前期の円墳となっており、境内には遺跡の歴史を伝える説明板が設置されています。",
-    "highlights": [
-      "縄文晩期〜中世に至る複合遺跡として新潟県指定史跡に指定",
-      "緒立八幡宮の境内に解説板が設置され歴史的景観を体感可能",
-      "東北系譜の「緒立土器」や大型の網代が出土（まいぶんポート展示）"
-    ],
-    "tags": [
-      "指定文化財",
-      "土器",
-      "木製品"
-    ],
-    "hours": "現地見学自由（境内常時参拝可）",
-    "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/bunkazai/shiseki/niigata/otate_matoba.html",
-    "thumbnail": "/images/survivor-icons/landmark_shrine.png",
-    "access": {
-      "train": "JR越後線「寺尾駅」または「小針駅」からタクシーで約10〜15分（徒歩は4km以上）",
-      "bus": "新潟交通路線バス黒鳥線「緒立温泉前」下車付近（黒鳥線は土休日運休のため要注意）",
-      "car": "北陸自動車道「新潟西IC」から車で約5〜10分",
-      "info": "新潟県指定史跡（緒立遺跡・的場遺跡）。緒立八幡宮境内に現地説明板あり。出土品は新潟市文化財センター（まいぶんポート）で展示・管理。",
-      "rank": "B"
-    },
-    "exhibitFacilityIds": [
-      "207"
-    ]
   },
   {
     "id": "2569",
@@ -74789,7 +74763,7 @@
     "lat": 37.78829,
     "lng": 138.86845,
     "copy": "砂丘列上の前期標識「布目式土器」の出土地",
-    "description": "越後平野の最も内陸側に位置する砂丘列上に立地し、縄文海進期の暮らしを伝える縄文時代前期前葉の遺跡です。ここから出土した横に何段もループ文を施す尖底の深鉢形土器は、新潟県や東北南部に広がる前期土器編年の基準となる「布目式土器」の標識となりました。出土した尖底深鉢形土器1点は1963年に新潟市指定有形文化財に指定されており、現在は東京国立博物館に所蔵されています。",
+    "description": "越後平野の最も内陸側に位置する砂丘列上に立地し、縄文海進期の暮らしを伝える縄文時代前期前葉の遺跡です。ここから出土した羽状縄文を施す尖底の深鉢形土器は、新潟県や東北南部に広がる前期土器編年の基準となる「布目式土器」の標識となりました。代表的な尖底深鉢形土器は現在、東京国立博物館に所蔵されています。",
     "highlights": [
       "縄文時代前期前葉の編年基準「布目式土器」の標識遺跡",
       "新潟砂丘の内陸列に立地し縄文海進期の環境を示す重要遺跡",
@@ -74834,7 +74808,8 @@
       "info": "角田山麓の高台に広がる遺跡で現地は埋め戻されています。市指定有形文化財の縄文土器12点などの出土品は「新潟市文化財センター（まいぶんポート）」に収蔵・公開されています。"
     },
     "exhibitFacilityIds": [
-      "207"
+      "207",
+      "1034"
     ]
   },
   {
@@ -74847,10 +74822,10 @@
     "lat": 37.79028,
     "lng": 139.13278,
     "copy": "新津丘陵先端に栄えた王冠型土器の拠点集落",
-    "description": "新津丘陵の北端に突き出した台地状の尾根（標高約20m）に立地する、縄文時代中期から後期の拠点集落遺跡です。発掘調査により竪穴住居跡や土坑とともに、火焔型土器や、胴部に縄文を施し口縁部に冠状の装飾をめぐらせた「王冠型土器」がまとまって出土しました。日本遺産「なんだ、コレは！信濃川流域の火焔型土器と雪国の文化」の構成文化財に認定されており、出土品はまいぶんポートで展示されています。",
+    "description": "新津丘陵の北端に突き出した台地状の尾根（標高約20m）に立地する、縄文時代中期から後期の拠点集落遺跡です。発掘調査により竪穴住居跡や土坑とともに、胴部に縄文を施し口縁部に冠状の装飾をめぐらせた貴重な復元個体の「王冠型土器」や火焔型土器が出土しました。「秋葉遺跡出土品（王冠型土器）」は日本遺産構成文化財に認定されており、出土品はまいぶんポートで展示されています。",
     "highlights": [
       "新津丘陵の北端に営まれた縄文中・後期の拠点集落跡",
-      "日本遺産構成文化財に認定された王冠型土器・火焔型土器を出土",
+      "日本遺産構成文化財に認定された貴重な「秋葉遺跡出土品（王冠型土器）」を出土",
       "出土資料は新潟市文化財センター（まいぶんポート）で公開"
     ],
     "tags": [
@@ -74859,7 +74834,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.kaen-heritage.com/ruin/秋葉遺跡",
+    "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/nihonisan/nihon_isan_kaen2017.html",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "現地は宅地化され遺構は地下に保存されています。出土した王冠型土器や火焔型土器は「新潟市文化財センター（まいぶんポート）」で保管・展示されています。"
@@ -74889,7 +74864,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://japan-heritage.bunka.go.jp/ja/cultural_properties/detail/3277",
+    "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1958/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "現地は水田等の沖積地で常設見学設備はありません。天然アスファルト付着土器などの出土品は「新潟市文化財センター（まいぶんポート）」で公開されています。"
@@ -74904,9 +74879,9 @@
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "marker",
-    "address": "新潟県見附市耳取町・名木野町地内",
-    "lat": 37.51001,
-    "lng": 138.91994,
+    "address": "新潟県見附市熱田町・名木野町（字岩沢）",
+    "lat": 37.5075,
+    "lng": 138.92,
     "copy": "三時期のムラが重なる北陸最大級の国史跡",
     "description": "見附市東山丘陵の尾根上（標高約76m）に位置し、2015年に国の史跡に指定された大規模集落跡。同一丘陵上に縄文時代中期中葉の馬蹄形集落、北陸最大級の規模（南北約200m・東西約118m）を誇る後期前葉の環状集落、亀甲形掘立柱建物が並ぶ晩期後葉の集落という3時期の変遷が明瞭に残る極めて貴重な遺跡で、県内最大級のヒスイ製大珠2点や人骨片等が出土している。",
     "highlights": [
@@ -74988,7 +74963,7 @@
       "竪穴住居"
     ],
     "hours": "見学自由（屋外説明板）",
-    "url": "https://www.kaen-heritage.com/ruins/ruins-sa01",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/yoshinoyaiseki/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "train": "JR信越本線「帯織駅」から徒歩約25分（約1.7km）／「東光寺駅」から車で約5分",
@@ -75022,7 +74997,7 @@
       "指定文化財"
     ],
     "hours": "見学自由（屋外説明板）",
-    "url": "https://www.kaen-heritage.com/ruins/ruins-sa02",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/naganoshutsudohin/",
     "thumbnail": "/images/survivor-icons/unique_tsunan_kaen_doki_v2.png",
     "access": {
       "train": "JR信越本線「東三条駅」から越後交通バス利用",
@@ -75037,7 +75012,7 @@
   },
   {
     "id": "2578",
-    "name": "上野原遺跡",
+    "name": "上野原遺跡（三条市）",
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "archive",
@@ -75056,7 +75031,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（出土品は三条市歴史民俗産業資料館等で公開）",
-    "url": "https://www.kaen-heritage.com/ruins/ruins-sa07",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/uenoharaiseki/",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "access": {
       "train": "JR弥彦線「北三条駅」から車で約15分",
@@ -75186,7 +75161,7 @@
       "指定文化財"
     ],
     "hours": "24時間開放（積雪期は利用注意）",
-    "url": "https://sitereports.nabunken.go.jp/16053",
+    "url": "https://www.city.kamo.niigata.jp/shisetsu/list/facility02_04/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "train": "JR信越本線「加茂駅」から加茂市営市民バスまたはタクシー利用",
@@ -75220,7 +75195,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（ダム湖底・周辺／出土品は加茂市民俗資料館で展示）",
-    "url": "https://www.city.kamo.niigata.jp/",
+    "url": "https://www.city.kamo.niigata.jp/docs/30132.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR信越本線「加茂駅」から車で約25分",
@@ -75285,7 +75260,7 @@
       "指定文化財"
     ],
     "hours": "9:00〜16:30（休館日：毎週月曜・祝日の場合は翌平日、年末年始12/29〜1/3）",
-    "url": "https://niigata-kankou.or.jp/spot/detail_9932.html",
+    "url": "https://www.city.tsubame.niigata.jp/soshiki/kyoiku/3/12/10278/1371.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "train": "JR越後線「分水駅」から徒歩約5分",
@@ -75322,7 +75297,10 @@
       "train": "JR越後線「分水駅」から車で約10分",
       "car": "北陸自動車道「三条燕IC」から約25分",
       "info": "埋蔵文化財包蔵地のため現地での遺構見学は不可。市指定文化財「有窓土器」はJR分水駅近くの「燕市分水良寛史料館」で保管・展示。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2585"
+    ]
   },
   {
     "id": "2587",
@@ -75363,23 +75341,23 @@
     "lat": 37.70167,
     "lng": 139.06811,
     "copy": "田上町内の縄文土器や石器を無料公開",
-    "description": "田上町公民館の向かいに建つ町立の民俗資料館。古民具とともに、田上町内の遺跡から出土した縄文土器や石器などの埋蔵文化財出土品を収蔵・展示している。入館無料で町内の縄文文化に触れられる施設だが、普段は施錠されているため、見学時は田上町交流会館への事前申し出が必要。",
+    "description": "田上町立の民俗資料館。古民具とともに、田上町内の遺跡から出土した縄文土器や石器などの埋蔵文化財出土品を収蔵・展示している。入館無料で町内の縄文文化に触れられる施設だが、普段は施錠されているため、見学時は田上町交流会館（0256-47-1201）への事前連絡・解錠依頼が必要。",
     "highlights": [
       "田上町内の遺跡から出土した縄文土器・石器を地域の民具とともに展示",
-      "入館無料で公開（見学時は向かいの田上町交流会館へ解錠申込が必要）"
+      "入館無料で公開（見学時は田上町交流会館への事前連絡・解錠依頼が必要）"
     ],
     "tags": [
       "入館無料",
       "要予約",
       "土器"
     ],
-    "hours": "9:00〜16:00（年末年始12/29〜1/3休館・普段施錠のため田上町交流会館へ要申込）",
-    "url": "https://www.town.tagami.niigata.jp/kurashi/kosodate_kyoiku/shogai_gakushu/shisetsu_annai/minzoku_shiryokan.html",
+    "hours": "9:00〜16:00（年末年始12/29〜1/3休館・普段施錠のため田上町交流会館へ事前連絡・解錠依頼が必要）",
+    "url": "https://www.town.tagami.niigata.jp/shisetsu/list/f028/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR信越本線「羽生田駅」から徒歩約15分／「田上駅」から徒歩約25分",
       "car": "北陸自動車道「三条燕IC」から約25分",
-      "info": "入館無料。普段は施錠されているため、見学希望時は道路を挟んで向かい側の「田上町交流会館」（0256-47-1201／火曜、日曜・祝日の17時以降、年末年始休館）へ申し出て解錠を依頼する必要がある。",
+      "info": "入館無料。普段は施錠されているため、見学希望時は別地点の「田上町交流会館」（0256-47-1201）へ事前連絡し解錠を依頼する必要がある（最新の開館・解錠運用は事前確認推奨）。",
       "rank": "B"
     }
   },
@@ -75421,10 +75399,10 @@
     "lat": 37.74417,
     "lng": 139.06944,
     "copy": "土笛や石棒が出土した縄文中〜晩期遺跡",
-    "description": "新潟経営大学の建設に伴い発掘調査が実施された縄文時代中期から晩期にかけての遺跡。調査では多量の縄文土器とともに、祭祀や音具として注目される土笛、石棒、サヌカイト製の磨製石器などが出土し、田上町域の縄文社会と精神文化を伝える資料が記録されている。",
+    "description": "新潟経営大学の建設に伴い発掘調査が実施された縄文時代中期から晩期（特に後期後葉の拠点集落）にかけての遺跡。調査では多量の縄文土器とともに、祭祀や音具として注目される土笛や完形例を含む成興野型石棒などが出土し、田上町域の縄文社会と精神文化を伝える資料が記録されている。",
     "highlights": [
-      "音具・祭祀具と考えられる土笛や石棒が出土した縄文中〜晩期遺跡",
-      "サヌカイト製磨製石器など石材の流通を示す遺物を確認"
+      "音具・祭祀具と考えられる土笛や完形例の成興野型石棒が出土",
+      "新潟経営大学建設に伴う調査で確認された縄文後期後葉の拠点集落"
     ],
     "tags": [
       "土製品",
@@ -75446,7 +75424,7 @@
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "park",
-    "address": "新潟県西蒲原郡弥彦村大字境江字清水尻・大字麓字尻附",
+    "address": "新潟県西蒲原郡弥彦村大字境江字清水尻・大字麓字尻付",
     "lat": 37.6738,
     "lng": 138.82638,
     "copy": "石鏃の伝説が残る弥彦村指定の史跡公園",
@@ -75462,7 +75440,7 @@
       "指定文化財"
     ],
     "hours": "見学自由（屋外史跡公園）",
-    "url": "https://www.vill.yahiko.niigata.jp/",
+    "url": "https://www.vill.yahiko.niigata.jp/culture/?content=575",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "train": "JR弥彦線「矢作駅」から徒歩約35分／「弥彦駅」から車で約10分",
@@ -75500,42 +75478,6 @@
     }
   },
   {
-    "id": "2593",
-    "name": "藤橋遺跡",
-    "prefecture": "新潟県",
-    "region": "Chubu",
-    "facilityType": "park",
-    "address": "新潟県長岡市西津町4157-1付近",
-    "lat": 37.42806,
-    "lng": 138.78222,
-    "copy": "ヒスイ玉作が盛んだった国指定史跡",
-    "description": "信濃川左岸の河岸段丘最下段に位置する縄文時代後期から晩期の大規模な集落跡で、1978年（昭和53年）に国の史跡に指定されています。ヒスイや滑石を加工して勾玉や丸玉などを作っていた「玉つくりのムラ」として知られ、縄文時代では珍しい高床式掘立柱建物の柱穴跡も多数検出されました。現地は史跡公園「藤橋歴史の広場」として整備され、遺構や復元住居を体感できます。",
-    "highlights": [
-      "縄文時代晩期のヒスイ・滑石製玉作りの拠点集落",
-      "多数の高床式掘立柱建物跡と復元された縄文の家",
-      "越後・会津地域の標式となる「藤橋式土器」が出土"
-    ],
-    "tags": [
-      "指定文化財",
-      "竪穴住居",
-      "装身具"
-    ],
-    "hours": "公園内自由見学（付設の遺構展示館・ふじはし歴史館は9:00〜17:00、月曜・12月1日〜3月31日休館）",
-    "url": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/fujihasi.html",
-    "thumbnail": "/images/survivor-icons/landmark_jade_workshop.png",
-    "access": {
-      "train": "JR信越本線「長岡駅」から路線バスまたは車で約20分",
-      "bus": "JR長岡駅大手口7番線からニュータウン・県立歴史博物館行きバスで約25分「技大前」下車徒歩約5分、または大手口3番線小国行き「富岡」下車徒歩約5分",
-      "car": "関越自動車道「長岡IC」から約5分",
-      "info": "史跡公園は入場無料（ふじはし歴史館・遺構展示館は月曜および12月1日〜3月31日冬期休館）。無料駐車場約40〜50台完備。",
-      "rank": "B"
-    },
-    "exhibitFacilityIds": [
-      "383",
-      "007"
-    ]
-  },
-  {
     "id": "2594",
     "name": "荒屋遺跡",
     "prefecture": "新潟県",
@@ -75557,7 +75499,7 @@
       "石器"
     ],
     "hours": "現地見学自由（解説案内板・石碑あり）",
-    "url": "https://www.city.nagaoka.niigata.jp/kankou/area/kawaguchi/rekishi/araya.html",
+    "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/shiseki/kawa-araya.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "train": "JR上越線「越後川口駅」から徒歩約15分（約1km）またはタクシーで約5分",
@@ -75591,7 +75533,7 @@
       "指定文化財"
     ],
     "hours": "現地見学自由（クルミの木・解説板あり）",
-    "url": "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1356799049444.html",
+    "url": "https://www.pref.niigata.lg.jp/sec/nagaoka_kikaku/1204737362527.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "JR信越本線「長岡駅」からバスまたは車で約30分",
@@ -75599,7 +75541,11 @@
       "car": "関越自動車道「長岡IC」または北陸自動車道「長岡北スマートIC」から約10〜15分",
       "info": "黒川ほとり・根立寺周辺に解説板および「根立遺跡のクルミの木（市指定天然記念物）」あり。専用大型駐車場なし。",
       "rank": "B"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2602",
+      "378"
+    ]
   },
   {
     "id": "2596",
@@ -75623,7 +75569,7 @@
       "竪穴住居"
     ],
     "hours": "境内見学自由（日中時間帯の参拝マナー厳守）",
-    "url": "https://www.city.nagaoka.niigata.jp/shisei/gappeijoho/nagaoka-yoita/yoita-ayumi.html",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/%E5%BE%B3%E6%98%8C%E5%AF%BA%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/landmark_shrine.png",
     "access": {
       "train": "JR越後線「小島谷駅」から車で約15分、またはJR長岡駅からバス利用",
@@ -75631,7 +75577,10 @@
       "car": "北陸自動車道「中之島見附IC」から約25分、または「長岡北スマートIC」から約15分",
       "info": "縄文遺跡のあるお寺（徳昌寺境内）に所在。境内に専用駐車場がないため、近隣の「与板支所」や「まちの駅よいた」等の駐車場を利用。",
       "rank": "B"
-    }
+    },
+    "exhibitFacilityIds": [
+      "047"
+    ]
   },
   {
     "id": "2597",
@@ -75655,7 +75604,7 @@
       "土製品"
     ],
     "hours": "現地見学不可（大部分が三島野球場整備により消滅、一部史跡残存）",
-    "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/shiseki/sengokuhara.html",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/%E5%8D%83%E7%9F%B3%E5%8E%9F%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "遺跡の大部分は三島野球場（運動広場）の建設に伴い消滅し、周辺の一部が市指定史跡として残存。出土品は長岡市馬高縄文館で見学可能。"
@@ -75686,7 +75635,7 @@
       "石器"
     ],
     "hours": "現地見学不可（発掘調査後に埋戻し・消滅、出土品は馬高縄文館で公開）",
-    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story/026/#property",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/%E5%B2%A9%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "発掘調査後に関越自動車道土取工事等で消滅・埋戻しされ、現地に公開施設なし。主要な出土品は長岡市馬高縄文館で展示。"
@@ -75717,7 +75666,7 @@
       "土偶"
     ],
     "hours": "現地見学不可（発掘調査後は埋戻し、農地・民有地のため立入不可）",
-    "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/shiseki/tochikura.html",
+    "url": "https://www.city.nagaoka.niigata.jp/kankou/rekishi/shiseki/tochi-iseki.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "info": "現地は農地・段丘上であり観光用の整備施設や常設大型案内板はない。出土品は長岡市指定文化財および日本遺産構成文化財で、一部資料は馬高縄文館等で紹介。"
@@ -75748,11 +75697,14 @@
       "石器"
     ],
     "hours": "現地見学不可（遺構保存のため公開設備なし、出土品は三島郷土資料館へ）",
-    "url": "https://www.kaen-heritage.com/?p=6292",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/%E9%96%80%E3%81%AE%E6%B2%A2%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "現地は山麓の集落・農地周辺で公開遺構なし。出土した市指定文化財の火焔型土器などは長岡市三島郷土資料館で展示。"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2602"
+    ]
   },
   {
     "id": "2601",
@@ -75775,7 +75727,7 @@
       "土器"
     ],
     "hours": "現地見学不可（農地・丘陵地のため公開施設なし、出土品は馬高縄文館へ）",
-    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story/026/#property",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/%E5%B1%B1%E4%B8%8B%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "現地は丘陵地・農地等で公開整備なし。出土した出現期の火焔型土器等は長岡市馬高縄文館で保管・展示。"
@@ -75805,7 +75757,7 @@
       "火焔型土器",
       "石器"
     ],
-    "hours": "9:00〜17:00（休館日：毎週月曜・12月28日〜1月4日）",
+    "hours": "9:00〜16:30（休館日：毎週月曜・12月28日〜1月4日）",
     "url": "https://www.city.nagaoka.niigata.jp/kankou/miru/siryou/m-kyoudo.html",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
@@ -75829,7 +75781,7 @@
     "description": "越路地域の遺跡から発掘された考古資料や民具・農具などを展示する無料の郷土資料館です。旧石器時代末期から縄文時代草創期（約1万2千年前）にかけての神子柴型石斧とされる「山屋の局部磨製石斧」（最大長約25cm）をはじめ、越路地域で出土した縄文時代の土器や石器類を見学できます。来迎寺駅から徒歩約10分と駅チカですが午前中のみの開館です。",
     "highlights": [
       "越路・山屋地区出土の大型「局部磨製石斧」（神子柴型石斧）を収蔵展示",
-      "越路地域の各遺跡から出土した縄文土器・石器や県指定文化財資料を紹介",
+      "越路地域の縄文土器・石器や県指定文化財「高麗白磁四耳壺」（中世資料）も紹介",
       "JR来迎寺駅から徒歩約10分・入館無料（4〜11月の午前中のみ開館）"
     ],
     "tags": [
@@ -75838,7 +75790,7 @@
       "石器"
     ],
     "hours": "9:00〜12:00（4月1日〜11月30日の月〜土曜のみ開館／日曜・祝日・12月1日〜3月31日冬期休館）",
-    "url": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/k-kyoudo.html",
+    "url": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/k-kyodo.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "train": "JR信越本線「来迎寺駅」から徒歩約10分",
@@ -75846,37 +75798,6 @@
       "car": "関越自動車道「長岡南越路スマートIC」から約5分、または「長岡IC」から約16分",
       "info": "入館無料・予約不要。ただし開館は4月1日〜11月30日の月〜土曜9:00〜12:00（午前のみ・日曜祝日および12月1日〜3月31日は冬期休館）。無料駐車場15台あり。",
       "rank": "S"
-    }
-  },
-  {
-    "id": "2604",
-    "name": "与板歴史民俗資料館（兼続お船ミュージアム）",
-    "prefecture": "新潟県",
-    "region": "Chubu",
-    "facilityType": "museum",
-    "address": "新潟県長岡市与板町与板乙4356",
-    "lat": 37.54021,
-    "lng": 138.81423,
-    "copy": "与板の城下町史と縄文土器を伝える館",
-    "description": "直江兼続ゆかりの資料や与板藩の歴史・民俗・美術資料を幅広く展示するミュージアムです。中世・近世の武家資料だけでなく、与板地域内の徳昌寺遺跡などから出土した縄文時代の土器や石器類も考古資料として紹介・収蔵されており、信濃川左岸の三島丘陵における古代以前からの長い歴史の歩みをたどることができます。",
-    "highlights": [
-      "徳昌寺遺跡など与板地域で出土した縄文土器・考古資料を紹介",
-      "直江兼続関連資料や与板町域の歴史・民俗資料を総合展示",
-      "徳昌寺遺跡から徒歩圏内に位置しあわせての周遊見学が可能"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "hours": "9:00〜17:00（入館は16:30まで／休館日：毎週月曜・12月28日〜1月4日）",
-    "url": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/y-minzoku.html",
-    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
-    "access": {
-      "train": "JR越後線「小島谷駅」から車で約20分、または長岡駅からバス利用",
-      "bus": "JR長岡駅大手口12番線から「坂井町」「大野積」「与板警察署前」「小島谷駅前」行きで約35〜40分「与板仲町」下車徒歩約7分",
-      "car": "北陸自動車道「長岡北スマートIC」から約10分、「中之島見附IC」から約15分",
-      "info": "入館料：大人300円・小中学生150円（未就学児無料、10名以上団体割引あり）。予約不要。無料駐車場約20台あり。",
-      "rank": "B"
     }
   },
   {
@@ -75901,7 +75822,7 @@
       "石器"
     ],
     "hours": "現地見学自由（解説案内板あり）",
-    "url": "https://www.city.ojiya.niigata.jp/soshiki/shogaigakushu/2772.html",
+    "url": "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/shimizunoueiseki.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "train": "JR上越線「小千谷駅」または「越後滝谷駅」から車・タクシーで約10分",
@@ -75936,7 +75857,7 @@
       "土器"
     ],
     "hours": "現地見学自由（標柱・解説板あり／冬期積雪時はアクセス注意）",
-    "url": "https://www.city.ojiya.niigata.jp/soshiki/shogaigakushu/2775.html",
+    "url": "https://www.city.ojiya.niigata.jp/soshiki/nigiwai/odairaiseki.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "access": {
       "train": "JR上越線「小千谷駅」または「越後岩沢駅」から車で約15分",
@@ -75970,7 +75891,7 @@
       "黒曜石"
     ],
     "hours": "現地見学不可（発掘調査後は埋戻し、資料は「ホントカ。」で紹介）",
-    "url": "https://hontoka.city.ojiya.niigata.jp/c7367M",
+    "url": "https://hontoka.city.ojiya.niigata.jp/archive-000013",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "現地は段丘上の農地・山林周辺で公開施設なし。調査記録・関連展示は小千谷市「ホントカ。」（常設展示・デジタル展示）で確認可能。"
@@ -76000,7 +75921,7 @@
       "土器"
     ],
     "hours": "現地見学不可（農地・丘陵地のため公開施設なし、出土品は県立歴史博物館へ）",
-    "url": "https://online.bunka.go.jp/heritages/detail/136291",
+    "url": "https://online.bunka.go.jp/heritages/detail/657693",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "現地は丘陵地・農地周辺で公開遺構なし。出土した王冠型土器や深鉢形土器は新潟県立歴史博物館に収蔵・展示。"
@@ -76019,22 +75940,21 @@
     "lat": 37.51593,
     "lng": 138.70186,
     "copy": "出雲崎で最古級に知られる縄文後期の地",
-    "description": "出雲崎町の稲川地区（島崎川水系周辺）に所在し、町内で最も古くから存在が知られている縄文時代の遺跡です。縄文時代後期を中心とした土器や石器が多数出土しており、出土品は出雲崎町指定文化財（考古資料）に位置づけられています。日本海沿岸に近い丘陵・流域部における縄文後期の生業と文化を示す町内屈指の考古学的拠点です。",
+    "description": "出雲崎町の稲川地区（島崎川水系周辺）に所在し、町内で最も古くから存在が知られている縄文時代の遺跡です。縄文時代後期を中心とした土器や石器が多数出土しており、日本海沿岸に近い丘陵・流域部における縄文後期の生業と文化を示す町内屈指の考古学的拠点です。",
     "highlights": [
       "出雲崎町内で最も古くから知られる縄文時代後期の遺跡",
-      "出土した縄文土器・石器等は出雲崎町指定文化財（考古資料）",
-      "「出雲崎の宝もの」に掲載された日本海側地域の貴重な縄文遺跡"
+      "縄文時代後期を中心とした土器・石器が多数出土",
+      "『出雲崎の宝もの』で紹介されている日本海側地域の貴重な縄文遺跡"
     ],
     "tags": [
-      "指定文化財",
       "土器",
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・農地周辺のため公開設備なし）",
-    "url": "https://www.town.izumozaki.niigata.jp/life/shogai/kyoiku/takara_sassi.html",
+    "url": "https://www.town.izumozaki.niigata.jp/_files/00017978/takara_pf2.pdf",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
-      "info": "現地は稲川地区の集落・農地周辺で公開施設なし。出土品は出雲崎町指定文化財（考古資料）として登録されている。"
+      "info": "現地は稲川地区の集落・農地周辺で公開施設なし。"
     }
   },
   {
@@ -76058,7 +75978,7 @@
       "竪穴住居",
       "土器"
     ],
-    "hours": "9:00〜17:00（最終入館16:30）／休館日：毎週水曜日（祝日の場合は翌日、8月・年末年始は無休期間あり）",
+    "hours": "9:00〜17:00（最終入館16:30）／休館日：毎週水曜日（祝日の場合は翌日、年末年始も開館〈水曜定休の場合あり〉）",
     "url": "https://www.e-yuzawa.gr.jp/yukigunikan/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
@@ -76096,7 +76016,10 @@
     "access": {
       "train": "JR上越線 越後湯沢駅より車で約5分（現地見学不可）",
       "info": "現地は調査後の記録保存地。関連の敷石住居跡展示は湯沢町歴史民俗資料館「雪国館」で公開"
-    }
+    },
+    "exhibitFacilityIds": [
+      "2610"
+    ]
   },
   {
     "id": "2612",
@@ -76176,7 +76099,7 @@
       "石器"
     ],
     "hours": "9:00〜17:00／休館日：毎週月曜日（月曜日が祝日の場合は翌日）",
-    "url": "https://www.city.minamiuonuma.niigata.jp/docs/2022051300057.html",
+    "url": "https://www.city.minamiuonuma.niigata.jp/docs/884.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
       "train": "JR上越新幹線・上越線 浦佐駅東口より徒歩約14分",
@@ -76300,7 +76223,7 @@
       "土器",
       "石器"
     ],
-    "hours": "現地見学不可（山中洞窟遺跡のため通常非公開・記録保存）",
+    "hours": "現地見学不可（山中洞窟遺跡のため通常非公開・現地保存・調査継続中）",
     "url": "https://sitereports.nabunken.go.jp/141635",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
@@ -76397,7 +76320,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（発掘調査後の記録保存地）",
-    "url": "https://www.city.uonuma.lg.jp/site/bunkazai/",
+    "url": "https://www.city.uonuma.lg.jp/page/2583.html",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "train": "JR只見線 藪神駅周辺から車で約5分（現地見学不可）",
@@ -76429,7 +76352,7 @@
       "竪穴住居"
     ],
     "hours": "現地見学不可（発掘調査後の記録保存地）",
-    "url": "https://www.city.uonuma.lg.jp/site/bunkazai/",
+    "url": "https://sitereports.nabunken.go.jp/ja/38707",
     "thumbnail": "/images/survivor-icons/unique_tsunan_kaen_doki_v2.png",
     "access": {
       "train": "JR只見線 小平尾駅または藪神駅周辺（現地見学不可）",
@@ -76445,7 +76368,7 @@
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "archive",
-    "address": "新潟県魚沼市根小屋字清水上5223ほか",
+    "address": "新潟県魚沼市根小屋字清水上5233ほか",
     "lat": 37.25556,
     "lng": 138.92583,
     "copy": "関越道調査で解明された大規模な環状集落跡",
@@ -76461,7 +76384,7 @@
       "石器"
     ],
     "hours": "現地見学不可（関越自動車道建設に伴う発掘調査後の記録保存地）",
-    "url": "https://sitereports.nabunken.go.jp/33203",
+    "url": "https://sitereports.nabunken.go.jp/ja/28667",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "train": "JR上越線 越後堀之内駅より車で約5分（現地見学不可）",
@@ -76512,7 +76435,7 @@
     "lat": 37.15867,
     "lng": 138.78042,
     "copy": "国宝・火焔型土器が眠った縄文の里広場",
-    "description": "信濃川中流域の河岸段丘上に営まれた縄文時代中期〜後期の集落跡で、十日町市指定史跡として「笹山遺跡広場」に整備されている。1980年からの発掘調査で出土した火焔型土器「縄文雪焔」や王冠型土器など928点は、1999年に縄文土器として全国初の国宝に指定された。現地には復元竪穴住居2棟や出土モニュメントがあり、毎年6月には「笹山じょうもん市」が開催される。",
+    "description": "信濃川中流域の河岸段丘上に営まれた縄文時代中期〜後期の集落跡で、十日町市指定史跡として「笹山遺跡広場」に整備されている。1980年からの発掘調査で出土した火焔型土器「縄文雪炎」や王冠型土器など928点は、1999年に縄文土器として全国初の国宝に指定された。現地には復元竪穴住居2棟や出土モニュメントがあり、毎年6月には「笹山じょうもん市」が開催される。",
     "highlights": [
       "十日町市指定史跡として整備され、復元竪穴住居2棟と出土モニュメントを見学可能",
       "縄文土器として国内初の国宝指定を受けた火焔型土器群（計928点）の出土地",
@@ -76524,13 +76447,13 @@
       "国宝"
     ],
     "hours": "常時見学可（積雪期は見学不可の場合あり）",
-    "url": "https://www.tokamachi-museum.jp/archives/sasayama-ruins/",
+    "url": "https://www.tokamachi-museum.jp/archives/ruins02/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "train": "JR飯山線 魚沼中条駅から徒歩約25分／JR・北越急行 十日町駅から車で約10分",
       "bus": "十日町駅周辺から路線バス・タクシー利用",
       "car": "関越自動車道 六日町ICから車で約25分（無料駐車場あり）",
-      "info": "遺跡広場・復元竪穴住居の見学は無料・予約不要。出土した国宝の火焔型土器群は十日町市博物館（046）で常設展示。",
+      "info": "遺跡広場・復元竪穴住居の見学は無料・予約不要。出土した国宝の火焔型土器群は十日町市博物館で常設展示。",
       "rank": "B"
     },
     "exhibitFacilityIds": [
@@ -76559,7 +76482,7 @@
       "体験可"
     ],
     "hours": "通常非公開（要予約のガイドツアー・体験プログラム・イベント開催時のみ開館）",
-    "url": "https://www.city.tokamachi.lg.jp/kanko/kankospot/4/1/2202.html",
+    "url": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/bunkazaika/2/gyomu/1455165573216.html",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "train": "JR飯山線 魚沼中条駅から徒歩約25分／十日町駅から車で約10分",
@@ -76594,7 +76517,7 @@
       "土器"
     ],
     "hours": "屋外見学自由（現地周辺に案内看板・石碑あり）",
-    "url": "https://www.tokamachi-museum.jp/archives/ruins/",
+    "url": "https://www.tokamachi-museum.jp/archives/ruins01/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "train": "JR飯山線 下条駅から徒歩約20分",
@@ -76629,7 +76552,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（圃場整備後農地・出土品は十日町市博物館に収蔵）",
-    "url": "https://www.tokamachi-museum.jp/archives/habagami-ruins/",
+    "url": "https://www.tokamachi-museum.jp/archives/ruins06/",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "info": "現地は圃場整備により農地となっており遺構の見学は不可。十日町市指定文化財の出土品は十日町市博物館（046）で収蔵・展示されている。"
@@ -76648,10 +76571,10 @@
     "lat": 37.05139,
     "lng": 138.6847,
     "copy": "草創期土器の変遷を伝える国史跡の河岸遺跡",
-    "description": "信濃川と支流・清津川の合流点付近に位置し、隣接地・津南町側の本ノ木遺跡や隣接する壬遺跡とともに国指定史跡「本ノ木・田沢遺跡群」（2019年指定）を構成する縄文時代草創期の遺跡。河川の自然堤防上の微高地に営まれ、隆起線文土器、爪形文土器、押圧縄文土器などが豊富に出土しており、田沢遺跡出土品152点は新潟県指定有形文化財となっている。",
+    "description": "信濃川と支流・清津川の合流点付近に位置し、隣接する津南町側の本ノ木遺跡や壬遺跡とともに国指定史跡「本ノ木・田沢遺跡群」（2019年指定）を構成する縄文時代草創期の遺跡。河川の自然堤防上の微高地に営まれ、隆起線文土器、爪形文土器、押圧縄文土器などが豊富に出土しており、田沢遺跡出土品152点は十日町市指定有形文化財（考古資料）に指定されている。",
     "highlights": [
       "2019年に国指定史跡となった「本ノ木・田沢遺跡群」を構成する縄文草創期の主要遺跡",
-      "隆起線文・爪形文・押圧縄文など草創期土器群が出土し「田沢遺跡出土品」は県指定文化財",
+      "隆起線文・爪形文・押圧縄文など草創期土器群が出土し「田沢遺跡出土品152点」は十日町市指定有形文化財",
       "晩氷期の気候変動期における河川沿いへの環境適応と定住化初期の営みを解明"
     ],
     "tags": [
@@ -76660,10 +76583,10 @@
       "石器"
     ],
     "hours": "現地見学不可（遺構は地中保存・出土品は十日町市博物館等に収蔵）",
-    "url": "https://www.tokamachi-museum.jp/archives/motonoki-tazawa/",
+    "url": "https://www.tokamachi-museum.jp/archives/bunka029/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
-      "info": "JR飯山線 越後田沢駅から清津川合流点方面に位置する地中保存の国史跡。出土品は十日町市博物館（046）等に収蔵。"
+      "info": "JR飯山線 越後田沢駅から清津川合流点方面に位置する地中保存の国史跡。出土品は十日町市博物館等に収蔵。"
     },
     "exhibitFacilityIds": [
       "046"
@@ -76691,10 +76614,10 @@
       "石器"
     ],
     "hours": "現地見学不可（遺構は地中保存・関連資料は十日町市博物館等に収蔵）",
-    "url": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai/bunkazai/1/1/1815.html",
+    "url": "https://www.city.tokamachi.lg.jp/soshiki/kyoikuiinkai_bunkasportsbu/bunkazaika/2/gyomu/1590979872180.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
-      "info": "田沢遺跡に隣接し、JR飯山線 越後田沢駅周辺に位置する地中保存の国史跡。関連資料は十日町市博物館（046）等に収蔵。"
+      "info": "田沢遺跡に隣接し、JR飯山線 越後田沢駅周辺に位置する地中保存の国史跡。関連資料は十日町市博物館（046）等に収蔵。（※主要出土品の一部は國學院大學博物館等にも収蔵）"
     },
     "exhibitFacilityIds": [
       "046"
@@ -76702,7 +76625,7 @@
   },
   {
     "id": "2631",
-    "name": "干溝遺跡（千溝遺跡）",
+    "name": "干溝遺跡",
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "archive",
@@ -76710,9 +76633,9 @@
     "lat": 37.05731,
     "lng": 138.69101,
     "copy": "県内唯一の完全復元・草創期隆起線文土器",
-    "description": "旧石器時代終末期から縄文時代草創期・中期、弥生・古墳初頭まで続く複合遺跡（別称：千溝遺跡）。ここから出土した縄文時代草創期の深鉢形土器「干溝遺跡出土隆起線文土器」は、新潟県内で唯一全体の器形を復元できた極めて貴重な資料であり、十日町市指定有形文化財に指定されている。",
+    "description": "旧石器時代終末期から縄文時代草創期〜後期、弥生・古墳初頭まで続く複合遺跡。ここから出土した縄文時代草創期の深鉢形土器「干溝遺跡出土隆起線文土器」は、新潟県内で唯一全体の器形を復元できた極めて貴重な資料であり、十日町市指定有形文化財に指定されている。",
     "highlights": [
-      "旧石器終末から縄文草創期〜中期まで長期間の人類活動が確認された複合遺跡",
+      "旧石器終末から縄文草創期〜後期まで長期間の人類活動が確認された複合遺跡",
       "新潟県内で唯一全体の器形が復元された草創期「隆起線文土器」が出土",
       "「干溝遺跡出土隆起線文土器」は十日町市指定有形文化財に指定され博物館で収蔵公開"
     ],
@@ -76722,10 +76645,10 @@
       "石器"
     ],
     "hours": "現地見学不可（出土品は十日町市博物館に収蔵）",
-    "url": "https://www.tokamachi-museum.jp/archives/ruins/",
+    "url": "https://www.tokamachi-museum.jp/archives/bunka_shi054/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
-      "info": "JR飯山線 越後田沢駅周辺に位置。市指定文化財の隆起線文土器は十日町市博物館（046）に収蔵・展示。"
+      "info": "JR飯山線 越後田沢駅周辺に位置。市指定文化財の隆起線文土器は十日町市博物館に収蔵・展示。"
     },
     "exhibitFacilityIds": [
       "046"
@@ -76733,7 +76656,7 @@
   },
   {
     "id": "2632",
-    "name": "樽沢開田遺跡（樽沢遺跡）",
+    "name": "樽沢開田遺跡",
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "archive",
@@ -76753,7 +76676,7 @@
       "漆器"
     ],
     "hours": "現地見学不可（配石遺構は現地盛土保存・出土品は十日町市博物館に収蔵）",
-    "url": "https://www.tokamachi-museum.jp/archives/ruins/",
+    "url": "https://www.tokamachi-museum.jp/archives/bunka_shi056/",
     "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "access": {
       "info": "信濃川左岸・旧川西町の圃場内に盛土保存されており現地見学は不可。市指定文化財の出土品98点は十日町市博物館（046）に収蔵。"
@@ -76784,7 +76707,7 @@
       "竪穴住居"
     ],
     "hours": "屋外見学自由（現地に解説板あり・積雪期は通行注意）",
-    "url": "https://naeba-geo.org/culture/okinohara-iseki/",
+    "url": "https://naeba-geo.org/okinohara_iseki",
     "thumbnail": "/images/survivor-icons/unique_tsunan_kaen_doki_v2.png",
     "access": {
       "train": "JR飯山線 津南駅から車で約15分",
@@ -76808,7 +76731,7 @@
     "lat": 36.99409,
     "lng": 138.6891,
     "copy": "大英博物館にも展示された重文・火焔型土器",
-    "description": "中津川右岸の河岸段丘上（標高約470m）に広がる縄文時代中期の集落遺跡。調査後は盛土保存され水田となっているが、出土した火焔型土器や王冠型土器は抜群の造形美から国の重要文化財に指定されている。環状列石も確認されているほか、当遺跡出土の火焔型土器がイギリスの大英博物館で貸出常設展示されたことでも国際的に知られる。",
+    "description": "中津川右岸の河岸段丘上（標高約450m）に広がる縄文時代中期の集落遺跡。調査後は盛土保存され水田となっているが、出土した火焔型土器や王冠型土器は抜群の造形美から国の重要文化財に指定されている。環状列石も確認されているほか、当遺跡出土の火焔型土器がイギリスの大英博物館で貸出常設展示されたことでも国際的に知られる。",
     "highlights": [
       "出土した火焔型土器・王冠型土器が国の重要文化財に指定された津南町の代表的遺跡",
       "当遺跡出土の火焔型土器の一部が大英博物館に常設展示されるなど高い芸術的評価",
@@ -76820,10 +76743,10 @@
       "環状列石"
     ],
     "hours": "現地見学不可（発掘後盛土保存・水田地帯。出土品はうもれあ等に展示）",
-    "url": "https://naeba-geo.org/culture/doudaira-iseki/",
+    "url": "https://naeba-geo.org/dodaira_iseki",
     "thumbnail": "/images/survivor-icons/unique_tsunan_kaen_doki_v2.png",
     "access": {
-      "info": "JR飯山線 津南駅から車で約10〜15分の水田地帯に盛土保存（現地見学不可）。重要文化財の火焔型土器・王冠型土器は津南町埋蔵文化財センター「うもれあ」（377）等で展示。"
+      "info": "JR飯山線 津南駅から車で約10〜15分の水田地帯に盛土保存（現地見学不可）。重要文化財の火焔型土器・王冠型土器は津南町埋蔵文化財センター「うもれあ」等で展示。"
     },
     "exhibitFacilityIds": [
       "377",
@@ -76852,7 +76775,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（遺構は地中保存・出土品はうもれあ等に展示）",
-    "url": "https://www.town.tsunan.niigata.jp/site/maibun/kokushiteibunkazai.html",
+    "url": "https://www.town.tsunan.niigata.jp/site/kyoiku/kunibunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "清津川左岸の下船渡乙地区に位置し、遺構は地中保存（現地見学不可）。重要文化財の出土品や模型は津南町埋蔵文化財センター「うもれあ」（377）および近隣の「なじょもん」（068）で展示。"
@@ -76884,7 +76807,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（段丘上農地等に保存・出土品はうもれあ等に収蔵）",
-    "url": "https://www.town.tsunan.niigata.jp/site/maibun/maizoubunkazai.html",
+    "url": "https://www.town.tsunan.niigata.jp/site/kyoiku/kembunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "津南町下船渡の河岸段丘上に位置し、現地見学不可。県指定文化財の出土資料は津南町埋蔵文化財センター「うもれあ」（377）や東京国立博物館等に収蔵。"
@@ -76916,7 +76839,7 @@
       "土器"
     ],
     "hours": "現地見学不可（農地等に保存・関連資料はうもれあ等に収蔵）",
-    "url": "https://www.town.tsunan.niigata.jp/site/maibun/maizoubunkazai.html",
+    "url": "https://www.town.tsunan.niigata.jp/site/kyoiku/maizobunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "津南町下船渡の貝坂段丘面上に位置し、現地見学不可。関連資料や出土品は津南町埋蔵文化財センター「うもれあ」（377）等に保管。"
@@ -76936,22 +76859,21 @@
     "lat": 37.0401,
     "lng": 138.677,
     "copy": "泥炭層から甦った県内最古級の押型文土器",
-    "description": "信濃川と清津川の合流点付近、卯ノ木第二段丘上に位置する縄文時代草創期〜早期の低湿地・泥炭層遺跡。1956年の調査で新潟県内最古級となる押型文土器群が発見されたことで知られ、日本遺産「火焔街道」の構成文化財に登録されている。出土品は新潟県指定有形文化財に指定されており、信濃川上流域の縄文時代草創期〜早期を解明する重要資料となっている。",
+    "description": "信濃川と清津川の合流点付近、卯ノ木第二段丘上に位置する縄文時代草創期〜早期の低湿地・泥炭層遺跡。1956年の調査で新潟県内最古級となる押型文土器群が発見されたことで知られ、日本遺産「火焔街道」の構成文化財に認定されている。信濃川上流域の縄文時代草創期〜早期を解明する重要資料となっている。",
     "highlights": [
       "1956年に低湿地の泥炭層から新潟県内最古級の押型文土器群が発見された草創期〜早期遺跡",
-      "出土品は新潟県指定有形文化財に指定され、日本遺産「火焔街道」の構成文化財に登録",
+      "日本遺産「火焔街道」の構成文化財に認定（出土品は「うもれあ」等で収蔵・保管）",
       "本ノ木遺跡や卯ノ木南遺跡に近接し、清津川流域の初期縄文文化の密集地帯を形成"
     ],
     "tags": [
       "土器",
-      "指定文化財",
       "石器"
     ],
     "hours": "現地見学不可（出土品はうもれあ等に収蔵）",
-    "url": "https://www.kaen-heritage.com/ruins/",
+    "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1905/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
-      "info": "JR飯山線 越後鹿渡駅および「なじょもん」（068）周辺の卯ノ木地区に位置し、現地見学不可。県指定文化財の出土品は津南町埋蔵文化財センター「うもれあ」（377）等で保管。"
+      "info": "JR飯山線 越後鹿渡駅および「なじょもん」周辺の卯ノ木地区に位置し、現地見学不可。出土品は津南町埋蔵文化財センター「うもれあ」等で保管。"
     },
     "exhibitFacilityIds": [
       "377",
@@ -76980,7 +76902,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（出土品はなじょもん・うもれあ等に収蔵展示）",
-    "url": "https://www.kaen-heritage.com/ruins/dojitte/",
+    "url": "https://www.kaen-heritage.com/doki/sites-list/%E9%81%93%E5%B0%BB%E6%89%8B%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/unique_tsunan_kaen_doki_v2.png",
     "access": {
       "info": "津南町下船渡の貝坂段丘上に位置し、現地見学不可。町指定文化財の出土品は「なじょもん」（068）や津南町埋蔵文化財センター「うもれあ」（377）に収蔵・展示。"
@@ -77012,7 +76934,7 @@
       "石器"
     ],
     "hours": "現地見学不可（出土品はうもれあ・なじょもん等に収蔵）",
-    "url": "https://www.kaen-heritage.com/ruins/tsunan-soriguchi/",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story026/culturalproperties/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "津南町秋成の反里口地区（反里口公民館・里口神社周辺）に位置し、現地見学不可。関連出土資料は津南町埋蔵文化財センター「うもれあ」（377）や「なじょもん」（068）等で紹介。"
@@ -77043,7 +76965,7 @@
       "石器"
     ],
     "hours": "現地見学不可（調査後盛土保存・出土品はうもれあ等に収蔵展示）",
-    "url": "https://naeba-geo.org/culture/shoumengahara-d-iseki/",
+    "url": "https://naeba-geo.org/syoumengahara_d_iseki",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "津南町下船渡の正面段丘面（津南ショッピングセンター周辺）に盛土保存されており現地見学不可。出土石器は津南町埋蔵文化財センター「うもれあ」（377）や「なじょもん」（068）で展示。"
@@ -77149,7 +77071,7 @@
     "lat": 37.51642,
     "lng": 138.65504,
     "copy": "日本海を望む砂丘上に築かれた縄文遺跡",
-    "description": "日本海に近い石地地区の海岸砂丘上に立地する柏崎市指定史跡の縄文遺跡群。昭和35年（1960年）に壺形の縄文土器などが出土して注目され、厚い砂丘層の下から縄文時代中期を中心とする生活痕跡が確認されました。日本海側の砂丘形成年代と縄文人の海岸利用を知る上で貴重な遺跡です。",
+    "description": "日本海に近い石地地区の海岸砂丘上に立地する柏崎市指定史跡の縄文遺跡群。昭和35年（1960年）に壺形の縄文土器などが出土して注目され、厚い砂丘層の下から縄文時代中期を中心とする生活痕跡が確認されました。日本海側の砂丘形成年代と縄文人の海岸利用を知る上で貴重な遺跡です。（関連する高塩B遺跡の発掘調査報告書も刊行されている。）",
     "highlights": [
       "日本海を望む砂丘下に残された縄文遺跡（市指定史跡）",
       "砂丘の生成年代を解明する学術的価値の高い層位",
@@ -77164,33 +77086,6 @@
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "海岸砂丘上の埋蔵文化財包蔵地のため現地見学施設はありません。出土品の一部は西山ふるさと館で保管・管理されています。"
-    }
-  },
-  {
-    "id": "2646",
-    "name": "兎田遺跡",
-    "prefecture": "新潟県",
-    "region": "Chubu",
-    "facilityType": "archive",
-    "address": "新潟県柏崎市高柳町門出",
-    "lat": 37.18794,
-    "lng": 138.61875,
-    "copy": "鯖石川流域の山間部に営まれた縄文集落",
-    "description": "柏崎市高柳町（旧高柳町石黒・門出地区）の鯖石川と石黒川の合流点付近の丘陵地に立地する縄文時代中期中頃の遺跡。土器や石器が発見されており、中山間地域の豊かな森林と河川資源を活かした縄文人の暮らしを伝えています。",
-    "highlights": [
-      "鯖石川・石黒川合流点付近の丘陵地遺跡",
-      "縄文時代中期中頃の土器や石器の出土",
-      "高柳山間地域における縄文文化の拠点"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.kashiwazaki.lg.jp/",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
-    "access": {
-      "info": "丘陵地の埋蔵文化財包蔵地のため常設の現地見学施設はありません。"
     }
   },
   {
@@ -77215,7 +77110,7 @@
       "土製品"
     ],
     "hours": "終日見学自由（積雪期は立ち入り困難）",
-    "url": "https://www.city.joetsu.niigata.jp/site/bunkazai/",
+    "url": "https://www.city.joetsu.niigata.jp/site/cultural-property/cultural-property-pref061.html",
     "thumbnail": "/images/survivor-icons/chubu_718_katakai_kagomine.png",
     "access": {
       "train": "えちごトキめき鉄道・妙高はねうまライン「関山駅」から徒歩約30分（車約5分）",
@@ -77278,18 +77173,18 @@
       "上越市全域の発掘成果を収蔵・公開する中核施設"
     ],
     "tags": [
+      "休館中",
       "土器",
-      "石器",
       "入館無料"
     ],
-    "hours": "9:00〜17:00（入館は16:30まで）／休館日：火曜（祝日の場合は翌日）、12/29〜1/3",
+    "hours": "9:00〜17:00（入館は16:30まで）／休館日：火曜（祝日の場合は翌日）、12/29〜1/3 ※展示室空調設備更新工事のため2026年12月1日〜2027年2月28日（予定）臨時休館中",
     "url": "https://www.city.joetsu.niigata.jp/soshiki/bunkagyousei/sisetu-maizou.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "えちごトキめき鉄道・妙高はねうまライン「春日山駅」から徒歩約20分",
       "bus": "頸城バス「埋蔵文化財センター前」下車すぐ、または「中屋敷」下車徒歩約4分",
       "car": "北陸自動車道「上越IC」から車で約15分（無料駐車場約50台・大型バス可）",
-      "info": "入館無料・予約不要。火曜日（祝日の場合は翌日）および年末年始（12/29〜1/3）休館。整理・復元作業の見学は平日中心。",
+      "info": "入館無料・予約不要。火曜日（祝日の場合は翌日）および年末年始休館。※展示室空調設備更新工事のため2026年12月1日〜2027年2月28日（予定）は臨時休館中。整理・復元作業の見学は平日中心。",
       "rank": "A"
     }
   },
@@ -77303,7 +77198,7 @@
     "lat": 37.1883,
     "lng": 138.32685,
     "copy": "塔ヶ崎遺跡出土の火焔型土器を常設展示",
-    "description": "頸城区の生涯学習・文化複合施設（図書館頸城分館併設）。昭和61年（1986年）に区内の大池・小池湖畔に所在する塔ヶ崎遺跡から出土した、鶏頭冠突起を持つ縄文時代中期の火焔型土器（上越市指定文化財「深鉢形土器」）などの考古資料が保管・展示されています。",
+    "description": "頸城区の生涯学習・文化複合施設（図書館頸城分館併設）。昭和60年（1985年）に区内の大池・小池湖畔に所在する塔ヶ崎遺跡から出土した、鶏頭冠突起を持つ縄文時代中期の火焔型土器（上越市指定文化財「深鉢形土器」）などの考古資料が保管・展示されています。",
     "highlights": [
       "塔ヶ崎遺跡出土の火焔型土器（市指定文化財）を展示",
       "鶏頭冠突起を備えた信濃川流域との交流を物語る土器",
@@ -77314,8 +77209,8 @@
       "指定文化財",
       "入館無料"
     ],
-    "hours": "8:30〜22:00（受付窓口は8:30〜19:00）／休館日：月曜（祝日の場合は翌平日）、祝日の翌日、12/29〜1/3",
-    "url": "https://www.city.joetsu.niigata.jp/",
+    "hours": "9:00〜22:00（2027年4月1日以降は9:00〜21:00）／休館日：月曜（祝日の場合は翌平日）、祝日の翌日、12/29〜1/3",
+    "url": "https://www.city.joetsu.niigata.jp/soshiki/kubiki-ku/sisetu-syukai-kubiki.html",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "access": {
       "train": "北越急行ほくほく線「くびき駅」から車で約10分（JR「犀潟駅」から徒歩約45分）",
@@ -77346,11 +77241,11 @@
       "竪穴住居"
     ],
     "hours": "終日参拝・見学自由（境内屋外展示・解説板）",
-    "url": "https://niigata-kankou.or.jp/spot/detail_8432.html",
+    "url": "https://www.city.joetsu.niigata.jp/site/cultural-property/cultural-property-city269.html",
     "thumbnail": "/images/survivor-icons/landmark_shrine.png",
     "access": {
       "train": "えちごトキめき鉄道・妙高はねうまライン「高田駅」から車で約20分",
-      "car": "北陸自動車道「上越IC」から車で約20分",
+      "car": "北陸自動車道「上越IC」から車で約20分（無料駐車場約10台あり）",
       "info": "境内参拝・見学自由。清里区馬屋の黒保遺跡本体も上越市指定史跡です。",
       "rank": "B"
     }
@@ -77377,13 +77272,14 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.joetsu.niigata.jp/site/bunkazai/",
+    "url": "https://www.city.joetsu.niigata.jp/site/cultural-property/cultural-property-pref-kakizaki004.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "info": "埋蔵文化財包蔵地のため現地見学施設はありません。出土品523点は新潟県指定有形文化財で、柏崎市立博物館（923）や上越市埋蔵文化財センターで企画公開・収蔵されています。"
     },
     "exhibitFacilityIds": [
-      "923"
+      "923",
+      "2649"
     ]
   },
   {
@@ -77408,10 +77304,10 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・校庭跡周辺）",
-    "url": "https://www.city.joetsu.niigata.jp/site/bunkazai/",
+    "url": "https://www.city.joetsu.niigata.jp/site/cultural-property/cultural-property-city110.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
-      "info": "旧浦川原中学校校庭周辺の埋蔵文化財包蔵地。出土品および復元住居は上越市指定文化財に登録されています。"
+      "info": "旧浦川原中学校校庭周辺の埋蔵文化財包蔵地。「顕聖寺遺跡出土品」が上越市指定文化財に登録されています。"
     }
   },
   {
@@ -77436,7 +77332,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.joetsu.niigata.jp/site/bunkazai/",
+    "url": "https://www.city.joetsu.niigata.jp/site/cultural-property/cultural-property-city185.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "info": "埋蔵文化財包蔵地のため常設の現地見学施設はありません。出土品は上越市指定文化財として市で管理されています。"
@@ -77464,7 +77360,7 @@
       "入館無料"
     ],
     "hours": "9:30〜16:30／休館日：12月1日〜翌年3月31日（冬季休館）",
-    "url": "https://www.city.myoko.niigata.jp/docs/300473.html",
+    "url": "https://www.city.myoko.niigata.jp/docs/88988.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "えちごトキめき鉄道・妙高はねうまライン「関山駅」から車で約5分",
@@ -77495,8 +77391,8 @@
       "土製品",
       "入館無料"
     ],
-    "hours": "終日開放（管理棟・BBQ設備等の占用は要事前申請）",
-    "url": "https://www.city.myoko.niigata.jp/docs/1199.html",
+    "hours": "常時開放（冬季積雪時は散策困難）",
+    "url": "https://www.city.myoko.niigata.jp/docs/273.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "access": {
       "train": "えちごトキめき鉄道・妙高はねうまライン「新井駅」から約2km（徒歩約25〜30分）",
@@ -77516,11 +77412,11 @@
     "lat": 36.938,
     "lng": 138.201,
     "copy": "諸磯式土器や飾玉が出土した妙高山麓遺跡",
-    "description": "妙高山麓の赤倉火砕流と大田切川火砕流の層位に挟まれて確認された縄文時代前期後葉〜中期前葉の遺跡。昭和40〜42年（1965〜1967年）の発掘調査で諸磯b式などの深鉢・浅鉢形土器や滑石製飾玉が出土し、出土品12点が上越市指定文化財（考古資料）に指定されています。",
+    "description": "妙高山麓の赤倉火砕流と大田切川火砕流の層位に挟まれて確認された縄文時代早期〜晩期（主体は前期後葉〜中期前葉）の遺跡。昭和40〜42年（1965〜1967年）の発掘調査で諸磯b式などの深鉢・浅鉢形土器が出土し、「湯の沢B遺跡出土品（12点）」および「飾玉」がそれぞれ上越市指定文化財（考古資料）に指定されている。",
     "highlights": [
-      "火山砕屑流の層位関係が明確な妙高山麓の遺跡",
-      "諸磯式（諸磯b式）土器や滑石製飾玉が出土",
-      "出土品12点が上越市指定文化財・片貝縄文資料館で公開"
+      "火山砕屑流の層位関係が明確な妙高山麓の遺跡（縄文早期〜晩期）",
+      "諸磯式（諸磯b式）の深鉢・浅鉢形土器12点と「飾玉」がそれぞれ上越市指定文化財",
+      "出土品は片貝縄文資料館で保管・公開"
     ],
     "tags": [
       "土器",
@@ -77528,10 +77424,10 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.joetsu.niigata.jp/site/bunkazai/",
+    "url": "https://www.city.joetsu.niigata.jp/site/cultural-property/cultural-property-city209.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
-      "info": "妙高山麓の山間部遺跡のため現地見学施設はありません。出土品12点（諸磯式土器・滑石製飾玉など）は上越市指定文化財として片貝縄文資料館（718）で保管・展示されています。"
+      "info": "妙高山麓の山間部遺跡のため現地見学施設はありません。上越市指定文化財の「湯の沢B遺跡出土品（12点）」や「飾玉」は片貝縄文資料館で保管・展示されています。"
     },
     "exhibitFacilityIds": [
       "718"
@@ -77575,19 +77471,19 @@
     "lat": 37.02495,
     "lng": 137.80922,
     "copy": "ヒスイ玉作と巨木柱列の国史跡",
-    "description": "姫川と青海川の間に挟まれた標高約8mの低丘陵先端部に位置する、縄文時代中期から晩期にかけての国指定史跡です。ヒスイ（硬玉）の玉作工房とされる竪穴住居跡や、直径60cm余りの巨木柱4本と立石を組み合わせた配石遺構、県内2例目となる丸木舟などが出土しました。現在は寺地遺跡公園として整備されており、復元された巨木柱列や住居跡を見学できます。",
+    "description": "姫川と青海川の間に挟まれた標高約8mの低丘陵先端部に位置する、縄文時代中期から晩期にかけての国指定史跡です。ヒスイ（硬玉）の玉作工房とされる竪穴住居跡や、直径60cm余りの巨木柱4本と立石を組み合わせた配石遺構、縄文丸木舟などが出土しました。現在は寺地遺跡公園として整備されており、復元された巨木柱列や住居跡を見学できます。",
     "highlights": [
       "国指定史跡（1980年指定）のヒスイ玉作拠点集落",
       "直径60cm超の巨木柱4本と立石を伴う晩期の配石遺構",
-      "県内2例目の縄文丸木舟や北陸系・東北系土器が出土"
+      "縄文丸木舟や北陸系・東北系土器が出土"
     ],
     "tags": [
       "指定文化財",
       "装身具",
       "丸木舟"
     ],
-    "hours": "終日見学可（屋外公園・入園無料）",
-    "url": "https://bunka.nii.ac.jp/heritages/detail/43967",
+    "hours": "終日見学可（屋外公園・入園無料・冬季積雪時は見学困難）",
+    "url": "https://online.bunka.go.jp/heritages/detail/171885",
     "thumbnail": "/images/survivor-icons/niigata_2659_terachi_pillars.png",
     "access": {
       "train": "えちごトキめき鉄道日本海ひすいライン青海駅徒歩約15〜19分",
@@ -77653,14 +77549,14 @@
       "入館無料",
       "装身具"
     ],
-    "hours": "9:00〜17:00（季節変動あり）／火曜・年末年始休館（冬季は短縮・土日祝限定営業や休業期間あり）／入館無料",
-    "url": "https://www.itoigawa-kanko.net/spot/hisui_furusatokan/",
+    "hours": "10:00〜15:00（火曜・年末年始休館／12月下旬〜1月中旬休業、1〜2月は土日祝のみ営業）／入館無料",
+    "url": "https://www.itoigawa-kanko.net/spot/hisuifurusatokan/",
     "thumbnail": "/images/survivor-icons/landmark_jade_workshop.png",
     "access": {
       "train": "えちごトキめき鉄道日本海ひすいライン親不知駅徒歩約10〜15分",
       "bus": "糸魚川バス親不知方面路線利用（道の駅親不知ピアパーク内）",
       "car": "北陸自動車道親不知ICから約2分（道の駅親不知ピアパーク駐車場利用）",
-      "info": "入館無料。通常9:00（または9:30）〜17:00、火曜・年末年始休館。冬季は短縮営業や土日祝のみ営業・休業となる場合あり要確認",
+      "info": "入館無料。10:00〜15:00開館（火曜・年末年始休館）。12月下旬〜1月中旬は休業、1〜2月は土日祝のみ営業となるため冬季は事前確認推奨。",
       "rank": "B"
     }
   },
@@ -77684,8 +77580,8 @@
       "土器",
       "石器"
     ],
-    "hours": "9:00〜16:00（事前申込日のみ開館・要予約）／12月1日〜3月31日冬季閉館／一般200円、高校生以下無料",
-    "url": "https://www.city.itoigawa.lg.jp/page/1963.html",
+    "hours": "9:00〜16:00（教育活動・学術研究等を目的とした事前相談・申込制）／12月1日〜3月31日冬季閉館／一般200円、高校生以下無料",
+    "url": "https://www.city.itoigawa.lg.jp/page/2184.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "train": "えちごトキめき鉄道日本海ひすいライン能生駅徒歩約20分（車約5分）",
@@ -77791,7 +77687,7 @@
     "prefecture": "新潟県",
     "region": "Chubu",
     "facilityType": "archive",
-    "address": "新潟県糸魚川市鬼舞字周訪田・蛇石ほか",
+    "address": "新潟県糸魚川市鬼舞字諏訪田・蛇石ほか",
     "lat": 37.08248,
     "lng": 137.96332,
     "copy": "能生海岸の台地に残る縄文中後期の跡",
@@ -77870,11 +77766,12 @@
     "access": {
       "bus": "新潟交通佐渡南線・小木線等で「真野新町」または「仙道」方面下車徒歩圏内",
       "car": "両津港・小木港からそれぞれ車で約40分",
-      "info": "現地には標柱・解説板があり外観見学可。出土品は佐渡博物館（381）等で保管・展示（臨時休館情報要確認）",
+      "info": "現地には標柱・解説板があり外観見学可。出土品は佐渡博物館（2026年5月末より臨時休館中）および新潟大学旭町学術資料展示館で収蔵・公開。",
       "rank": "C"
     },
     "exhibitFacilityIds": [
-      "381"
+      "381",
+      "1034"
     ]
   },
   {
@@ -77899,13 +77796,14 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（私有地のため立入不可・道路からの遠望のみ）",
-    "url": "https://sado-geopark.com/site/dounokaiduka/",
+    "url": "https://www.city.sado.niigata.jp/site/bunkazai/5083.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
-      "info": "私有地のため敷地内立入不可（道路からの遠望のみ）。出土品は佐渡博物館（381）で保管・展示"
+      "info": "私有地のため敷地内立入不可（道路からの遠望のみ）。出土品は佐渡博物館（2026年5月末より臨時休館中）および新潟大学旭町学術資料展示館で収蔵・公開。"
     },
     "exhibitFacilityIds": [
-      "381"
+      "381",
+      "1034"
     ]
   },
   {
@@ -77929,13 +77827,14 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・神社境内地下）",
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/130320",
+    "url": "https://www.city.sado.niigata.jp/site/bunkazai/5083.html",
     "thumbnail": "/images/survivor-icons/landmark_shrine.png",
     "access": {
-      "info": "縄文遺跡のある三宮神社境内の地下に所在（貝層露出展示等はなし）。出土品は佐渡博物館（381）等で保管・展示"
+      "info": "縄文遺跡のある三宮神社境内の地下に所在（貝層露出展示等はなし）。出土品は佐渡博物館（2026年5月末より臨時休館中）および新潟大学旭町学術資料展示館で収蔵・公開。"
     },
     "exhibitFacilityIds": [
-      "381"
+      "381",
+      "1034"
     ]
   },
   {
@@ -77962,32 +77861,6 @@
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "access": {
       "info": "現地に展示施設はなく見学不可。調査記録は全国文化財総覧に掲載"
-    }
-  },
-  {
-    "id": "2672",
-    "name": "長木旧石器遺跡",
-    "prefecture": "新潟県",
-    "region": "Chubu",
-    "facilityType": "archive",
-    "address": "新潟県佐渡市上長木",
-    "lat": 38.00723,
-    "lng": 138.3335,
-    "copy": "佐渡島の人類史を遡る上長木の旧石器遺跡",
-    "description": "佐渡市中央部の上長木（佐和田地区）に所在する、佐渡市遺跡一覧登載の旧石器時代遺跡（遺物包含地）です。1960年代から佐渡における前期・後期旧石器文化の検証対象として学術調査や報告書刊行が行われてきた、島内の人類史黎明期を伝える遺跡です。",
-    "highlights": [
-      "佐渡市公式遺跡一覧登載の旧石器時代遺物包含地",
-      "1960年代から佐渡の旧石器文化研究で知られる地点"
-    ],
-    "tags": [
-      "旧石器",
-      "石器"
-    ],
-    "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.sado.niigata.jp/soshiki/1020/5276.html",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
-    "access": {
-      "info": "現地に展示施設はなく見学不可。佐渡市遺跡一覧および分布図で所在確認可"
     }
   },
   {
@@ -78025,18 +77898,18 @@
     "address": "新潟県佐渡市羽茂村山字番匠屋敷",
     "lat": 37.86374,
     "lng": 138.29357,
-    "copy": "羽茂の台地で見つかった縄文早期の土器群",
-    "description": "佐渡島南部・羽茂村山の標高約130mの台地上に立地する縄文時代（および平安時代）の遺物包含地です。表面採集により撚糸文・貝殻条痕文・刺突文などの縄文時代早期を中心とする土器片や、石鏃・石斧・石皿・石錘といった石器類が確認されており、南部山間・台地部の初期縄文人の暮らしをうかがわせます。",
+    "copy": "羽茂の台地で見つかった縄文中後期の土器群",
+    "description": "佐渡島南部・羽茂村山の標高約130mの台地上に立地する、縄文時代中期後葉〜後期初頭（および弥生・平安時代等）の遺物包含地です。表面採集により縄文土器片や、石鏃・石斧・石皿・石錘といった石器類が確認されており、南部山間・台地部における縄文人の生活の痕跡を伝えています。",
     "highlights": [
-      "撚糸文や貝殻条痕文など縄文早期の土器片を確認",
-      "石鏃・石斧・石皿・石錘など多彩な石器類を採集"
+      "佐渡南部・羽茂村山の台地上で確認された縄文時代中期後葉〜後期初頭の遺跡",
+      "縄文土器片や石鏃・石斧・石皿・石錘など多彩な石器類を採集"
     ],
     "tags": [
       "土器",
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.sado.niigata.jp/soshiki/1020/5276.html",
+    "url": "https://www.city.sado.niigata.jp/site/bunkazai/5276.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "access": {
       "info": "現地に展示施設はなく見学不可。佐渡市遺跡一覧および学術研究論文等で概要確認可"
