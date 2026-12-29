@@ -106036,52 +106036,13 @@
     ]
   },
   {
-    "id": "3454",
-    "name": "喜多町西遺跡公園",
-    "region": "Chubu",
-    "prefecture": "岐阜県",
-    "facilityType": "park",
-    "copy": "復元住居が並ぶ多治見の史跡公園",
-    "address": "岐阜県多治見市喜多町7丁目64",
-    "lat": 35.34036,
-    "lng": 137.10112,
-    "hours": "常時開放（公園）",
-    "access": {
-      "bus": "多治見市内の路線バスまたはタクシー利用",
-      "car": "中央自動車道 多治見ICより市街地方面へ",
-      "info": "住宅街の一角に整備された史跡公園です。",
-      "rank": "B",
-      "train": "JR中央本線・太多線 多治見駅またはJR太多線 小泉駅利用"
-    },
-    "description": "岐阜県多治見市喜多町に位置する、多治見市指定史跡「喜多町西遺跡」の現地を整備した遺跡公園です。1998年（平成10年）に市史跡に指定され、園内には発掘調査の成果をもとに復元された竪穴建物や高床式倉庫が並んでいます。市の文化財登録上の主な時代区分は弥生時代から奈良時代にかけての集落跡とされていますが、発掘調査では縄文土器をはじめとする遺物も出土しており、古くからの人々の営みがうかがえます。住宅街の中にありながら古代の集落景観を体感できる場として、地域の学校見学や歴史学習などにも活用されています。",
-    "highlights": [
-      "発掘調査をもとに復元された竪穴建物と高床式倉庫",
-      "縄文土器から弥生・古墳・奈良時代へと続く生活の痕跡",
-      "多治見市指定史跡として整備された身近な歴史学習の場"
-    ],
-    "tags": [
-      "竪穴住居",
-      "土器",
-      "指定文化財"
-    ],
-    "url": "https://www.city.tajimi.lg.jp/",
-    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
-    "exhibitFacilities": [
-      {
-        "id": "1025",
-        "name": "多治見市文化財保護センター",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
-  },
-  {
     "id": "3455",
     "name": "野尻遺跡",
     "region": "Chubu",
     "prefecture": "岐阜県",
     "facilityType": "archive",
     "copy": "東西の土器が交わる縄文早期の県史跡",
-    "address": "岐阜県中津川市福岡",
+    "address": "岐阜県中津川市福岡字野尻1219-1",
     "lat": 35.55464,
     "lng": 137.44743,
     "hours": "現地非公開（埋め戻し保存）",
@@ -106100,41 +106061,8 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.pref.gifu.lg.jp/",
+    "url": "https://www.pref.gifu.lg.jp/page/7188.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
-  },
-  {
-    "id": "3456",
-    "name": "八龍遺跡",
-    "region": "Chubu",
-    "prefecture": "岐阜県",
-    "facilityType": "archive",
-    "copy": "木曽川流域に広がる縄文からの複合遺跡",
-    "address": "岐阜県各務原市鵜沼小伊木町4丁目",
-    "lat": 35.38775,
-    "lng": 136.92682,
-    "hours": "現地非公開（調査後開発・埋め戻し）",
-    "access": {
-      "info": "現地は宅地や店舗等に利用されており、常設の見学公園や案内板等は設置されていません。調査記録は各務原市埋蔵文化財調査センター関連資料で確認できます。"
-    },
-    "description": "岐阜県各務原市鵜沼小伊木町、伊木山の東方に位置する木曽川流域の低位段丘・微高地上に立地する複合遺跡です。A地区・B地区などの発掘調査が行われ、縄文時代から弥生時代中期、古墳時代前期、さらには飛鳥・平安時代や中世に至るまでの多様な遺構・遺物が確認されています。縄文時代の遺物としては縄文土器や石器が出土しており、近隣の炉畑遺跡などとともに木曽川流域における縄文期からの人間の活動を示す遺跡群の一角を成しています。調査後は宅地や店舗等の土地利用に伴い埋め戻し等が行われており、現地に常設の案内板や見学用公園はありませんが、詳細な調査成果は発掘調査報告書に記録されています。",
-    "highlights": [
-      "伊木山東方の木曽川流域段丘上に展開した複合集落遺跡",
-      "縄文土器・石器をはじめ弥生・古墳・中世に及ぶ重層的調査成果"
-    ],
-    "tags": [
-      "土器",
-      "石器"
-    ],
-    "url": "https://www.city.kakamigahara.lg.jp/",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
-    "exhibitFacilities": [
-      {
-        "id": "405",
-        "name": "各務原市埋蔵文化財調査センター",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
   },
   {
     "id": "3457",
@@ -106146,7 +106074,7 @@
     "address": "岐阜県各務原市鵜沼三ツ池町6丁目342",
     "lat": 35.39472,
     "lng": 136.895,
-    "hours": "8:30〜17:00（年末年始休園・入園無料）",
+    "hours": "常時見学可能（入園無料・※隣接の旧桜井家住宅は休館中）",
     "access": {
       "car": "東海北陸自動車道 岐阜各務原ICより国道21号経由",
       "info": "入園無料。年末年始は休園となります。",
@@ -106164,7 +106092,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.kakamigahara.lg.jp/",
+    "url": "https://www.city.kakamigahara.lg.jp/kankobunka/kankou/1002751.html",
     "thumbnail": "/images/survivor-icons/gifu_3457_robata_village.png",
     "exhibitFacilities": [
       {
@@ -106208,7 +106136,7 @@
     "prefecture": "岐阜県",
     "facilityType": "marker",
     "copy": "妙見神社を抱く縄文早期の巨石遺跡",
-    "address": "岐阜県下呂市金山町岩瀬",
+    "address": "岐阜県下呂市金山町岩瀬字高平",
     "lat": 35.7547,
     "lng": 137.15956,
     "hours": "見学自由（屋外・神社境内）",
@@ -106229,12 +106157,12 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.pref.gifu.lg.jp/",
+    "url": "https://www.pref.gifu.lg.jp/page/7359.html",
     "thumbnail": "/images/survivor-icons/gifu_3459_iwaya_megalith.png"
   },
   {
     "id": "3460",
-    "name": "大林遺跡群",
+    "name": "大林遺跡",
     "region": "Chubu",
     "prefecture": "岐阜県",
     "facilityType": "archive",
@@ -106257,7 +106185,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://www.city.gero.lg.jp/soshiki/54/27876.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -106269,7 +106197,7 @@
   },
   {
     "id": "3461",
-    "name": "縄文式住居跡",
+    "name": "縄文式住居跡（村山遺跡）",
     "region": "Chubu",
     "prefecture": "岐阜県",
     "facilityType": "marker",
@@ -106295,7 +106223,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.pref.gifu.lg.jp/",
+    "url": "https://www.pref.gifu.lg.jp/page/7296.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -106314,7 +106242,7 @@
       "info": "飛騨市古川町中野に位置する遺跡です。冬季（12〜3月頃）は飛騨地域特有の積雪にご注意ください。",
       "train": "JR高山本線 飛騨古川駅方面"
     },
-    "description": "岐阜県飛騨市古川町中野に位置する、縄文時代中期から晩期（主に中期）にかけての飛騨地方最大級の集落遺跡です。1976年（昭和51年）の桑園造成工事の際に発見され、調査によって32軒の竪穴住居跡（うち28軒が縄文時代中期）が確認されました。1万点を超える土器と3千点を超える石器が出土しており、北陸・信州・東海・西日本など周辺各地の系統を引く多彩な土器が含まれることから、縄文時代における東西文化交流の十字路として極めて重視されています。出土した深鉢形土器や石器、石棒などの一括資料362点は、1996年（平成8年）に国の重要文化財に指定されています。",
+    "description": "岐阜県飛騨市古川町中野に位置する、縄文時代中期から晩期（主に中期）にかけての飛騨地方最大級の集落遺跡です。1976年（昭和51年）の桑園造成工事の際に発見され、調査によって32軒の竪穴住居跡（うち28軒が縄文時代中期）が確認されました。1万点を超える土器と3千点を超える石器が出土しており、北陸・信州・東海・西日本など周辺各地の系統を引く多彩な土器が含まれることから、縄文時代における東西文化交流の十字路として極めて重視されています。出土した深鉢形土器や石器、石棒などの一括資料362点は、1996年（平成8年）に国の重要文化財に指定されています。遺跡自体も飛騨市指定史跡に指定されており、出土品の一部は飛騨市美術館等で保管・公開されています（展示状況は要事前確認）。",
     "highlights": [
       "32軒の竪穴住居跡が確認された飛騨地方最大級の縄文集落跡",
       "北陸・信州・東海・西日本の系統が交差する1万点超の縄文土器",
@@ -106325,7 +106253,7 @@
       "竪穴住居",
       "石棒"
     ],
-    "url": "https://kunishitei.bunka.go.jp/",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10127",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -106335,7 +106263,7 @@
     "prefecture": "岐阜県",
     "facilityType": "archive",
     "copy": "県指定の無土器時代石器が出土した遺跡",
-    "address": "岐阜県恵那市笠置町姫栗",
+    "address": "岐阜県恵那市笠置町姫栗字堀田",
     "lat": 35.47989,
     "lng": 137.35222,
     "hours": "現地非公開（旧小学校用地・周辺）",
@@ -106343,7 +106271,7 @@
       "car": "岐阜県恵那市笠置町姫栗（旧・笠置第一小学校周辺）",
       "info": "旧・笠置第一小学校の校庭および周辺に広がる遺跡です。冬季は周辺山間部の路面凍結等にご注意ください。"
     },
-    "description": "岐阜県恵那市笠置町姫栗、木曽川支流の姫栗川と田沢川に挟まれた段丘上に位置する旧石器時代（先縄文・無土器時代）および縄文時代後期の複合遺跡です。明治時代から知られていましたが、1920年（大正9年）に旧・笠置第一小学校の校地拡張工事を行った際、黒色土層から黄褐色土層への漸移層より土器を伴わない石器が発見されました。このとき出土した黒曜石製の木葉形尖頭器や側刃掻器、チャート製の剥片は「無土器時代の石器」として岐阜県指定文化財に指定されています。また、1935年（昭和10年）の校庭増設工事では縄文時代後期の土器や石器も多量に出土しており、恵那地方における人類活動の古い歴史を伝えています。",
+    "description": "岐阜県恵那市笠置町姫栗、木曽川支流の姫栗川と田沢川に挟まれた段丘上に位置する旧石器時代（先縄文・無土器時代）および縄文時代後期の複合遺跡です。明治時代から知られていましたが、1920年（大正9年）に旧・笠置第一小学校の校地拡張工事を行った際、黒色土層から黄褐色土層への漸移層より土器を伴わない石器が発見されました。このとき出土した黒曜石製の木葉形尖頭器や側刃掻器、チャート製の剥片は「無土器時代の石器」として岐阜県指定文化財に指定されています。また、1935年（昭和10年）の校庭増設工事では縄文時代後期の土器や石器も多量に出土しており、恵那地方における人類活動の古い歴史を伝えています。遺跡自体は恵那市指定史跡（指定名：プレ縄文遺跡）に指定されており、県指定の石器資料は恵那市中公民館等で保管されています。",
     "highlights": [
       "1920年に発見された黒曜石製の木葉形尖頭器・側刃掻器（県指定文化財）",
       "旧石器時代（無土器時代）から縄文時代後期にわたる重層的出土資料"
@@ -106353,7 +106281,7 @@
       "黒曜石",
       "指定文化財"
     ],
-    "url": "https://www.pref.gifu.lg.jp/",
+    "url": "https://www.pref.gifu.lg.jp/page/6561.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -106385,7 +106313,7 @@
       "土器",
       "体験可"
     ],
-    "url": "http://www.ootakicave.com/syouryuu",
+    "url": "https://www.pref.gifu.lg.jp/page/7131.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -106412,8 +106340,15 @@
     "tags": [
       "指定文化財"
     ],
-    "url": "https://www.city.gujo.gifu.jp/db/files/shiseijouhou/bunkazai/siryogen_shiteibunkazaiichiran.pdf",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+    "url": "https://www.city.gujo.gifu.jp/admin/docs/6ac9b3f86cad6e75e6257adb9488791a659cf159.pdf",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "exhibitFacilities": [
+      {
+        "id": "3499",
+        "name": "明宝歴史民俗資料館",
+        "note": "関連資料の保管・紹介"
+      }
+    ]
   },
   {
     "id": "3466",
@@ -106430,7 +106365,7 @@
       "car": "東海北陸自動車道「郡上八幡IC」から国道472号（せせらぎ街道）経由で約30分",
       "info": "山間部の個人所有地・山林に位置し、常設の案内板や見学施設は未整備。冬季（12〜3月頃）は積雪あり。関連資料は郡上市立明宝歴史民俗資料館等で保管・紹介。"
     },
-    "description": "岐阜県郡上市明宝畑佐（大谷地区）に所在する縄文時代の遺跡で、1976年10月18日に郡上市指定史跡に登録された。1981年〜1983年に行われた発掘調査では、縄文時代後期の配石遺構をはじめ、縄文土器や石皿・磨石・打製および磨製石斧・石鏃などの石器が多数出土しており、奥美濃地域における縄文集落の生活と祭祀の実態を伝える重要な遺跡として知られる。現地は山林や個人所有地を含み案内板等の見学施設は未整備で、発掘記録や関連資料は明宝歴史民俗資料館等で保存・紹介されている。",
+    "description": "岐阜県郡上市明宝畑佐に所在する縄文時代の遺跡で、1976年10月18日に郡上市指定史跡に登録された。1981年〜1983年に行われた発掘調査では、縄文時代後期の配石遺構をはじめ、縄文土器や石皿・磨石・打製および磨製石斧・石鏃などの石器が多数出土しており、奥美濃地域における縄文集落の生活と祭祀の実態を伝える重要な遺跡として知られる。現地は山林や個人所有地を含み案内板等の見学施設は未整備で、発掘記録や関連資料は明宝歴史民俗資料館等で保存・紹介されている。",
     "highlights": [
       "1976年指定の郡上市指定史跡",
       "縄文時代後期の配石遺構を確認",
@@ -106441,8 +106376,15 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.gujo.gifu.jp/db/files/shiseijouhou/bunkazai/siryogen_shiteibunkazaiichiran.pdf",
-    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
+    "url": "https://www.city.gujo.gifu.jp/admin/docs/6ac9b3f86cad6e75e6257adb9488791a659cf159.pdf",
+    "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
+    "exhibitFacilities": [
+      {
+        "id": "3499",
+        "name": "明宝歴史民俗資料館",
+        "note": "関連資料の保管・紹介"
+      }
+    ]
   },
   {
     "id": "3467",
@@ -106451,7 +106393,7 @@
     "prefecture": "岐阜県",
     "facilityType": "archive",
     "copy": "八幡町美山のカルスト地帯にある縄文散布地",
-    "address": "岐阜県郡上市八幡町美山2300",
+    "address": "岐阜県郡上市八幡町美山（河内・中保）",
     "lat": 35.73878,
     "lng": 137.00911,
     "hours": "現地見学不可（遺物散布地・案内施設なし）",
@@ -106468,7 +106410,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://www.city.gujo.gifu.jp/admin/info/post-1977.html",
+    "url": "https://www.city.gujo.gifu.jp/admin/docs/e56a65763c97dfcefd0fe5f6279294e845cbc7ea.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -106500,7 +106442,7 @@
       "貝塚",
       "土器"
     ],
-    "url": "https://www.pref.gifu.lg.jp/site/cultur/6954.html",
+    "url": "https://www.pref.gifu.lg.jp/page/6954.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
@@ -106539,7 +106481,7 @@
       "貝塚",
       "骨角器"
     ],
-    "url": "https://www.pref.gifu.lg.jp/site/cultur/9826.html",
+    "url": "https://www.pref.gifu.lg.jp/page/6953.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilities": [
       {
@@ -106551,7 +106493,7 @@
   },
   {
     "id": "3470",
-    "name": "中切遺跡",
+    "name": "中切上野遺跡",
     "region": "Chubu",
     "prefecture": "岐阜県",
     "facilityType": "archive",
@@ -106564,7 +106506,7 @@
       "car": "中部縦貫自動車道「高山IC」から約10分",
       "info": "道路建設等に伴う発掘調査地（中切上野遺跡等）であり、現地に常設の公園や見学用案内板はない。冬季（12〜3月頃）は積雪に注意。"
     },
-    "description": "高山市中切町の川上川左岸丘陵部に広がる縄文時代から古墳時代初頭にかけての複合遺跡群（中切遺跡・中切上野遺跡等）。中部縦貫自動車道（高山清見道路）建設に伴う岐阜県文化財保護センターなどの発掘調査で、縄文時代前期の竪穴建物跡35軒や中期の竪穴建物跡20軒、土坑墓などが多数確認され、飛騨地域の丘陵部における縄文集落や埋葬形態の変遷を示す重要な成果が得られた。縄文土器・石器などが出土しているが、現地は発掘調査後に整備された観光公園や常設案内板はなく、報告書や県の成果公開ページで資料が紹介されている。",
+    "description": "高山市中切町の川上川左岸丘陵部に広がる縄文時代から古墳時代初頭にかけての複合遺跡群（中切上野遺跡・中切上野遺跡等）。中部縦貫自動車道（高山清見道路）建設に伴う岐阜県文化財保護センターなどの発掘調査で、縄文時代前期の竪穴建物跡35軒や中期の竪穴建物跡20軒、土坑墓などが多数確認され、飛騨地域の丘陵部における縄文集落や埋葬形態の変遷を示す重要な成果が得られた。縄文土器・石器などが出土しているが、現地は発掘調査後に整備された観光公園や常設案内板はなく、報告書や県の成果公開ページで資料が紹介されている。",
     "highlights": [
       "縄文前期35軒・中期20軒の竪穴建物跡を確認",
       "土坑墓や多数の縄文土器・石器が出土",
@@ -106575,7 +106517,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.pref.gifu.lg.jp/soshiki/11225/0100991.html",
+    "url": "https://www.pref.gifu.lg.jp/page/215075.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -106585,7 +106527,7 @@
     "prefecture": "岐阜県",
     "facilityType": "both",
     "copy": "舟形の縄文石囲炉と復元住居・展示館",
-    "address": "岐阜県高山市赤保木町",
+    "address": "岐阜県高山市赤保木町宮ヶ平23（風土記の丘学習センター：赤保木町400-2）",
     "lat": 36.15977,
     "lng": 137.22164,
     "hours": "史跡公園は終日開放（学習センターは9:00〜16:30／休館：月・火曜、祝日、12月28日〜1月4日）",
@@ -106596,7 +106538,7 @@
       "rank": "B",
       "train": "JR高山本線「高山駅」からタクシーで約10〜15分"
     },
-    "description": "高山市風土記の丘史跡公園（古代集落の里）内に所在する岐阜県指定史跡（1956年11月14日指定）。1954年の工事中に発見された縄文時代中期の炉跡で、一般的な円形や方形ではなく、扁平な石を舟形に立て並べた極めて珍しい構造をもつ。1991年以降の赤保木遺跡調査を経て、火炉の直上には縄文時代の復元住居2棟が建てられ、弥生・古墳時代の復元建物群とともに屋外史跡公園として公開されている。同一敷地内の風土記の丘学習センター（入館無料）では市内遺跡の土器・石器等を展示している。",
+    "description": "高山市風土記の丘史跡公園（古代集落の里）内に所在する岐阜県指定史跡（1956年11月14日指定）。1954年の工事中に発見された縄文時代中期の炉跡で、一般的な円形や方形ではなく、扁平な石を舟形に立て並べた極めて珍しい構造をもつ。1991年以降の赤保木遺跡調査を経て、園内には縄文・弥生・古墳時代の復元住居3棟と骨組み（発見された炉跡は2基）が建てられ、弥生・古墳時代の復元建物群とともに屋外史跡公園として公開されている。同一敷地内の風土記の丘学習センター（入館無料）では市内遺跡の土器・石器等を展示している。",
     "highlights": [
       "全国的にも珍しい縄文中期の舟形石囲炉（県指定史跡）",
       "火炉直上の復元縄文住居を含む古代集落の里",
@@ -106607,7 +106549,7 @@
       "竪穴住居",
       "入館無料"
     ],
-    "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000962.html",
+    "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1000962.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -106617,7 +106559,7 @@
     "prefecture": "岐阜県",
     "facilityType": "park",
     "copy": "各地の土器が出土した復元住居のある遺跡",
-    "address": "岐阜県高山市清見町上小鳥",
+    "address": "岐阜県高山市清見町上小鳥303",
     "lat": 36.12233,
     "lng": 137.0773,
     "hours": "終日見学可（冬季積雪期は見学注意）",
@@ -106639,7 +106581,7 @@
       "竪穴住居",
       "土偶"
     ],
-    "url": "https://www.city.takayama.lg.jp/shisetsu/1004126/1004126.html",
+    "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -106671,8 +106613,15 @@
       "環状列石",
       "土偶"
     ],
-    "url": "https://www.city.takayama.lg.jp/shisetsu/1004126/1004126.html",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+    "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1000988.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "exhibitFacilities": [
+      {
+        "id": "3471",
+        "name": "赤保木石器時代火炉",
+        "note": "風土記の丘学習センターで出土品展示"
+      }
+    ]
   },
   {
     "id": "3474",
@@ -106738,7 +106687,7 @@
     "prefecture": "岐阜県",
     "facilityType": "archive",
     "copy": "石灰岩の岩陰で人骨等が出土した縄文遺跡",
-    "address": "岐阜県高山市丹生川町根方",
+    "address": "岐阜県高山市丹生川町根方400-1外",
     "lat": 36.17626,
     "lng": 137.38036,
     "hours": "現地見学不可（立入禁止・埋め戻し保存）",
@@ -106757,7 +106706,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.takayama.lg.jp/shisetsu/1004126/1004126.html",
+    "url": "https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000954/1004126.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -106832,11 +106781,11 @@
     "address": "岐阜県大垣市上石津町宮237-1",
     "lat": 35.2869,
     "lng": 136.46641,
-    "hours": "9:30〜17:00（入館受付16:30まで）。休館：毎週火曜（祝日の場合は翌日）、祝日の翌日、年末年始（12/29〜1/3）",
+    "hours": "9:30〜17:00（入館受付16:30まで）。休館：毎週火曜（祝日の場合は翌日）、祝日の翌日、年末年始（12/29〜1/3）／入館料：一般100円（高校生以下無料）",
     "access": {
-      "bus": "JR大垣駅または養老鉄道多良駅から名阪近鉄バス利用",
+      "bus": "JR東海道本線「関ケ原駅」から名阪近鉄バス関ヶ原時線「時」行き「宮」下車すぐ（※「一之瀬」行きは不可・1日2本程度のため要時刻確認）",
       "car": "名神高速道路関ケ原ICから約20分、大垣西ICから約25分",
-      "info": "国史跡・西高木家陣屋跡の敷地内に位置し、山間部に近い立地のため自家用車での来館が便利です。",
+      "info": "国史跡・西高木家陣屋跡の敷地内に位置し、山間部に近い立地のため自家用車での来館が便利です。入館料は一般100円（高校生以下・大垣市内65歳以上無料）。",
       "rank": "C"
     },
     "description": "鈴鹿山系と養老山系に挟まれた牧田川流域の上石津地域の歴史を伝える資料館で、国史跡・西高木家陣屋跡の敷地内に建てられています。旧館の歴史・民俗展示室では、上石津地域全域の遺跡から出土した縄文時代をはじめとする原始・古代の石器や土器片のほか、二又古墳群の出土遺物、治水に関わった旗本高木家の歴史資料や民俗資料を常設展示しています。山間の豊かな自然の中で連綿と営まれてきた人々の暮らしを、石器や古墳・陣屋資料を通じて通史的に学ぶことができます。",
@@ -107360,7 +107309,7 @@
   },
   {
     "id": "3496",
-    "name": "中野遺跡",
+    "name": "中野遺跡（関ケ原町）",
     "region": "Chubu",
     "prefecture": "岐阜県",
     "facilityType": "archive",
@@ -107383,7 +107332,7 @@
       "土器",
       "竪穴住居"
     ],
-    "url": "https://rekimin-sekigahara.jp/main/exhibition/artifact/hukabachimaigame.html",
+    "url": "https://rekimin-sekigahara.jp/main/exhibition/artifact/post_111.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilities": [
       {
@@ -107395,7 +107344,7 @@
   },
   {
     "id": "3497",
-    "name": "大和文化財収蔵・展示館（古今伝授の里フィールドミュージアム内）",
+    "name": "大和文化財収蔵展示館（古今伝授の里フィールドミュージアム内）",
     "region": "Chubu",
     "prefecture": "岐阜県",
     "facilityType": "museum",
@@ -107403,7 +107352,7 @@
     "address": "岐阜県郡上市大和町牧912-1",
     "lat": 35.81183,
     "lng": 136.92416,
-    "hours": "10:00〜16:00（入館は15:30まで）。休館日：火曜日（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）。入館無料",
+    "hours": "4〜11月 9:30〜16:00、12〜3月 10:00〜16:00（休館日：火曜・祝翌日・年末年始／入館無料）",
     "access": {
       "bus": "白鳥交通「郡上徳永」バス停から徒歩約20分",
       "car": "東海北陸自動車道「ぎふ大和IC」から約7分",
@@ -107422,7 +107371,7 @@
       "土器",
       "入館無料"
     ],
-    "url": "https://www.city.gujo.gifu.jp/admin/info/eps1yq0000003y4f.html",
+    "url": "https://www.city.gujo.gifu.jp/admin/detail/8887.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -107435,7 +107384,7 @@
     "address": "岐阜県郡上市和良町宮地1121-1",
     "lat": 35.74203,
     "lng": 137.06878,
-    "hours": "10:00〜16:00。休館日：火〜金曜日（祝日の場合はその翌日）、年末年始（12月27日〜1月4日）。一般220円・小中学生110円",
+    "hours": "10:00〜16:00（休館日：火〜金曜日・年末年始〈12/27〜1/4〉／大人220円・中学生以下無料）",
     "access": {
       "bus": "長良川鉄道「郡上八幡駅」から八幡観光バス和良線乗車（運行本数が少ないため時刻確認推奨）",
       "car": "東海北陸自動車道「郡上八幡IC」から国道156号・256号経由で約30分",
@@ -107453,7 +107402,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.gujo.gifu.jp/admin/info/eps1yq0000003y43.html",
+    "url": "https://www.city.gujo.gifu.jp/admin/detail/8892.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -107466,7 +107415,7 @@
     "address": "岐阜県郡上市明宝気良154",
     "lat": 35.85703,
     "lng": 137.03006,
-    "hours": "10:00〜16:00。休館日：月〜木曜日（祝日の場合は翌日）、年末年始（12月27日〜1月4日）、冬季（12〜3月）の平日は要予約。大人220円・中学生以下無料",
+    "hours": "10:00〜16:00（休館日：月〜木曜・年末年始〈12/27〜1/4〉・冬季〈12〜3月〉の平日※冬季平日は事前予約で見学可）",
     "access": {
       "bus": "長良川鉄道「郡上八幡駅」から八幡観光バス明宝線「明宝庁舎前」バス停下車、徒歩約10分",
       "car": "東海北陸自動車道「郡上八幡IC」から国道472号経由で約20分",
@@ -107474,18 +107423,18 @@
       "rank": "C",
       "train": "長良川鉄道「郡上八幡駅」からバス利用"
     },
-    "description": "旧奥明方小学校（旧奥住小学校）の木造校舎を活用した歴史民俗資料館で、校舎自体も郡上市の重要文化財に指定されています。館内には明宝地域から出土した縄文時代の石器や土器などの考古資料のほか、住民から提供された山村生産用具や生活用具など総数約47,000点にのぼる資料が教室ごとに展示されています。そのうち約3,500点が国の重要有形民俗文化財に指定されており、奥美濃の原始時代から昭和期に至る暮らしの変遷を圧倒的な物量で伝えています。",
+    "description": "旧奥明方小学校（市重要文化財）の木造校舎を活用した歴史民俗資料館で、校舎自体も郡上市の重要文化財に指定されています。館内には明宝地域から出土した縄文時代の石器や土器などの考古資料のほか、住民から提供された山村生産用具や生活用具など総数約47,000点にのぼる資料が教室ごとに展示されています。そのうち約3,500点が国の重要有形民俗文化財に指定されており、奥美濃の原始時代から昭和期に至る暮らしの変遷を圧倒的な物量で伝えています。",
     "highlights": [
       "旧木造校舎の館内に明宝地域出土の縄文時代の石器や土器を展示",
       "約4万7千点の民具を収蔵しうち約3,500点が国の重要有形民俗文化財",
-      "冬季（12〜3月）は金・土・日・祝が開館し平日は要事前予約"
+      "冬季（12〜3月）は土・日・祝のみ通常開館（平日は要事前予約）"
     ],
     "tags": [
       "石器",
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.gujo.gifu.jp/admin/info/eps1yq0000003y3t.html",
+    "url": "https://www.city.gujo.gifu.jp/admin/detail/8891.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -107549,7 +107498,7 @@
       "入館無料",
       "駅チカ"
     ],
-    "url": "https://www.town.mitake.lg.jp/kanko/kankouevent/nakasendo/kyodokan/",
+    "url": "https://www.town.mitake.lg.jp/event/mitakekan-kyodo/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -107559,7 +107508,7 @@
     "prefecture": "岐阜県",
     "facilityType": "museum",
     "copy": "木曜開館で町内の出土土器や石器を展示",
-    "address": "岐阜県加茂郡坂祝町取組35-24",
+    "address": "岐阜県加茂郡坂祝町取組35-2（坂祝小学校体育館1階北側）",
     "lat": 35.42694,
     "lng": 136.98469,
     "hours": "10:00〜15:00（毎週木曜日のみ開館、祝祭日・年末年始休館、特別開館あり）。入館無料",
@@ -107581,7 +107530,7 @@
       "石器",
       "入館無料"
     ],
-    "url": "https://www.town.sakahogi.gifu.jp/s_contents/furusatokan.html",
+    "url": "https://www.town.sakahogi.gifu.jp/life/education/education15.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -107611,7 +107560,7 @@
     "tags": [
       "平日のみ"
     ],
-    "url": "https://www.city.seki.lg.jp/kanko/0000021319.html",
+    "url": "https://www.city.seki.lg.jp/kanko/0000016405.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
