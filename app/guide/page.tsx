@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import facilitiesRaw from '@/app/data/facilities.json';
+import { DOGU_ENTRIES } from '@/app/data/dogu';
 import styles from './page.module.css';
 
-const facilitiesList = facilitiesRaw as Array<{ id: string; thumbnail?: string }>;
+const facilitiesList = facilitiesRaw as Array<{ id: string; thumbnail?: string; facilityType?: string }>;
 const TOTAL_SITES = facilitiesList.length;
+const DOGU_COUNT = DOGU_ENTRIES.length;
 const FACILITY_THUMB_BY_ID = new Map(facilitiesList.map((f) => [f.id, f.thumbnail]));
 const PAGE_URL = 'https://www.jomon-portal.jp/guide';
 const PAGE_TITLE = `🧭 Jomon Portal の楽しみ方・総合ガイド（全国${TOTAL_SITES}遺跡・埋文センター・ニュース・土偶・スタンプ帳・ゲーム） | Jomon Portal`;
@@ -120,7 +122,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'イベント情報や縄文ニュースはどのくらいの頻度で更新されますか？',
-    a: `全国${TOTAL_SITES}の登録遺跡・博物館・埋蔵文化財センターを含む240以上の公式サイトおよびニュースソースから、毎朝7時に自動で収集・更新しています。お出かけ前には必ずリンク先の公式サイトで最新の開館情報をご確認ください。`,
+    a: `全国${TOTAL_SITES}件の登録データと連携し、全国の自治体・博物館・埋蔵文化財センターの公式サイトやPR TIMES等のニュースソースから、毎朝自動で収集・更新しています。お出かけ前には必ずリンク先の公式サイトで最新の開館情報をご確認ください。`,
   },
 ];
 
@@ -226,11 +228,12 @@ export default function SiteGuidePage() {
               </div>
             </div>
             <p className={styles.featureDesc}>
-              北海道から沖縄まで全国{TOTAL_SITES}の実在遺跡・考古博物館・埋蔵文化財センターを横断検索。都道府県・種類（施設タイプや世界遺産・国宝など）・現在地からの距離でサクッと絞り込めます。
+              北海道から沖縄まで全国{TOTAL_SITES}件の実在遺跡・考古博物館・埋蔵文化財センター・縄文遺跡のある寺社を横断検索。都道府県・6つの施設タイプ・タグ・GPSによる「📍近くの遺跡」でサクッと絞り込めます。
             </p>
             <ul className={styles.tipList}>
-              <li>各施設ページに公式サイト直リンク・電車/車のアクセスランクを掲載</li>
-              <li>ページ下部には「近くの縄文遺跡」や関連イベントも自動表示</li>
+              <li>各詳細ページにアクセスランク（S〜C）・基本時間＋詳細アコーディオンを掲載</li>
+              <li>スマホは左右スワイプ、PCは画面横の矢印で前後の遺跡へサクサク切替</li>
+              <li>アクセス情報の直下に「出土品の展示先・近くの縄文遺跡」を距離順で表示</li>
             </ul>
             <div className={styles.featureActions}>
               <Link href="/" className={styles.btnPrimary}>
@@ -249,11 +252,11 @@ export default function SiteGuidePage() {
               </div>
             </div>
             <p className={styles.featureDesc}>
-              全国{TOTAL_SITES}施設を国土地理院の日本地図上にピン表示。世界遺産・国宝はゴールド枠で目立ち、7地方ごとに色分けされています。
+              見学できる全国の縄文スポットを日本地図上にクラスタリング表示。ズームすると個別ピンに展開され、7地方ごとの色分けや世界遺産・国宝のゴールド枠で一目で探せます。
             </p>
             <ul className={styles.tipList}>
-              <li>「📍 現在地へ移動」で今いる場所の周辺遺跡をすぐ発見</li>
-              <li>ピンを押すとプレビューカードが開き、Googleマップ経路案内へ直結</li>
+              <li>「看板・記念碑も含める」は初期OFF（展示館・公園を優先表示し現地ガッカリを防止）</li>
+              <li>「📍 現在地へ移動」で周辺の遺跡を即発見し、Googleマップ経路案内へ直結</li>
             </ul>
             <div className={styles.featureActions}>
               <Link href="/map" className={styles.btnPrimary}>
@@ -273,16 +276,16 @@ export default function SiteGuidePage() {
                 />
               </div>
               <div>
-                <div className={styles.featureSub}>国宝5体完全収録・全14種</div>
+                <div className={styles.featureSub}>国宝5体完全収録・全{DOGU_COUNT}種</div>
                 <h3 className={styles.featureTitle}>土偶に会う（アイコン図鑑）</h3>
               </div>
             </div>
             <p className={styles.featureDesc}>
-              国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ、遮光器・みみずく・山形・ハート形など全14種の土偶アイコンから会える施設を探せます。
+              国宝土偶5体（縄文のビーナス・仮面の女神・合掌土偶・中空土偶・縄文の女神）をはじめ、遮光器・みみずく・山形・ハート形など全{DOGU_COUNT}種の土偶・土製品アイコンから会える施設を探せます。
             </p>
             <ul className={styles.tipList}>
-              <li>「✨ 実物展示」「🏺 レプリカ」「📍 史跡現地のみ」の区分バッジ付き</li>
-              <li>東京国立博物館や山形県立博物館など実物所蔵先も丁寧に案内</li>
+              <li>カードをタップするとその場で詳細シートが開き、一覧をスクロールせず見比べ可能</li>
+              <li>「✨ 実物展示」「🏺 レプリカ」「🏛 関連文化圏」の区分バッジで実物所蔵先を明示</li>
             </ul>
             <div className={styles.featureActions}>
               <Link href="/dogu" className={styles.btnPrimary}>
@@ -301,10 +304,11 @@ export default function SiteGuidePage() {
               </div>
             </div>
             <p className={styles.featureDesc}>
-              全国{TOTAL_SITES}遺跡の「✅ 行った！」「⭐ 行きたい！」を記録できる自分だけのスタンプ帳。7地方別の制覇バーや8段階の縄文ランク称号が楽しめます。
+              全国{TOTAL_SITES}スポットの「✅ 行った！」「⭐ 行きたい！」を記録できる自分だけのスタンプ帳。7地方別の制覇バーや8段階の縄文ランク称号が楽しめます。
             </p>
             <ul className={styles.tipList}>
-              <li>各施設ページの上部バー、またはスタンプ帳の一覧からワンタップ登録</li>
+              <li>スマホは詳細ページ下部の固定バー（Googleマップ／行った！／行きたい）から片手で即登録</li>
+              <li>現地非公開のアーカイブ遺跡は「🏛 収蔵館を見る」「⭐ 気になる」で安全にブックマーク</li>
               <li>制覇率＆称号をXにシェア可能。引継ぎコード（JM1-...）で機種変も安心</li>
             </ul>
             <div className={styles.featureActions}>
@@ -342,7 +346,7 @@ export default function SiteGuidePage() {
             <div className={styles.featureHead}>
               <div className={styles.featureIconBox}>📅</div>
               <div>
-                <div className={styles.featureSub}>全国240超の公式サイトから毎日自動更新</div>
+                <div className={styles.featureSub}>全国の公式サイト・PR TIMES等から毎日自動更新</div>
                 <h3 className={styles.featureTitle}>縄文イベント・企画展タイムライン</h3>
               </div>
             </div>
@@ -430,11 +434,11 @@ export default function SiteGuidePage() {
         </div>
       </section>
 
-      {/* 5つの施設タイプ（バッジ）の見方 */}
+      {/* 6つの施設タイプ（バッジ）＆アクセスランクの見方 */}
       <section className={styles.section} id="facility-types">
-        <h2 className={styles.h2}>🏷 5つの施設タイプ（バッジ）の見方</h2>
+        <h2 className={styles.h2}>🏷 6つの施設タイプ（バッジ）＆アクセスランクの見方</h2>
         <p className={styles.featureDesc} style={{ marginBottom: '14px' }}>
-          トップページのカード左上や詳細ページには、その場所のスタイルが一目でわかる種別バッジを表示しています。旅の目的に合わせて使い分けてみてください。
+          カード右上や詳細ページには、現地で何が見られるかが一目でわかる6種の施設タイプを表示しています（左上は地方・都道府県カラー）。あわせて、公共交通や車での行きやすさを示すアクセスランク（S〜C）も参考にしてください。
         </p>
         <div className={styles.featureGrid}>
           <article className={styles.featureCard}>
@@ -446,21 +450,50 @@ export default function SiteGuidePage() {
           <article className={styles.featureCard}>
             <h3 className={styles.featureTitle}>🏛 博物館・資料館</h3>
             <p className={styles.featureDesc}>
-              国立・都道府県立・市立の考古博物館や郷土資料館。国宝土偶や重要文化財の「実物」をじっくり鑑賞したいときにおすすめです。
+              国立・都道府県立・市区町村立の考古博物館や郷土資料館。国宝土偶や重要文化財の「実物」をじっくり鑑賞したいときにおすすめです。
             </p>
           </article>
           <article className={styles.featureCard}>
             <h3 className={styles.featureTitle}>🔍 埋文センター</h3>
             <p className={styles.featureDesc}>
-              発掘調査や遺物の整理・復元を行う埋蔵文化財センターの展示室。入館無料で充実した穴場が多い一方、平日のみ／特定週末のみ開館の施設もあるため事前確認がコツです。
+              発掘調査や遺物の整理・復元を行う埋蔵文化財センターの展示室。入館無料で充実した穴場が多い一方、平日のみ／要予約の施設もあるため事前確認がコツです。
             </p>
           </article>
           <article className={styles.featureCard}>
-            <h3 className={styles.featureTitle}>⛰ 史跡公園 / 🪧 史跡現地</h3>
+            <h3 className={styles.featureTitle}>⛰ 史跡公園</h3>
             <p className={styles.featureDesc}>
-              屋外の復元公園や環状列石（史跡公園）、または解説看板や地形を楽しむ遺跡現地（史跡現地）。近くの博物館とセットで巡ると理解が深まります。
+              復元住居や環状列石、保存遺構を屋外で体感できる史跡公園。天気のよい日の散策やファミリーでのお出かけにぴったりです。
             </p>
           </article>
+          <article className={styles.featureCard}>
+            <h3 className={styles.featureTitle}>🪧 史跡現地（案内板等）</h3>
+            <p className={styles.featureDesc}>
+              解説板・標柱・地形や、縄文遺跡のある寺社（神社・お寺）の現地スポット。詳細ページ内の「出土品の展示先」から近くの博物館とセットで巡れます。
+            </p>
+          </article>
+          <article className={styles.featureCard}>
+            <h3 className={styles.featureTitle}>📜 遺跡アーカイブ（現地非公開）</h3>
+            <p className={styles.featureDesc}>
+              宅地化・湖底・保存等のため現地見学はできないものの、考古学的に重要な遺跡の記録。近隣配慮のため現地訪問は控え、詳細ページ上部の「🏛 出土品の見学・収蔵先」ボタンから展示館へご案内します。
+            </p>
+          </article>
+        </div>
+        <div
+          style={{
+            marginTop: '14px',
+            padding: '12px 16px',
+            borderRadius: '12px',
+            background: '#faf5ec',
+            border: '1px solid rgba(139, 98, 52, 0.22)',
+            fontSize: '13px',
+            lineHeight: 1.7,
+            color: '#3f3222',
+          }}
+        >
+          <strong style={{ display: 'block', marginBottom: '4px', color: '#2b1f12' }}>
+            🚃 アクセスランク（S〜C）の目安
+          </strong>
+          <strong>S（駅チカ）</strong>：最寄り駅から徒歩圏内 ／ <strong>A（公共交通良好）</strong>：駅徒歩圏内またはバス便充実 ／ <strong>B（電車＋バス・車）</strong>：駅からバス・タクシーまたは車 ／ <strong>C（車推奨）</strong>：郊外・山間部・離島のためマイカーやレンタカー推奨
         </div>
       </section>
 
