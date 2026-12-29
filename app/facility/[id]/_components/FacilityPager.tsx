@@ -95,8 +95,16 @@ export default function FacilityPager({
   useEffect(() => {
     if (!canNavigate) return;
 
+    // 前後ページを先読みしてフリック・クリック遷移を高速化
+    router.prefetch(`/facility/${pager.prev.id}`);
+    router.prefetch(`/facility/${pager.next.id}`);
+
     const onTouchStart = (e: TouchEvent) => {
       if (e.touches.length !== 1) return;
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT')) {
+        return;
+      }
       const t = e.touches[0];
       touchStartRef.current = { x: t.clientX, y: t.clientY, time: Date.now() };
     };
@@ -110,9 +118,12 @@ export default function FacilityPager({
       const dy = t.clientY - start.y;
       const dt = Date.now() - start.time;
 
-      if (dt > 700) return;
-      if (Math.abs(dx) < 72) return;
-      if (Math.abs(dx) <= Math.abs(dy) * 1.6) return;
+      if (dt > 850) return;
+      const absX = Math.abs(dx);
+      const absY = Math.abs(dy);
+      const minDistance = dt < 260 ? 36 : 48;
+      if (absX < minDistance) return;
+      if (absX <= absY * 1.25) return;
 
       if (dx < 0) {
         router.push(`/facility/${pager.next.id}`, { scroll: true });
