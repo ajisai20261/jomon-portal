@@ -125,7 +125,10 @@ for (const f of facs) {
     coordMap.get(ck).push(f);
   }
 
-  // 8. exhibitFacilities referential integrity
+  // 8. exhibitFacilities referential integrity (+ guard against legacy exhibitFacilityIds)
+  if ('exhibitFacilityIds' in f) {
+    errors.push(`${tag} 非推奨キー exhibitFacilityIds が残っています（exhibitFacilities 配列オブジェクト形式に統一してください）`);
+  }
   if (Array.isArray(f.exhibitFacilities)) {
     for (const ex of f.exhibitFacilities) {
       if (ex.id && !idSet.has(ex.id)) {
