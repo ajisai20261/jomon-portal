@@ -100098,7 +100098,7 @@
       "土器",
       "骨角器"
     ],
-    "url": "https://online.bunka.go.jp/heritage/43967/",
+    "url": "https://online.bunka.go.jp/heritages/detail/201876",
     "thumbnail": "/images/survivor-icons/aichi_3410_suse_jaana_cave.png",
     "exhibitFacilityIds": [
       "390"
@@ -100183,11 +100183,11 @@
     "address": "愛知県豊橋市松葉町3-1",
     "lat": 34.76881,
     "lng": 137.38431,
-    "hours": "9:00〜17:00（休館日：土曜・日曜・祝日・年末年始）",
+    "hours": "8:30〜17:15（2階事務室受付・1階展示室は9:00〜17:00）",
     "access": {
       "info": "開館時間内の常設展示室見学は予約不要・入館無料です。土日祝・年末年始は休館のため平日のみ来館可能です。整理作業室の見学希望時は2階事務室へお声がけください。",
       "rank": "A",
-      "train": "JR・名鉄「豊橋駅」から徒歩約15分"
+      "train": "JR・名鉄「豊橋駅」から徒歩約5〜8分"
     },
     "description": "こども未来館「ここにこ」に隣接する、豊橋市の埋蔵文化財調査・保護の中核施設です。館内では市内遺跡から出土した土器・石器などの考古資料や模型、解説パネルを展示しているほか、貝塚の貝層剥ぎ取り断面や実際に土器へ触れられるコーナーが設けられています。また、整理作業室では出土遺物の水洗い・接合・実測などの様子を平日に見学でき、2階事務室で案内を受けられます。事前予約不要・入館無料で利用できますが、土曜・日曜・祝日および年末年始は休館です。",
     "highlights": [
@@ -100200,7 +100200,7 @@
       "平日のみ",
       "土器"
     ],
-    "url": "https://www.city.toyohashi.lg.jp/30910.htm",
+    "url": "https://www.city.toyohashi.lg.jp/65639.htm",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "exhibitFacilityIds": [
       "390"
@@ -100231,7 +100231,7 @@
       "土器",
       "土偶"
     ],
-    "url": "https://www.toyohashi-bihaku.jp/kyodo/jyoumon/gokanmori.html",
+    "url": "https://toyohashi-bihaku.jp/%E3%81%A8%E3%82%88%E3%81%AF%E3%81%97%E3%81%AE%E7%BE%8E%E8%A1%93%E3%83%BB%E6%AD%B4%E5%8F%B2%E3%83%BB%E6%96%87%E5%8C%96%E8%B2%A1%E3%82%92%E7%9F%A5%E3%82%8B/%E9%83%B7%E5%9C%9F%E3%81%AE%E6%AD%B4%E5%8F%B2%E8%B3%87%E6%96%99/%E7%B8%84%E6%96%87%E6%99%82%E4%BB%A3/%E4%BA%94%E8%B2%AB%E6%A3%AE%E8%B2%9D%E5%A1%9A/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "390"
@@ -100389,7 +100389,7 @@
       "貝塚",
       "土器"
     ],
-    "url": "https://www.city.toyokawa.lg.jp/shisetsu/bunka/shiseki/utarijinja.html",
+    "url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/5/3/1/4089.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png"
   },
   {
@@ -100419,7 +100419,7 @@
       "指定文化財",
       "土器"
     ],
-    "url": "https://www.city.toyokawa.lg.jp/shisetsu/sakuragaoka/zuuroku/yayoijin.html",
+    "url": "https://www.city.toyokawa.lg.jp/material/files/group/2/sanko.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -100432,7 +100432,7 @@
     "address": "愛知県豊川市桜ケ丘町79-2",
     "lat": 34.83014,
     "lng": 137.38953,
-    "hours": "9:00〜17:00（休館日：毎週月曜〈祝日の市主催展開催時は開館〉・年末年始）",
+    "hours": "9:00〜17:00（休館日：毎週月曜〈祝日の市主催展開催時は開館〉・年末年始〈12/28〜1/4〉）",
     "access": {
       "bus": "豊川駅または名鉄豊川稲荷駅から豊鉄バス利用",
       "car": "東名高速道路豊川ICから車で約10分、駐車場あり",
@@ -100451,7 +100451,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://www.city.toyokawa.lg.jp/shisetsu/bunkakyoiku/sakuragaokamuseum/index.html",
+    "url": "https://www.city.toyokawa.lg.jp/soshiki/shimin/bunkashinko/2/1/1/224.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -100537,7 +100537,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/32436",
+    "url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/shogaigakushu/2/6/3/4071.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -100548,8 +100548,8 @@
     "facilityType": "archive",
     "copy": "縄文の磨製石斧製作跡が見つかった段丘遺跡",
     "address": "愛知県豊川市東上町大屋敷",
-    "lat": 34.86472,
-    "lng": 137.43389,
+    "lat": 34.8723,
+    "lng": 137.4542,
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
     "access": {
       "info": "耐震性貯水槽築造工事に伴い調査された埋蔵文化財包蔵地であり、現地に案内板や展示はありません。"
@@ -100591,7 +100591,7 @@
       "骨角器",
       "装身具"
     ],
-    "url": "https://sitereports.nabunken.go.jp/cultural-property/18415",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/54410-%E5%B7%9D%E5%9C%B0%E8%B2%9D%E5%A1%9A_%E4%BA%80%E5%B1%B1%E8%B2%9D%E5%A1%9A.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "495",
@@ -100712,7 +100712,7 @@
       "石器",
       "貝塚"
     ],
-    "url": "https://www.city.gamagori.lg.jp/site/museum/josetsuten.html",
+    "url": "https://www.city.gamagori.lg.jp/site/museum/josetsu.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "exhibitFacilityIds": [
       "1032"
@@ -100808,7 +100808,7 @@
       "要予約",
       "平日のみ"
     ],
-    "url": "https://www.town.shitara.lg.jp/soshiki/7/1252.html",
+    "url": "https://www.town.shitara.lg.jp/soshiki/13/1252.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -100898,7 +100898,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.maibun.com/",
+    "url": "https://maibun.com/DownData/PDFData/nenpoR04%2FR4nen0213taki.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "216"
@@ -100912,7 +100912,7 @@
     "facilityType": "archive",
     "copy": "縄文草創期の石器と早期竪穴建物を検出",
     "address": "愛知県北設楽郡設楽町川向字マンゼ",
-    "lat": 35.16222,
+    "lat": 35.11194,
     "lng": 137.565,
     "hours": "現地見学不可（発掘調査記録・報告書による公開）",
     "access": {
@@ -100990,7 +100990,7 @@
       "石棒",
       "土製品"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/122189",
+    "url": "https://maibun.com/DownData/report_detail.php?SID=0000272",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "216"
@@ -101020,7 +101020,7 @@
       "竪穴住居",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/70148",
+    "url": "https://sitereports.nabunken.go.jp/files/attach/45/45983/122191_1_%E5%A4%A7%E6%A0%97%E9%81%BA%E8%B7%A1.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "216"
@@ -101112,7 +101112,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.shinshiro.lg.jp/index.cfm/8,27026,34,169,html",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -101139,7 +101139,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.shinshiro.lg.jp/index.cfm/8,27026,34,169,html",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -101167,7 +101167,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/32545",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png"
   },
   {
@@ -101194,7 +101194,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.shinshiro.lg.jp/index.cfm/8,27026,34,169,html",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -101221,7 +101221,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.shinshiro.lg.jp/index.cfm/8,27026,34,169,html",
+    "url": "https://www.city.shinshiro.lg.jp/kanko/bunkazai/shi-shiseki.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
   },
   {
@@ -101253,7 +101253,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.town.toei.aichi.jp/",
+    "url": "https://maibun.com/DownData/PDFData/kiyo14/1401kawa.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -101308,7 +101308,7 @@
       "土器",
       "竪穴住居"
     ],
-    "url": "https://www.maibun.com/",
+    "url": "https://maibun.com/DownData/PDFData/225hikida.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilityIds": [
       "216"
@@ -101371,7 +101371,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.vill.toyone.aichi.jp/",
+    "url": "https://www.vill.toyone.aichi.jp/soshiki/kyoiku/93.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -101388,17 +101388,17 @@
     "access": {
       "info": "茶臼山の東南部山腹（標高約1,250〜1,300m）の緩斜面に位置し、現地に見学用の解説板や復元遺構は設置されていません。"
     },
-    "description": "愛知県最高峰である茶臼山の東南部山腹、標高約1,250〜1,300mの高地に位置する県内有数の後期旧石器時代遺跡です。山腹の緩斜面にある7箇所ほどの遺物散布地で1961年（昭和36年）および1963年（昭和38年）に組織的な発掘調査が行われ、約30平方メートルの発掘区からナイフ形石器、彫刻刀形石器、掻器、尖頭器、石核など計94点の石器が良好な状態で出土しました。石材にはメノウや頁岩などが用いられており、出土品の一部は名古屋市博物館に収蔵されています。",
+    "description": "愛知県最高峰である茶臼山の東南部山腹、標高約1,250〜1,300mの高地に位置する県内有数の後期旧石器時代遺跡です。山腹の緩斜面にある7箇所ほどの遺物散布地で1961年（昭和36年）および1963年（昭和38年）に組織的な発掘調査が行われ、約30平方メートルの発掘区からナイフ形石器、彫刻刀形石器、掻器、尖頭器、石核など計94点の石器が良好な状態で出土しました。石材にはメノウや頁岩などが用いられており、出土品の一部は名古屋市博物館に収蔵されています。※出土品収蔵先の名古屋市博物館は改修工事のため2026年11月2日〜2028年4月14日（予定）まで長期休館中です。",
     "highlights": [
       "標高1,250〜1,300mの茶臼山山腹に展開する愛知県代表の後期旧石器遺跡",
-      "1961・1963年の発掘調査でナイフ形石器や円形集石遺構など94点が出土",
-      "メノウや頁岩を用いた石器群の一部が名古屋市博物館に収蔵"
+      "1961・1963年の発掘調査でナイフ形石器などの石器94点が出土",
+      "メノウや頁岩を用いた石器群の一部が名古屋市博物館に収蔵（2026/11/2〜2028/4/14予定で改修休館中）"
     ],
     "tags": [
       "旧石器",
       "石器"
     ],
-    "url": "https://www.vill.toyone.aichi.jp/",
+    "url": "https://wwwb0.musetheque.jp/nagoya_city_museum/detail?cls=collect11&pkey=121-0001-00000-0000",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilityIds": [
       "1033"
