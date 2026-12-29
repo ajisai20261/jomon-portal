@@ -72488,7 +72488,7 @@
     "lat": 38.69391,
     "lng": 141.19508,
     "copy": "入館無料で登米の歴史と縄文を学ぶ",
-    "description": "鹿ヶ城公園内に立地する登米市の歴史・考古資料の中核施設。常設展示では原始・古代から江戸時代までの登米地域の歴史や人々の暮らしを紹介しており、企画展「JOMON TOME ─登米市の縄文遺跡─」など市内貝塚・縄文遺跡の出土品に焦点を当てた展示活動も行っている。",
+    "description": "鹿ヶ城公園内に立地する登米市の歴史・考古資料の中核施設。常設展示では原始・古代から江戸時代までの登米地域の歴史や人々の暮らしを紹介しており、企画展「JOMON TOME ─登米市の縄文遺跡─」など市内貝塚・縄文遺跡の出土品に焦点を当てた展示活動も行っている。 常設展示は近世武家・民衆史が主軸で、企画展等で登米市内の縄文資料も紹介されます。",
     "highlights": [
       "入館無料で利用可能な登米市の歴史博物館中核拠点",
       "市内の縄文遺跡・貝塚に関する企画展や資料紹介を実施",
@@ -72499,7 +72499,7 @@
       "土器",
       "石器"
     ],
-    "hours": "9:00〜16:30（最終入館16:00）、休館日：月曜（祝日の場合は翌平日）・年末年始（12月29日〜1月3日）・燻蒸期間",
+    "hours": "9:00〜16:30（最終入館16:00 / 月曜休館・年末年始・燻蒸等による長期臨時休館あり / 通常入館無料［特別企画展は有料の場合あり］）",
     "url": "https://www.city.tome.miyagi.jp/rekihaku/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "access": {
@@ -72538,7 +72538,7 @@
       "train": "JR東北本線 瀬峰駅（バス約15分）",
       "bus": "JR瀬峰駅からバス約15分、下車後徒歩約5分",
       "car": "東北自動車道 古川ICから約40分／三陸沿岸道路 登米ICから約20分",
-      "info": "東日本大震災等の被災により通常公開は原則休館中（一般大人100円・高校生80円・小中学生50円の規定あり）。研究等の見学希望は南方公民館（0220-58-2167）へ要事前相談・職員同行対応",
+      "info": "現在休館状態です（公式サイト未更新の場合があるため、閲覧・見学希望時は必ず事前に登米市教育委員会へお問い合わせください）。",
       "rank": "B"
     }
   },
@@ -72552,7 +72552,7 @@
     "lat": 38.67207,
     "lng": 141.15219,
     "copy": "26体以上の縄文人骨が眠る淡水貝塚",
-    "description": "蕪栗沼の北東に位置する縄文時代中期から後期の内陸淡水産貝塚（1976年11月3日、旧南方町指定重要文化財）。オオタニシやヌマガイなどを主体とし、1918年以降の調査で26体以上の屈葬などの縄文人骨や石斧状土製品、土製玦状耳飾が出土した東北屈指の人骨出土貝塚である。",
+    "description": "蕪栗沼の北東に位置する縄文時代中期から後期の内陸淡水産貝塚（1976年11月3日、旧南方町指定重要文化財）。オオタニシやヌマガイなどを主体とし、大正8年（1919年）以降の調査で26体以上の屈葬などの縄文人骨や石斧状土製品、土製玦状耳飾が出土した東北屈指の人骨出土貝塚である。",
     "highlights": [
       "登米市（旧南方町）指定重要文化財（1976年指定）",
       "松本彦七郎らの調査で発見された26体以上の縄文人骨",
@@ -72572,7 +72572,8 @@
       "info": "蕪栗沼北東の低地・微高地に位置し、現地は埋蔵保存され公開設備なし。出土人骨の一部は東北大学や南方歴史民俗資料館に収蔵・保管"
     },
     "exhibitFacilityIds": [
-      "1036"
+      "1036",
+      "2493"
     ]
   },
   {
@@ -72628,7 +72629,7 @@
       "土器"
     ],
     "hours": "現地見学不可（住宅地・埋蔵保存）",
-    "url": "https://www.city.tome.miyagi.jp/kyoiku/kyoikuiinkai/bunkazai/bunkazaiichiran.html",
+    "url": "https://www.city.tome.miyagi.jp/bunkazai/kurashi/kosodate/kyoikuinkai/shakaikyoiku/bunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "train": "JR気仙沼線 陸前豊里駅（車で約5分）",
@@ -72717,7 +72718,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.tome.miyagi.jp/koshitu/kyoiku/kyoikuiinkai/bunkazai/maizobunkazai.html",
+    "url": "https://www.city.tome.miyagi.jp/bunkazai/kurashi/kosodate/kyoikuinkai/shakaikyoiku/bunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "train": "JR東北本線 新田駅（車で約15分）",
@@ -72812,7 +72813,7 @@
       "土器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地）",
-    "url": "https://www.city.tome.miyagi.jp/koshitu/kyoiku/kyoikuiinkai/bunkazai/maizobunkazai.html",
+    "url": "https://www.city.tome.miyagi.jp/rekihaku/otammesi_jomontome_01.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "train": "JR東北本線 瀬峰駅または小牛田駅（車で約20分）",
@@ -72829,10 +72830,10 @@
     "address": "宮城県登米市東和町錦織字馬口窪",
     "lat": 38.7404,
     "lng": 141.28522,
-    "copy": "東和町に伝わる縄文中後期の市文化財",
-    "description": "北上川中流域東岸の登米市東和町に所在する縄文時代中期〜後期の遺跡（1970年12月14日、旧東和町指定重要文化財）。大木8a〜10式・南境式・宝ヶ峯式・金剛寺式などの縄文土器をはじめ、石鏃や石皿、骨角器、豊富な動物遺存体が出土し、山間丘陵部の縄文文化を伝える。",
+    "copy": "東和町に伝わる縄文中後期の市指定史跡",
+    "description": "北上川中流域東岸の登米市東和町に所在する縄文時代中期〜後期の遺跡（1970年12月14日、旧東和町指定史跡）。大木8a〜10式・南境式・宝ヶ峯式・金剛寺式などの縄文土器をはじめ、石鏃や石皿、骨角器、豊富な動物遺存体が出土し、山間丘陵部の縄文文化を伝える。",
     "highlights": [
-      "登米市（旧東和町）指定重要文化財（1970年指定）",
+      "登米市（旧東和町）指定史跡（1970年指定）",
       "大木式・南境式・宝ヶ峯式など多彩な縄文中後期土器群",
       "石器や骨角器・動物骨が豊富に出土した東和町の拠点遺跡"
     ],
@@ -72847,7 +72848,7 @@
     "access": {
       "train": "JR気仙沼線 柳津駅（車で約20分）",
       "car": "三陸沿岸道路 登米東和ICから車で約10分",
-      "info": "登米市指定重要文化財。埋蔵文化財包蔵地であり現地見学不可"
+      "info": "登米市指定史跡。埋蔵文化財包蔵地であり現地見学不可"
     }
   },
   {
@@ -72979,7 +72980,7 @@
       "指定文化財"
     ],
     "hours": "現地見学不可（地中保存・展示施設なし／出土品は東北歴史博物館等で公開）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/siseibunkazai028.html",
+    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/ken-kouko04.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "train": "JR気仙沼線BRT「陸前横山駅」または石巻線「鹿又駅」から車で約20分",
@@ -73044,7 +73045,7 @@
       "土器"
     ],
     "hours": "現地見学不可（宅地・線路隣接の埋蔵文化財包蔵地のため見学施設なし）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/",
+    "url": "https://www.pref.miyagi.jp/documents/4237/minamizakai.pdf",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "access": {
       "train": "JR石巻線「万石浦駅」付近",
@@ -73335,7 +73336,7 @@
     "prefecture": "宮城県",
     "region": "Tohoku",
     "facilityType": "archive",
-    "address": "宮城県東松島市宮戸字室浜",
+    "address": "宮城県東松島市宮戸字室浜浦口",
     "lat": 38.33493,
     "lng": 141.1658,
     "copy": "宮戸島東岸の縄文前期・室浜式土器の遺跡",
@@ -73412,7 +73413,7 @@
       "装身具"
     ],
     "hours": "現地見学不可（河川敷・埋蔵文化財包蔵地のため見学施設なし）",
-    "url": "https://www.pref.miyagi.jp/soshiki/bunkazai/",
+    "url": "https://yamagatamaibun.or.jp/wordpress/wp-content/uploads/2024/04/%E7%A0%94%E7%A9%B6%E7%B4%80%E8%A6%8115%E5%B0%8F%E6%9E%97.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "train": "JR仙石線「陸前小野駅」から車で約10分",
@@ -73431,7 +73432,7 @@
     "lat": 38.88109,
     "lng": 141.55003,
     "copy": "海と山の縄文の食文化を伝える館",
-    "description": "気仙沼・本吉地域の歴史・民俗・美術と東日本大震災の記録を伝える市立美術館です。2階の歴史・民俗資料常設展「方舟日記－海と山を生きるリアスなくらし－」では、「食」をキーワードに縄文時代の豊富な貝塚が示す豊かな自然環境と定住文化の基盤をイラストや資料で解説。震災復興事業に伴う市内発掘調査（波怒棄館遺跡や台の下貝塚など）の成果紹介や縄文関連の企画展・ロビー展示が行われることもあります。",
+    "description": "気仙沼・本吉地域の歴史・民俗・美術と東日本大震災の記録を伝える市立美術館です。2階の歴史・民俗資料常設展「方舟日記－海と山を生きるリアスなくらし－」では、「食」をキーワードに縄文時代の豊富な貝塚が示す豊かな自然環境と定住文化の基盤をイラストや資料で解説。震災復興事業に伴う市内発掘調査（波怒棄館遺跡や台の下貝塚など）の成果紹介や縄文関連の企画展・ロビー展示が行われることもあります。 常設展は「食」を軸とした歴史民俗展示・震災記録・美術作品が中心です（ZEB化改修事業に伴う休館予定等は公式サイトをご確認ください）。",
     "highlights": [
       "常設展「方舟日記」で縄文時代からのリアスの食文化を紹介",
       "気仙沼・本吉地域の貝塚群が支えた定住の歴史を解説",
@@ -73442,7 +73443,7 @@
       "土器",
       "石器"
     ],
-    "hours": "9:30〜17:00（入館は16:30まで）／休館日：毎週月・火曜日、祝日の翌日（土・日・祝日の場合は開館）、年末年始・メンテナンス休館／常設展：一般700円（入館無料・常設展有料、予約不要）",
+    "hours": "9:30〜17:00（最終入館16:30 / 休館日：月・火曜［月曜祝日は開館し該当週水曜休館］、年末年始・メンテナンス長期休館あり / 入館無料・常設展一般700円）",
     "url": "https://www.kesennuma.miyagi.jp/riasark/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
@@ -73475,7 +73476,7 @@
       "骨角器"
     ],
     "hours": "外観・標柱見学自由（24時間）",
-    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1958",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10271",
     "thumbnail": "/images/survivor-icons/miyagi_2524_tagara_harpoon.png",
     "access": {
       "train": "JR気仙沼駅から車で約10分（徒歩約35分）",
@@ -73701,7 +73702,7 @@
     "lat": 38.71628,
     "lng": 141.53192,
     "copy": "小石に囲まれた石柱が立つ歌津の町史跡",
-    "description": "南三陸町歌津管の浜、伊里前から館浜に通じる旧道付近に位置する南三陸町指定史跡です。縄文時代中期から後期にかけての大規模な集落跡とみられ、多種多様な土器片や石器が多量に出土することから古くより「長者屋敷」と呼び伝えられてきました。遺跡の中央には小石に囲まれた石柱が1本立っており、環状列石（ストーンサークル）の遺構ではないかと考えられています。現地には白色の標柱が立てられています。",
+    "description": "南三陸町歌津管の浜、伊里前から館浜に通じる旧道付近に位置する南三陸町指定史跡です。縄文時代中期から後期にかけての大規模な集落跡とみられ、多種多様な土器片や石器が多量に出土することから古くより「長者屋敷」と呼び伝えられてきました。遺跡の中央には小石に囲まれた石柱が1本立っており、環状列石（ストーンサークル）の遺構ではないかと考えられています。現地には白色の標柱が立てられています。（町遺跡一覧では「長者屋敷貝塚」とも表記）",
     "highlights": [
       "南三陸町指定史跡に指定された縄文中・後期の大規模遺跡",
       "中央に小石に囲まれた石柱が立ち環状列石の可能性が指摘",
@@ -73713,7 +73714,7 @@
       "土器"
     ],
     "hours": "外観・標柱見学自由（24時間）",
-    "url": "https://www.town.minamisanriku.miyagi.jp/index.cfm/6,12239,122,html",
+    "url": "https://www.town.minamisanriku.miyagi.jp/museum/future/4/2362.html",
     "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "access": {
       "train": "JR気仙沼線BRT歌津駅から車で約8分",
@@ -73732,7 +73733,7 @@
     "lat": 38.73252,
     "lng": 141.54883,
     "copy": "石鏃の刺さった海獣骨が出た歌津の貝塚",
-    "description": "1969年（昭和44年）の道路改良工事の際に発見された、縄文時代後期から晩期（約4,000〜3,000年前）の貝塚を伴う南三陸町指定史跡です。貝殻とともにシカ・イノシシ・クジラなどの骨片や骨製の銛が多数出土したほか、トドやアザラシなどの海獣の骨に石鏃が刺さった状態の極めて希少な遺物（町指定有形文化財・考古資料）が見つかっており、海岸を拠点とした縄文人の海獣狩猟を実証する貴重な遺跡です。",
+    "description": "1969年（昭和44年）の道路改良工事の際に発見された、縄文時代後期から晩期（約4,000〜3,000年前）の貝塚を伴う南三陸町指定史跡です。貝殻とともにシカ・イノシシ・クジラなどの骨片や骨製の銛が多数出土したほか、トドやアザラシなどの海獣の骨に石鏃が刺さった状態の極めて希少な遺物（町指定有形文化財・考古資料）が見つかっており、海岸を拠点とした縄文人の海獣狩猟を実証する貴重な遺跡です。（町遺跡一覧では「田茂川貝塚」とも表記）",
     "highlights": [
       "南三陸町指定史跡の縄文後期〜晩期の貝塚遺跡",
       "「鏃のささった海獣の骨」が町指定考古資料として貴重",
@@ -73744,7 +73745,7 @@
       "骨角器"
     ],
     "hours": "現地見学不可（道路改良工事時発見・未整備）",
-    "url": "https://www.town.minamisanriku.miyagi.jp/index.cfm/15,13615,101,438,html",
+    "url": "https://www.town.minamisanriku.miyagi.jp/museum/future/4/2374.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "access": {
       "car": "三陸沿岸道路歌津北ICから約5分",
@@ -73761,7 +73762,7 @@
     "lat": 38.67019,
     "lng": 141.43921,
     "copy": "土偶や土面が出た志津川湾奥の晩期貝塚",
-    "description": "志津川湾の湾奥部、水尻川河口南岸の丘陵北斜面に位置する縄文時代後期〜晩期（晩期中心）の貝塚です。東日本大震災後の河川災害復旧工事に伴い2019〜2020年に宮城県教育委員会が発掘調査を実施し、厚さ最大約1.2mの良好な貝層・包含層から多数の縄文土器・石器、骨角牙貝製品、土偶・土版・土面などの土製品、魚骨や動物骨が出土しました。",
+    "description": "志津川湾の湾奥部、八幡川河口南岸の丘陵北斜面に位置する縄文時代後期〜晩期（晩期中心）の貝塚です。東日本大震災後の河川災害復旧工事に伴い2019〜2020年に宮城県教育委員会が発掘調査を実施し、厚さ最大約1.2mの良好な貝層・包含層から多数の縄文土器・石器、骨角牙貝製品、土偶・土版・土面などの土製品、魚骨や動物骨が出土しました。",
     "highlights": [
       "厚さ最大1.2mにおよぶ良好な縄文晩期の貝層を確認",
       "土偶・土面・土版や骨角牙貝製品など多様な遺物が出土",
@@ -73777,12 +73778,12 @@
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "access": {
       "car": "三陸沿岸道路志津川ICから約5分",
-      "info": "水尻川河口南岸に位置。復興事業に伴う発掘調査後、河川護岸等として整備され現地見学不可"
+      "info": "八幡川河口南岸に位置。復興事業に伴う発掘調査後、河川護岸等として整備され現地見学不可"
     }
   },
   {
     "id": "2535",
-    "name": "大船遺跡",
+    "name": "大船遺跡（南三陸町）",
     "prefecture": "宮城県",
     "region": "Tohoku",
     "facilityType": "archive",
@@ -73802,7 +73803,7 @@
       "骨角器"
     ],
     "hours": "現地見学不可（旧家敷地の散布地・未整備）",
-    "url": "https://www.town.minamisanriku.miyagi.jp/index.cfm/15,22119,101,438,html",
+    "url": "https://www.town.minamisanriku.miyagi.jp/museum/history/1/2402.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "car": "三陸沿岸道路志津川ICから約5分",
@@ -73830,7 +73831,7 @@
       "石器"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・未整備）",
-    "url": "https://www.town.minamisanriku.miyagi.jp/index.cfm/15,3550,101,438,html",
+    "url": "https://www.town.minamisanriku.miyagi.jp/soshiki/1014/12/1408.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "car": "三陸沿岸道路志津川ICから約10分",
@@ -73859,7 +73860,7 @@
       "土偶"
     ],
     "hours": "現地見学不可（埋蔵文化財包蔵地・未整備）",
-    "url": "https://www.town.minamisanriku.miyagi.jp/index.cfm/15,13615,101,438,html",
+    "url": "https://www.town.minamisanriku.miyagi.jp/museum/history/1/2451.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "access": {
       "car": "三陸沿岸道路志津川ICから約12分",
