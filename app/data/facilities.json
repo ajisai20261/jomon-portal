@@ -57795,7 +57795,10 @@
     ],
     "url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1032/2/3/13303.html",
     "thumbnail": "/images/survivor-icons/fukushima_1991_wadai_jinmen.png",
-    "facilityType": "marker"
+    "facilityType": "marker",
+    "exhibitFacilityIds": [
+      "1992"
+    ]
   },
   {
     "id": "1992",
@@ -57811,7 +57814,7 @@
     "access": {
       "bus": "JR福島駅または松川駅から福島交通バス利用、バス停「飯野小学校前」下車徒歩約8分",
       "car": "東北自動車道 福島西ICから約25分",
-      "info": "入館無料。見学希望日の7日前までに福島市文化振興課へ事前連絡が必要です",
+      "info": "入館無料。土日祝・年末年始休館。見学希望日の7日前までに福島市文化振興課 郷土史料室（024-525-3785）へ事前連絡が必要です。",
       "rank": "C"
     },
     "tags": [
@@ -57865,7 +57868,7 @@
     "hours": "見学自由",
     "access": {
       "car": "東北自動車道 福島松川スマートICから約5分",
-      "info": "右輪台山のしだれ桜並木周辺に復元住居と案内看板があります",
+      "info": "右輪台山のしだれ桜並木周辺に復元住居と案内看板があります。4月の桜まつり期間中は周辺道路で一方通行規制や狭隘路があるためご注意ください。",
       "rank": "C",
       "train": "JR東北本線 松川駅から車で約20分"
     },
@@ -57873,7 +57876,7 @@
       "竪穴住居",
       "土器"
     ],
-    "url": "https://www.matsukawa-kanko.jp/",
+    "url": "https://www.matsukawa-kanko.jp/?p=198",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "facilityType": "park"
   },
@@ -57929,7 +57932,7 @@
     "name": "前田遺跡（川俣町）",
     "region": "Tohoku",
     "prefecture": "福島県",
-    "address": "福島県伊達郡川俣町小綱木字一ノ関29",
+    "address": "福島県伊達郡川俣町小綱木字前田",
     "lat": 37.64509,
     "lng": 140.61807,
     "copy": "縄文の漆器や木柱群・人骨が出土した遺跡",
@@ -57945,7 +57948,7 @@
       "木製品",
       "土偶"
     ],
-    "url": "https://www.town.kawamata.lg.jp/",
+    "url": "https://www.town.kawamata.lg.jp/site/chosei-shisetsu/maedaisekinohanikakunin.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "facilityType": "archive"
   },
@@ -57954,7 +57957,7 @@
     "name": "芹ノ沢遺跡",
     "region": "Tohoku",
     "prefecture": "福島県",
-    "address": "福島県伊達郡川俣町小綱木字井戸ノ入",
+    "address": "福島県伊達郡川俣町小綱木芹ノ沢",
     "lat": 37.64301,
     "lng": 140.61422,
     "copy": "高根川流域・小綱木地区に分布する縄文遺跡",
@@ -57967,7 +57970,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://www.town.kawamata.lg.jp/",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/410679-%E8%8A%B9%E3%83%8E%E6%B2%A2%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "facilityType": "archive"
   },
@@ -58052,8 +58055,8 @@
     "region": "Tohoku",
     "prefecture": "福島県",
     "address": "福島県伊達郡桑折町大字松原字川原田",
-    "lat": 37.76889,
-    "lng": 140.58806,
+    "lat": 37.8295,
+    "lng": 140.4915,
     "copy": "縄文の落とし穴や石器が出た段丘上の遺跡",
     "description": "阿武隈川左岸、西根上堰と下堰に挟まれた低位段丘上に位置する縄文時代および平安時代の複合遺跡です。一般国道115号相馬福島道路の建設工事に伴い、公益財団法人福島県文化振興財団によって発掘調査が実施されました。縄文時代の遺構としては、狩猟に用いられた複数の「落とし穴」などが確認されており、縄文土器や石器も出土しています。福島盆地北端の段丘縁辺部における縄文人の狩猟・生業活動の痕跡を伝える遺跡です。",
     "hours": "現地見学不可（相馬福島道路建設に伴い発掘調査）",
@@ -58065,7 +58068,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.fcp.or.jp/mahoron/",
+    "url": "https://www.fcp.or.jp/iseki/research/722",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "facilityType": "archive"
   },
@@ -58075,8 +58078,8 @@
     "region": "Tohoku",
     "prefecture": "福島県",
     "address": "福島県伊達郡桑折町大字南半田字二本木",
-    "lat": 37.855,
-    "lng": 140.5145,
+    "lat": 37.8542,
+    "lng": 140.5155,
     "copy": "桑折駅西側に広がる縄文中・後期の集落遺跡",
     "description": "産ヶ沢川の河岸段丘面上に位置し、JR桑折駅の南西側に広がる縄文時代中期から後期を中心とする集落遺跡です。東北新幹線などの建設工事に伴い発掘調査が実施され、縄文時代中期前葉頃の竪穴住居跡や炉跡のほか、縄文土器・石器・土製円盤などの遺物が出土しました。周辺の薩摩遺跡とともに桑折町を代表する縄文遺跡の一つであり、出土品の一部は福島県文化財センター白河館「まほろん」に収蔵されています。",
     "hours": "現地見学不可（出土品は「まほろん」等に収蔵）",
@@ -58089,7 +58092,7 @@
       "土器",
       "土製品"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/39080",
+    "url": "https://www.fcp.or.jp/mahoron/cms/wp-content/uploads/2026/02/b4a84a1a20eef6a734f76e398b6e8d7d.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "facilityType": "archive",
     "exhibitFacilityIds": [
@@ -58166,7 +58169,7 @@
       "石器",
       "装身具"
     ],
-    "url": "https://www.vill.otama.fukushima.jp/profile/koukyoushisetu/furusato_hool/",
+    "url": "https://www.vill.otama.fukushima.jp/kankou_shiseki/spot/leisure/adatarahurusato/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "facilityType": "museum"
   },
@@ -58205,9 +58208,9 @@
     "description": "原瀬川東岸の標高約270メートルの独立丘陵上に位置する、縄文時代中期の集落跡です。1968（昭和43）年のブドウ園造成工事を契機に発掘調査が行われ、福島県内で初めて縄文時代の集落跡として確認されました。検出された竪穴住居跡18軒のうち12軒から土器埋設と石組みを伴う「複式炉」が見つかり、3本の主柱穴をもつ住居構造とともに学術的価値が高く評価され、1971（昭和46）年に福島県指定史跡となりました。現在は史跡公園として整備され、復元された竪穴住居を見学できます。",
     "hours": "終日見学可能（史跡公園） / 入園無料",
     "access": {
-      "bus": "二本松駅前から福島交通バス（原瀬経由岳温泉行き等）「原瀬住民会館前」下車 徒歩約2分",
+      "bus": "二本松駅前から福島交通バス（原瀬経由岳温泉行き等）「原瀬住民会館前」下車 徒歩約5分",
       "car": "東北自動車道 二本松ICから約10分（約4km）",
-      "info": "原瀬川東岸の独立丘陵上に整備された福島県指定史跡で、復元竪穴住居を見学できます。",
+      "info": "原瀬川東岸の独立丘陵上に整備された福島県指定史跡です。なお復元竪穴住居の一部は老朽化等により立入制限となっている場合があります。",
       "rank": "B",
       "train": "JR東北本線 二本松駅（西南西へ約4km）"
     },
@@ -58216,7 +58219,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.nihonmatsu.lg.jp/",
+    "url": "https://www.city.nihonmatsu.lg.jp/bunka_sports_syo/bunka_rekishi/shitei_bunka/nihonmatsu/page001117.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "facilityType": "park",
     "exhibitFacilityIds": [
@@ -58258,7 +58261,7 @@
     "address": "福島県二本松市塩沢字上原",
     "lat": 37.61944,
     "lng": 140.42944,
-    "copy": "全住居に複式炉を備えた縄文中期の大集落",
+    "copy": "複式炉を備えた住居が並ぶ縄文中期の大集落",
     "description": "安達太良山麓の二本松市塩沢地区に位置する、縄文時代中期中頃から後葉を中心とする大規模な集落跡です。東北自動車道建設や県道拡幅工事などに伴う発掘調査で多くの竪穴住居跡が確認され、検出された炉に土器埋設炉と石組炉を並置した「複式炉」が備わっていたことで知られています。縄文土器や舟型土製品なども出土しており、この遺跡の調査資料を基にした復元竪穴住居が福島県立博物館の常設展で公開されています。",
     "hours": "現地見学不可（記録保存済み・県立博物館に復元展示あり）",
     "access": {
@@ -58330,7 +58333,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.tamura.lg.jp/",
+    "url": "https://www.city.tamura.lg.jp/soshiki/30/bunkazai_maedaiseki.html",
     "thumbnail": "/images/survivor-icons/landmark_stone_circle.png",
     "facilityType": "park"
   },
@@ -58357,7 +58360,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.tamura.lg.jp/",
+    "url": "https://www.city.tamura.lg.jp/soshiki/18/miyakoji-kankougaido-bunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "facilityType": "park"
   },
@@ -58379,7 +58382,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.city.tamura.lg.jp/",
+    "url": "https://www.city.tamura.lg.jp/soshiki/30/bunkazai.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "facilityType": "archive"
   },
@@ -58454,7 +58457,7 @@
       "土器",
       "指定文化財"
     ],
-    "url": "https://www.town.miharu.fukushima.jp/",
+    "url": "https://www.town.miharu.fukushima.jp/soshiki/19/dodairaiseki.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "facilityType": "archive",
     "exhibitFacilityIds": [
@@ -58471,7 +58474,7 @@
     "lng": 140.63336,
     "copy": "小野町の縄文土器や石器を無料公開する資料館",
     "description": "小野町小野新町にある図書館や美術館、丘灯至夫記念館などを備えた複合文化施設で、館内の郷土史料館が地域の歴史を常設展示しています。実物資料や模型、解説パネルを用いて原始・古代から近現代までの歩みを紹介しており、町内の黒森川周辺やこまちダム関連の発掘調査などで出土した縄文土器や石器などの考古資料も公開されています。JR小野新町駅から徒歩約7分とアクセスが良く、入館無料で地域の歴史に触れることができます。",
-    "hours": "9:30〜17:00（郷土史料館、入館は16:30まで） / 休館日: 毎週月曜日（祝日の場合は翌火曜日）・毎月月末日（土日月の場合は直近の平日等）・年末年始（12月28日〜1月4日）・特別図書整理期間 / 入館料: 無料",
+    "hours": "9:30〜17:00（郷土史料館、入館は16:30まで） / 休館日: 毎週月曜日（祝日の場合は翌火曜日）・毎月月末整理日（月・土・日の場合は直近の金曜日）・年末年始（12月28日〜1月4日） / 入館料: 無料",
     "access": {
       "bus": "小野新町駅から徒歩約7分",
       "car": "磐越自動車道 小野ICから約5分（駐車場あり）",
@@ -58484,7 +58487,7 @@
       "石器",
       "入館無料"
     ],
-    "url": "https://ono-yakata.sakura.ne.jp/",
+    "url": "https://ono-yakata.sakura.ne.jp/howto/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "facilityType": "museum"
   },
@@ -58564,7 +58567,7 @@
     "name": "町B遺跡",
     "region": "Tohoku",
     "prefecture": "福島県",
-    "address": "福島県郡山市西田町鬼生田町396-1",
+    "address": "福島県郡山市西田町鬼生田字町396-1",
     "lat": 37.46173,
     "lng": 140.42468,
     "copy": "猫頭形土製品じょもにゃんが出土した遺跡",
@@ -58676,11 +58679,11 @@
     "lng": 140.20665,
     "copy": "長沼・岩瀬地域の縄文土器と民俗を伝える館",
     "description": "須賀川市の西部、旧長沼町エリアに位置する蔵造り風の外観を持つ歴史民俗資料館です。館内ではスギやマツの大木を用いた梁や柱が組まれた空間に、長沼・岩瀬地域を中心とした周辺遺跡から出土した縄文時代の土器や石器などの考古資料をはじめ、地域で使われてきた農機具や生活用具などの民俗資料、郷土の歴史資料が収蔵・展示されています。観覧料は無料ですが、イベント開催時や市の定める開館日以外は原則として事前予約制となっているため、来館前の確認と連絡が推奨されています。",
-    "hours": "9:00〜17:00（原則要予約・開館日以外は土日祝および12月29日〜1月3日休館）",
+    "hours": "9:00〜17:00（原則要予約＋月1回程度の土日開館日あり / 休館日：土日祝・12月29日〜1月3日）",
     "access": {
       "bus": "福島交通バス 長沼車庫バス停 徒歩約5〜10分",
       "car": "東北自動車道 須賀川ICから車で約20分",
-      "info": "通常は事前予約制のため、開館日カレンダーを確認の上で事前にお問い合わせください。",
+      "info": "2025年11月に体験型の民俗展示を中心にリニューアル再開。通常は事前予約制（月1回程度の土日開館日あり）のため、最新の開館日・展示内容をご確認ください。",
       "rank": "B",
       "train": "JR東北本線 須賀川駅から路線バス（長沼車庫行）で約45分"
     },
@@ -58776,36 +58779,6 @@
     ]
   },
   {
-    "id": "2030",
-    "name": "鳥内遺跡",
-    "region": "Tohoku",
-    "prefecture": "福島県",
-    "address": "福島県石川郡石川町大字新屋敷字耕土71外",
-    "lat": 37.16575,
-    "lng": 140.41077,
-    "copy": "県指定史跡の縄文後期から弥生の再葬墓遺跡",
-    "description": "阿武隈川と社川の合流点付近の高台に位置する、縄文時代後期から弥生時代中期にかけての福島県指定史跡です。特に弥生時代前半期に、一度葬った骨を再び壺や甕に納めて埋葬する「再葬墓」が狭い範囲から多数検出されたことで全国的に知られています。出土した土器には在地の系統だけでなく九州地方の遠賀川系土器や東海地方の水神平式土器も含まれ、稲作文化の北上を示す資料となっています。県指定重要文化財の人面付土器をはじめとする出土品は石川町立歴史民俗資料館で展示・保管されています。",
-    "hours": "終日見学可（現地説明板）",
-    "access": {
-      "bus": "福島交通バス 鳥内橋バス停付近",
-      "car": "あぶくま高原道路 玉川ICから車で約15分（専用駐車場なし）",
-      "info": "県指定史跡の解説板・標柱が現地に設置されていますが、専用駐車場はありません。",
-      "rank": "B",
-      "train": "JR水郡線 磐城石川駅から車で約15分"
-    },
-    "tags": [
-      "指定文化財",
-      "土器",
-      "土製品"
-    ],
-    "url": "https://www.town.ishikawa.fukushima.jp/admin/hall/02/01/01/03.html",
-    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
-    "facilityType": "marker",
-    "exhibitFacilityIds": [
-      "587"
-    ]
-  },
-  {
     "id": "2031",
     "name": "七郎内C遺跡",
     "region": "Tohoku",
@@ -58824,7 +58797,7 @@
       "土器",
       "装身具"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/23368",
+    "url": "https://sitereports.nabunken.go.jp/ja/23499",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "facilityType": "archive",
     "exhibitFacilityIds": [
@@ -58894,19 +58867,19 @@
     "lng": 140.41137,
     "copy": "町内出土の土器や伝統文化を伝える浅川の館",
     "description": "JR水郡線磐城浅川駅から徒歩約8分の場所に位置する町立の歴史民俗資料館です。館内では浅川町内から発掘された縄文時代の土器や石器などの考古資料をはじめ、昔の生活道具や機織り機などを紹介する「むかしのくらし展」のコーナー、さらに県内最古の伝統を誇る「浅川の花火」に関する秘伝書や製造道具、花火玉模型などが展示されています。町の先史時代から近世・近代の生活文化までを無料で学べる施設であり、平日の開館時間内に見学できます。",
-    "hours": "9:00〜16:00（休館：土日祝・年末年始）",
+    "hours": "9:00〜16:00（要事前予約：浅川町中央公民館 0247-36-2134 / 休館日：土日祝・12月28日〜1月4日 / 入館無料）",
     "access": {
       "car": "あぶくま高原道路 玉川ICから車で約20分",
-      "info": "開館は平日のみです。見学時は教育委員会（中央公民館）への事前連絡が推奨されます。",
+      "info": "入館無料・平日のみ開館（要事前予約）。見学の際は事前に浅川町中央公民館（0247-36-2134）へご予約ください。",
       "rank": "S",
       "train": "JR水郡線 磐城浅川駅 徒歩約8分"
     },
     "tags": [
       "土器",
-      "入館無料",
+      "要予約",
       "平日のみ"
     ],
-    "url": "https://www.town.asakawa.fukushima.jp/facilities/001185.html",
+    "url": "https://portal.town.asakawa.fukushima.jp/attractions/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "facilityType": "museum"
   },
@@ -58945,9 +58918,9 @@
     "address": "福島県西白河郡西郷村大字小田倉字上野原463",
     "lat": 37.11825,
     "lng": 140.14371,
-    "copy": "旧軍馬補充部庁舎で学ぶ西郷の縄文文化",
-    "description": "1935年（昭和10年）建築の旧軍馬補充部白河支部事務所（西郷村指定有形文化財）を活用した資料館です。館内では村内の遺跡から出土した縄文土器をはじめ、石鏃や石皿などの石器、古文書や生活民具といった多様な歴史・考古資料を収蔵・展示しています。歴史ある洋風木造建築の中で、阿武隈川上流域の西郷村における先史時代から近現代までの歩みを学ぶことができます。入館は無料ですが、見学には西郷村教育委員会への事前予約が必要です。",
-    "hours": "9:00〜16:00（事前予約制・不定休）",
+    "copy": "旧軍馬補充部庁舎で郷土の歴史を伝える資料館",
+    "description": "明治期建築の旧軍馬補充部白河支部庁舎（敷地は村指定記念物）を活用した歴史民俗資料館です。主に生活用具・農具や旧軍馬補充部関係資料を展示し、地域の歴史とあわせて考古資料を紹介しています。見学は事前予約制のため、縄文資料の公開状況も含め西郷村教育委員会へ事前にお問い合わせください。",
+    "hours": "8:30〜17:15（入館17:00まで・要事前予約：西郷村教育委員会文化スポーツ課 0248-25-2371）",
     "access": {
       "car": "東北自動車道「白河IC」から約15分（敷地内駐車場あり）",
       "info": "見学は西郷村教育委員会文化スポーツ課（0248-25-2371）への事前予約が必要です。",
@@ -59019,17 +58992,17 @@
     "lng": 140.50901,
     "copy": "阿武隈高地の縄文土器や石器を伝える館",
     "description": "1981年（昭和56年）に開館した、阿武隈高地南部に位置する鮫川村の歴史と文化を伝える資料館です。館内では村内の遺跡から出土した縄文時代や弥生時代の土器・石器類をはじめ、赤坂中野村文書などの古文書、かつての農耕や暮らしで使われた民俗資料を展示しています。平日の開館で入館は無料となっており、地域の公民館や役場周辺とあわせて、山あいの村で育まれた縄文文化からの長い歴史に触れることができます。",
-    "hours": "9:00〜17:00（休館日：土曜・日曜・祝日・年末年始）",
+    "hours": "8:45〜17:00（休館日：土日祝・年末年始 / 見学前に鮫川村教育委員会へ開館・公開状況の確認推奨）",
     "access": {
       "bus": "福島交通バス「役場」または「鮫川役場」バス停下車徒歩約1分",
       "car": "東北自動車道「白河IC」から約45分（周辺駐車場あり）",
-      "info": "入館料無料。土曜・日曜・祝日および年末年始は休館。",
+      "info": "入館無料。土日祝・年末年始休館。施設利用状況により展示室見学に制限がある場合があるため、訪問前に鮫川村教育委員会へご確認ください。",
       "rank": "C",
       "train": "JR水郡線「磐城石川駅」または「磐城棚倉駅」から車約25分"
     },
     "tags": [
       "土器",
-      "石器",
+      "要予約",
       "平日のみ"
     ],
     "url": "https://www.vill.samegawa.fukushima.jp/page/page000085.html",
@@ -59067,8 +59040,8 @@
     "address": "福島県東白川郡矢祭町大字中石井字我満平",
     "lat": 36.91443,
     "lng": 140.41979,
-    "copy": "東白川郡唯一の硬玉製大珠が出土した地",
-    "description": "矢祭町中石井に所在する縄文時代などを含む遺跡で、基幹農道整備事業に伴い矢祭町教育委員会およびいわき市教育文化事業団による発掘調査が実施されました。特に縄文時代中期から後期のものとされる、磨製石斧を想起させる鰹節型の「硬玉製大珠（ヒスイ製大珠）」が出土したことで知られています。東白川郡内におけるヒスイ製大珠の発見例として極めて希少であり、久慈川流域を通じた縄文時代の遠隔地交易や祭祀文化を示す貴重な遺跡です。",
+    "copy": "表採の硬玉製大珠などで知られる矢祭町の遺跡",
+    "description": "矢祭町中石井に位置する縄文時代の遺跡です。昭和40年頃に畑で表採された硬玉（ヒスイ）製大珠が知られるほか、農道整備に伴う発掘調査でも縄文土器などが確認されています。",
     "hours": "現地見学不可（発掘調査報告書等で公開）",
     "access": {
       "info": "現地は農道等整備済みのため見学不可。矢祭町文化財調査報告書第10集等に記録されています。"
@@ -59077,13 +59050,13 @@
       "装身具",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/s?f%5Bpref_id_s%5D%5B%5D=7&f%5Bcity_id_s%5D%5B%5D=07482",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/101835-%E6%88%91%E6%BA%80%E5%B9%B3%E9%81%BA%E8%B7%A1.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "facilityType": "archive"
   },
   {
     "id": "2042",
-    "name": "道平遺跡",
+    "name": "道平遺跡（矢祭町）",
     "region": "Tohoku",
     "prefecture": "福島県",
     "address": "福島県東白川郡矢祭町大字下関河内字道平",
@@ -59099,7 +59072,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/s?f%5Bpref_id_s%5D%5B%5D=7&f%5Bcity_id_s%5D%5B%5D=07482",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/402675",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "facilityType": "archive"
   },
@@ -59172,7 +59145,7 @@
   },
   {
     "id": "2046",
-    "name": "新田遺跡",
+    "name": "新田遺跡（中島村）",
     "region": "Tohoku",
     "prefecture": "福島県",
     "address": "福島県西白河郡中島村大字滑津字権太夫林",
