@@ -291,6 +291,16 @@ const PREF_AREAS = {
     '下呂市',
     '高山市・飛騨市・白川村',
   ],
+  三重県: [
+    '桑名市・いなべ市・木曽岬町・東員町・菰野町・朝日町・川越町',
+    '四日市市・鈴鹿市・亀山市',
+    '津市',
+    '松阪市',
+    '多気町・明和町・大台町・玉城町・度会町・大紀町・南伊勢町',
+    '伊勢市・鳥羽市・志摩市',
+    '伊賀市・名張市',
+    '尾鷲市・熊野市・紀北町・御浜町・紀宝町',
+  ],
 };
 
 const KEYWORDS = ['貝塚', '縄文 遺跡', '石器時代 遺跡'];
@@ -442,7 +452,7 @@ async function main() {
   unregistered.sort((a, b) => a.address.localeCompare(b.address, 'ja') || a.name.localeCompare(b.name, 'ja'));
 
   if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
-  const slugMap = { 神奈川県: 'kanagawa', 東京都: 'tokyo', 千葉県: 'chiba', 埼玉県: 'saitama', 長野県: 'nagano', 青森県: 'aomori', 北海道: 'hokkaido', 静岡県: 'shizuoka', 愛知県: 'aichi', 岐阜県: 'gifu' };
+  const slugMap = { 神奈川県: 'kanagawa', 東京都: 'tokyo', 千葉県: 'chiba', 埼玉県: 'saitama', 長野県: 'nagano', 青森県: 'aomori', 北海道: 'hokkaido', 静岡県: 'shizuoka', 愛知県: 'aichi', 岐阜県: 'gifu', 三重県: 'mie' };
   const slug = slugMap[PREF] || 'pref';
   const outJson = path.join(OUT_DIR, `gmaps_${slug}_unregistered.json`);
   fs.writeFileSync(
