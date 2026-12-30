@@ -676,10 +676,16 @@ async function collectFromGoogleNewsRss(facilities, todayStr) {
       if (normTitleKey.length >= 8) seenTitles.add(normTitleKey);
 
       const combined = `${cleanTitle} ${desc.replace(/レッツエンジョイ東京|毎日新聞|朝日新聞|読売新聞|産経新聞|日経|Yahoo!ニュース/g, '')}`;
-      const matched = facilities.find((f) => {
-        const bare = f.name.replace(/^特別史跡[\s　]*|^国指定史跡[\s　]*|^国史跡[\s　]*|^史跡[\s　]*/, '');
-        return combined.includes(f.name) || (bare.length >= 3 && combined.includes(bare));
-      });
+      // イベント会場の誤紐づけを防ぐため、archive を除外し museum/both/maibun → park → marker の順で優先マッチ
+      const RSS_TYPE_PRIORITY = { museum: 0, both: 1, maibun: 2, park: 3, marker: 4 };
+      const matchCandidates = facilities
+        .filter((f) => f.facilityType !== 'archive' && f.facilityType in RSS_TYPE_PRIORITY)
+        .filter((f) => {
+          const bare = f.name.replace(/^特別史跡[\s　]*|^国指定史跡[\s　]*|^国史跡[\s　]*|^史跡[\s　]*/, '');
+          return combined.includes(f.name) || (bare.length >= 3 && combined.includes(bare));
+        })
+        .sort((a, b) => (RSS_TYPE_PRIORITY[a.facilityType] ?? 9) - (RSS_TYPE_PRIORITY[b.facilityType] ?? 9) || b.name.length - a.name.length);
+      const matched = matchCandidates[0];
       const pref = matched?.prefecture || detectPrefecture(combined);
 
       const rssHash = crypto.createHash('sha256').update(cleanTitle).digest('hex').slice(0, 12);
@@ -757,18 +763,33 @@ async function main() {
   const facilities = loadJsonSafe(FACILITIES_PATH, []);
   const existingEvents = loadJsonSafe(EVENTS_PATH, []);
 
-  // 1. 全84施設の公式URL + 追加公式ソースを巡回
+  // 1. イベント開催主体になり得る施設（museum/both/maibun/park）の公式URL + 追加公式ソースを巡回
+  //    archive / marker や文化財DB系ドメインを除外し、博物館側を park より先に巡回して誤紐づけを防止
+  const CRAWL_TYPE_PRIORITY = { museum: 0, both: 1, maibun: 2, park: 3 };
+  const NON_EVENT_DB_HOST_RE = /(?:^|\.)(?:sitereports\.nabunken\.go\.jp|heritagemap\.nabunken\.go\.jp|kunishitei\.bunka\.go\.jp|online\.bunka\.go\.jp|bunka\.nii\.ac\.jp|wikipedia\.org)$/i;
+  const crawlableFacilities = facilities
+    .filter((f) => {
+      if (!(f.facilityType in CRAWL_TYPE_PRIORITY)) return false;
+      if (!f.url || !/^https?:\/\//.test(f.url) || /\.pdf($|\?)/i.test(f.url)) return false;
+      try {
+        const host = new URL(f.url).hostname;
+        if (NON_EVENT_DB_HOST_RE.test(host)) return false;
+      } catch {
+        return false;
+      }
+      return true;
+    })
+    .sort((a, b) => (CRAWL_TYPE_PRIORITY[a.facilityType] ?? 9) - (CRAWL_TYPE_PRIORITY[b.facilityType] ?? 9));
+
   const sources = [
     ...EXTRA_OFFICIAL_SOURCES,
-    ...facilities
-      .filter((f) => f.url && /^https?:\/\//.test(f.url) && !/\.pdf($|\?)/i.test(f.url))
-      .map((f) => ({
-        id: f.id,
-        name: f.name,
-        prefecture: f.prefecture,
-        region: f.region,
-        url: f.url,
-      })),
+    ...crawlableFacilities.map((f) => ({
+      id: f.id,
+      name: f.name,
+      prefecture: f.prefecture,
+      region: f.region,
+      url: f.url,
+    })),
   ];
 
   console.log(`[WEB-EVENTS] Scanning ${sources.length} official sites (concurrency=${CONCURRENCY})...`);

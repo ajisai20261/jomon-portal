@@ -23,6 +23,7 @@ const __dirname = path.dirname(__filename);
 
 const DATA_DIR = path.join(__dirname, '..', 'app', 'data');
 const EVENTS_PATH = path.join(DATA_DIR, 'events.json');
+const FACILITIES_PATH = path.join(DATA_DIR, 'facilities.json');
 const BLOCKED_PATH = path.join(DATA_DIR, 'blocked-event-urls.json');
 
 const IS_DRY_RUN = process.argv.includes('--dry-run');
@@ -139,10 +140,14 @@ async function callGeminiBatch(batch, todayStr) {
 3. **title**:
    - 先頭の更新日（例: "2026.11.10 -->"、"2026年10月8日更新 イベント"）、"詳細はこちら"、"展覧会 開催中"、"予告 企画展示" などのゴミを取り除いた、簡潔で読みやすいイベント名（最大65文字）。
 
-4. **description**:
+4. **facility_name**:
+   - 登録されている facility_name がページ本文の実際の開催館・主催施設と異なる場合（例：博物館の企画展なのに遺跡アーカイブ名や別館名になっている場合）のみ、本文から読み取れる正確な開催施設名を出力。問題なければ空文字 ""。
+   - 会場名の誤りがある場合は verdict を "fix" にすること。
+
+5. **description**:
    - 改善が必要な場合のみ、1文（120文字以内）の簡潔な日本語紹介文。元の説明が十分なら空文字 ""。
 
-5. **reason**:
+6. **reason**:
    - 判定理由を簡潔な日本語（35文字以内）で記載。
 
 出力スキーマ（JSON配列のみ、マークダウン不要）:
@@ -153,6 +158,7 @@ async function callGeminiBatch(batch, todayStr) {
     "date_start": "YYYY-MM-DD",
     "date_end": "YYYY-MM-DD",
     "title": "整形後タイトル",
+    "facility_name": "修正後開催施設名または空文字",
     "description": "改善説明文または空文字",
     "reason": "判定理由"
   }
@@ -222,6 +228,22 @@ async function main() {
   }
 
   const events = loadJsonSafe(EVENTS_PATH, []);
+  const facilities = loadJsonSafe(FACILITIES_PATH, []);
+  const HOST_TYPE_PRIORITY = { museum: 0, both: 1, maibun: 2, park: 3, marker: 4 };
+  const findFacilityByName = (name, pref) => {
+    const clean = String(name || '').trim();
+    if (!clean) return null;
+    const candidates = facilities
+      .filter((f) => f.facilityType !== 'archive' && f.facilityType in HOST_TYPE_PRIORITY)
+      .filter((f) => f.name === clean || f.name.includes(clean) || clean.includes(f.name))
+      .sort((a, b) => {
+        const prefScoreA = pref && a.prefecture === pref ? 0 : 1;
+        const prefScoreB = pref && b.prefecture === pref ? 0 : 1;
+        if (prefScoreA !== prefScoreB) return prefScoreA - prefScoreB;
+        return (HOST_TYPE_PRIORITY[a.facilityType] ?? 9) - (HOST_TYPE_PRIORITY[b.facilityType] ?? 9);
+      });
+    return candidates[0] || null;
+  };
   const blockedData = loadJsonSafe(BLOCKED_PATH, { urls: {}, ids: [] });
   if (!blockedData.urls || Array.isArray(blockedData.urls)) blockedData.urls = {};
   if (!Array.isArray(blockedData.ids)) blockedData.ids = [];
@@ -309,6 +331,17 @@ async function main() {
       }
       if (typeof v.title === 'string' && v.title.trim().length >= 4 && v.title.trim() !== e.title) {
         updated.title = v.title.trim().slice(0, 80);
+        changed = true;
+      }
+      if (typeof v.facility_name === 'string' && v.facility_name.trim().length >= 2 && v.facility_name.trim() !== e.facility_name) {
+        const newName = v.facility_name.trim().slice(0, 80);
+        const matchedFac = findFacilityByName(newName, e.prefecture);
+        updated.facility_name = matchedFac ? matchedFac.name : newName;
+        if (matchedFac?.id) {
+          updated.location_id = matchedFac.id;
+        } else {
+          delete updated.location_id;
+        }
         changed = true;
       }
       if (typeof v.description === 'string' && v.description.trim().length >= 12) {
