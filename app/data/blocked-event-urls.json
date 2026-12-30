@@ -29,6 +29,12 @@
       "title": "夏休み特別展示「ミミズク土偶」",
       "reason": "2026年9月13日終了済みの夏休み特別展示",
       "blocked_at": "2026-12-26"
+    },
+    "https://www.gurutto-iwaki.com/event/6128/": {
+      "id": "evt-web-91e4a5734fbb",
+      "title": "平地区 お店の催し 2027.01.02(土)～01.03(日) ラトブ初売りイベント2027 2027年 ラトブ初売り開催！ 1月2日(土) 朝10:00スタート✨ 新",
+      "reason": "縄文時代と無関係",
+      "blocked_at": "2026-12-30"
     }
   },
   "ids": [
@@ -36,6 +42,7 @@
     "evt-web-29f06b3ce728",
     "evt-web-737ad81380cf",
     "evt-web-78640e5d9d82",
+    "evt-web-91e4a5734fbb",
     "evt-web-c90dbbd5f96c",
     "evt-web-ef72549d9eee"
   ]

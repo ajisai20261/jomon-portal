@@ -5,7 +5,7 @@
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taDRBcWRRYVJXcXNtMjdhaFVPaFcxLXk3eE9BTFVsQnBxbXFBWWV0LV9DNTI2NGtYc1FhaXBMbXhFWVNWdzZJazB1anVxM0JxNHJmZ29R0gFbQVVfeXFMTlB6S2lvS2J3dXVtTVpvcUltbVhxdEdKWVlBSHZxZV9yYnNyeldpNC1mQU9KelhST2FoeFhMLVdwd3NDMEVZb1lwNXBSR0tKQ0NVLUNwMV9Ic0FzNA?oc=5",
     "source_name": "ウォーカープラス",
-    "published_at": "2026-12-27",
+    "published_at": "2026-12-30",
     "category": "文化財・指定",
     "prefecture": "東京都",
     "region": "Kanto",
@@ -53,6 +53,15 @@
     "category": "発掘・新発見",
     "prefecture": "北海道",
     "region": "Hokkaido"
+  },
+  {
+    "id": "news-f240b1575080",
+    "title": "館山のサンゴは縄文時代には今より発達していた",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qTWlxNktjWmdOU1hlYlVjUjJXaGJuQ0NCQ2dOWGgzTm1VSlhTRXRyTDdHQXRaclNQOUZ0WGQ2bWZGSFZnUTlMMUVURFF2UWRzVXNMMS1iOVJNdw?oc=5",
+    "source_name": "キヤノングローバル戦略研究所",
+    "published_at": "2026-12-23",
+    "category": "研究・分析"
   },
   {
     "id": "news-2ac1e2821db0",
@@ -112,6 +121,15 @@
     "category": "トピック",
     "prefecture": "北海道",
     "region": "Hokkaido"
+  },
+  {
+    "id": "news-9bb145ef5f3a",
+    "title": "ゆるキャラの元祖!? 土偶の世界にはまる女性増加中!! どきどき☆楽しめて、やさしい入門書 『はじめての土偶』発売",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1keTgzbDkzVmdXMENEU2o2dEtPWjhFa3JQOXJ0bWhLREMybGE0OHRwU3dwcEFzbFduUFMxUXExSXZkQkJZMnNqRTltc2RWLUdVTE1Cb0pza1BveVFtaHVBWUFnQllQTUJYdmw4?oc=5",
+    "source_name": "PR TIMES",
+    "published_at": "2026-12-20",
+    "category": "トピック"
   },
   {
     "id": "news-131bb00676dd",
@@ -778,7 +796,11 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VMEYzUl9XdkRIOVVxTU1MWnRHV2pfXzYxamFmRkpmYm9sRnU4bG1mVEEzN090bS0tX3dfdGZiUy1aSG9GQjBPQTlkWTN5ZWMtTHZ2b1lOeEF3MWlzZ2o4?oc=5",
     "source_name": "十日町タウン情報",
     "published_at": "2026-11-05",
-    "category": "発掘・新発見"
+    "category": "発掘・新発見",
+    "prefecture": "新潟県",
+    "region": "Chubu",
+    "facility_id": "2627",
+    "facility_name": "野首遺跡"
   },
   {
     "id": "news-33bd72e1501c",
@@ -833,7 +855,7 @@
     "published_at": "2026-11-01",
     "category": "発掘・新発見",
     "prefecture": "群馬県",
-    "region": "関東",
+    "region": "Kanto",
     "facility_id": "1819",
     "facility_name": "居家以岩陰遺跡"
   },
@@ -1340,7 +1362,11 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHVHdhUEFWZjhzWE9aTGZEUVBQX0pUWkNGT05kcHFYTVloMmpCS2hhaENvNmFXOFJvcUJYc0J6akM0UHdJbEpuSERMSXhhdGQtLUxySWN5ejRldUNuaHc?oc=5",
     "source_name": "十日町タウン情報",
     "published_at": "2026-09-26",
-    "category": "文化財・指定"
+    "category": "文化財・指定",
+    "prefecture": "新潟県",
+    "region": "Chubu",
+    "facility_id": "2627",
+    "facility_name": "野首遺跡"
   },
   {
     "id": "news-5cd136e05dca",
@@ -1567,7 +1593,11 @@
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCQ1RSTC1wWDJRNG10b0FvaTlrZUlVdU9ndlNvMVRydDItaXZXd3NuWWV2NElEUHkzYzFLMGpBcnEzTkNPS3ZYcWpwNmVHUQ?oc=5",
     "source_name": "アイエム［インターネットミュージアム］",
     "published_at": "2026-09-09",
-    "category": "トピック"
+    "category": "トピック",
+    "prefecture": "福島県",
+    "region": "Tohoku",
+    "facility_id": "2104",
+    "facility_name": "とみおかアーカイブ・ミュージアム"
   },
   {
     "id": "news-00ba31c5721c",
@@ -1612,27 +1642,5 @@
     "region": "Kanto",
     "facility_id": "003",
     "facility_name": "特別史跡 加曽利貝塚"
-  },
-  {
-    "id": "news-03d338b9fbd1",
-    "title": "世界遺産への登録5周年を記念して青森で縄文イベント 「土偶かわいい」 県内4か所で開催予定",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JZGVsWDI5SnRQcXNfZ0o4c0ZZWVpmTXA5ZjUzb3JoQWZQd19tbjBnUE4wbnM0M24zX1NhU05lZ2dwanRjRnUyNjczbW5LV0pPdXRjek5SdnZEMTJleXd1Q1g1ZEhQbVBhRjBQd2VlcllJelU?oc=5",
-    "source_name": "TBS NEWS DIG",
-    "published_at": "2026-08-30",
-    "category": "文化財・指定",
-    "prefecture": "青森県",
-    "region": "Tohoku"
-  },
-  {
-    "id": "news-2f4f213fff66",
-    "title": "世界遺産登録5周年記念 縄文とアジアのつながり示す特別展 青森 [青森県]",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oa3NDWWVlSzRWdldPcVhrSW9LUlkwalBTM3VIOEd3aDNqeGtnZkVhT0NWd2dEajBCd0NuSjFUNVBQUlJ0b282cVR0Sml1aFlFNF8zdTJQVzRKSi1iY19TSmszaVFEZms?oc=5",
-    "source_name": "朝日新聞",
-    "published_at": "2026-08-28",
-    "category": "文化財・指定",
-    "prefecture": "青森県",
-    "region": "Tohoku"
   }
 ]

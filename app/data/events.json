@@ -390,6 +390,22 @@
     "ai_verified_at": "2026-12-26"
   },
   {
+    "id": "evt-web-10ee65039449",
+    "title": "令和８年度埋蔵文化財公開講座・遺跡報告会を開催します。",
+    "date_start": "2026-12-15",
+    "date_end": "2027-01-23",
+    "location_id": "2886",
+    "facility_name": "太田林遺跡",
+    "prefecture": "岩手県",
+    "region": "Tohoku",
+    "url": "https://www.iwate-maibun.jp/10785",
+    "category": "講演会",
+    "description": "令和８年度埋蔵文化財公開講座・遺跡報告会を開催します。 | （公財）岩手県文化振興事業団　埋蔵文化財センター",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-30"
+  },
+  {
     "id": "evt-x-2128777831014375811",
     "title": "亀ヶ岡文化の造形",
     "date_start": "2026-12-15",
@@ -859,6 +875,22 @@
     "source": "official",
     "ai_verified": true,
     "ai_verified_at": "2026-12-26"
+  },
+  {
+    "id": "evt-web-87dacdfb07ed",
+    "title": "第19回 縄文楽検定 受検者募集",
+    "date_start": "2027-03-07",
+    "date_end": "2027-03-07",
+    "location_id": "2576",
+    "facility_name": "吉野屋遺跡",
+    "prefecture": "新潟県",
+    "region": "Chubu",
+    "url": "https://www.kaen-heritage.com/sightseeing/spot-list/?category=kaen-taiken",
+    "category": "体験イベント",
+    "description": "火焔型土器に関連する縄文体験イベントが複数開催されます。",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2026-12-30"
   },
   {
     "id": "evt-rss-b1ebae944b38",
