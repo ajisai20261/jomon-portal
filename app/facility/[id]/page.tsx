@@ -676,10 +676,42 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                         {facility.facilityType === "marker" && (
                                             <p className={styles.heroMarkerNote}>
                                                 ℹ️ 現地は史跡・案内板等のみ
-                                                {exhibitLinkedFacilities[0]
-                                                    ? `（出土品は「${exhibitLinkedFacilities[0].name}」で展示）`
-                                                    : "（展示館や復元住居はありません）"}
+                                                {exhibitLinkedFacilities.length === 0 ? "（展示館や復元住居はありません）" : ""}
                                             </p>
+                                        )}
+                                        {(facility.facilityType === "marker" || facility.facilityType === "park") && exhibitLinkedFacilities.length > 0 && (
+                                            <div
+                                                style={{
+                                                    display: "flex",
+                                                    flexWrap: "wrap",
+                                                    gap: "6px",
+                                                    marginTop: "6px",
+                                                    alignItems: "center",
+                                                }}
+                                            >
+                                                <span style={{ fontWeight: 700, fontSize: "12.5px", color: "#334155" }}>
+                                                    🏛 出土品の見学・収蔵先：
+                                                </span>
+                                                {exhibitLinkedFacilities.map((exFac) => (
+                                                    <Link
+                                                        key={exFac.id}
+                                                        href={`/facility/${exFac.id}`}
+                                                        style={{
+                                                            display: "inline-block",
+                                                            padding: "3px 10px",
+                                                            borderRadius: "999px",
+                                                            backgroundColor: "#ffffff",
+                                                            border: "1px solid #94a3b8",
+                                                            color: "#0f172a",
+                                                            fontWeight: 700,
+                                                            fontSize: "12px",
+                                                            textDecoration: "none",
+                                                        }}
+                                                    >
+                                                        {exFac.name} →
+                                                    </Link>
+                                                ))}
+                                            </div>
                                         )}
                                         {parsed.visitNotice && (
                                             <div className={styles.heroVisitNotice}>
