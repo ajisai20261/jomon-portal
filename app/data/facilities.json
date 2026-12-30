@@ -115552,7 +115552,7 @@
       "info": "見学無料。調査後に埋め戻され草地・道路となっており、現地に案内看板が設置されている。町営バスは事前予約制・本数僅少のため車推奨。冬季は積雪に注意。",
       "rank": "C"
     },
-    "description": "上市町丸山の立山連峰から延びる河岸段丘上に位置する後期旧石器時代（約2万年前前後）の遺跡。1949年の岩宿遺跡発見からわずか3年後の1952年、富山県内で初めて、全国でも極めて早い時期にナイフ形石器が発見された日本旧石器研究史上の記念碑的遺跡である。彫器や削器、石刃、石核などの石器がまとまって出土し、山形県東山遺跡との類似性から東北地方との広域な交流や旧石器時代の拠点集落の可能性が指摘されている。現地は埋め戻され案内板が立つ。",
+    "description": "上市町丸山の立山連峰から延びる河岸段丘上に位置する後期旧石器時代（約2万年前前後）の遺跡。1949年の岩宿遺跡発見からわずか3年後の1948年採集・1952年確認、富山県内で初めて、全国でも極めて早い時期にナイフ形石器が発見された日本旧石器研究史上の記念碑的遺跡である。彫器や削器、石刃、石核などの石器がまとまって出土し、山形県東山遺跡との類似性から東北地方との広域な交流や旧石器時代の拠点集落の可能性が指摘されている。現地は埋め戻され案内板が立つ。",
     "highlights": [
       "1952年に県内初のナイフ形石器が発見された先駆的旧石器遺跡",
       "東北地方・東山遺跡と共通点を持つ石刃技法や彫器・削器群",
@@ -115602,44 +115602,6 @@
       "指定文化財"
     ],
     "url": "https://sitereports.nabunken.go.jp/13485",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
-    "exhibitFacilities": [
-      {
-        "id": "705",
-        "name": "富山市考古資料館",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
-  },
-  {
-    "id": "3752",
-    "name": "豊田遺跡",
-    "region": "Chubu",
-    "prefecture": "富山県",
-    "facilityType": "archive",
-    "copy": "縄文晩期の水辺祭祀から続く信仰の跡",
-    "address": "富山県富山市豊田本町2丁目14",
-    "lat": 36.7248,
-    "lng": 137.23409,
-    "hours": "現地見学不可（発掘調査記録・収蔵資料による公開）",
-    "access": {
-      "train": "あいの風とやま鉄道「東富山駅」または富山地鉄富山港線「城川原駅」周辺",
-      "bus": "富山駅から富山地鉄バス「豊田」方面バス停下車",
-      "car": "北陸自動車道「富山IC」から約20〜25分",
-      "info": "豊田大塚・中吉原遺跡を含む豊田本町一帯の埋蔵文化財包蔵地。現在は市街地・店舗敷地等となり常設案内板や見学施設はない。出土品は富山市考古資料館等で紹介。"
-    },
-    "description": "富山市豊田本町の神通川右岸微高地に位置する「豊田大塚・中吉原遺跡」を中心とする複合・祭祀遺跡。発掘調査により、縄文時代晩期（約3,000年前）には北東側の沼地が水辺の祭祀場として利用され、意図的に打ち欠かれた御物石器や石刀、土偶などの祭祀遺物が廃棄されていたことが判明した。弥生時代終末期から古墳時代には湧水地や木道・井戸が築かれ、平安時代の人面墨書土器や直線道路跡も出土している。現在は市街地となり遺構は地中に保存されている。",
-    "highlights": [
-      "縄文晩期の沼地を利用した水辺の祭祀場から御物石器や石刀が出土",
-      "弥生終末〜古墳時代の湧水地や木道・大木くり抜き井戸の遺構",
-      "平安時代の人面墨書土器や古代官道とみられる直線道路跡も検出"
-    ],
-    "tags": [
-      "土器",
-      "土偶",
-      "石器"
-    ],
-    "url": "https://sitereports.nabunken.go.jp/18527",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -115758,13 +115720,18 @@
       "重要文化財",
       "駅チカ"
     ],
-    "url": "https://www.city.himi.toyama.jp/gyosei/shisei/himi/2/2806.html",
+    "url": "https://www.city.himi.toyama.jp/gyosei/soshiki/hakubutsukan/bunkazai/1743.html",
     "thumbnail": "/images/survivor-icons/toyama_3755_asahi_mound.png",
     "exhibitFacilities": [
       {
         "id": "394",
         "name": "氷見市立博物館",
         "note": "出土品の展示・収蔵"
+      },
+      {
+        "id": "185",
+        "name": "富山県埋蔵文化財センター",
+        "note": "国重要文化財「硬玉製大珠」寄託先"
       }
     ]
   },
@@ -115775,7 +115742,7 @@
     "prefecture": "富山県",
     "facilityType": "marker",
     "copy": "室山野台地の奥に眠る石組炉の縄文集落",
-    "address": "富山県滑川市室山",
+    "address": "富山県滑川市堀の内字坂高500",
     "lat": 36.74043,
     "lng": 137.41944,
     "hours": "終日見学可（屋外史跡・案内板）",
@@ -115829,7 +115796,7 @@
       "土器",
       "入館無料"
     ],
-    "url": "https://www.city.namerikawa.toyama.jp/soshiki/17/2/1/741.html",
+    "url": "https://www.info-toyama.com/attractions/51096",
     "thumbnail": "/images/survivor-icons/toyama_3757_mizuirazu_park.png"
   },
   {
@@ -115839,7 +115806,7 @@
     "prefecture": "富山県",
     "facilityType": "park",
     "copy": "東西縄文文化が交差する複合遺跡公園",
-    "address": "富山県滑川市本江",
+    "address": "富山県滑川市本江589",
     "lat": 36.72614,
     "lng": 137.37521,
     "hours": "終日開放（本江遺跡公園・屋外）",
@@ -115861,7 +115828,7 @@
       "竪穴住居",
       "指定文化財"
     ],
-    "url": "https://www.city.namerikawa.toyama.jp/soshiki/15/2/3/1706.html",
+    "url": "https://www.city.namerikawa.toyama.jp/soshiki/22/3/1/7921.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png"
   },
   {
@@ -115871,7 +115838,7 @@
     "prefecture": "富山県",
     "facilityType": "marker",
     "copy": "県内初の押型文土器が出土した早期の聖地",
-    "address": "富山県魚津市小川寺",
+    "address": "富山県魚津市布施爪字上野212",
     "lat": 36.82589,
     "lng": 137.47408,
     "hours": "終日見学可（屋外史跡・案内板）",
@@ -115918,7 +115885,7 @@
       "train": "あいの風とやま鉄道「魚津駅」・富山地鉄「新魚津駅」から徒歩約20〜25分（車約5分）",
       "bus": "魚津市民バス市街地巡回ルート（東回り）「埋没林博物館前」下車すぐ",
       "car": "北陸自動車道「魚津IC」から約10分（無料駐車場100台完備）",
-      "info": "入館料：大人640円、小中学生260円（土日祝は小中学生無料）。水中保存館で樹根下から出土し埋没林の年代を証明した縄文時代後期の土器片が紹介・展示されている。",
+      "info": "入館料：大人640円、小中学生260円（土日祝は小中学生無料）。水中保存館で樹根下から出土し埋没林の年代を証明した縄文時代後期の土器片が紹介・展示されている。なお自然史系博物館であり、縄文関連の実物展示は水中保存館の縄文後期土器片が中心です（2027年4月以降の最新料金は公式要確認）。",
       "rank": "A"
     },
     "description": "国の特別天然記念物「魚津埋没林」を現地保存・公開する博物館。約2,000年前に河川の氾濫と海面上昇により地中に埋もれた巨大なスギの樹根群を水中保存プールで展示している。1953年の水中保存館建設に伴う発掘調査で、スギの樹根の下層から縄文時代後期の土器片が出土したことが決定的な証拠となり、従来の約1万年前説が覆され埋没林が縄文時代より後に形成されたことが証明された。館内では埋没林の年代特定に直結したこの貴重な縄文土器片も紹介・展示されている。",
@@ -115941,7 +115908,7 @@
     "prefecture": "富山県",
     "facilityType": "marker",
     "copy": "黒部川扇頂部に残る2haの縄文集落跡",
-    "address": "富山県黒部市宇奈月町愛本新",
+    "address": "富山県黒部市宇奈月町愛本新274",
     "lat": 36.88758,
     "lng": 137.54236,
     "hours": "終日見学可（案内板のみ・屋外）",
@@ -115963,7 +115930,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://www.city.kurobe.toyama.jp/contents/30602517.html",
+    "url": "https://www.city.kurobe.toyama.jp/category/page.aspx?servno=3321",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116062,7 +116029,7 @@
     "prefecture": "富山県",
     "facilityType": "park",
     "copy": "縄文から弥生・古墳へ続く丘陵の史跡公園",
-    "address": "富山県射水市黒河1丁目5230",
+    "address": "富山県射水市黒河字中山割5263番地1 外（公園：太閤山1-11）",
     "lat": 36.70864,
     "lng": 137.0962,
     "hours": "終日開放（中山南遺跡公園・屋外）",
@@ -116101,7 +116068,7 @@
     "prefecture": "富山県",
     "facilityType": "marker",
     "copy": "道路計画を変えて守られた丘陵の複合遺跡",
-    "address": "富山県射水市太閤山7丁目108",
+    "address": "富山県射水市太閤山7〜8丁目",
     "lat": 36.70882,
     "lng": 137.09031,
     "hours": "終日見学可（屋外史跡・案内板）",
@@ -116146,8 +116113,8 @@
     "hours": "終日開放（串田新遺跡公園・無休）",
     "access": {
       "train": "あいの風とやま鉄道「越中大門駅」または「小杉駅」から車で約10〜15分",
-      "bus": "射水市コミュニティバスまたはAIオンデマンドバス「のるーと射水」利用（本数注意）",
-      "car": "北陸自動車道「小杉IC」から約15分（無料駐車場完備）",
+      "bus": "射水市コミュニティバスまたはAIオンデマンドバス「のるーと射水」利用（本数注意）（※コミュニティバス⑩系統は12〜2月の平日のみ運行）",
+      "car": "北陸自動車道「小杉IC」から約15分（周辺駐車スペースは現地要確認）",
       "info": "入園無料。芝生広場に竪穴住居跡・円墳表示、案内板、串田新式土器型ベンチなどが整備されている。高台にあり立山連峰の眺望も良好。",
       "rank": "A"
     },
@@ -116254,7 +116221,7 @@
     "prefecture": "富山県",
     "facilityType": "archive",
     "copy": "妊婦土偶と火炎文様土器を育んだ縄文のムラ",
-    "address": "富山県南砺市吉江野",
+    "address": "富山県南砺市竹林（・吉江野）",
     "lat": 36.54648,
     "lng": 136.8836,
     "hours": "現地見学不可（発掘調査記録・収蔵資料による公開）",
@@ -116292,7 +116259,7 @@
     "prefecture": "富山県",
     "facilityType": "archive",
     "copy": "旧石器から縄文11棟へ続く立野ヶ原の遺跡",
-    "address": "富山県南砺市大宮野新",
+    "address": "富山県南砺市西原・野口・金戸",
     "lat": 36.51167,
     "lng": 136.89152,
     "hours": "現地見学不可（発掘調査記録・収蔵資料による公開）",
@@ -116396,7 +116363,7 @@
       "土器",
       "竪穴住居"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/sakainoshin/sakainoshin.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/sakainoshin/sakainoshin.htm",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "exhibitFacilities": [
       {
@@ -116431,7 +116398,7 @@
       "土器",
       "旧石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nagayama/nagayama.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nagayama/nagayama.htm",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -116471,7 +116438,7 @@
       "装身具",
       "土製品"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hanakiri/hanakiri.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hanakiri/hanakiri.htm",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilities": [
       {
@@ -116506,7 +116473,7 @@
       "石器",
       "石棒"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nunosiri/nunosiri.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nunosiri/nunosiri.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116546,7 +116513,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nozawa/nozawa.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nozawa/nozawa.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116616,7 +116583,7 @@
       "黒曜石",
       "装身具"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hiraoka/hiraoka.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hiraoka/hiraoka.htm",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilities": [
       {
@@ -116656,7 +116623,7 @@
       "土器",
       "黒曜石"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/kagamisaka1/kagamisaka1.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/kagamisaka1/kagamisaka1.htm",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -116690,7 +116657,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/ushinameri/ushinameri.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/ushinameri/ushinameri.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116749,7 +116716,7 @@
     "access": {
       "info": "現地見学不可（発掘調査記録・収蔵資料による公開）。"
     },
-    "description": "呉羽丘陵南西端の境野新扇状地に位置し、境野新遺跡の南南西約500mに所在する旧石器・縄文・平安時代の複合遺跡。かつてのため池「向野池」東側から濃飛流紋岩製の尖頭器や石核・剥片、さらに縄文時代の土器や打製石斧が出土した。近隣の境野新遺跡と並んで、東日本的な石器製作技術と西日本の瀬戸内系剥離技法（安山岩剥片）の双方が確認されており、約1万5千年前の東西旧石器文化交流を物語る重要な遺跡である。",
+    "description": "呉羽丘陵南西端の境野新扇状地に位置し、境野新遺跡の南南西約500mに所在する旧石器・縄文・平安時代の複合遺跡。かつてのため池「向野池」北東から濃飛流紋岩製の尖頭器や石核・剥片、さらに縄文時代の土器や打製石斧が出土した。近隣の境野新遺跡と並んで、東日本的な石器製作技術と西日本の瀬戸内系剥離技法（安山岩剥片）の双方が確認されており、約1万5千年前の東西旧石器文化交流を物語る重要な遺跡である。",
     "highlights": [
       "東日本系石器と瀬戸内技法剥片が並存する東西交流の証",
       "濃飛流紋岩製尖頭器や石核を含む旧石器時代資料",
@@ -116760,7 +116727,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/mukaino_i/mukaino_i.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/mukaino_i/mukaino_i.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116795,7 +116762,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nakayama3/nakayama3.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/nakayama3/nakayama3.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116830,7 +116797,7 @@
       "装身具",
       "土製品"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hgok3/hgok3.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hgok3/hgok3.htm",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilities": [
       {
@@ -116865,7 +116832,7 @@
       "土器",
       "装身具"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hc/hc.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hc/hc.htm",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -116904,7 +116871,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/it/it.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/it/it.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116943,7 +116910,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/yo/yoshioka.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/yo/yo.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -116978,7 +116945,7 @@
       "石棒",
       "石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/to/to.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/to/to-1.htm",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -117013,7 +116980,7 @@
       "土偶",
       "土器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hn/m-hn.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hn/hn.htm",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -117047,7 +117014,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hyakuduka/hyakuduka.html",
+    "url": "https://www.city.toyama.toyama.jp/etc/maibun/center/topics/hyakuduka/hyakuduka.htm",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -117083,7 +117050,14 @@
       "石器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/131542",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png"
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "exhibitFacilities": [
+      {
+        "id": "185",
+        "name": "富山県埋蔵文化財センター",
+        "note": "国登録有形文化財「早川荘作蒐集品」所蔵先"
+      }
+    ]
   },
   {
     "id": "3792",
@@ -117095,7 +117069,7 @@
     "address": "富山県高岡市古城1-5",
     "lat": 36.7465,
     "lng": 137.021,
-    "hours": "9:00〜17:00（入館は16:30まで）／休館日：月曜日（祝日の場合は翌日）、年末年始（12月29日〜1月3日）",
+    "hours": "9:00〜17:00（入館16:30まで）／休館日：月曜（祝・休日の場合は開館し翌平日休館）・年末年始（12/29〜1/3）／入館無料",
     "access": {
       "train": "あいの風とやま鉄道・JR「高岡駅」古城公園口（北口）より徒歩約15分",
       "bus": "高岡駅から市内循環バス等で「古城公園」方面下車すぐ",
@@ -117114,7 +117088,7 @@
       "ジオラマ",
       "土器"
     ],
-    "url": "https://www.city.takaoka.toyama.jp/soshiki/bunka/bunka/4560.html",
+    "url": "https://www.e-tmm.info/",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png"
   },
   {
@@ -117138,7 +117112,7 @@
     "description": "高岡市福岡町の福岡公園内に建つ資料館で、1924年（大正13年）建築の旧福岡町役場（国登録有形文化財）を1988年に移築・再生しました。館内の常設展では、旧福岡町域から出土した旧石器時代・縄文時代・弥生時代・古墳時代の貴重な考古資料をはじめ、城ヶ平横穴古墳や加茂横穴墓群22号墓の原寸大模型、特産の菅笠製作用具や古文書などを幅広く展示しています。冬季（12月末〜2月末）は休館するため注意が必要です。",
     "highlights": [
       "五位山地区など旧福岡町域出土の旧石器・縄文時代遺物を展示",
-      "大正期の洋風木造・RC建築（旧福岡町役場／国登録有形文化財）の建物自体が見どころ",
+      "大正期の鉄筋コンクリート2階建の洋風建築（旧福岡町役場／国登録有形文化財）の建物自体が見どころ",
       "加茂横穴墓群22号墓の原寸大模型や地域の歴史民俗資料を併設"
     ],
     "tags": [
@@ -117322,7 +117296,7 @@
       "car": "能越自動車道「福岡IC」より車で約10分",
       "info": "道路改良工事等に伴う調査後に埋蔵保存されており現地見学不可。調査報告書（全国文化財総覧）や高岡市埋蔵文化財センターで公開。"
     },
-    "description": "高岡市福岡町上野の丘陵・段丘部に位置する縄文時代前期を主体とする遺跡です。富山県埋蔵文化財センターおよび旧福岡町教育委員会によって発掘調査が実施され、縄文時代前期の住居跡や遺物包含層から縄文土器や石器、さらには縄文時代前期の漆塗り土器などが検出されました。高岡市埋蔵文化財センターの企画展「高岡の縄文ワールド」でも市内を代表する主要縄文遺跡の一つとして紹介されています。",
+    "description": "高岡市福岡町上野の丘陵・段丘部に位置する縄文時代前期を主体とする遺跡です。富山県埋蔵文化財センターおよび旧福岡町教育委員会によって発掘調査が実施され、縄文時代前期の住居跡や遺物包含層から縄文土器や石器、さらには縄文時代前期の漆塗り土器などが検出されました。高岡市埋蔵文化財センターの企画展「呉西の縄文ワールド」でも市内を代表する主要縄文遺跡の一つとして紹介されています。",
     "highlights": [
       "縄文時代前期の住居跡と遺物包含層を検出した高岡市西部の代表遺跡",
       "縄文時代前期の貴重な漆塗り土器をはじめ縄文土器・石器が出土",
@@ -117526,7 +117500,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://www.city.takaoka.toyama.jp/bunkazai/shise/shokai/keikaku/documents/110329rekishimizudukurikeikaku1.pdf",
+    "url": "https://www.city.takaoka.toyama.jp/material/files/group/42/rekimachi_1.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -117563,7 +117537,7 @@
       "旧石器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/5746",
+    "url": "https://www.city.takaoka.toyama.jp/material/files/group/62/tiikikeikaku6.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -117671,7 +117645,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/6066",
+    "url": "https://sitereports.nabunken.go.jp/ja/6060",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -117714,7 +117688,7 @@
       "土偶",
       "装身具"
     ],
-    "url": "https://sitereports.nabunken.go.jp/46240",
+    "url": "https://sitereports.nabunken.go.jp/ja/130829",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -117964,7 +117938,7 @@
       "石器",
       "黒曜石"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/5944",
+    "url": "https://www.jstage.jst.go.jp/article/ase1911/97/3/97_3_353/article/-char/ja/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -118317,7 +118291,7 @@
     "tags": [
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/6027",
+    "url": "https://sitereports.nabunken.go.jp/files/attach_mobile/8/8431/6212_1_%E4%B8%80%E8%88%AC%E5%9B%BD%E9%81%93160%E5%8F%B7%E6%B0%B7%E8%A6%8B%E3%83%90%E3%82%A4%E3%83%91%E3%82%B9%E5%9F%8B%E8%94%B5%E6%96%87%E5%8C%96%E8%B2%A1%E8%A9%A6%E6%8E%98%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -118465,7 +118439,7 @@
       "car": "能越自動車道 氷見北ICから県道経由で約12分",
       "info": "市道拡幅工事に伴う試掘調査等で確認された包蔵地。道路・集落周辺で現地展示はなし"
     },
-    "description": "氷見市磯辺字北山明円垣内（八代地区）の丘陵部に所在する遺跡です。市道磯辺村木線拡幅工事などに伴い氷見市教育委員会が試掘調査を実施し、『氷見市内遺跡発掘調査概報』に調査成果が収録されています。これまでの分布調査や試掘調査において、縄文土器の小片をはじめ打製石斧や石匙などの縄文石器が採集・記録されており、海浜部だけでなく八代谷の山間・丘陵地帯にまで広がっていた氷見の縄文人の活動範囲を具体的に示しています。",
+    "description": "氷見市磯辺字北山明円垣内（八代地区）の丘陵部に所在する遺跡です。市道磯辺村木線拡幅工事などに伴い氷見市教育委員会が試掘調査を実施し、『氷見市内遺跡発掘調査概報』に調査成果が収録されています。これまでの分布調査や試掘調査において、縄文土器の小片をはじめ打製石斧や石匙などの縄文石器が採集・記録されており、海浜部だけでなく八代谷の山間・丘陵地帯にまで広がっていた氷見の縄文人の活動範囲を具体的に示しています。なお打製石斧・石匙は1964年の既往採集記録によるもので、平成27年度の市道拡幅に伴う試掘調査では遺構・遺物は検出されませんでした。",
     "highlights": [
       "八代地区の山間・丘陵部に位置する縄文時代の包蔵地",
       "分布調査・試掘調査で採集された縄文土器片や打製石斧・石匙",
@@ -118590,7 +118564,7 @@
       "土器",
       "装身具"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/6095",
+    "url": "https://www.city.himi.toyama.jp/material/files/group/2/0120-131101-801.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_shells.png",
     "exhibitFacilities": [
       {
@@ -118628,7 +118602,7 @@
       "土製品",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/5703",
+    "url": "https://www.city.himi.toyama.jp/section/museum/past_tokubetu_torutaberuinoru.html",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -118665,7 +118639,7 @@
       "土器",
       "石器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/6027",
+    "url": "https://sitereports.nabunken.go.jp/files/attach_mobile/7/7873/5816_1_%E6%B0%B7%E8%A6%8B%E5%B8%82%E9%81%BA%E8%B7%A1%E5%9C%B0%E5%9B%B3.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -118685,7 +118659,7 @@
     "address": "富山県砺波市花園町1-78（砺波チューリップ公園内）",
     "lat": 36.63872,
     "lng": 136.96131,
-    "hours": "9:00〜17:00（休館日：毎週月曜・祝日・第3日曜・年末年始、展示替臨時休館あり）",
+    "hours": "9:00〜17:00（入館16:30まで）／休館日：月曜（月曜が祝日の場合は月・火連続休館）・年末年始（12/29〜1/3）／入館無料（※チューリップフェア期間中はフェアチケット要）",
     "access": {
       "train": "JR城端線「砺波駅」南口より徒歩約15分",
       "bus": "砺波市営バス「チューリップ公園前」下車すぐ",
@@ -118726,9 +118700,9 @@
     "prefecture": "富山県",
     "facilityType": "marker",
     "copy": "芹谷野段丘から平野を望む縄文中期環状集落",
-    "address": "富山県砺波市福岡172（厳照寺西側〜宮森新周辺）",
-    "lat": 36.639,
-    "lng": 136.993,
+    "address": "富山県砺波市栴檀野（宮森新20・厳照寺西側周辺）",
+    "lat": 36.6464,
+    "lng": 137.0251,
     "hours": "終日外観見学可（厳照寺西側の段丘上周辺）",
     "access": {
       "train": "JR城端線「砺波駅」より車で約15分",
@@ -118828,7 +118802,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/13890",
+    "url": "https://sitereports.nabunken.go.jp/files/attach_mobile/18/18661/13991_1_%E7%A0%BA%E6%B3%A2%E5%B8%82%E9%81%BA%E8%B7%A1%E8%A9%B3%E7%B4%B0%E5%88%86%E5%B8%83%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A.pdf",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -119027,7 +119001,7 @@
       "土偶",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/14315",
+    "url": "https://sitereports.nabunken.go.jp/ja/13794",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -119089,7 +119063,7 @@
       "train": "JR城端線「福野駅」より車で約7分",
       "bus": "加越能バス・南砺市営バス「高瀬神社前」下車すぐ",
       "car": "東海北陸自動車道「南砺スマートIC」より約10分、「福光IC」・北陸道「砺波IC」より約15分",
-      "info": "境内参拝無料・参拝者用駐車場あり。縄文石器3点を収蔵する宝物殿は常時一般公開ではないため拝観希望時は事前確認が必要。隣接の国史跡高瀬遺跡公園内に南砺市埋蔵文化財センターあり。",
+      "info": "境内参拝無料・参拝者用駐車場あり。縄文石器3点を収蔵する宝物殿は常時一般公開ではないため拝観希望時は事前確認が必要。隣接の国史跡高瀬遺跡公園内に南砺市埋蔵文化財センターあり。※市指定文化財の御物石器ほか2点は出土地不明の伝世品で通常は高瀬神社宝物殿に保管されています（拝観条件は要事前確認）。",
       "rank": "A"
     },
     "description": "越中国一宮として古くから篤い信仰を集める古社・高瀬神社（南砺市高瀬）には、明治以前から御神宝として大切に伝来した縄文時代の祭祀石器「御物石器ほか2点」（南砺市指定文化財）が宝物殿に収蔵されています。主資料である縄文時代晩期中頃（約2,500年前）の「御物石器」は長さ42.6cm・幅9.6cmを測り、国内最大級の規模と北陸地方特有の沈線文様を備えています。あわせて縄文晩期の石鋸形石器、中期以降の石棒も伝世しており、太古の祭祀具が神社信仰のなかで受け継がれてきた稀有な例です。",
@@ -119103,7 +119077,7 @@
       "石棒",
       "指定文化財"
     ],
-    "url": "https://www.takase.or.jp/",
+    "url": "https://culture-archives.city.nanto.toyama.jp/culture/bunkazai/bunkazai0138/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -119141,7 +119115,7 @@
       "黒曜石",
       "指定文化財"
     ],
-    "url": "https://www.pref.toyama.jp/14289/mb-17a.html",
+    "url": "https://www.pref.toyama.jp/3041/miryokukankou/bunka/bunkazai/maibun/virtual/078.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -119206,7 +119180,7 @@
     "prefecture": "富山県",
     "facilityType": "archive",
     "copy": "標高180mの台地に眠る後期旧石器の痕跡",
-    "address": "富山県南砺市才川七（旧・福光町小二又）",
+    "address": "富山県南砺市小二又",
     "lat": 36.53175,
     "lng": 136.85294,
     "hours": "現地見学不可（発掘調査記録・収蔵資料による公開）",
@@ -119216,7 +119190,7 @@
       "car": "東海北陸自動車道「福光IC」より約8分",
       "info": "日本旧石器学会『日本列島の旧石器時代遺跡』登載の包含地。現地は山麓・農地等のため見学不可。"
     },
-    "description": "南砺市才川七（旧西礪波郡福光町小二又）の標高約180mの丘陵・台地縁辺に位置する後期旧石器時代の包含地です。日本旧石器学会の全国遺跡データベースや奈良文化財研究所の全国文化財総覧にも登録されており、立美遺跡や有田ヶ原E遺跡などが密集する立野ヶ原台地周辺の旧石器文化圏を構成する一角を担っています。小矢部川上流域の河岸段丘や山麓地形において、後期旧石器時代の狩猟民が鉄石英やメノウなどの石材を求めて活動していた広域的な分布状況を示す貴重な地点です。",
+    "description": "南砺市小二又（旧西礪波郡福光町小二又）の標高約180mの丘陵・台地縁辺に位置する後期旧石器時代の包含地です。日本旧石器学会の全国遺跡データベースや奈良文化財研究所の全国文化財総覧にも登録されており、立美遺跡や有田ヶ原E遺跡などが密集する立野ヶ原台地周辺の旧石器文化圏を構成する一角を担っています。小矢部川上流域の河岸段丘や山麓地形において、後期旧石器時代の狩猟民が鉄石英やメノウなどの石材を求めて活動していた広域的な分布状況を示す貴重な地点です。",
     "highlights": [
       "日本旧石器学会DBにも登載された旧石器包含地",
       "標高180mの小矢部川上流西岸丘陵に位置する立地",
@@ -119313,45 +119287,6 @@
     ]
   },
   {
-    "id": "3849",
-    "name": "南砺市たいら郷土館",
-    "region": "Chubu",
-    "prefecture": "富山県",
-    "facilityType": "museum",
-    "copy": "五箇山の縄文住居復元を伝えた旧郷土館",
-    "address": "富山県南砺市入谷139（道の駅たいら敷地内）",
-    "lat": 36.44552,
-    "lng": 136.97508,
-    "hours": "令和8年（2026年）3月31日閉館（施設再編による指定管理期間満了）",
-    "access": {
-      "train": "JR城端線「城端駅」またはJR高岡駅より加越能バス（世界遺産バス）で「道の駅たいら」下車すぐ",
-      "bus": "世界遺産バス「道の駅たいら」停留所隣接",
-      "car": "東海北陸自動車道「五箇山IC」より国道156号経由で約15分",
-      "info": "2026年3月31日をもって閉館し館内見学不可（道の駅たいら「五箇山和紙の里」敷地内）。五箇山地域の縄文出土資料・考古研究は南砺市埋蔵文化財センター等で継承・公開。冬季は積雪注意。",
-      "rank": "C"
-    },
-    "description": "五箇山・旧平村の道の駅たいら「五箇山和紙の里」敷地内に1989年に開館し、合掌造りの手法と地元の天然木を活かしたとんがり屋根が特徴だった木造2階建ての郷土館です。1階展示室では五箇山地域（旧平村・上平村など）から出土した縄文時代の土器や石器類とともに、縄文時代の竪穴住居の復元模型（ジオラマ）を展示し、山間部の太古の暮らしを紹介していました。南砺市公共施設再編計画に基づき指定管理期間満了となる2026年（令和8年）3月31日をもって惜しまれつつ閉館しました。",
-    "highlights": [
-      "1階に展示されていた縄文時代竪穴住居の復元模型",
-      "五箇山地域で出土した縄文土器・石器の展示紹介",
-      "合掌造り技法を取り入れた木造建築（※2026年3月閉館）"
-    ],
-    "tags": [
-      "閉館",
-      "ジオラマ",
-      "竪穴住居"
-    ],
-    "url": "https://www.city.nanto.toyama.jp/cms-sypher/www/info/detail.jsp?id=6884",
-    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
-    "exhibitFacilities": [
-      {
-        "id": "209",
-        "name": "南砺市埋蔵文化財センター",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
-  },
-  {
     "id": "3850",
     "name": "田向遺跡",
     "region": "Chubu",
@@ -119377,7 +119312,7 @@
     "tags": [
       "石器"
     ],
-    "url": "https://culture-archives.city.nanto.toyama.jp/",
+    "url": "https://culture-archives.city.nanto.toyama.jp/wiki/%E7%94%B0%E5%90%91%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -119416,7 +119351,7 @@
       "指定文化財",
       "土器"
     ],
-    "url": "https://bunka.nii.ac.jp/heritages/detail/43967",
+    "url": "https://online.bunka.go.jp/heritages/detail/216299",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -119476,7 +119411,7 @@
     "hours": "10:00〜18:00（入館は17:30まで）／休館：月曜（祝日の場合は火曜）、祝日の翌平日、年末年始（12/29〜1/3）",
     "access": {
       "train": "あいの風とやま鉄道「滑川駅」・富山地方鉄道「中滑川駅」からコミュニティバスで約20〜25分",
-      "bus": "滑川市コミュニティバス「のるmy car」大日・室山ルート「博物館前」下車すぐ",
+      "bus": "滑川市コミュニティバス「のるmy car」大日・室山ルート「博物館前」下車すぐ・予約型乗り合い交通「よぶマイカー」（要事前登録・予約）利用可",
       "car": "北陸自動車道「滑川IC」から約2分",
       "info": "入館無料（有料特別展開催の場合あり）。駐車場あり。展示替えによる臨時休館や最新展示状況は事前確認推奨。",
       "rank": "B"
@@ -119521,7 +119456,14 @@
       "石器"
     ],
     "url": "https://sitereports.nabunken.go.jp/ja/82454",
-    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png"
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "exhibitFacilities": [
+      {
+        "id": "3853",
+        "name": "滑川市立博物館",
+        "note": "滑川市教育委員会調査遺跡・関連資料館"
+      }
+    ]
   },
   {
     "id": "3855",
@@ -119536,12 +119478,12 @@
     "hours": "終日見学可（屋外史跡・周辺に案内板や標柱あり）",
     "access": {
       "train": "あいの風とやま鉄道「魚津駅」・富山地方鉄道「新魚津駅」から車で約10分",
-      "bus": "魚津市民バス（天神ルート）「魚津歴史民俗博物館」下車すぐ",
+      "bus": "魚津市民バス（天神ルート）「魚津歴史民俗博物館口」下車すぐ",
       "car": "北陸自動車道「魚津IC」から約10分",
-      "info": "見学無料。魚津歴史民俗博物館（既登録709）や天神山ガーデン周辺の駐車場を利用可。冬期積雪時は山道に注意。",
+      "info": "見学無料。魚津歴史民俗博物館（既登録709）や天神山ガーデン周辺の駐車場を利用可。冬期積雪時は山道に注意。※展示先の魚津歴史民俗博物館は11月1日〜翌年3月31日まで冬期休館です。",
       "rank": "B"
     },
-    "description": "魚津市小川寺の天神山（標高約160m前後の台地）に位置する縄文時代中期中葉を代表する遺跡。明治時代から石器時代の遺跡として知られ、発掘調査では竪穴住居跡や石器、独特の渦巻文様を持つ縄文土器が出土した。この土器は富山県の縄文時代中期土器編年の基準となり、「天神山式」の標式遺跡として学史的にも極めて重要である。一帯は戦国時代の天神山城跡（市指定史跡）や弥生時代高地性集落とも重なり、現地に案内板や標柱が立つほか、出土品は魚津歴史民俗博物館に展示されている。",
+    "description": "魚津市小川寺の天神山（標高95mの舌状台地の台地）に位置する縄文時代中期中葉を代表する遺跡。明治時代から石器時代の遺跡として知られ、発掘調査では竪穴住居跡や石器、独特の渦巻文様を持つ縄文土器が出土した。この土器は富山県の縄文時代中期土器編年の基準となり、「天神山式」の標式遺跡として学史的にも極めて重要である。一帯は戦国時代の天神山城跡（市指定史跡）や弥生時代高地性集落とも重なり、現地に案内板や標柱が立つほか、出土品は魚津歴史民俗博物館に展示されている。",
     "highlights": [
       "独特の渦巻文様を持ち富山県の基準となった「天神山式土器」の標式地",
       "竪穴住居跡や石器類が確認された見晴らしの良い台地上の縄文集落",
@@ -119800,11 +119742,10 @@
     "description": "片貝川下流の魚津市仏田に所在する、縄文時代から奈良・平安・中世にかけての集落遺跡。国道8号入善黒部バイパス建設に伴う発掘調査が実施され、2014年に『富山県魚津市仏田遺跡発掘調査報告』が刊行された。調査では竪穴住居跡や土坑、溝跡などの遺構が検出され、縄文時代の遺構・遺物をはじめ土製品・石製品や後代の須恵器・土師器・陶器などが出土している。沿岸部の平野における縄文時代以降の居住史を知る記録として、全国文化財総覧公開の発掘調査報告書で詳細を閲覧できる。",
     "highlights": [
       "片貝川下流平野で検出された縄文時代〜中世の長期複合集落",
-      "竪穴住居跡や土坑・溝跡などの居住遺構と土製品・石器類",
+      "古代の竪穴住居跡と縄文包含層や土坑・溝跡などの居住遺構と土製品・石器類",
       "国道8号入善黒部バイパス建設に伴う2014年刊行の詳細な調査報告"
     ],
     "tags": [
-      "竪穴住居",
       "土製品",
       "石器"
     ],
@@ -119815,6 +119756,11 @@
         "id": "709",
         "name": "魚津歴史民俗博物館",
         "note": "出土品の展示・収蔵"
+      },
+      {
+        "id": "185",
+        "name": "富山県埋蔵文化財センター",
+        "note": "発掘資料展示実績あり"
       }
     ]
   },
@@ -119930,7 +119876,7 @@
     "region": "Chubu",
     "prefecture": "富山県",
     "facilityType": "archive",
-    "copy": "黒部川扇状地東部で縄文土器が出た遺跡",
+    "copy": "黒部川扇状地西部で縄文土器が出た遺跡",
     "address": "富山県黒部市栃沢",
     "lat": 36.88981,
     "lng": 137.43257,
@@ -119941,7 +119887,7 @@
     },
     "description": "黒部川扇状地の東部に位置する黒部市栃沢の複合遺跡。黒部市域における縄文時代後期の分布拡大を示す遺跡群の一つとして知られ、飯沢栃沢地区のほ場整備事業に伴う発掘調査を経て、2014年に黒部市教育委員会より『栃沢遺跡発掘調査報告書』が刊行された。調査では溝、ピット、河川跡などの遺構が検出され、縄文土器など縄文〜弥生時代にかけての遺物が出土している。黒部川扇状地扇央〜東部での縄文人の土地利用を知る資料として、全国文化財総覧で調査報告が公開されている。",
     "highlights": [
-      "黒部川扇状地東部における縄文時代後期の活動痕跡を伝える遺跡",
+      "黒部川扇状地西部（左岸域）における縄文時代後期の活動痕跡を伝える遺跡",
       "ほ場整備調査で検出された溝・ピット・河川跡と縄文土器",
       "2014年刊行の『栃沢遺跡発掘調査報告書』による詳細な記録"
     ],
@@ -120115,7 +120061,7 @@
       "石器",
       "土器"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/13892",
+    "url": "https://www.town.asahi.toyama.jp/soshiki/maibunkan/1536218369006.html",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "exhibitFacilities": [
       {
@@ -120244,7 +120190,7 @@
       "土偶",
       "指定文化財"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/13892",
+    "url": "https://www.town.nyuzen.toyama.jp/material/files/group/3/20070328_01_009_1.pdf",
     "thumbnail": "/images/survivor-icons/generic_dogu.png",
     "exhibitFacilities": [
       {
@@ -120400,7 +120346,7 @@
       "car": "北陸自動車道 滑川ICから約10分（現地非公開）",
       "info": "発掘調査後は地下保存されており現地見学不可。調査概報は全国文化財総覧で公開され、出土品は上市町「弓の里歴史文化館」等に保管されている。"
     },
-    "description": "上市町砂林開、滑川市との境界を流れる郷川が形成した舌状の河岸段丘上（標高約47m）に位置する複合遺跡。分布調査および発掘調査により、縄文時代（主に中期）の土器片や住居跡が確認されているほか、弥生時代終末期から古墳時代初頭の大規模集落跡や赤彩土器・炭化米なども検出された。上市町北部の段丘開発史を伝える重要遺跡であり、調査概報は全国文化財総覧で公開されている。",
+    "description": "上市町砂林開、滑川市との境界を流れる郷川が形成した舌状の河岸段丘上（標高40〜45m）に位置する複合遺跡。分布調査および発掘調査により、縄文時代（主に中期）の土器片や住居跡が確認されているほか、弥生時代終末期から古墳時代初頭の大規模集落跡や赤彩土器・炭化米なども検出された。上市町北部の段丘開発史を伝える重要遺跡であり、調査概報は全国文化財総覧で公開されている。",
     "highlights": [
       "郷川沿いの舌状河岸段丘上に営まれた縄文中期〜古墳の複合遺跡",
       "縄文時代中期の土器や住居跡を含む長期居住の痕跡",
@@ -120556,7 +120502,7 @@
   },
   {
     "id": "3881",
-    "name": "二ツ塚原始住居遺跡（二ツ塚遺跡）",
+    "name": "二ッ塚原始住居遺跡（二ツ塚遺跡）",
     "region": "Chubu",
     "prefecture": "富山県",
     "facilityType": "archive",
@@ -120669,7 +120615,7 @@
       "石器",
       "指定文化財"
     ],
-    "url": "https://sitereports.nabunken.go.jp/ja/14159",
+    "url": "https://www.town.tateyama.toyama.jp/soshikikarasagasu/kyoikuka/bunkataiikugakari/2/3/841.html",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "exhibitFacilities": [
       {
@@ -120787,7 +120733,7 @@
       "car": "北陸自動車道 立山ICから約10分（現地非公開）",
       "info": "道路改良・団地造成に伴う発掘調査後は地下保存・整備されており現地見学不可。調査報告書は全国文化財総覧で公開され、資料は富山県埋蔵文化財センター等に保管されている。"
     },
-    "description": "舟橋村舟橋の白岩川・常願寺川流域平野部に位置する、旧石器時代・縄文時代から弥生・古墳・中世・近世に至る複合遺跡。道路改良および団地造成事業に伴い舟橋村教育委員会・富山県埋蔵文化財センターにより発掘調査が行われ、旧石器時代や縄文時代の包含層・遺構・遺物（天王山式土器など）が確認された。日本一面積の小さな自治体・舟橋村の地下に連綿と続く先史からの営みを伝える貴重な記録である。",
+    "description": "舟橋村舟橋の白岩川・常願寺川流域平野部に位置する、旧石器時代・縄文時代から弥生・古墳・中世・近世に至る複合遺跡。道路改良および団地造成事業に伴い舟橋村教育委員会・富山県埋蔵文化財センターにより発掘調査が行われ、旧石器時代や縄文時代の包含層・遺構・遺物（縄文後期土器・石器・玉類製作関連資料など、また弥生時代の天王山式土器も出土）が確認された。日本一面積の小さな自治体・舟橋村の地下に連綿と続く先史からの営みを伝える貴重な記録である。",
     "highlights": [
       "旧石器時代および縄文時代の包含層・遺構・遺物を確認",
       "舟橋村の平野部に眠る先史〜近世までの多層複合遺跡",
