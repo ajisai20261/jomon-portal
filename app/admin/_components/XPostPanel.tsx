@@ -369,7 +369,7 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
     };
   }, []);
 
-  // 30日 0 PV かつ 看板のみ(marker)・休館中・閉館を除外した候補インデックス配列
+  // 30日 0 PV かつ 看板のみ(marker)・アーカイブ(archive)・休館中・閉館を除外した候補インデックス配列
   const candidateFacilityIndices = (() => {
     if (facilities.length === 0) return [] as number[];
     const nonMarker = facilities
@@ -377,7 +377,7 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
       .filter(
         ({ f }) =>
           f.facilityType !== "marker" &&
-      f.facilityType !== "archive" &&
+          f.facilityType !== "archive" &&
           !f.tags?.includes("休館中") &&
           !f.tags?.includes("閉館")
       );
@@ -534,7 +534,7 @@ export default function XPostPanel({ facilities }: { facilities: FacilityItem[] 
         <div style={boxStyle}>
           <div style={headerRowStyle}>
             <h3 style={titleStyle}>
-              🏺 今日のピックアップ遺跡（30日0PV・看板除外: {candidateFacilityIndices.length}件）
+              🏺 今日のピックアップ遺跡（30日0PV・看板・アーカイブ除外: {candidateFacilityIndices.length}件）
             </h3>
             <button type="button" onClick={handleShuffleFacility} style={subBtnStyle}>
               🎲 別の遺跡にする
