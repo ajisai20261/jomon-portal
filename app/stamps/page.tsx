@@ -4,11 +4,24 @@ import facilitiesRaw from '@/app/data/facilities.json';
 import StampsClient, { type StampFacility } from './_components/StampsClient';
 import styles from './page.module.css';
 
-const TOTAL_SITES = (facilitiesRaw as unknown[]).length;
+interface RawFacility {
+  id: string;
+  name: string;
+  prefecture: string;
+  region: string;
+  facilityType?: string;
+  thumbnail?: string;
+  tags?: string[];
+}
+
+const rawList = facilitiesRaw as RawFacility[];
+const VISITABLE_SITES = rawList.filter(
+  (f) => f.facilityType !== 'archive' && !f.tags?.includes('閉館')
+).length;
 const PAGE_URL = 'https://www.jomon-portal.jp/stamps';
-const PAGE_TITLE = `📒 私の縄文スタンプ帳（全国${TOTAL_SITES}遺跡の訪問記録・制覇率チェック） | Jomon Portal`;
+const PAGE_TITLE = `📒 私の縄文スタンプ帳（全国${VISITABLE_SITES}の見学可能スポット制覇率チェック） | Jomon Portal`;
 const PAGE_DESCRIPTION =
-  `会員登録不要・ブラウザ保存で使える全国${TOTAL_SITES}の縄文遺跡スタンプ帳。「行った！」「行きたい！」を記録して地方別の制覇率や称号をチェックし、Xにシェアできます。`;
+  `会員登録不要・ブラウザ保存で使える全国${VISITABLE_SITES}の見学可能な縄文遺跡・博物館スタンプ帳。「行った！」「行きたい！」を記録して地方別の制覇率や称号をチェックし、復元用URLでバックアップ・Xシェアができます。`;
 
 export const metadata: Metadata = {
   title: {
@@ -27,7 +40,7 @@ export const metadata: Metadata = {
     locale: 'ja_JP',
     images: [
       {
-        url: `/images/ogp_jomon_portal.jpg?v=${TOTAL_SITES}`,
+        url: `/images/ogp_jomon_portal.jpg?v=${VISITABLE_SITES}`,
         width: 1200,
         height: 630,
         alt: PAGE_TITLE,
@@ -40,16 +53,18 @@ export const metadata: Metadata = {
     creator: '@Jomon_Portal',
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: [`/images/ogp_jomon_portal.jpg?v=${TOTAL_SITES}`],
+    images: [`/images/ogp_jomon_portal.jpg?v=${VISITABLE_SITES}`],
   },
 };
 
 export default function StampsPage() {
-  const facilities: StampFacility[] = (facilitiesRaw as StampFacility[]).map((f) => ({
+  const facilities: StampFacility[] = rawList.map((f) => ({
     id: f.id,
     name: f.name,
     prefecture: f.prefecture,
     region: f.region,
+    facilityType: f.facilityType || 'museum',
+    isClosed: Boolean(f.tags?.includes('閉館')),
     thumbnail: f.thumbnail,
   }));
 

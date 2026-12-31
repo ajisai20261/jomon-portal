@@ -21,6 +21,8 @@ export interface StampFacility {
   name: string;
   prefecture: string;
   region: string;
+  facilityType: string;
+  isClosed: boolean;
   thumbnail?: string;
 }
 
@@ -35,12 +37,20 @@ const REGION_ORDER: Array<{ key: string; label: string }> = [
 ];
 
 type TabKey = 'visited' | 'want' | 'all';
+type TypeFilterKey = 'all' | 'facility' | 'marker';
+
+function isVisitableSpot(f: StampFacility): boolean {
+  return f.facilityType !== 'archive' && !f.isClosed;
+}
 
 export default function StampsClient({ facilities }: { facilities: StampFacility[] }) {
   const [stamps, setStamps] = useState<StampState>({ visited: [], want: [], nickname: '', updatedAt: '' });
   const [tab, setTab] = useState<TabKey>('all');
   const [regionFilter, setRegionFilter] = useState('');
+  const [typeFilter, setTypeFilter] = useState<TypeFilterKey>('all');
+  const [includeArchive, setIncludeArchive] = useState(false);
   const [query, setQuery] = useState('');
+  const [showRestoreBox, setShowRestoreBox] = useState(false);
   const [importText, setImportText] = useState('');
   const [statusMsg, setStatusMsg] = useState('');
   const [toastMsg, setToastMsg] = useState('');
@@ -90,24 +100,47 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
   const visitedSet = useMemo(() => new Set(stamps.visited), [stamps.visited]);
   const wantSet = useMemo(() => new Set(stamps.want), [stamps.want]);
 
-  const totalCount = facilities.length;
-  const visitedCount = stamps.visited.length;
+  const visitableFacilities = useMemo(
+    () => facilities.filter(isVisitableSpot),
+    [facilities]
+  );
+
+  const totalCount = visitableFacilities.length;
+  const visitedVisitableCount = useMemo(
+    () => visitableFacilities.filter((f) => visitedSet.has(f.id)).length,
+    [visitableFacilities, visitedSet]
+  );
+  const visitedCount = visitedVisitableCount;
   const percent = totalCount > 0 ? Math.round((visitedCount / totalCount) * 100) : 0;
   const rank = getJomonRank(visitedCount);
 
   const regionalStats = useMemo(() => {
     return REGION_ORDER.map(({ key, label }) => {
-      const list = facilities.filter((f) => f.region === key);
+      const list = visitableFacilities.filter((f) => f.region === key);
       const done = list.filter((f) => visitedSet.has(f.id)).length;
       return { key, label, total: list.length, done };
     });
-  }, [facilities, visitedSet]);
+  }, [visitableFacilities, visitedSet]);
 
   const displayed = useMemo(() => {
     const q = query.trim().toLowerCase();
     return facilities.filter((f) => {
       if (tab === 'visited' && !visitedSet.has(f.id)) return false;
       if (tab === 'want' && !wantSet.has(f.id)) return false;
+
+      // 「全スポットからチェック」タブでは、デフォルトで見学可能のみ表示（案B：アーカイブはトグルで切替）
+      if (tab === 'all') {
+        if (f.isClosed) return false;
+        if (!includeArchive && f.facilityType === 'archive') return false;
+      }
+
+      // 種別フィルタ（案C）
+      if (typeFilter === 'facility') {
+        if (!['museum', 'maibun', 'both', 'park'].includes(f.facilityType)) return false;
+      } else if (typeFilter === 'marker') {
+        if (f.facilityType !== 'marker') return false;
+      }
+
       if (regionFilter && f.region !== regionFilter) return false;
       if (q) {
         const hay = `${f.name} ${f.prefecture}`.toLowerCase();
@@ -115,7 +148,7 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
       }
       return true;
     });
-  }, [facilities, tab, visitedSet, wantSet, regionFilter, query]);
+  }, [facilities, tab, visitedSet, wantSet, includeArchive, typeFilter, regionFilter, query]);
 
   const shareUrl = useMemo(() => {
     const doneRegions = regionalStats
@@ -231,7 +264,7 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
               </div>
             )}
             <p className={styles.dashStats}>
-              全国 <strong>{visitedCount}</strong> / {totalCount} 遺跡を訪問（<strong>{percent}%</strong>） ／ ⭐ 行きたい {stamps.want.length}件
+              見学可能スポット <strong>{visitedCount}</strong> / {totalCount} カ所を訪問（<strong>{percent}%</strong>） ／ ⭐ 行きたい {stamps.want.length}件
             </p>
           </div>
           <a
@@ -242,6 +275,43 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
           >
             𝕏 制覇記録をシェアする
           </a>
+        </div>
+
+        <div className={styles.topBackupBar}>
+          <div className={styles.topBackupBtns}>
+            <button type="button" onClick={handleCopyRestoreUrl} className={styles.codeBtnPrimary}>
+              🔗 復元用ブックマークURLをコピー
+            </button>
+            <button type="button" onClick={handleCopyCode} className={styles.codeBtn}>
+              📋 引継ぎコード
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowRestoreBox((v) => !v)}
+              className={styles.codeBtn}
+              aria-expanded={showRestoreBox}
+            >
+              📥 {showRestoreBox ? '復元欄を閉じる' : 'URL・コードから復元'}
+            </button>
+          </div>
+          <p className={styles.topBackupHint}>
+            記録はブラウザ内のみ保存（登録不要）。復元用URLをブックマーク・メモしておくと、消えてもURLを開くだけで一発復元できます。
+          </p>
+          {showRestoreBox && (
+            <div className={styles.codeRow} style={{ marginTop: 8 }}>
+              <input
+                type="text"
+                value={importText}
+                onChange={(e) => setImportText(e.target.value)}
+                placeholder="復元用URL または JM1- コードを貼り付け..."
+                className={styles.codeInput}
+              />
+              <button type="button" onClick={handleImportCode} className={styles.codeBtnPrimary}>
+                復元する
+              </button>
+            </div>
+          )}
+          {statusMsg && <div className={styles.topBackupStatus}>{statusMsg}</div>}
         </div>
 
         <div className={styles.progressTrack} aria-label={`制覇率 ${percent}%`}>
@@ -301,7 +371,7 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
           className={`${styles.tabBtn} ${tab === 'all' ? styles.tabBtnActive : ''}`}
           onClick={() => setTab('all')}
         >
-          📋 全{totalCount}遺跡からチェック
+          📋 見学可能{totalCount}カ所からチェック
         </button>
       </div>
 
@@ -319,6 +389,16 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
             </option>
           ))}
         </select>
+        <select
+          aria-label="種別で絞り込む"
+          value={typeFilter}
+          onChange={(e) => setTypeFilter(e.target.value as TypeFilterKey)}
+          className={styles.select}
+        >
+          <option value="all">🏺 種別：すべて</option>
+          <option value="facility">🏛 博物館・埋文・公園のみ</option>
+          <option value="marker">📍 史跡現地・案内板のみ</option>
+        </select>
         <input
           type="text"
           placeholder="🔍 遺跡名・都道府県で絞り込み..."
@@ -326,6 +406,16 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
           onChange={(e) => setQuery(e.target.value)}
           className={styles.searchInput}
         />
+        {tab === 'all' && (
+          <label className={styles.archiveToggle}>
+            <input
+              type="checkbox"
+              checked={includeArchive}
+              onChange={(e) => setIncludeArchive(e.target.checked)}
+            />
+            <span>📚 アーカイブ（現地見学不可）も含める</span>
+          </label>
+        )}
       </div>
 
       {displayed.length === 0 ? (
@@ -355,6 +445,9 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
                 <div className={styles.itemInfo}>
                   <div className={styles.itemPref}>
                     No.{f.id} ／ {f.prefecture}
+                    {f.facilityType === 'archive' && (
+                      <span className={styles.archiveBadge}>📚 アーカイブ</span>
+                    )}
                   </div>
                   <Link href={`/facility/${f.id}`} className={styles.itemNameLink}>
                     {f.name}
@@ -385,36 +478,6 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
           })}
         </div>
       )}
-
-      <details className={styles.backupDetails}>
-        <summary>🔄 データ引継ぎ・消えない復元URLバックアップ（登録不要・ブラウザ保存）</summary>
-        <div className={styles.backupBody}>
-          <p style={{ margin: 0 }}>
-            スタンプ記録と縄文ネームはお使いのブラウザにのみ保存されます（サーバーへの個人情報送信なし）。万一ブラウザのデータが消えても、<strong>復元用ブックマークURL</strong>をメモやブックマークに残しておけば、そのURLを開くだけでいつでも一発復元できます。
-          </p>
-          <div className={styles.codeRow}>
-            <button type="button" onClick={handleCopyRestoreUrl} className={styles.codeBtnPrimary}>
-              🔗 復元用ブックマークURLをコピー
-            </button>
-            <button type="button" onClick={handleCopyCode} className={styles.codeBtn}>
-              📋 引継ぎコードをコピー
-            </button>
-          </div>
-          <div className={styles.codeRow}>
-            <input
-              type="text"
-              value={importText}
-              onChange={(e) => setImportText(e.target.value)}
-              placeholder="JM1- コード または 復元用URL を貼り付け..."
-              className={styles.codeInput}
-            />
-            <button type="button" onClick={handleImportCode} className={styles.codeBtn}>
-              復元する
-            </button>
-          </div>
-          {statusMsg && <strong style={{ color: '#b8401a' }}>{statusMsg}</strong>}
-        </div>
-      </details>
     </>
   );
 }
