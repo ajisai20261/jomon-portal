@@ -13,6 +13,28 @@
     "facility_name": "國學院大學博物館"
   },
   {
+    "id": "news-422b01d709d9",
+    "title": "縄文透かし彫りの土製耳飾り発見 埼玉の貝塚、地域間交流存在か",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hSDA5aU1yOVhYRDl2XzZtcEc4M200U1R0Q2NkaGp6QnZEZW1aZURJckZKTFR3NWRVT2xpMXQ0UmpQMFd4WjJiV0M3bXBJOVUyRkE0dGdPNE1TZlMybi1B?oc=5",
+    "source_name": "山陽新聞",
+    "published_at": "2026-12-30",
+    "category": "発掘・新発見",
+    "prefecture": "埼玉県",
+    "region": "Kanto"
+  },
+  {
+    "id": "news-144c93a409b2",
+    "title": "北海道産の縄文石器、富山で出土 国内最長級９８０キロ移動",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzEyTnk4SHJzZXl4dGdVeTJROUgtMjJic3FNVEZIY0dwVUluYllxX21zamdIVVdyMDczZk1xSUh3M0N4T29hMDJsb1h4UGNlWWlUYUxELVV6YlE5dFBWZW02REdoekkzNkFGTDlPMU1pbmlhOEo0WXJKS1ZKVEFMeS1ISDFOU3Yw?oc=5",
+    "source_name": "山陽新聞",
+    "published_at": "2026-12-28",
+    "category": "発掘・新発見",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
+  },
+  {
     "id": "news-5407d0fae90c",
     "title": "琵琶湖の湖底遺跡「土器棺墓」を多数確認 あえて選んだ「墓域」か 縄文時代の集落が発見されるかも",
     "summary": "",
@@ -42,17 +64,6 @@
     "category": "発掘・新発見",
     "prefecture": "京都府",
     "region": "Kinki"
-  },
-  {
-    "id": "news-ccf64a672dbf",
-    "title": "富山出土の縄文石器は北海道産 国内最長級９８０キロ移動 黒曜石分析し判明",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mamNHekpnQjVWTHc0MlBYN2JRcEgyU25tTkVCN242cFE5b09aQWU2Q053aGh3Qm9mczlGcEtLb1kzVU55QkVueGxsWnVGUk1kenNXR0ZVRlI1cTQ?oc=5",
-    "source_name": "山陰中央新報デジタル",
-    "published_at": "2026-12-24",
-    "category": "発掘・新発見",
-    "prefecture": "北海道",
-    "region": "Hokkaido"
   },
   {
     "id": "news-f240b1575080",
@@ -163,8 +174,10 @@
     "source_name": "京都新聞デジタル",
     "published_at": "2026-12-18",
     "category": "文化財・指定",
-    "prefecture": "滋賀県",
-    "region": "Kinki"
+    "prefecture": "福井県",
+    "region": "Chubu",
+    "facility_id": "4147",
+    "facility_name": "中遺跡"
   },
   {
     "id": "news-551b2171160a",
@@ -213,11 +226,11 @@
     "region": "Hokkaido"
   },
   {
-    "id": "news-591a8db8801a",
-    "title": "北海道産の縄文石器、富山で出土",
+    "id": "news-0f5dfef744f8",
+    "title": "北海道産の縄文石器、富山で出土 国内最長級９８０キロ移動",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FRUdVaExpX0h1MzVzWFNTSDRvNTRFZ2d3ekFJZ0VpZkZGemtHZG5JdVRhSGh5RnYxNzNISzhVb3MxYzN1bTI3S3ZIZVdLeU9fUlFyc0JhWnR4RXBwYWlaaU5ta18?oc=5",
-    "source_name": "埼玉新聞",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91TmhEVWR5ZUlMOWZoZkttOURUc1psNWt6cS1XWGk2YzZOQ2xVajdSU3pBczRfc1NLSTJ4OFJHN0p1ODU4bUdvcTBvbnFjQ3I5cFdiNFhWU2l1aUM1ZWc?oc=5",
+    "source_name": "新潟日報",
     "published_at": "2026-12-16",
     "category": "発掘・新発見",
     "prefecture": "北海道",
@@ -288,6 +301,15 @@
     "source_name": "ふじみ野市",
     "published_at": "2026-12-15",
     "category": "発掘・新発見"
+  },
+  {
+    "id": "news-ed7ec139f4d4",
+    "title": "縄文時代を襲った超巨大噴火鬼界カルデラの現在は？2026年最新研究で判明した巨大マグマの謎",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TT1F2R2VrcWx6WC1MMk1KQmVBTC1TVGtoMkZjV0c4eUZDdmFqMWE5dFNmNExmb2RVelZLR09ReVJkT0lxbUVGMU9oVENObVZ1aEQ3TWlZMWpzdFpPdHJTaWMtVUNZWDhWSWNWZnRiLVAwYjNS?oc=5",
+    "source_name": "abvmucet25.co.in",
+    "published_at": "2026-12-15",
+    "category": "研究・分析"
   },
   {
     "id": "news-3d7e1e9dcd42",
@@ -1442,11 +1464,11 @@
     "region": "Hokkaido"
   },
   {
-    "id": "news-23624a74c653",
+    "id": "news-0463fb5add42",
     "title": "【立正大学博物館】ミニ展「縄文アクセサリー ―川口市石神貝塚出土の耳飾り―」を9月14日より開催",
     "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wLUl1RngtTGpGVVR5SUNDSHY5eWNUY3AxMEFsWU5zUU1uVHJIczV0Vlk1T0ZGM08tTk84ZXhrRzk5TVl3ek1XSHk5SG9LZVlqTmQtd21EaGtkMnM?oc=5",
-    "source_name": "共同通信PRワイヤー",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVWgtTDV5WXV6bGhvd3Izdk04emxpWURUQWlhaW85SUlPbHRxNG1pcm5fTnI3U1ZmeEdfdEhkdTRJMUpZWHU0YUpJMFd1bFhrbi03Yzh3?oc=5",
+    "source_name": "千葉日報オンライン",
     "published_at": "2026-09-16",
     "category": "発掘・新発見",
     "prefecture": "埼玉県",
@@ -1616,31 +1638,5 @@
     "source_name": "デーリー東北",
     "published_at": "2026-09-05",
     "category": "文化財・指定"
-  },
-  {
-    "id": "news-b86814b18e5c",
-    "title": "「ちばの宝物」披露 加曽利貝塚博物館 優品土器、価値ある破片も",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6VjBGT0t3UDNWWkNFNklXQ21VbEhNNVAzdVQyay1RR0U1TVphNHcwanBXc0pmcnU1ekRST2QwRHIwbzJwMWxqY25NZEFZSlVMVG9qNV9YdVo?oc=5",
-    "source_name": "千葉日報オンライン",
-    "published_at": "2026-09-05",
-    "category": "文化財・指定",
-    "prefecture": "千葉県",
-    "region": "Kanto",
-    "facility_id": "003",
-    "facility_name": "特別史跡 加曽利貝塚"
-  },
-  {
-    "id": "news-51da22cb4a8b",
-    "title": "令和8年度 加曽利貝塚発掘調査について",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90MW1EUTg0d0R1UmZhUjM1ZFR2RTdIaWtjRHVjQXNDQ0JiWm5jX0VXajlnNG51U2hkUFczWE9TdEphd2wzRzhJcGhMbElmWWJNRWNuOXpMWXlCY0RhVUtnc041bGhFU1hpUS1RN0tDS0QyeFlzQzQtVW9B?oc=5",
-    "source_name": "千葉市",
-    "published_at": "2026-09-01",
-    "category": "発掘・新発見",
-    "prefecture": "千葉県",
-    "region": "Kanto",
-    "facility_id": "003",
-    "facility_name": "特別史跡 加曽利貝塚"
   }
 ]
