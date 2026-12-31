@@ -325,6 +325,14 @@ const PREF_AREAS = {
     '敦賀市・美浜町・若狭町',
     '小浜市・おおい町・高浜町',
   ],
+  和歌山県: [
+    '和歌山市',
+    '海南市・紀美野町・岩出市・紀の川市',
+    '橋本市・かつらぎ町・九度山町・高野町',
+    '有田市・有田川町・湯浅町・広川町・御坊市・由良町・日高町・美浜町・日高川町・印南町・みなべ町',
+    '田辺市・白浜町・上富田町・すさみ町',
+    '新宮市・那智勝浦町・太地町・古座川町・串本町・北山村',
+  ],
 };
 
 const KEYWORDS = ['貝塚', '縄文 遺跡', '石器時代 遺跡'];
@@ -476,7 +484,7 @@ async function main() {
   unregistered.sort((a, b) => a.address.localeCompare(b.address, 'ja') || a.name.localeCompare(b.name, 'ja'));
 
   if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
-  const slugMap = { 神奈川県: 'kanagawa', 東京都: 'tokyo', 千葉県: 'chiba', 埼玉県: 'saitama', 長野県: 'nagano', 青森県: 'aomori', 北海道: 'hokkaido', 静岡県: 'shizuoka', 愛知県: 'aichi', 岐阜県: 'gifu', 三重県: 'mie', 富山県: 'toyama', 石川県: 'ishikawa', 福井県: 'fukui' };
+  const slugMap = { 神奈川県: 'kanagawa', 東京都: 'tokyo', 千葉県: 'chiba', 埼玉県: 'saitama', 長野県: 'nagano', 青森県: 'aomori', 北海道: 'hokkaido', 静岡県: 'shizuoka', 愛知県: 'aichi', 岐阜県: 'gifu', 三重県: 'mie', 富山県: 'toyama', 石川県: 'ishikawa', 福井県: 'fukui', 和歌山県: 'wakayama' };
   const slug = slugMap[PREF] || 'pref';
   const outJson = path.join(OUT_DIR, `gmaps_${slug}_unregistered.json`);
   fs.writeFileSync(
