@@ -1,6 +1,7 @@
 export interface StampState {
   visited: string[];
   want: string[];
+  nickname?: string;
   updatedAt: string;
 }
 
@@ -10,8 +11,14 @@ export const STAMPS_EVENT = 'jomon-stamps-changed';
 const EMPTY_STATE: StampState = {
   visited: [],
   want: [],
+  nickname: '',
   updatedAt: '',
 };
+
+function sanitizeNickname(raw: unknown): string {
+  if (typeof raw !== 'string') return '';
+  return raw.replace(/[\r\n\t]/g, ' ').trim().slice(0, 20);
+}
 
 function uniqueIds(list: unknown): string[] {
   if (!Array.isArray(list)) return [];
@@ -33,6 +40,7 @@ export function loadStamps(): StampState {
     return {
       visited: uniqueIds(parsed?.visited),
       want: uniqueIds(parsed?.want),
+      nickname: sanitizeNickname(parsed?.nickname),
       updatedAt: typeof parsed?.updatedAt === 'string' ? parsed.updatedAt : '',
     };
   } catch {
@@ -44,6 +52,7 @@ export function saveStamps(next: StampState): StampState {
   const normalized: StampState = {
     visited: uniqueIds(next.visited),
     want: uniqueIds(next.want),
+    nickname: sanitizeNickname(next.nickname),
     updatedAt: new Date().toISOString(),
   };
   if (typeof window !== 'undefined') {
@@ -63,14 +72,24 @@ export function toggleVisited(id: string): StampState {
   const visited = has ? cur.visited.filter((x) => x !== id) : [...cur.visited, id];
   // 行った！を付けたら「行きたい」からは自動で外す
   const want = !has ? cur.want.filter((x) => x !== id) : cur.want;
-  return saveStamps({ visited, want, updatedAt: '' });
+  return saveStamps({ visited, want, nickname: cur.nickname, updatedAt: '' });
 }
 
 export function toggleWant(id: string): StampState {
   const cur = loadStamps();
   const has = cur.want.includes(id);
   const want = has ? cur.want.filter((x) => x !== id) : [...cur.want, id];
-  return saveStamps({ visited: cur.visited, want, updatedAt: '' });
+  return saveStamps({ visited: cur.visited, want, nickname: cur.nickname, updatedAt: '' });
+}
+
+export function setStampNickname(nickname: string): StampState {
+  const cur = loadStamps();
+  return saveStamps({
+    visited: cur.visited,
+    want: cur.want,
+    nickname: sanitizeNickname(nickname),
+    updatedAt: '',
+  });
 }
 
 export function getJomonRank(visitedCount: number): { title: string; badge: string } {
@@ -85,20 +104,48 @@ export function getJomonRank(visitedCount: number): { title: string; badge: stri
 }
 
 export function exportStampCode(state: StampState): string {
-  const payload = JSON.stringify({ v: state.visited, w: state.want });
+  const nick = sanitizeNickname(state.nickname);
+  const payloadObj: { v: string[]; w: string[]; n?: string } = {
+    v: state.visited,
+    w: state.want,
+  };
+  if (nick) payloadObj.n = nick;
+  const payload = JSON.stringify(payloadObj);
   if (typeof window === 'undefined') return '';
   return 'JM1-' + window.btoa(unescape(encodeURIComponent(payload)));
 }
 
-export function importStampCode(code: string): StampState | null {
-  const trimmed = (code || '').trim();
+export function exportStampRestoreUrl(state: StampState): string {
+  const code = exportStampCode(state);
+  if (!code) return '';
+  const origin =
+    typeof window !== 'undefined' && window.location?.origin
+      ? window.location.origin
+      : 'https://www.jomon-portal.jp';
+  return `${origin}/stamps?code=${encodeURIComponent(code)}`;
+}
+
+export function importStampCode(input: string): StampState | null {
+  let trimmed = (input || '').trim();
+  // フルURLが貼り付けられた場合も ?code=JM1-... を抽出
+  if (trimmed.includes('code=JM1-')) {
+    try {
+      const u = new URL(trimmed);
+      const fromUrl = u.searchParams.get('code');
+      if (fromUrl) trimmed = fromUrl.trim();
+    } catch {
+      const m = trimmed.match(/code=(JM1-[A-Za-z0-9+/=%_-]+)/);
+      if (m) trimmed = decodeURIComponent(m[1]).trim();
+    }
+  }
   if (!trimmed.startsWith('JM1-')) return null;
   try {
     const json = decodeURIComponent(escape(window.atob(trimmed.slice(4))));
     const parsed = JSON.parse(json);
     const visited = uniqueIds(parsed?.v);
     const want = uniqueIds(parsed?.w);
-    return saveStamps({ visited, want, updatedAt: '' });
+    const nickname = sanitizeNickname(parsed?.n);
+    return saveStamps({ visited, want, nickname, updatedAt: '' });
   } catch {
     return null;
   }

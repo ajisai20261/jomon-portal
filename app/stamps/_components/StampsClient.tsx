@@ -4,9 +4,11 @@ import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   exportStampCode,
+  exportStampRestoreUrl,
   getJomonRank,
   importStampCode,
   loadStamps,
+  setStampNickname,
   STAMPS_EVENT,
   toggleVisited,
   toggleWant,
@@ -35,24 +37,48 @@ const REGION_ORDER: Array<{ key: string; label: string }> = [
 type TabKey = 'visited' | 'want' | 'all';
 
 export default function StampsClient({ facilities }: { facilities: StampFacility[] }) {
-  const [stamps, setStamps] = useState<StampState>({ visited: [], want: [], updatedAt: '' });
+  const [stamps, setStamps] = useState<StampState>({ visited: [], want: [], nickname: '', updatedAt: '' });
   const [tab, setTab] = useState<TabKey>('all');
   const [regionFilter, setRegionFilter] = useState('');
   const [query, setQuery] = useState('');
   const [importText, setImportText] = useState('');
   const [statusMsg, setStatusMsg] = useState('');
+  const [toastMsg, setToastMsg] = useState('');
+  const [editingNick, setEditingNick] = useState(false);
+  const [nickDraft, setNickDraft] = useState('');
 
   useEffect(() => {
-    const initial = loadStamps();
-    setStamps(initial);
     const params = new URLSearchParams(window.location.search);
+    const codeParam = params.get('code');
+    let initial = loadStamps();
+
+    if (codeParam && codeParam.trim().startsWith('JM1-')) {
+      const restored = importStampCode(codeParam);
+      if (restored) {
+        initial = restored;
+        setToastMsg(
+          `✅ 復元URLからスタンプ記録を復元しました（行った：${restored.visited.length}件 ／ 行きたい：${restored.want.length}件${restored.nickname ? ` ／ ${restored.nickname}さん` : ''}）`
+        );
+        // リロード時に最新編集を上書きしないよう ?code= をURLから静かに消す
+        params.delete('code');
+        const nextQuery = params.toString();
+        const nextUrl = `${window.location.pathname}${nextQuery ? `?${nextQuery}` : ''}${window.location.hash}`;
+        window.history.replaceState({}, '', nextUrl);
+      }
+    }
+
+    setStamps(initial);
+    setNickDraft(initial.nickname || '');
     const tabParam = params.get('tab');
     if (tabParam === 'visited' || tabParam === 'want' || tabParam === 'all') {
       setTab(tabParam);
     } else if (initial.visited.length > 0) {
       setTab('visited');
     }
-    const onChange = () => setStamps(loadStamps());
+    const onChange = () => {
+      const latest = loadStamps();
+      setStamps(latest);
+    };
     window.addEventListener(STAMPS_EVENT, onChange);
     window.addEventListener('storage', onChange);
     return () => {
@@ -96,9 +122,35 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
       .filter((r) => r.total > 0 && r.done === r.total)
       .map((r) => r.label);
     const regionLine = doneRegions.length > 0 ? `\n👑 制覇エリア：${doneRegions.join('・')}` : '';
-    const text = `📒 Jomon Portal 縄文スタンプ帳\n全国 ${visitedCount} / ${totalCount} 遺跡を訪問！（${percent}%）\n称号：${rank.badge} ${rank.title}${regionLine}\n\n#JomonPortal #縄文遺跡 #縄文スタンプ帳`;
+    const headerTitle = stamps.nickname
+      ? `📒 ${stamps.nickname}の縄文スタンプ帳（Jomon Portal）`
+      : '📒 Jomon Portal 縄文スタンプ帳';
+    const text = `${headerTitle}\n全国 ${visitedCount} / ${totalCount} 遺跡を訪問！（${percent}%）\n称号：${rank.badge} ${rank.title}${regionLine}\n\n#JomonPortal #縄文遺跡 #縄文スタンプ帳`;
     return `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent('https://www.jomon-portal.jp/stamps')}`;
-  }, [visitedCount, totalCount, percent, rank, regionalStats]);
+  }, [stamps.nickname, visitedCount, totalCount, percent, rank, regionalStats]);
+
+  const handleSaveNickname = () => {
+    const saved = setStampNickname(nickDraft);
+    setStamps(saved);
+    setNickDraft(saved.nickname || '');
+    setEditingNick(false);
+    setToastMsg(
+      saved.nickname
+        ? `縄文ネーム「${saved.nickname}」をブラウザに保存しました（サーバーには送信されません）`
+        : '縄文ネームをクリアしました'
+    );
+  };
+
+  const handleCopyRestoreUrl = async () => {
+    const url = exportStampRestoreUrl(stamps);
+    try {
+      await navigator.clipboard.writeText(url);
+      setStatusMsg('🔗 復元用ブックマークURLをコピーしました！メモ帳やブックマークに保存すると、いつでもこのURLを開くだけで復元できます。');
+    } catch {
+      setImportText(url);
+      setStatusMsg('下の欄に復元用URLを表示しました。コピーして保存してください。');
+    }
+  };
 
   const handleCopyCode = async () => {
     const code = exportStampCode(stamps);
@@ -124,13 +176,60 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
 
   return (
     <>
+      {toastMsg && (
+        <div className={styles.restoreToast} role="status">
+          <span>{toastMsg}</span>
+          <button
+            type="button"
+            onClick={() => setToastMsg('')}
+            className={styles.toastClose}
+            aria-label="閉じる"
+          >
+            ✕
+          </button>
+        </div>
+      )}
+
       <section className={styles.dashboard}>
         <div className={styles.dashTop}>
           <div>
             <div className={styles.rankBadge}>
               {rank.badge} 現在の称号：{rank.title}
             </div>
-            <h1 className={styles.h1}>📒 私の縄文スタンプ帳</h1>
+            <div className={styles.titleRow}>
+              <h1 className={styles.h1}>
+                📒 {stamps.nickname ? `${stamps.nickname}さんの縄文スタンプ帳` : '私の縄文スタンプ帳'}
+              </h1>
+              <button
+                type="button"
+                onClick={() => {
+                  setNickDraft(stamps.nickname || '');
+                  setEditingNick((v) => !v);
+                }}
+                className={styles.nickEditBtn}
+              >
+                ✏️ {stamps.nickname ? '名前を変更' : '縄文ネームを設定'}
+              </button>
+            </div>
+            {editingNick && (
+              <div className={styles.nickForm}>
+                <input
+                  type="text"
+                  maxLength={20}
+                  value={nickDraft}
+                  onChange={(e) => setNickDraft(e.target.value)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') handleSaveNickname();
+                  }}
+                  placeholder="ニックネーム（20文字以内・任意）"
+                  className={styles.nickInput}
+                />
+                <button type="button" onClick={handleSaveNickname} className={styles.codeBtn}>
+                  保存
+                </button>
+                <span className={styles.nickHint}>※ブラウザ内のみ保存（サーバー送信なし）</span>
+              </div>
+            )}
             <p className={styles.dashStats}>
               全国 <strong>{visitedCount}</strong> / {totalCount} 遺跡を訪問（<strong>{percent}%</strong>） ／ ⭐ 行きたい {stamps.want.length}件
             </p>
@@ -288,12 +387,15 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
       )}
 
       <details className={styles.backupDetails}>
-        <summary>🔄 データ引継ぎ・バックアップ（登録不要・ブラウザ保存）</summary>
+        <summary>🔄 データ引継ぎ・消えない復元URLバックアップ（登録不要・ブラウザ保存）</summary>
         <div className={styles.backupBody}>
           <p style={{ margin: 0 }}>
-            スタンプ記録はお使いのブラウザに自動保存されます。別の端末へ移す場合やバックアップしたい場合は、引継ぎコードをご利用ください。
+            スタンプ記録と縄文ネームはお使いのブラウザにのみ保存されます（サーバーへの個人情報送信なし）。万一ブラウザのデータが消えても、<strong>復元用ブックマークURL</strong>をメモやブックマークに残しておけば、そのURLを開くだけでいつでも一発復元できます。
           </p>
           <div className={styles.codeRow}>
+            <button type="button" onClick={handleCopyRestoreUrl} className={styles.codeBtnPrimary}>
+              🔗 復元用ブックマークURLをコピー
+            </button>
             <button type="button" onClick={handleCopyCode} className={styles.codeBtn}>
               📋 引継ぎコードをコピー
             </button>
@@ -303,7 +405,7 @@ export default function StampsClient({ facilities }: { facilities: StampFacility
               type="text"
               value={importText}
               onChange={(e) => setImportText(e.target.value)}
-              placeholder="JM1- で始まる引継ぎコードを貼り付け..."
+              placeholder="JM1- コード または 復元用URL を貼り付け..."
               className={styles.codeInput}
             />
             <button type="button" onClick={handleImportCode} className={styles.codeBtn}>
