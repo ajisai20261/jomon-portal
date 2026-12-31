@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 // System fonts fallback used in globals.css
 import Footer from "./components/Footer";
 import SiteHeader from "./components/SiteHeader";
+import InAppBrowserBanner from "./components/InAppBrowserBanner";
 import PageViewTracker from "./components/PageViewTracker";
 import ChunkRecovery from "./components/ChunkRecovery";
 import facilitiesRaw from "./data/facilities.json";
@@ -180,6 +181,7 @@ export default function RootLayout({
         <ChunkRecovery />
         <PageViewTracker />
         <SiteHeader />
+        <InAppBrowserBanner />
         {children}
         <Footer />
       </body>

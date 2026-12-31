@@ -1,0 +1,67 @@
+.banner {
+  background: #fff7e6;
+  border-bottom: 1px solid #e6c68a;
+  color: #4a3310;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 9px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.text {
+  margin: 0;
+  flex: 1 1 260px;
+}
+
+.text strong {
+  color: #7a3e00;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.copyBtn {
+  appearance: none;
+  border: 1px solid #c99a45;
+  background: #fff;
+  color: #5c3a00;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copyBtn:hover {
+  background: #fef1d6;
+}
+
+.closeBtn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #7a5c3a;
+  font-size: 0.95rem;
+  line-height: 1;
+  padding: 4px 6px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.closeBtn:hover {
+  background: rgba(139, 98, 52, 0.12);
+}
