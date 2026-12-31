@@ -311,8 +311,41 @@
   margin: 0;
 }
 
+.regionNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.regionChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f5efe4;
+  border: 1px solid rgba(139, 98, 52, 0.28);
+  color: #3d2e1e;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.regionChip:hover {
+  background: #ece2d0;
+  transform: translateY(-1px);
+}
+
+.regionCount {
+  color: #7a5c3a;
+  font-weight: 600;
+}
+
 .stationGroup {
-  margin-bottom: 22px;
+  margin-bottom: 24px;
+  scroll-margin-top: 20px;
 }
 
 .stationGroupTitle {

@@ -8,7 +8,9 @@ import styles from './page.module.css';
 interface FacilityBrief {
   id: string;
   name: string;
+  region?: string;
   prefecture: string;
+  facilityType?: string;
   thumbnail?: string;
   tags?: string[];
   access?: { rank?: string; train?: string };
@@ -28,6 +30,8 @@ interface StationSpot {
 function getStationWalkableSpots(): StationSpot[] {
   const list: StationSpot[] = [];
   for (const f of allFacilities) {
+    if (f.facilityType === 'archive') continue;
+    if (f.tags?.includes('閉館')) continue;
     if (f.access?.rank === 'C') continue;
     const t = f.access?.train;
     if (!t) continue;
@@ -35,7 +39,7 @@ function getStationWalkableSpots(): StationSpot[] {
     if (!m) continue;
     if (/バス|タクシー|車|船|PA/.test(m[0])) continue;
     const mins = parseInt(m[1], 10);
-    if (mins <= 15) {
+    if (mins <= 5) {
       list.push({ facility: f, walkMins: mins, trainText: t });
     }
   }
@@ -45,7 +49,7 @@ function getStationWalkableSpots(): StationSpot[] {
 const SITE_URL = 'https://www.jomon-portal.jp';
 const PAGE_TITLE = '縄文遺跡めぐりモデルコース＆駅チカ特集（日帰り・1泊2日・車なしOK）｜JOMON PORTAL';
 const PAGE_DESC =
-  '青森・世界遺産1泊2日、八ヶ岳・国宝土偶めぐり、千葉・市川〜加曽利貝塚の車なし日帰り、函館・中空土偶、南九州・縄文草創期の5大モデルコースと、首都圏をはじめ全国の最寄り駅から徒歩15分以内で行ける「駅チカ縄文スポット」を一覧で紹介。';
+  '青森・世界遺産1泊2日、八ヶ岳・国宝土偶めぐり、千葉・市川〜加曽利貝塚の車なし日帰り、函館・中空土偶、南九州・縄文草創期の5大モデルコースと、全国の最寄り駅から徒歩5分以内で行ける「超駅チカ縄文スポット」を地域別に紹介。';
 
 export const metadata: Metadata = {
   title: { absolute: PAGE_TITLE },
@@ -82,30 +86,26 @@ export const metadata: Metadata = {
   },
 };
 
-const METRO_PREFS = new Set(['東京都', '神奈川県', '千葉県', '埼玉県']);
+const REGION_ORDER: { key: string; label: string; icon: string }[] = [
+  { key: 'Hokkaido', label: '北海道', icon: '❄️' },
+  { key: 'Tohoku', label: '東北', icon: '🏔' },
+  { key: 'Kanto', label: '関東', icon: '🏙' },
+  { key: 'Chubu', label: '中部', icon: '⛰' },
+  { key: 'Kinki', label: '近畿', icon: '⛩' },
+  { key: 'ChugokuShikoku', label: '中国・四国', icon: '🌊' },
+  { key: 'KyushuOkinawa', label: '九州・沖縄', icon: '🌋' },
+];
 
 export default function CoursesPage() {
   const stationSpots = getStationWalkableSpots();
-  const metroSpots = stationSpots.filter((s) => METRO_PREFS.has(s.facility.prefecture));
-  const otherSpots = stationSpots.filter((s) => !METRO_PREFS.has(s.facility.prefecture));
 
-  const stationGroups = [
-    {
-      key: 'metro',
-      title: '🏙 首都圏（東京・千葉など）の駅チカ縄文スポット',
-      items: metroSpots,
-    },
-    {
-      key: 'nationwide-5min',
-      title: '🚃 全国の超駅チカ縄文スポット（最寄り駅から徒歩5分以内）',
-      items: otherSpots.filter((s) => s.walkMins <= 5),
-    },
-    {
-      key: 'nationwide-15min',
-      title: '🚶‍♂️ 全国の駅チカ縄文スポット（最寄り駅から徒歩6〜15分）',
-      items: otherSpots.filter((s) => s.walkMins >= 6 && s.walkMins <= 15),
-    },
-  ].filter((g) => g.items.length > 0);
+  const stationGroups = REGION_ORDER.map((r) => ({
+    key: r.key,
+    label: r.label,
+    icon: r.icon,
+    title: `${r.icon} ${r.label}の駅チカ縄文スポット`,
+    items: stationSpots.filter((s) => s.facility.region === r.key),
+  })).filter((g) => g.items.length > 0);
 
   const jsonLd = [
     {
@@ -229,15 +229,32 @@ export default function CoursesPage() {
       <section id="ekichika" className={styles.stationSection}>
         <div className={styles.stationHeader}>
           <h2 className={styles.stationH2}>
-            🚃 車なしOK！全国「駅チカ」縄文スポット特集（全{stationSpots.length}件）
+            🚃 車なしOK！全国「駅チカ」縄文スポット特集（徒歩5分以内・全{stationSpots.length}件）
           </h2>
           <p className={styles.stationLead}>
-            「車がないけれど週末にふらっと縄文遺跡へ行ってみたい！」という方向けに、最寄り駅・停留場から<strong>徒歩15分以内</strong>で歩いて行ける全国の縄文遺跡・博物館を距離別にまとめました。
+            「車がないけれど週末にふらっと縄文遺跡へ行ってみたい！」という方向けに、最寄り駅・停留場から<strong>徒歩5分以内</strong>で歩いて行ける見学可能な縄文遺跡・博物館を地域別に厳選してまとめました。
           </p>
+          <nav className={styles.regionNav} aria-label="地域別ジャンプ">
+            {stationGroups.map((group) => (
+              <a
+                key={group.key}
+                href={`#ekichika-${group.key}`}
+                className={styles.regionChip}
+              >
+                <span>{group.icon}</span>
+                <span>{group.label}</span>
+                <span className={styles.regionCount}>({group.items.length})</span>
+              </a>
+            ))}
+          </nav>
         </div>
 
         {stationGroups.map((group) => (
-          <div key={group.key} className={styles.stationGroup}>
+          <div
+            key={group.key}
+            id={`ekichika-${group.key}`}
+            className={styles.stationGroup}
+          >
             <h3 className={styles.stationGroupTitle}>
               {group.title}（{group.items.length}件）
             </h3>
