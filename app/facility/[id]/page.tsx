@@ -865,6 +865,22 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                                             )}
                                         </div>
                                     )}
+                                    {!isArchive && (
+                                        <p
+                                            style={{
+                                                margin: "10px 0 0",
+                                                paddingTop: "8px",
+                                                borderTop: "1px dashed rgba(139, 98, 52, 0.22)",
+                                                fontSize: "0.78rem",
+                                                lineHeight: 1.55,
+                                                color: "#6b533b",
+                                            }}
+                                        >
+                                            {facility.facilityType === "marker"
+                                                ? "🅿️ 見学マナー：お車でお越しの際は必ず所定の駐車場（または近隣の有料駐車場）に停めてください。史跡現地は専用駐車場がない場合も多く、路上駐車や私有地への無断駐車は特にご注意ください。"
+                                                : "🅿️ 見学マナー：お車でお越しの際は必ず所定の駐車場をご利用ください（路上駐車・近隣への無断駐車はご遠慮ください）。"}
+                                        </p>
+                                    )}
                                 </div>
                             </div>
                         ) : (
