@@ -786,7 +786,7 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
                 {/* Main Content */}
                 <div className={hasSidebarContent ? styles.contentGrid : styles.contentGridSingle}>
                     <section className={styles.mainInfo}>
-                        <h2 className={styles.sectionTitle}>{facility.name}の見どころ</h2>
+                        <h2 className={styles.sectionTitle}>見どころ</h2>
                         <p className={styles.description}>{facility.description}</p>
 
                         {(() => {
@@ -824,71 +824,75 @@ export default async function FacilityPage({ params }: { params: Promise<{ id: s
 
                         {facility.access ? (
                             <div className={styles.accessSection}>
-                                <h2 className={styles.sectionTitle}>アクセス情報</h2>
-                                <div className={styles.accessBox}>
-                                    {facility.access.train || facility.access.bus || facility.access.car ? (
-                                        <div className={styles.accessSections}>
-                                            {(facility.access.train || facility.access.bus) && (
-                                                <div className={styles.accessRow}>
-                                                    <span className={styles.accessModeLabel}>🚌 公共交通機関</span>
-                                                    <p className={styles.accessInfoText}>
-                                                        {facility.access.train
-                                                            ? isWalkableFromStation(facility.access.train) || !facility.access.bus
-                                                                ? facility.access.train
-                                                                : `${facility.access.train}。${facility.access.bus}`
-                                                            : facility.access.bus}
-                                                    </p>
-                                                </div>
-                                            )}
-                                            {facility.access.car && (
-                                                <div className={styles.accessRow}>
-                                                    <span className={styles.accessModeLabel}>🚗 車</span>
-                                                    <p className={styles.accessInfoText}>{facility.access.car}</p>
-                                                </div>
-                                            )}
-                                        </div>
-                                    ) : (
-                                        <div>
-                                            <p className={styles.accessInfoText}>{facility.access.info || "現在、詳細なアクセス情報を準備中です。"}</p>
-                                            {isArchive && exhibitLinkedFacilities.length > 0 && (
-                                                <div className={styles.accessExhibitLinks}>
-                                                    {exhibitLinkedFacilities.map((exFac) => (
-                                                        <Link
-                                                            key={exFac.id}
-                                                            href={`/facility/${exFac.id}`}
-                                                            className={styles.accessExhibitPill}
-                                                        >
-                                                            🏛️ {exFac.name}を見る →
-                                                        </Link>
-                                                    ))}
-                                                </div>
-                                            )}
-                                        </div>
-                                    )}
-                                    {!isArchive && (
-                                        <p
-                                            style={{
-                                                margin: "10px 0 0",
-                                                paddingTop: "8px",
-                                                borderTop: "1px dashed rgba(139, 98, 52, 0.22)",
-                                                fontSize: "0.78rem",
-                                                lineHeight: 1.55,
-                                                color: "#6b533b",
-                                            }}
-                                        >
-                                            {facility.facilityType === "marker"
-                                                ? "🅿️ 見学マナー：お車でお越しの際は必ず所定の駐車場（または近隣の有料駐車場）に停めてください。史跡現地は専用駐車場がない場合も多く、路上駐車や私有地への無断駐車は特にご注意ください。"
-                                                : "🅿️ 見学マナー：お車でお越しの際は必ず所定の駐車場をご利用ください（路上駐車・近隣への無断駐車はご遠慮ください）。"}
-                                        </p>
-                                    )}
-                                </div>
+                                <details className={styles.accessDetails}>
+                                    <summary className={styles.accessSummary}>
+                                        <span>
+                                            {isArchive
+                                                ? "🏛️ アクセス・収蔵先情報を見る"
+                                                : "🚃 アクセス情報・駐車マナーを見る"}
+                                        </span>
+                                        <span className={styles.accessChevron} aria-hidden="true">▾</span>
+                                    </summary>
+                                    <div className={styles.accessBox}>
+                                        {facility.access.train || facility.access.bus || facility.access.car ? (
+                                            <div className={styles.accessSections}>
+                                                {(facility.access.train || facility.access.bus) && (
+                                                    <div className={styles.accessRow}>
+                                                        <span className={styles.accessModeLabel}>🚌 公共交通機関</span>
+                                                        <p className={styles.accessInfoText}>
+                                                            {facility.access.train
+                                                                ? isWalkableFromStation(facility.access.train) || !facility.access.bus
+                                                                    ? facility.access.train
+                                                                    : `${facility.access.train}。${facility.access.bus}`
+                                                                : facility.access.bus}
+                                                        </p>
+                                                    </div>
+                                                )}
+                                                {facility.access.car && (
+                                                    <div className={styles.accessRow}>
+                                                        <span className={styles.accessModeLabel}>🚗 車</span>
+                                                        <p className={styles.accessInfoText}>{facility.access.car}</p>
+                                                    </div>
+                                                )}
+                                            </div>
+                                        ) : (
+                                            <div>
+                                                <p className={styles.accessInfoText}>{facility.access.info || "現在、詳細なアクセス情報を準備中です。"}</p>
+                                                {isArchive && exhibitLinkedFacilities.length > 0 && (
+                                                    <div className={styles.accessExhibitLinks}>
+                                                        {exhibitLinkedFacilities.map((exFac) => (
+                                                            <Link
+                                                                key={exFac.id}
+                                                                href={`/facility/${exFac.id}`}
+                                                                className={styles.accessExhibitPill}
+                                                            >
+                                                                🏛️ {exFac.name}を見る →
+                                                            </Link>
+                                                        ))}
+                                                    </div>
+                                                )}
+                                            </div>
+                                        )}
+                                        {!isArchive && (
+                                            <p
+                                                style={{
+                                                    margin: "10px 0 0",
+                                                    paddingTop: "8px",
+                                                    borderTop: "1px dashed rgba(139, 98, 52, 0.22)",
+                                                    fontSize: "0.78rem",
+                                                    lineHeight: 1.55,
+                                                    color: "#6b533b",
+                                                }}
+                                            >
+                                                {facility.facilityType === "marker"
+                                                    ? "🅿️ 見学マナー：お車でお越しの際は必ず所定の駐車場（または近隣の有料駐車場）に停めてください。史跡現地は専用駐車場がない場合も多く、路上駐車や私有地への無断駐車は特にご注意ください。"
+                                                    : "🅿️ 見学マナー：お車でお越しの際は必ず所定の駐車場をご利用ください（路上駐車・近隣への無断駐車はご遠慮ください）。"}
+                                            </p>
+                                        )}
+                                    </div>
+                                </details>
                             </div>
-                        ) : (
-                            <div className={styles.accessSection}>
-                                <h2 className={styles.sectionTitle}>アクセス情報</h2>
-                                <p className={styles.fallbackText}>現在、詳細なアクセス情報を準備中です。</p>
-                            </div>
-                        )}
+                        ) : null}
 
                         {/* 関連遺跡セクション（アクセス情報直下・展示先を最優先＋距離順） */}
                         {relatedFacilities.length > 0 && (
