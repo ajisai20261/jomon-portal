@@ -126,6 +126,7 @@ export default function PageContent({
   const [selectedType, setSelectedType] = useState("");
   const [selectedRegion, setSelectedRegion] = useState("");
   const [selectedPrefecture, setSelectedPrefecture] = useState("");
+  const [includeArchive, setIncludeArchive] = useState(false);
   const [userLocation, setUserLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [sortByDistance, setSortByDistance] = useState(false);
   const [isLocating, setIsLocating] = useState(false);
@@ -164,6 +165,7 @@ export default function PageContent({
         setSelectedType(saved.selectedType);
         setSelectedRegion(saved.selectedRegion);
         setSelectedPrefecture(saved.selectedPrefecture);
+        setIncludeArchive(Boolean(saved.includeArchive));
         setUserLocation(saved.userLocation);
         setSortByDistance(Boolean(saved.sortByDistance && saved.userLocation));
         if (pageRaw && !Number.isNaN(pageParam) && pageParam >= 1) {
@@ -385,6 +387,7 @@ export default function PageContent({
     Boolean(selectedRegion) ||
     Boolean(selectedType) ||
     Boolean(selectedPrefecture) ||
+    includeArchive ||
     sortByDistance;
 
   const browseContextLabel = useMemo(() => {
@@ -413,6 +416,7 @@ export default function PageContent({
     setSelectedRegion("");
     setSelectedType("");
     setSelectedPrefecture("");
+    setIncludeArchive(false);
     setSortByDistance(false);
     setIsLocating(false);
     setLocationError("");
@@ -421,17 +425,14 @@ export default function PageContent({
     window.history.replaceState({}, "", window.location.pathname);
   };
 
-  const filteredAndSortedFacilities = useMemo(() => {
-    const hasSearchQuery = searchQuery.trim().length > 0;
+  const { filteredAndSortedFacilities, hiddenArchiveCount } = useMemo(() => {
     const isExplicitArchive = selectedType === "ftype:archive";
-    let result = facilitiesData.filter((facility) => {
-      // 現地非公開アーカイブは通常一覧では非表示（キーワード検索時・アーカイブ指定時のみ表示）
-      if (facility.facilityType === "archive" && !isExplicitArchive && !hasSearchQuery) {
-        return false;
-      }
+    const qLower = searchQuery.toLowerCase();
+    let hiddenArch = 0;
+    const result = facilitiesData.filter((facility) => {
       const matchQuery =
-        facility.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (facility.description?.toLowerCase().includes(searchQuery.toLowerCase()) ?? false) ||
+        facility.name.toLowerCase().includes(qLower) ||
+        (facility.description?.toLowerCase().includes(qLower) ?? false) ||
         facility.prefecture.includes(searchQuery);
       const matchType =
         selectedType === ""
@@ -443,7 +444,14 @@ export default function PageContent({
               : facility.tags.includes(selectedType);
       const matchRegion = selectedRegion === "" || facility.region === selectedRegion;
       const matchPref = selectedPrefecture === "" || facility.prefecture === selectedPrefecture;
-      return matchQuery && matchType && matchRegion && matchPref;
+      if (!(matchQuery && matchType && matchRegion && matchPref)) return false;
+
+      // 現地非公開アーカイブは検索時もデフォルト除外（「アーカイブも含める」ONまたは種別でアーカイブ選択時のみ表示）
+      if (facility.facilityType === "archive" && !isExplicitArchive && !includeArchive) {
+        hiddenArch += 1;
+        return false;
+      }
+      return true;
     });
 
     if (sortByDistance && userLocation) {
@@ -452,8 +460,8 @@ export default function PageContent({
         calculateDistance(userLocation.lat, userLocation.lng, b.lat, b.lng)
       );
     }
-    return result;
-  }, [facilitiesData, searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance, userLocation]);
+    return { filteredAndSortedFacilities: result, hiddenArchiveCount: hiddenArch };
+  }, [facilitiesData, searchQuery, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance, userLocation]);
 
   useEffect(() => {
     if (!didMountFilterRef.current) {
@@ -469,7 +477,7 @@ export default function PageContent({
     params.delete("page");
     const nextUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
     window.history.replaceState({}, "", nextUrl);
-  }, [searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance]);
+  }, [searchQuery, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance]);
 
   // 絞り込み・並び替え・ページ状態を sessionStorage へ保存（詳細ページから戻った際に復元）
   useEffect(() => {
@@ -483,11 +491,12 @@ export default function PageContent({
       selectedType,
       selectedRegion,
       selectedPrefecture,
+      includeArchive,
       sortByDistance,
       userLocation,
       currentPage,
     });
-  }, [hasActiveFilters, searchQuery, selectedType, selectedRegion, selectedPrefecture, sortByDistance, userLocation, currentPage]);
+  }, [hasActiveFilters, searchQuery, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance, userLocation, currentPage]);
 
   const totalPages = Math.max(1, Math.ceil(filteredAndSortedFacilities.length / PAGE_SIZE));
   const safePage = Math.min(currentPage, totalPages);
@@ -746,10 +755,25 @@ export default function PageContent({
                 <span>
                   {selectedPrefecture ? `${selectedPrefecture} / ` : ""}
                   該当 <strong>{displayedFacilities.length}</strong> 件
+                  {!includeArchive && selectedType !== "ftype:archive" && "（見学可能スポット）"}
                 </span>
-                <button type="button" onClick={resetAllFilters} className={styles.filterResetBtn}>
-                  条件をリセット
-                </button>
+                <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+                  {selectedType !== "ftype:archive" && (hiddenArchiveCount > 0 || includeArchive) && (
+                    <button
+                      type="button"
+                      onClick={() => setIncludeArchive((v) => !v)}
+                      className={`${styles.quickTagBtn} ${includeArchive ? styles.quickTagBtnActive : ""}`}
+                      aria-pressed={includeArchive}
+                    >
+                      {includeArchive
+                        ? "📚 アーカイブ含む ✓"
+                        : `📚 アーカイブも含める（+${hiddenArchiveCount}件）`}
+                    </button>
+                  )}
+                  <button type="button" onClick={resetAllFilters} className={styles.filterResetBtn}>
+                    条件をリセット
+                  </button>
+                </div>
               </div>
             )}
           </div>

@@ -18,6 +18,7 @@ export interface TopFilterState {
   selectedType: string;
   selectedRegion: string;
   selectedPrefecture: string;
+  includeArchive?: boolean;
   sortByDistance: boolean;
   userLocation: { lat: number; lng: number } | null;
   currentPage: number;
@@ -93,6 +94,7 @@ export function loadTopFilterState(): TopFilterState | null {
       selectedType: typeof parsed.selectedType === 'string' ? parsed.selectedType : '',
       selectedRegion: typeof parsed.selectedRegion === 'string' ? parsed.selectedRegion : '',
       selectedPrefecture: typeof parsed.selectedPrefecture === 'string' ? parsed.selectedPrefecture : '',
+      includeArchive: Boolean(parsed.includeArchive),
       sortByDistance: Boolean(parsed.sortByDistance),
       userLocation:
         parsed.userLocation &&
