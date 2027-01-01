@@ -142428,5 +142428,4153 @@
       }
     ],
     "thumbnail": "/images/survivor-icons/generic_village_forest.png"
+  },
+  {
+    "id": "4529",
+    "name": "森山遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "京都府城陽市富野森山",
+    "lat": 34.84325,
+    "lng": 135.79095,
+    "copy": "国指定史跡・U字形集落と復元住居の公園",
+    "description": "昭和53年指定の国指定史跡。木津川を望む台地上に営まれた縄文時代後期中頃を中心とする近畿屈指の中核集落跡で、広場をU字状に囲む円形竪穴住居跡（最大径約10m）や地床炉、配石遺構、大量のサヌカイト剥片・石鏃・石棒が出土。現在は史跡公園として縄文竪穴住居の骨組み復元と現地解説板が整備されている。",
+    "era": "縄文時代後期",
+    "tags": [
+      "指定文化財",
+      "竪穴住居",
+      "駅チカ"
+    ],
+    "url": "https://www.city.joyo.kyoto.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/kyoto_4529_moriyama_park.png",
+    "access": {
+      "rank": "S",
+      "train": "JR奈良線「長池駅」徒歩約5〜10分（駐車場なし）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "422",
+        "name": "城陽市歴史民俗資料館",
+        "note": "森山遺跡など城陽市内の縄文資料を展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4530",
+    "name": "北白川追分町遺跡（縄文時代の竪穴住居跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京都市左京区北白川追分町（京都大学北部構内）",
+    "lat": 35.03096,
+    "lng": 135.78477,
+    "copy": "西日本縄文編年の基準・北白川遺跡群中核",
+    "description": "1923年発見の北白川遺跡群中核遺跡。京都大学北部構内（農学部総合館北側）の発掘調査で縄文時代中期末（北白川C式期）の隅丸方形竪穴住居跡（石囲炉・周溝）が検出され、現地に埋戻保存のうえ公式解説パネルが設置されている。後期の配石墓・甕棺墓や晩期の埋没林・トチの実貯蔵穴も確認された。",
+    "era": "縄文時代中期〜晩期",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "木製品"
+    ],
+    "url": "https://www.museum.kyoto-u.ac.jp/",
+    "hours": "見学自由（大学構内・日中見学推奨）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/kyoto_4530_kitashirakawa_site.png",
+    "access": {
+      "rank": "A",
+      "bus": "京都市バス「京大農学部前」下車徒歩約3分",
+      "train": "京阪「出町柳駅」徒歩約18分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "415",
+        "name": "京都大学総合博物館",
+        "note": "北白川追分町遺跡等の京大構内縄文資料を展示"
+      },
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4531",
+    "name": "桑飼下遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字桑飼下",
+    "lat": 35.42479,
+    "lng": 135.22336,
+    "copy": "縄文のタイムカプセル・舞鶴の後期大集落",
+    "description": "由良川下流域右岸の自然堤防上に位置する関西有数の縄文時代後期（約3,500年前）大規模集落遺跡。洪水砂層に覆われて遺存状態が極めて良く「縄文時代のタイムカプセル」と称される。炉跡43基以上、埋甕、分銅形土偶、土製耳飾、多量の打製石斧や堅果類が出土し、出土品は舞鶴市指定文化財として舞鶴市郷土資料館で展示されている。",
+    "era": "縄文時代後期",
+    "tags": [
+      "土器",
+      "土偶",
+      "装身具"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/kyoto_4531_kuwagaishimo_site.png",
+    "access": {
+      "info": "現地非公開（出土品は「舞鶴市郷土資料館」で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4532",
+    "name": "浦入遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字千歳",
+    "lat": 35.52528,
+    "lng": 135.34194,
+    "copy": "日本海側最古級の縄文前期丸木舟が出土",
+    "description": "大浦半島西端の砂嘴付け根に位置する縄文時代早期〜晩期の遺跡。1998年に縄文時代前期後半（約5,300年前）のスギ製丸木舟（復元全長8〜9m級・舞鶴市指定文化財）が船着き場跡とともに出土した。隠岐産黒曜石、コハク玉、富山産蛇紋岩製石斧など日本海広域交易の証拠も豊富。",
+    "era": "縄文時代早期〜晩期",
+    "tags": [
+      "丸木舟",
+      "木製品",
+      "指定文化財"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/kyoto_4532_uranyu_canoe.png",
+    "access": {
+      "info": "現地非公開（出土資料は「舞鶴市郷土資料館」で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4533",
+    "name": "平遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京丹後市丹後町平334",
+    "lat": 35.7521,
+    "lng": 135.1597,
+    "copy": "平式土器の標式・宇川河口の砂丘縄文遺跡",
+    "description": "宇川河口左岸の砂丘上に立地する縄文時代前期〜晩期の複合遺跡。近畿地方の縄文時代中期末を代表する「平式土器」の標式遺跡として全国的に著名で、北陸との交流を示す玉類や赤漆塗り木製品も出土（平成8年度出土遺物は京丹後市指定文化財）。国道178号沿いの現地に京丹後市教育委員会の解説板がある。",
+    "era": "縄文時代前期〜晩期（・古墳〜中世）",
+    "tags": [
+      "土器",
+      "漆器",
+      "指定文化財"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/kyoto_4533_hei_site.png",
+    "access": {
+      "rank": "B",
+      "bus": "京都丹後鉄道「網野駅」または「峰山駅」から丹海バス「平」下車すぐ"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4534",
+    "name": "向日市文化資料館",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府向日市寺戸町南垣内40-1",
+    "lat": 34.94932,
+    "lng": 135.69944,
+    "copy": "乙訓の縄文土器と長岡京を無料展示",
+    "description": "向日市の歴史・考古資料を展示する市立資料館。長岡宮展示が充実しているほか、調査研究成果展や導入展示で石田遺跡・南山遺跡などの縄文時代土器・石器を無料で公開している。",
+    "era": "縄文時代〜近現代",
+    "tags": [
+      "入館無料",
+      "土器",
+      "駅チカ"
+    ],
+    "url": "https://www.city.muko.kyoto.jp/site/shiryokan/",
+    "hours": "10:00〜18:00（入館は17:30まで）",
+    "closed": "月曜日（祝日の場合は開館し翌平日休）・毎月1日（土日月は翌平日）・年末年始・展示準備期間",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "rank": "S",
+      "train": "阪急京都線「東向日駅」徒歩約8〜12分、JR京都線「向日町駅」徒歩約15〜20分"
+    }
+  },
+  {
+    "id": "4535",
+    "name": "向日市歴史文化交流センター",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府向日市森本町小柳23-1（向日市民体育館内）",
+    "lat": 34.94613,
+    "lng": 135.71283,
+    "copy": "石田・鶏冠井遺跡の縄文土器を無料展示",
+    "description": "向日市民体育館内に設けられた無料展示スペース。体育館周辺の発掘調査で出土した石田遺跡・鶏冠井遺跡の縄文時代・弥生時代の土器や石器および解説パネルを常設展示している。",
+    "era": "縄文時代〜弥生時代",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.muko.kyoto.jp/",
+    "hours": "9:00〜21:00",
+    "closed": "年末年始（12/28〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "阪急京都線「東向日駅」またはJR京都線「向日町駅」徒歩約15〜18分"
+    }
+  },
+  {
+    "id": "4536",
+    "name": "大山崎町歴史資料館",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府乙訓郡大山崎町大山崎竜光3 大山崎ふるさとセンター2階",
+    "lat": 34.89268,
+    "lng": 135.68285,
+    "copy": "松田遺跡の縄文晩期深鉢などを展示",
+    "description": "阪急大山崎駅・JR山崎駅すぐの町立歴史資料館。中世の山崎史や茶室「待庵」原寸大復元に加え、町内の松田遺跡から出土した縄文時代晩期（紀元前9世紀頃）の深鉢や石器など先史資料も収蔵・紹介している。",
+    "era": "縄文時代〜近世",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "url": "http://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/rekishi/rekishishiryokan/index.html",
+    "hours": "9:30〜17:00（入館は16:30まで）",
+    "closed": "月曜日（祝日の場合は翌日）・祝日の翌日・年末年始・展示替期間",
+    "fee": "一般200円（中学生以下無料、特別展は別料金）",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "rank": "S",
+      "train": "阪急京都線「大山崎駅」徒歩約2分、JR京都線「山崎駅」徒歩約5分"
+    }
+  },
+  {
+    "id": "4537",
+    "name": "八幡市立ふるさと学習館",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府八幡市八幡東浦5（旧八幡東小学校）",
+    "lat": 34.88045,
+    "lng": 135.71349,
+    "copy": "八幡市内の埋蔵文化財を平日無料公開",
+    "description": "八幡市文化財課の展示施設。1階収蔵展示室・2階埋蔵文化財展示室で市内発掘出土品を無料公開しており、美濃山エリアや男山麓から出土した縄文遺物を含む郷土の考古資料を学べる。",
+    "era": "縄文時代〜近現代",
+    "tags": [
+      "入館無料",
+      "平日のみ",
+      "土器"
+    ],
+    "url": "https://www.city.yawata.kyoto.jp/",
+    "hours": "9:30〜16:30",
+    "closed": "土・日・祝日・年末年始（12/29〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "京阪本線「石清水八幡宮駅」からバス「八幡東浦」下車すぐ（徒歩約20〜25分）"
+    }
+  },
+  {
+    "id": "4538",
+    "name": "京都国立博物館（平成知新館）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府京都市東山区茶屋町527",
+    "lat": 34.99,
+    "lng": 135.7731,
+    "copy": "名品ギャラリーで縄文土器・土偶を随時公開",
+    "description": "日本を代表する国立博物館。平成知新館「名品ギャラリー（平常展示）」の考古分野では、旧辰馬考古資料館旧蔵等の縄文時代注口土器・土偶などがローテーション展示される（※縄文常設固定ではないため展示予定要確認）。",
+    "era": "縄文時代〜近現代",
+    "tags": [
+      "土器",
+      "土偶",
+      "駅チカ"
+    ],
+    "url": "https://www.kyohaku.go.jp/jp/",
+    "hours": "9:30〜17:00（金曜〜20:00、入館は閉館30分前まで）",
+    "closed": "月曜日（祝日の場合は翌火曜休）・年末年始・展示替期間",
+    "fee": "名品ギャラリー 一般700円・大学生350円（特別展は別料金）",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "rank": "S",
+      "train": "京阪本線「七条駅」徒歩約7分",
+      "bus": "市バス「博物館三十三間堂前」下車すぐ"
+    }
+  },
+  {
+    "id": "4539",
+    "name": "京都文化博物館",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府京都市中京区高倉通三条上る東片町623-1",
+    "lat": 35.00921,
+    "lng": 135.76241,
+    "copy": "京都の歴史を通史紹介・大型縄文特別展も",
+    "description": "重要文化財の旧日本銀行京都支店別館でも知られる府立総合文化施設。総合展示は平安京以降が主軸だが、京都の歴史導入・特集展示や大規模な縄文特別展（2025年「世界遺産 縄文」等）の会場となっている。",
+    "era": "縄文時代〜近現代",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "url": "https://www.bunpaku.or.jp/",
+    "hours": "総合展示 10:00〜19:30（入場19:00まで）",
+    "closed": "月曜日（祝休日の場合は開館し翌平日休）・年末年始",
+    "fee": "総合展示 一般600円・大学生400円・高校生以下無料（特別展は別料金）",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "rank": "S",
+      "train": "京都市営地下鉄「烏丸御池駅」5番出口徒歩約3分、阪急「烏丸駅」徒歩約7分"
+    }
+  },
+  {
+    "id": "4540",
+    "name": "南丹市日吉町郷土資料館",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府南丹市日吉町天若登地谷7（府民の森ひよし内）",
+    "lat": 35.13753,
+    "lng": 135.53097,
+    "copy": "天若遺跡の縄文土器と落とし穴を常設展示",
+    "description": "府民の森ひよし内にある郷土資料館。常設展「日吉のあけぼの〜天若遺跡〜縄文人のくらし」で、日吉ダム建設に伴い発掘された天若遺跡の縄文後期土器・石鏃・石斧や落とし穴32基の資料を常設展示している。",
+    "era": "縄文時代後期〜近現代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://nantan-museum.jp/hiyoshi/",
+    "hours": "10:00〜16:00（入館は15:30まで）",
+    "closed": "月・火・水曜日・祝日・年末年始（12/27〜1/5）",
+    "fee": "大人200円・高大生150円・小中学生100円",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "access": {
+      "rank": "C",
+      "bus": "JR山陰本線「日吉駅」から南丹市営バス「府民の森」下車すぐ",
+      "car": "京都縦貫道「園部IC」から約15分（無料駐車場あり）"
+    }
+  },
+  {
+    "id": "4541",
+    "name": "京都市京北文化遺産センター",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府京都市右京区京北塔町中筋裏8-1",
+    "lat": 35.18041,
+    "lng": 135.66201,
+    "copy": "京北地域の縄文〜近現代資料を無料公開",
+    "description": "旧京北町（右京区京北）の埋蔵文化財・歴史資料の保存活用拠点。東山遺跡や弓削川流域の遺跡群など京北地域出土の土器・石器等の考古資料を無料で展示・保管している。",
+    "era": "縄文時代〜近現代",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000303193.html",
+    "hours": "10:00〜16:00（見学時は管理人室へ声かけ必要）",
+    "closed": "火〜金曜日（原則 月・土・日・祝のみ開館）・年末年始",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "C",
+      "bus": "西日本JRバス「周山」から京北ふるさとバス「塔天満宮社前」下車すぐ",
+      "car": "京都縦貫道「園部IC」から約35分（駐車場あり）"
+    }
+  },
+  {
+    "id": "4542",
+    "name": "与謝野町立古墳公園 はにわ資料館",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "京都府与謝郡与謝野町明石2341",
+    "lat": 35.50647,
+    "lng": 135.10466,
+    "copy": "与謝野町の縄文土器や古墳資料を展示",
+    "description": "国指定史跡・蛭子山古墳や作山古墳を整備した古墳公園内の資料館。古墳時代資料が中心だが、町内の有熊遺跡・嗎岡遺跡出土の縄文土器など縄文時代資料も収蔵・紹介している。",
+    "era": "縄文時代〜古墳時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/tourist-facility/403/",
+    "hours": "3〜11月 9:00〜17:00／12〜2月 9:00〜16:00",
+    "closed": "3〜11月 水曜休（祝日の場合は翌日）／12〜2月 月〜木曜休・年末年始",
+    "fee": "大人400円・小中学生200円",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "rank": "B",
+      "car": "山陰近畿道「与謝天橋立IC」から約10分",
+      "train": "京都丹後鉄道「与謝野駅」から車で約10分"
+    }
+  },
+  {
+    "id": "4543",
+    "name": "植物園北遺跡（植物園北遺跡石標）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京都市北区上賀茂松本町98付近",
+    "lat": 35.05277,
+    "lng": 135.76691,
+    "copy": "賀茂川左岸に石標が立つ縄文〜中世複合遺跡",
+    "description": "京都府立植物園の北側に広がる大規模複合遺跡。弥生〜古墳時代が主体だが縄文時代晩期の埋設土器（土器棺墓）・縄文土器・石器・アカホヤ火山灰層が検出されており、公道沿いに京都市の石標（KI044）が建てられている。",
+    "era": "縄文時代晩期〜中世",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/ki044.html",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "S",
+      "train": "京都市営地下鉄烏丸線「北山駅」徒歩約5分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4544",
+    "name": "中臣遺跡（中臣遺跡石標・西金ヶ崎公園解説板）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京都市山科区勧修寺東栗栖野町42付近",
+    "lat": 34.96996,
+    "lng": 135.80783,
+    "copy": "山科盆地を代表する縄文〜平安大規模遺跡",
+    "description": "山科盆地南端・栗栖野丘陵に広がる大規模複合遺跡。縄文時代後期の土坑・深鉢や晩期の土器棺墓などが検出されている。勧修小学校内の石標（YA006）のほか、遺跡範囲内の西金ヶ崎公園等に一般見学可能な公式解説板がある。",
+    "era": "縄文時代後期・晩期〜平安時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/ya006.html",
+    "hours": "公園内解説板は見学自由（小学校敷地内立入不可）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "京都市営地下鉄東西線「椥辻駅」または「小野駅」徒歩約12分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4545",
+    "name": "烏丸御池遺跡（烏丸御池遺跡・平安京跡石標）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京都市中京区仲保利町（烏丸御池交差点東北角）",
+    "lat": 35.01098,
+    "lng": 135.75997,
+    "copy": "京都中心部の地下に眠る縄文晩期集落跡",
+    "description": "平安京中心部の地下約2mから発見された縄文時代晩期〜古墳時代の重要遺跡。竪穴住居跡、土器棺墓、石刀、石製呪術具、石棒破片などが出土し、交差点東北角に京都市建立の史跡石標（NA131）がある。",
+    "era": "縄文時代晩期〜古墳時代",
+    "tags": [
+      "竪穴住居",
+      "石棒",
+      "駅チカ"
+    ],
+    "url": "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/ishibumi/html/na131.html",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "rank": "S",
+      "train": "京都市営地下鉄「烏丸御池駅」1番・3-1番出口すぐ"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4546",
+    "name": "寺界道遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府宇治市五ケ庄寺界道74付近",
+    "lat": 34.9159,
+    "lng": 135.79711,
+    "copy": "宇治市初の縄文晩期貯蔵穴・土器出土遺跡",
+    "description": "五ヶ庄二子塚古墳南側に位置する複合集落遺跡。宇治市内で初めて縄文時代晩期の貯蔵穴や縄文土器・石斧・石鏃がまとまって出土した記念碑的遺跡で、旧馬場道沿いに遺跡解説案内板が設置されている。",
+    "era": "縄文時代晩期〜古墳時代",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "url": "https://www.city.uji.kyoto.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "rank": "S",
+      "train": "京阪宇治線・JR奈良線「黄檗駅」徒歩約8〜10分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "769",
+        "name": "宇治市歴史資料館",
+        "note": "寺界道遺跡など宇治市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4547",
+    "name": "函石浜遺物包含地（函石浜遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京丹後市久美浜町湊宮",
+    "lat": 35.64981,
+    "lng": 134.93999,
+    "copy": "国指定史跡・日本海砂丘の長期複合遺跡",
+    "description": "1921年指定の国指定史跡。久美浜湾外側の日本海砂丘上に広がり、縄文土器・石器をはじめ弥生時代の中国貨幣「貨泉」や中世遺物まで豊富に出土。市道沿いの案内板と砂丘防砂林内の史跡石碑を見学できる。",
+    "era": "縄文時代〜室町時代",
+    "tags": [
+      "指定文化財",
+      "土器",
+      "石器"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "C",
+      "car": "京都丹後鉄道「小天橋駅」から車で約10分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4548",
+    "name": "竹野遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京丹後市丹後町竹野313-1（道の駅てんきてんき丹後）",
+    "lat": 35.73933,
+    "lng": 135.10499,
+    "copy": "道の駅に解説板がある竹野川河口の複合遺跡",
+    "description": "竹野川河口域に広がる縄文時代・弥生時代前期〜中世の複合遺跡。発掘調査で縄文土器の出土が確認されており、道の駅てんきてんき丹後の敷地内に遺跡解説板と出土品モチーフのモニュメントがある。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "京都丹後鉄道「網野駅」から丹海バス「てんきてんき丹後」下車すぐ"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4549",
+    "name": "奈具岡遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京丹後市弥栄町溝谷奈具岡",
+    "lat": 35.66929,
+    "lng": 135.09648,
+    "copy": "弥生玉作工房と縄文中期末住居・土器の遺跡",
+    "description": "弥生時代中期の国内有数の水晶・碧玉玉作工房跡として著名だが、京都府埋文センターの調査で縄文時代中期末（北白川C式等）の深鉢・浅鉢、石匙・石皿・磨石や縄文竪穴建物跡も確認されている。丘陵上の道路沿いに市教委の案内板がある。",
+    "era": "縄文時代中期末・弥生時代",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "装身具"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "rank": "C",
+      "car": "京都丹後鉄道「峰山駅」から車で約15分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4550",
+    "name": "途中ヶ丘遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "京都府京丹後市峰山町長岡876（峰山途中ヶ丘公園）",
+    "lat": 35.60617,
+    "lng": 135.05918,
+    "copy": "縄文草創期〜早期遺物が出土した公園遺跡",
+    "description": "弥生時代の環濠集落が主体だが、縄文時代草創期のサヌカイト製有舌尖頭器や縄文時代早期の楕円押型文土器が出土・採集されている。峰山途中ヶ丘公園内に京丹後市教育委員会の案内板がある。",
+    "era": "縄文時代草創期・早期・弥生時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "見学自由（24時間）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "rank": "C",
+      "car": "京都丹後鉄道「峰山駅」から車で約8分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4551",
+    "name": "北白川小倉町遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区北白川小倉町",
+    "lat": 35.0345,
+    "lng": 135.792,
+    "copy": "北白川下層式・上層式土器の標式遺跡",
+    "description": "1934年の発掘調査で下層から縄文前期、上層から後期土器が層位的に出土し、近畿縄文土器編年の基準となる「北白川下層式」「北白川上層式」の標式遺跡として学史に名を刻む。",
+    "era": "縄文時代前期・後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都大学総合博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "415",
+        "name": "京都大学総合博物館",
+        "note": "北白川追分町遺跡等の京大構内縄文資料を展示"
+      },
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4552",
+    "name": "北白川上終町遺跡（北白川廃寺下層遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区北白川上終町・北白川山田町",
+    "lat": 35.0378,
+    "lng": 135.7905,
+    "copy": "約8000年前の縄文早期竪穴住居跡が出土",
+    "description": "1991年の調査で京都府内初（当時）となる縄文時代早期（約8,000年前・黄島式押型文土器）の竪穴住居跡・集石遺構を検出。原寸大型取り模型が京都市考古資料館で常設展示されている。",
+    "era": "縄文時代早期・中期",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/news/leaflet/039.pdf",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      },
+      {
+        "id": "415",
+        "name": "京都大学総合博物館",
+        "note": "北白川追分町遺跡等の京大構内縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4553",
+    "name": "小倉町別当町遺跡（北白川別当町遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区北白川別当町",
+    "lat": 35.0332,
+    "lng": 135.7908,
+    "copy": "北白川遺跡群中核の縄文前期〜晩期遺跡",
+    "description": "北白川遺跡群の中核域に位置し、北白川小学校敷地内などの調査で複数の竪穴住居跡や縄文土器・石器が検出されている。",
+    "era": "縄文時代前期〜晩期",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      },
+      {
+        "id": "415",
+        "name": "京都大学総合博物館",
+        "note": "北白川追分町遺跡等の京大構内縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4554",
+    "name": "一乗寺向畑町遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区一乗寺向畑町",
+    "lat": 35.043,
+    "lng": 135.7915,
+    "copy": "土偶や縄文後期土坑が出土した扇状地遺跡",
+    "description": "一乗寺川扇状地に立地する縄文時代前期および後期〜晩期の重要遺跡。縄文土器、後期後半の土坑、土偶などが出土している。",
+    "era": "縄文時代前期・後期〜晩期",
+    "tags": [
+      "土偶",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都大学総合博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "415",
+        "name": "京都大学総合博物館",
+        "note": "北白川追分町遺跡等の京大構内縄文資料を展示"
+      },
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4555",
+    "name": "修学院遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区修学院",
+    "lat": 35.053,
+    "lng": 135.794,
+    "copy": "比叡山西麓の縄文早期押型文土器出土遺跡",
+    "description": "比叡山西麓・高野川左岸の丘陵斜面に立地し、縄文時代早期の押型文土器などが出土している。",
+    "era": "縄文時代早期〜後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4556",
+    "name": "京都大学本部・吉田南構内遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区吉田本町・吉田二本松町",
+    "lat": 35.0262,
+    "lng": 135.7808,
+    "copy": "京大吉田キャンパス下層の縄文後期〜晩期遺跡",
+    "description": "京都大学本部・吉田南構内の発掘調査で、北白川上層式土器や突帯文土器、石鏃、旧流路包含層などが検出されている。",
+    "era": "縄文時代後期〜晩期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.museum.kyoto-u.ac.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都大学総合博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "415",
+        "name": "京都大学総合博物館",
+        "note": "北白川追分町遺跡等の京大構内縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4557",
+    "name": "下鴨神社境内遺跡（糺の森）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区下鴨泉川町",
+    "lat": 35.0392,
+    "lng": 135.773,
+    "copy": "糺の森の下層から縄文土器が出土した遺跡",
+    "description": "賀茂御祖神社（下鴨神社）境内および糺の森の発掘調査で、磨滅のない縄文土器などが検出されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4558",
+    "name": "白河街区跡下層（吉田上大路町遺跡ほか）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区吉田上大路町・岡崎周辺",
+    "lat": 35.0185,
+    "lng": 135.7815,
+    "copy": "平安期白河街区深層の縄文晩期末包含層",
+    "description": "平安期の六勝寺・白河街区跡の深層（近衛中学校内・吉田上大路町遺跡等）から縄文時代晩期末の土器および遺物包含層が検出されている。",
+    "era": "縄文時代晩期末（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4559",
+    "name": "松ヶ崎遺跡（京都市左京区）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市左京区松ヶ崎",
+    "lat": 35.0525,
+    "lng": 135.781,
+    "copy": "比叡山南西麓・松ヶ崎廃寺下層の縄文遺跡",
+    "description": "松ヶ崎小学校敷地内などの発掘調査で、松ヶ崎廃寺跡の下層から縄文時代の遺構・遺物が確認されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4560",
+    "name": "上賀茂遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市北区上賀茂本山",
+    "lat": 35.0605,
+    "lng": 135.7525,
+    "copy": "上賀茂神社北側丘陵の縄文後期集落遺跡",
+    "description": "賀茂別雷神社（上賀茂神社）北側から神山麓にかけて広がる縄文時代後期の集落遺跡で、縄文土器や石鏃などが出土している。",
+    "era": "縄文時代後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4561",
+    "name": "公家町遺跡下層（京都御苑内）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市上京区京都御苑",
+    "lat": 35.0238,
+    "lng": 135.7621,
+    "copy": "京都御苑下層から土器棺墓や黒曜石が出土",
+    "description": "江戸期公家町・平安京左京条坊の下層調査で、縄文土器・黒曜石製石器・土器棺墓などが検出されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "黒曜石"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4562",
+    "name": "大宅遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市山科区大宅",
+    "lat": 34.974,
+    "lng": 135.822,
+    "copy": "山科川西岸の縄文中期末〜晩期遺跡",
+    "description": "山科川西岸・栗栖野丘陵周辺に位置し、発掘調査で縄文時代中期末〜晩期の遺構や縄文土器が確認されている。",
+    "era": "縄文時代中期末〜晩期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4563",
+    "name": "安朱遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市山科区安朱",
+    "lat": 34.9905,
+    "lng": 135.817,
+    "copy": "JR山科駅南側から土器棺墓が出土した遺跡",
+    "description": "1993〜95年の再開発に伴う発掘調査で縄文時代の遺構・土器棺墓などが検出され、京都市内主要縄文遺跡の一つとして紹介されている。",
+    "era": "縄文時代〜鎌倉時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4564",
+    "name": "芝町遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市山科区四ノ宮・音羽平林町周辺",
+    "lat": 34.9885,
+    "lng": 135.827,
+    "copy": "山科東部の縄文・弥生・奈良複合遺跡",
+    "description": "四ノ宮から音羽・小山にかけて広がる複合遺跡で、発掘・試掘調査により縄文土器などが検出されている。",
+    "era": "縄文時代・弥生時代・奈良時代",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4565",
+    "name": "西ノ京遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市中京区西ノ京南上合町・下合町",
+    "lat": 35.00977,
+    "lng": 135.73134,
+    "copy": "京都最古級の大川式押型文土器が出土",
+    "description": "1980年の立会調査で、ネガティブな楕円形押型文をもつ古式の大川式押型文土器片が出土し、「京都で一番古い土器」として京都盆地早期縄文の指標となっている。",
+    "era": "縄文時代早期（・弥生〜平安）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4566",
+    "name": "平安京右京六条一坊十四町跡（中堂寺下層遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市下京区中堂寺粟田町",
+    "lat": 34.99506,
+    "lng": 135.7376,
+    "copy": "下京区・平安京下層旧流路の縄文晩期遺跡",
+    "description": "平安時代遺構のさらに下層の旧流路・砂層から、縄文時代晩期〜弥生時代の縄文土器・石器類が連続して出土している。",
+    "era": "縄文時代晩期〜平安時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4567",
+    "name": "大藪遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市南区久世大藪町・久世殿城町",
+    "lat": 34.9546,
+    "lng": 135.718,
+    "copy": "桂川右岸深層の縄文中期〜晩期遺跡",
+    "description": "桂川右岸の低地・微高地に位置する複合遺跡。地表下約2mの深層から縄文時代後期（宮滝式等）の土器片や縄文中期〜晩期の土坑・石器が確認されている。",
+    "era": "縄文時代中期〜晩期（・弥生〜室町）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4568",
+    "name": "村ノ内町遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市右京区常盤出口町・常盤東ノ町",
+    "lat": 35.02033,
+    "lng": 135.70916,
+    "copy": "御室川右岸自然堤防上の縄文中・晩期遺跡",
+    "description": "双ヶ岡の西約400m、御室川右岸の自然堤防上に展開する複合遺跡。発掘調査で縄文時代中期・晩期の土坑や縄文土器片が検出されている。",
+    "era": "縄文時代中期・晩期（・弥生〜室町）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4569",
+    "name": "平安京右京六条二坊・三坊下層（西院南高田町）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市右京区西院南高田町",
+    "lat": 34.9962,
+    "lng": 135.73141,
+    "copy": "西院の平安京下層から縄文後・晩期土器出土",
+    "description": "平安京右京六条二坊・三坊の発掘調査において、平安京下層の堆積層から縄文時代後期〜晩期の縄文土器および遺構が確認されている。",
+    "era": "縄文時代後期〜晩期（・平安）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4570",
+    "name": "菖蒲谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市右京区梅ヶ畑菖蒲谷",
+    "lat": 35.0442,
+    "lng": 135.67308,
+    "copy": "京都盆地北西山間部の縄文石鏃採集遺跡",
+    "description": "菖蒲谷池畔に位置し、1955年以降に旧石器時代の石器とともに縄文時代の石鏃などの石器類が採集されており、北西山間部の狩猟活動痕跡を伝えている。",
+    "era": "旧石器時代・縄文時代",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4571",
+    "name": "東山遺跡（京北周山）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市右京区京北周山町上ヶ市",
+    "lat": 35.155,
+    "lng": 135.633,
+    "copy": "周山盆地の丘陵裾部に立地する京北縄文遺跡",
+    "description": "周山盆地の山腹・丘陵裾部に立地する京北地域の主要縄文遺跡。発掘・分布調査で縄文土器や石器が確認されている。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000303193.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市京北文化遺産センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4541",
+        "name": "京都市京北文化遺産センター",
+        "note": "京北地域の出土文化財を収蔵・展示"
+      },
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4572",
+    "name": "狭間谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市右京区京北下弓削町狭間谷",
+    "lat": 35.18659,
+    "lng": 135.63598,
+    "copy": "弓削川流域の縄文早期からの遺物散布地",
+    "description": "京北の弓削川流域山腹に位置する遺物散布地。縄文時代早期からの縄文土器・石器が確認されている。",
+    "era": "縄文時代早期〜古墳時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kyoto.lg.jp/bunshi/page/0000303193.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市京北文化遺産センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4541",
+        "name": "京都市京北文化遺産センター",
+        "note": "京北地域の出土文化財を収蔵・展示"
+      },
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4573",
+    "name": "五本松遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市右京区京北五本松町〜北上中町",
+    "lat": 35.17491,
+    "lng": 135.62974,
+    "copy": "京北弓削川沿いの有数な縄文遺物散布地",
+    "description": "弓削川沿いの平野部・丘陵裾部に位置する京北地域有数の縄文遺物散布地として京都市埋蔵文化財研究所の報告に収録されている。",
+    "era": "縄文時代・古墳時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市京北文化遺産センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4541",
+        "name": "京都市京北文化遺産センター",
+        "note": "京北地域の出土文化財を収蔵・展示"
+      },
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4574",
+    "name": "上里遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市西京区大原野上里南ノ町周辺",
+    "lat": 34.94519,
+    "lng": 135.68742,
+    "copy": "関西最大級の縄文晩期集落・竪穴住居群",
+    "description": "長岡京跡北西部の下層から発見された関西最大級の縄文時代晩期集落跡。竪穴住居跡6棟が良好な状態で検出されたほか、多数の土器棺墓・土壙墓、縄文土器、石器、玉類、動植物遺存体が出土した極めて重要な遺跡。",
+    "era": "縄文時代晩期（・弥生〜中世）",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "装身具"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4575",
+    "name": "大枝遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市西京区大枝東長町",
+    "lat": 34.96803,
+    "lng": 135.67742,
+    "copy": "西山東麓段丘の縄文早期押型文土器出土遺跡",
+    "description": "1970年に京都府内初の先土器・縄文草創期調査が実施された小畑川段丘上の遺跡。旧石器資料とともに縄文時代早期の押型文土器・サヌカイト製石器が確認されている。",
+    "era": "旧石器時代・縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4576",
+    "name": "日野谷寺町遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京都市伏見区日野谷寺町",
+    "lat": 34.9389,
+    "lng": 135.8184,
+    "copy": "京都を代表する分銅形土偶が出土した遺跡",
+    "description": "醍醐山系西麓の扇状地に立地する縄文時代中期末〜後期の重要遺跡。石囲炉・集石土坑や注口土器・石器とともに、京都府を代表する縄文祭祀遺物「分銅形土偶（日野の土偶）」が出土した。",
+    "era": "縄文時代中期末〜後期（・飛鳥〜室町）",
+    "tags": [
+      "土偶",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-arc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都市考古資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "188",
+        "name": "京都市考古資料館",
+        "note": "京都市内の北白川遺跡群等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4577",
+    "name": "石田遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府向日市森本町石田・鶏冠井町十相周辺",
+    "lat": 34.945,
+    "lng": 135.7128,
+    "copy": "縄文後〜晩期土器とサヌカイト原石が出土",
+    "description": "向日市を代表する縄文時代後期〜晩期初頭の低地集落跡。多量の縄文土器・ドングリ等の堅果類・サヌカイト原石が出土し、広域流通の中継地として重要。出土品は向日市歴史文化交流センター等で展示されている。",
+    "era": "縄文時代後期〜晩期初頭",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.mukoumaibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「向日市歴史文化交流センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4535",
+        "name": "向日市歴史文化交流センター",
+        "note": "鶏冠井・石田遺跡の縄文土器・石器を常設展示"
+      },
+      {
+        "id": "4534",
+        "name": "向日市文化資料館",
+        "note": "向日市内の石田・南山遺跡等の資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4578",
+    "name": "鶏冠井遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府向日市鶏冠井町石橋22周辺",
+    "lat": 34.94257,
+    "lng": 135.71667,
+    "copy": "弥生銅鐸鋳型の下層から縄文中期遺物が出土",
+    "description": "弥生時代の銅鐸鋳型や長岡京跡で著名な複合遺跡で、下層・周辺から縄文時代中期の遺物・痕跡が確認されている。",
+    "era": "縄文時代中期〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.mukoumaibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「向日市歴史文化交流センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4535",
+        "name": "向日市歴史文化交流センター",
+        "note": "鶏冠井・石田遺跡の縄文土器・石器を常設展示"
+      },
+      {
+        "id": "4534",
+        "name": "向日市文化資料館",
+        "note": "向日市内の石田・南山遺跡等の資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4579",
+    "name": "南山遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府向日市向日町南山",
+    "lat": 34.9445,
+    "lng": 135.6985,
+    "copy": "近畿では珍しい縄文中期の大形石棒が出土",
+    "description": "向陽小学校プール建設時の発掘調査で、近畿地方では希少な縄文時代中期の大形石棒およびサヌカイト剥片が出土した。",
+    "era": "縄文時代中期",
+    "tags": [
+      "石棒",
+      "石器"
+    ],
+    "url": "https://www.mukoumaibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「向日市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4534",
+        "name": "向日市文化資料館",
+        "note": "向日市内の石田・南山遺跡等の資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4580",
+    "name": "伊賀寺遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市下海印寺伊賀寺・下内田",
+    "lat": 34.92556,
+    "lng": 135.69361,
+    "copy": "関西最大級の縄文中〜後期集落と玉作工房跡",
+    "description": "小泉川左岸の関西最大級となる縄文時代中期〜後期の大規模集落・玉作り工房遺跡。石囲い炉をもつ大型竪穴住居、土壙墓・火葬墓、日本海側由来の碧玉原石・玉未製品が多数出土した。",
+    "era": "縄文時代中期〜後期",
+    "tags": [
+      "竪穴住居",
+      "装身具",
+      "土器"
+    ],
+    "url": "http://nagaokakyo-maibun.or.jp/information.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4581",
+    "name": "下海印寺遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市奥海印寺駿河田17-27周辺",
+    "lat": 34.92004,
+    "lng": 135.67782,
+    "copy": "小泉川段丘上の縄文中・後期集落関連遺跡",
+    "description": "小泉川流域の河岸段丘上に位置し、隣接する伊賀寺遺跡と一体的な縄文生活圏を形成。発掘調査で縄文時代中期〜後期の土坑・多数の縄文土器が出土している。",
+    "era": "縄文時代中期〜後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4582",
+    "name": "雲宮遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市神足雲宮・神足寺田",
+    "lat": 34.92311,
+    "lng": 135.70899,
+    "copy": "京都府内で希少な縄文晩期土偶が出土",
+    "description": "山城最古級の弥生環濠集落の下層から縄文時代の遺構・土器・石器が確認されており、京都府内でも出土例が極めて少ない縄文時代晩期の土偶が出土している。",
+    "era": "縄文時代晩期〜弥生時代",
+    "tags": [
+      "土偶",
+      "土器",
+      "石器"
+    ],
+    "url": "http://nagaokakyo-maibun.or.jp/information.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4583",
+    "name": "今里遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市今里1〜5丁目周辺",
+    "lat": 34.9333,
+    "lng": 135.6914,
+    "copy": "乙訓寺周辺から縄文晩期壺棺が出土した遺跡",
+    "description": "乙訓寺周辺に広がる長期複合遺跡。発掘調査で縄文時代晩期の壺棺（土器棺墓）や土坑・縄文土器が検出されている。",
+    "era": "縄文時代晩期〜中世",
+    "tags": [
+      "土器"
+    ],
+    "url": "http://nagaokakyo-maibun.or.jp/information.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4584",
+    "name": "開田遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市開田・調子周辺",
+    "lat": 34.9244,
+    "lng": 135.6975,
+    "copy": "長岡天神駅東側の縄文〜近世重層遺跡",
+    "description": "微高地および旧流路跡の発掘調査で縄文時代の土器・石器・ピット（柱穴）が検出されている重層遺跡。",
+    "era": "縄文時代〜近世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "http://nagaokakyo-maibun.or.jp/information.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4585",
+    "name": "神足遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市神足2-17周辺",
+    "lat": 34.92044,
+    "lng": 135.7018,
+    "copy": "JR長岡京駅南東の縄文〜中世大規模複合遺跡",
+    "description": "弥生拠点集落の下層・周辺調査で旧石器時代の打製石器とともに縄文土器が出土している大規模複合遺跡。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "http://nagaokakyo-maibun.or.jp/information.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4586",
+    "name": "西山田遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府長岡京市下海印寺西条・西山田",
+    "lat": 34.91783,
+    "lng": 135.6813,
+    "copy": "長岡京西部の縄文後期〜晩期土坑出土遺跡",
+    "description": "京都第二外環状道路関連等の発掘調査で、縄文時代後期〜晩期の土坑および縄文土器片が検出されている。",
+    "era": "縄文時代後期〜晩期（・奈良〜平安）",
+    "tags": [
+      "土器"
+    ],
+    "url": "http://nagaokakyo-maibun.or.jp/information.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「長岡京市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "421",
+        "name": "長岡京市埋蔵文化財センター",
+        "note": "長岡京市内の伊賀寺・雲宮遺跡等の資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4587",
+    "name": "松田遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府乙訓郡大山崎町円明寺松田",
+    "lat": 34.90689,
+    "lng": 135.69324,
+    "copy": "紀元前9世紀頃の縄文晩期深鉢が出土",
+    "description": "小泉川扇状地上に位置し、大山崎中学校再構築に伴う発掘調査で縄文時代晩期の深鉢（器高約34cm）や石器が出土。出土品は大山崎町歴史資料館で収蔵・展示されている。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "http://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/rekishi/rekishishiryokan/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「大山崎町歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4536",
+        "name": "大山崎町歴史資料館",
+        "note": "松田遺跡の縄文晩期深鉢等を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4588",
+    "name": "脇山遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府乙訓郡大山崎町円明寺脇山",
+    "lat": 34.9092,
+    "lng": 135.6875,
+    "copy": "大山崎町最古級の縄文中期土坑確認遺跡",
+    "description": "大山崎町北部に位置し、発掘調査で縄文時代中期の土坑が確認された長岡京造営以前の町内最古級の生活痕跡。",
+    "era": "縄文時代中期",
+    "tags": [
+      "土器"
+    ],
+    "url": "http://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/rekishi/rekishishiryokan/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「大山崎町歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4536",
+        "name": "大山崎町歴史資料館",
+        "note": "松田遺跡の縄文晩期深鉢等を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4589",
+    "name": "隼上り遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府宇治市菟道東隼上り・羽戸山周辺",
+    "lat": 34.9005,
+    "lng": 135.814,
+    "copy": "宇治川東岸丘陵の縄文早期押型文土器遺跡",
+    "description": "飛鳥・奈良時代の瓦窯跡で著名だが、丘陵部の包含層調査で縄文時代早期の押型文土器や石器が出土している。",
+    "era": "縄文時代早期（・飛鳥〜奈良）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.uji.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「宇治市歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "769",
+        "name": "宇治市歴史資料館",
+        "note": "寺界道遺跡など宇治市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4590",
+    "name": "佐山遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府久世郡久御山町佐古・佐山周辺",
+    "lat": 34.8835,
+    "lng": 135.751,
+    "copy": "旧巨椋池南辺の縄文晩期突帯文土器遺跡",
+    "description": "旧巨椋池南辺の沖積地に広がる複合遺跡。厚い堆積層下から縄文時代晩期の溝・突帯文土器が検出され、久御山町域の確かな縄文根拠となっている。",
+    "era": "縄文時代晩期〜中世",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4591",
+    "name": "涌出宮遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府木津川市山城町平尾里屋敷54周辺",
+    "lat": 34.77536,
+    "lng": 135.81733,
+    "copy": "南山城を代表する北白川下層式等出土遺跡",
+    "description": "式内社・和伎座天乃夫岐売神社（涌出宮）の境内周辺に広がる複合遺跡。縄文時代前期（北白川下層式土器等）・中期・晩期の土器・石器や竪穴住居跡が確認され、京都府立山城郷土資料館で展示されている。",
+    "era": "縄文時代前期・中期・晩期",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyoto-be.ne.jp/yamasiro-m/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4592",
+    "name": "例幣遺跡（恭仁宮跡下層・東外方）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府木津川市加茂町例幣出羽・岡崎出",
+    "lat": 34.76552,
+    "lng": 135.86147,
+    "copy": "恭仁宮跡下層の縄文前期石器工房・石棒遺跡",
+    "description": "国指定史跡・恭仁宮跡の東外方および下層から検出。縄文時代前期の石器工房とみられる竪穴建物跡、配石土坑、北白川下層Ⅱ式土器、サヌカイト剥片、石棒が出土した。",
+    "era": "縄文時代前期",
+    "tags": [
+      "竪穴住居",
+      "石棒",
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4593",
+    "name": "金ケ辻遺跡（恭仁宮跡北東外方）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府木津川市加茂町例幣（恭仁宮跡北東外方）",
+    "lat": 34.7685,
+    "lng": 135.8655,
+    "copy": "恭仁宮跡北東の深層から縄文晩期土器出土",
+    "description": "恭仁宮跡の北東外方にて、奈良時代遺物を含む堆積層の下層から縄文時代晩期の土器を含む遺物包含層が確認されている。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4594",
+    "name": "椿井遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府木津川市山城町椿井",
+    "lat": 34.76208,
+    "lng": 135.81729,
+    "copy": "木津川東岸段丘の縄文後期土坑墓出土遺跡",
+    "description": "椿井大塚山古墳周辺に広がる複合遺跡。発掘調査で縄文時代後期の土坑墓および縄文土器・石器が確認されている。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4595",
+    "name": "瓦谷遺跡（瓦谷古墳群下層）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府木津川市州見台1丁目",
+    "lat": 34.72016,
+    "lng": 135.81761,
+    "copy": "平城山丘陵末端の縄文土器棺墓出土遺跡",
+    "description": "関西文化学術研究都市建設に伴う発掘調査で、平城山丘陵末端から縄文時代の土器棺墓・縄文土器・石器が検出された。",
+    "era": "縄文時代（・古墳〜室町）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4596",
+    "name": "薪遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京田辺市薪",
+    "lat": 34.8218,
+    "lng": 135.7574,
+    "copy": "近畿最大級14.6kgの大型石棒が出土",
+    "description": "甘南備山北東麓に広がる大規模複合遺跡。縄文時代中期末の隅丸方形竪穴建物跡とともに、縄文後期前半の流路跡から重さ14.6kg・頭部2段笠をもつ近畿最大級の大型石棒が出土した。",
+    "era": "縄文時代中期末〜後期前半（複合）",
+    "tags": [
+      "石棒",
+      "竪穴住居",
+      "土器"
+    ],
+    "url": "https://www.city.kyotanabe.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4597",
+    "name": "山崎遺跡（山崎神社）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京田辺市三山木山崎107",
+    "lat": 34.79639,
+    "lng": 135.78327,
+    "copy": "京田辺市指定文化財の縄文中期石棒が伝わる",
+    "description": "山崎神社に伝わる縄文時代中期の石棒が京田辺市指定文化財（考古資料）に指定されているほか、異形石器も出土・伝世している。",
+    "era": "縄文時代中期〜後期",
+    "tags": [
+      "石棒",
+      "指定文化財",
+      "石器"
+    ],
+    "url": "https://www.city.kyotanabe.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「同志社大学歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "942",
+        "name": "同志社大学歴史資料館",
+        "note": "京田辺市周辺の考古資料を収蔵・展示"
+      },
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4598",
+    "name": "三山木遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京田辺市三山木",
+    "lat": 34.80156,
+    "lng": 135.78658,
+    "copy": "京田辺市南部の縄文晩期土器出土複合遺跡",
+    "description": "京田辺市南部の三山木地区に広がる複合遺跡で、南部エリアの調査から縄文時代晩期（約3,200〜2,400年前）の土器類が出土している。",
+    "era": "縄文時代晩期（・弥生〜中世）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.kyotanabe.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「同志社大学歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "942",
+        "name": "同志社大学歴史資料館",
+        "note": "京田辺市周辺の考古資料を収蔵・展示"
+      },
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4599",
+    "name": "椋ノ木遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府相楽郡精華町下狛椋ノ木97",
+    "lat": 34.77439,
+    "lng": 135.79939,
+    "copy": "翡翠製大珠が出土した木津川左岸縄文遺跡",
+    "description": "木津川左岸の自然堤防・後背湿地に立地。木津川上流浄化センター建設に伴う発掘調査で、下層から縄文時代後期〜晩期の土坑・縄文土器・石器および翡翠製大珠が出土した。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "装身具",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.seika.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4600",
+    "name": "下馬遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府相楽郡精華町下狛下馬・片山",
+    "lat": 34.77356,
+    "lng": 135.78692,
+    "copy": "鞍岡山裾部の縄文晩期土坑・石匙出土遺跡",
+    "description": "鞍岡山古墳群南東側の丘陵裾部に立地し、発掘調査で縄文時代晩期の土坑、縄文土器、石匙が出土している。",
+    "era": "縄文時代晩期（・奈良〜中世）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.seika.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4601",
+    "name": "大福寺遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府相楽郡精華町下狛大福寺・長芝",
+    "lat": 34.7765,
+    "lng": 135.7835,
+    "copy": "椋ノ木遺跡西方丘陵の縄文晩期石匙出土遺跡",
+    "description": "鞍岡山周辺の丘陵上に位置し、縄文時代晩期の石匙が出土。椋ノ木遺跡・下馬遺跡と一体の下狛地区縄文生活圏を示している。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.town.seika.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4602",
+    "name": "鳥休遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府綴喜郡井手町井手鳥休",
+    "lat": 34.80072,
+    "lng": 135.81236,
+    "copy": "船元Ⅱ式土器が採集された木津川東岸散布地",
+    "description": "木津川東岸・玉川流域の河岸段丘周辺に位置する散布地で、縄文時代前期〜中期初頭の船元Ⅱ式縄文土器および石鏃が採集されている。",
+    "era": "縄文時代前期〜中期初頭",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.ide.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4603",
+    "name": "宮垣内遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府綴喜郡宇治田原町奥山田宮垣内",
+    "lat": 34.85425,
+    "lng": 135.91755,
+    "copy": "宇治田原町最古・縄文草創期有舌尖頭器出土",
+    "description": "奥山田地区の丘陵上に位置し、宇治田原町内で確認されている最古の考古遺物となる縄文時代草創期のチャート製有舌尖頭器が出土している。",
+    "era": "縄文時代草創期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.town.ujitawara.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京都府立山城郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "419",
+        "name": "京都府立山城郷土資料館",
+        "note": "南山城地域の涌出宮・薪遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4604",
+    "name": "千代川遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市千代川町北渕田2-2・北ノ庄",
+    "lat": 35.05417,
+    "lng": 135.53156,
+    "copy": "亀岡盆地最大級の縄文中〜晩期複合遺跡",
+    "description": "東西約1.4km・南北約1.9kmに及ぶ亀岡盆地最大級の複合遺跡。特に北ノ庄地区等の発掘調査で縄文時代中期〜晩期の縄文土器がまとまって出土している。",
+    "era": "縄文時代中期〜晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4605",
+    "name": "余部遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市余部町",
+    "lat": 35.01612,
+    "lng": 135.56856,
+    "copy": "亀岡盆地初の縄文前期土器・石器共伴遺跡",
+    "description": "大堰川西岸の河岸段丘上に立地し、亀岡盆地内で初めて縄文時代前期の土器と石器が揃って出土した重要な複合遺跡。",
+    "era": "縄文時代前期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4606",
+    "name": "鹿谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市薭田野町鹿谷",
+    "lat": 35.02529,
+    "lng": 135.53077,
+    "copy": "隠岐産黒曜石の尖頭器が出土した亀岡の遺跡",
+    "description": "島根県隠岐産黒曜石製の木葉形尖頭器が出土し、縄文時代草創期〜早期の広域石材流通を示す重要資料として亀岡市文化資料館で常設展示されている。",
+    "era": "縄文時代草創期〜早期（複合）",
+    "tags": [
+      "黒曜石",
+      "石器"
+    ],
+    "url": "https://www.city.kameoka.kyoto.jp/soshiki/52/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4607",
+    "name": "蔵垣内遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市千歳町国分",
+    "lat": 35.04097,
+    "lng": 135.58396,
+    "copy": "丹波国分寺跡西隣の縄文早期押型文土器遺跡",
+    "description": "桂川左岸の低位段丘上、丹波国分寺跡の西側に隣接する複合遺跡で、発掘調査により縄文時代早期の押型文土器が出土している。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4608",
+    "name": "北金岐遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市大井町北金岐",
+    "lat": 35.03423,
+    "lng": 135.54339,
+    "copy": "亀岡盆地段丘上の縄文後期〜晩期複合遺跡",
+    "description": "亀岡盆地内の段丘上に位置し、発掘調査で縄文時代後期〜晩期の縄文土器などが出土している。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4609",
+    "name": "太田遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市薭田野町太田",
+    "lat": 35.025,
+    "lng": 135.54861,
+    "copy": "有舌尖頭器や縄文土器が出土した亀岡の遺跡",
+    "description": "弥生前期環濠集落として著名だが、複数次の発掘調査において包含層等から縄文土器および有舌尖頭器などの縄文石器が出土している。",
+    "era": "縄文時代草創期〜晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4610",
+    "name": "出雲遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市千歳町千歳・馬路町八反田",
+    "lat": 35.06278,
+    "lng": 135.56028,
+    "copy": "出雲大神宮周辺の縄文土器・磨製石斧遺跡",
+    "description": "大堰川左岸・出雲大神宮周辺に広がる複合遺跡。発掘調査報告書で包含層・遺構から縄文土器や磨製石斧などの出土が確認されている。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4611",
+    "name": "佐伯遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市薭田野町佐伯",
+    "lat": 35.0165,
+    "lng": 135.53759,
+    "copy": "自然流路から縄文中期土器が出土した遺跡",
+    "description": "亀岡中部地区の農地再編整備事業に伴う調査で、自然流路などから縄文時代中期の縄文土器片が出土している。",
+    "era": "縄文時代中期（・平安〜中世）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4612",
+    "name": "三日市遺跡（亀岡市）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府亀岡市河原林町河原尻",
+    "lat": 35.04302,
+    "lng": 135.57,
+    "copy": "河原林段丘の縄文自然流路・土器出土遺跡",
+    "description": "丹波国分寺関連瓦窯で知られる段丘上遺跡で、下層・周辺調査により縄文時代の自然流路や縄文土器・石器が確認されている。",
+    "era": "縄文時代（・奈良〜中世）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「亀岡市文化資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "766",
+        "name": "亀岡市文化資料館",
+        "note": "鹿谷・千代川遺跡など亀岡市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4613",
+    "name": "天若遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府南丹市日吉町天若",
+    "lat": 35.13407,
+    "lng": 135.52911,
+    "copy": "縄文後期の落とし穴32基が出土した狩猟遺跡",
+    "description": "日吉ダム建設に伴う発掘調査で、大堰川沿いの台地上から縄文時代後期の狩猟用落とし穴32基とともに縄文土器・石鏃・石斧が出土した口丹波を代表する狩猟遺跡。出土品は南丹市立文化博物館および南丹市日吉町郷土資料館で常設展示されている。",
+    "era": "縄文時代後期（〜奈良時代）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://nantan-museum.jp/hiyoshi/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「南丹市日吉町郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4540",
+        "name": "南丹市日吉町郷土資料館",
+        "note": "天若遺跡の縄文土器・石器を常設展示"
+      },
+      {
+        "id": "767",
+        "name": "南丹市立文化博物館",
+        "note": "天若・大谷口遺跡の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4614",
+    "name": "大谷口遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府南丹市八木町諸畑大谷口",
+    "lat": 35.10152,
+    "lng": 135.53332,
+    "copy": "諸木山麓の縄文後期土坑・土器出土遺跡",
+    "description": "大堰川左岸・諸木山山麓部に立地し、複数次の発掘調査で縄文時代後期の土坑・溝・縄文土器が検出されている。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「南丹市立文化博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "767",
+        "name": "南丹市立文化博物館",
+        "note": "天若・大谷口遺跡の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4615",
+    "name": "室橋遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府南丹市八木町室橋",
+    "lat": 35.10107,
+    "lng": 135.52761,
+    "copy": "メノウ製石鏃が出土した南丹市八木の遺跡",
+    "description": "八木町川東地区のほ場整備事業に伴う発掘調査で、縄文時代の遺物としてメノウ製石鏃が出土している。",
+    "era": "縄文時代（・弥生〜中世）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「南丹市立文化博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "767",
+        "name": "南丹市立文化博物館",
+        "note": "天若・大谷口遺跡の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4616",
+    "name": "上平屋遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府南丹市美山町上平屋",
+    "lat": 35.27546,
+    "lng": 135.58161,
+    "copy": "由良川上流・美山町の磨製石斧出土散布地",
+    "description": "由良川本流右岸の台地（教誓寺境内周辺）に位置し、古くから縄文〜弥生時代の磨製石斧等の石器出土が知られる美山町域の貴重な先史遺跡。",
+    "era": "縄文時代〜弥生時代",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.nantan-museum.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「南丹市立文化博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "767",
+        "name": "南丹市立文化博物館",
+        "note": "天若・大谷口遺跡の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4617",
+    "name": "塩谷古墳群（塩谷遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府船井郡京丹波町曽根塩谷",
+    "lat": 35.15598,
+    "lng": 135.41613,
+    "copy": "丹波高原から縄文草創期の有舌尖頭器が出土",
+    "description": "塩谷古墳群の発掘調査で古墳築造よりはるかに遡る縄文時代草創期のサヌカイト製有舌尖頭器が出土し、丹波高原丘陵部における草創期の人類活動が確認された。",
+    "era": "縄文時代草創期（・古墳時代）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.town.kyotamba.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4618",
+    "name": "深志野古墳群（深志野遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府船井郡京丹波町曽根深志野",
+    "lat": 35.1545,
+    "lng": 135.418,
+    "copy": "京丹波町曽根の包含層から縄文深鉢が出土",
+    "description": "塩谷古墳群の南東部に位置し、京都府埋蔵文化財調査研究センターの発掘調査で包含層中から縄文時代の深鉢形土器が検出されている。",
+    "era": "縄文時代（・古墳〜中世）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4619",
+    "name": "武者ヶ谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市字堀（武者ヶ谷）",
+    "lat": 35.28411,
+    "lng": 135.12831,
+    "copy": "国内唯一全形の先隆起線文土器が出土",
+    "description": "縄文時代草創期最古段階の「先隆起線文土器（刺突文小型丸底深鉢、器高8.2cm）」が出土した全国的重要遺跡。国内で唯一全形が分かる資料として京都府指定文化財に指定されている。",
+    "era": "縄文時代草創期（複合）",
+    "tags": [
+      "土器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.fukuchiyama.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4620",
+    "name": "三河宮ノ下遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市大江町三河宮ノ下・高畠",
+    "lat": 35.40981,
+    "lng": 135.19056,
+    "copy": "土偶・玦状耳飾が出土した由良川縄文集落",
+    "description": "由良川左岸自然堤防上の重要縄文集落遺跡。縄文時代後期・晩期の竪穴建物跡、石囲炉、配石遺構を検出し、縄文土器・石器のほか土偶、玦状耳飾、玉類、円錐形土製品が出土した。",
+    "era": "縄文時代前期〜晩期（複合）",
+    "tags": [
+      "土偶",
+      "竪穴住居",
+      "装身具"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4621",
+    "name": "半田遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市字半田",
+    "lat": 35.30253,
+    "lng": 135.09713,
+    "copy": "桑飼下式土器と多様な石器が出土した集落跡",
+    "description": "由良川流域の縄文時代後期を代表する集落遺跡。桑飼下式などの縄文土器のほか、打製石鎌、打製石斧、磨製石斧、敲石、石錘など多様な石器類が出土している。",
+    "era": "縄文時代後期（・古墳時代）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.fukuchiyama.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4622",
+    "name": "仲ノ段遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市大江町北有路",
+    "lat": 35.39303,
+    "lng": 135.17971,
+    "copy": "信州産黒曜石が出土した由良川左岸縄文遺跡",
+    "description": "第2・3次発掘調査により縄文時代前期〜後期の土器および石鏃・石錘、信州産黒曜石製石器などの包含層が確認されている。",
+    "era": "縄文時代前期〜後期（複合）",
+    "tags": [
+      "黒曜石",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4623",
+    "name": "奥野部遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市字奥野部",
+    "lat": 35.30928,
+    "lng": 135.09583,
+    "copy": "福知山盆地の縄文草創期有舌尖頭器遺跡",
+    "description": "和久川左岸の河岸段丘上から縄文時代草創期〜早期のサヌカイト製有舌尖頭器が出土した福知山盆地の草創期標識遺跡。",
+    "era": "縄文時代草創期〜早期（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.fukuchiyama.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4624",
+    "name": "荒堀遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市夜久野町大油子荒堀",
+    "lat": 35.33833,
+    "lng": 134.9553,
+    "copy": "夜久野・牧川流域の縄文早期〜晩期遺跡",
+    "description": "牧川流域に位置し、縄文時代早期から晩期にかけての縄文土器をはじめ石鏃や打製石斧などの石器が出土。夜久野地域の出土品は夜久野町化石・郷土資料館で展示されている。",
+    "era": "縄文時代早期〜晩期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.fukuchiyama.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「福知山市夜久野町化石・郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "943",
+        "name": "福知山市夜久野町化石・郷土資料館",
+        "note": "夜久野地域の縄文土器・石器を展示"
+      }
+    ]
+  },
+  {
+    "id": "4625",
+    "name": "稲泉遺跡（別当稲泉遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市夜久野町今西中・井田",
+    "lat": 35.3349,
+    "lng": 135.0048,
+    "copy": "夜久野・畑川流域の縄文土器包含層遺跡",
+    "description": "道路整備事業に伴う京都府埋蔵文化財調査研究センターの発掘調査により、縄文土器を含む包含層が検出されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「福知山市夜久野町化石・郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "943",
+        "name": "福知山市夜久野町化石・郷土資料館",
+        "note": "夜久野地域の縄文土器・石器を展示"
+      }
+    ]
+  },
+  {
+    "id": "4626",
+    "name": "観音寺遺跡（興・観音寺遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市字観音寺",
+    "lat": 35.30861,
+    "lng": 135.19167,
+    "copy": "由良川左岸自然堤防上の縄文〜中世複合遺跡",
+    "description": "由良川左岸の自然堤防上に立地する複合遺跡。弥生環濠集落の下層・包含層などから縄文時代の遺物が確認されている。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4627",
+    "name": "上野平遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市字石原（上野平）",
+    "lat": 35.2999,
+    "lng": 135.1787,
+    "copy": "河岸段丘上から縄文後期土器が出土した遺跡",
+    "description": "福知山市石原の河岸段丘上に立地し、発掘調査で縄文時代後期の縄文土器片や石器が出土している。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.fukuchiyama.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4628",
+    "name": "和久寺遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府福知山市字和久寺",
+    "lat": 35.3065,
+    "lng": 135.0852,
+    "copy": "チャート製有舌尖頭器が出土した複合遺跡",
+    "description": "弥生〜平安時代の集落・寺院関連遺跡として知られる一方、縄文時代草創期〜早期のチャート製有舌尖頭器が出土している。",
+    "era": "縄文時代草創期〜早期（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品は自治体教育委員会・京都府埋蔵文化財調査研究センター等で保管）"
+    }
+  },
+  {
+    "id": "4629",
+    "name": "青野遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府綾部市青野町西吉美前ほか",
+    "lat": 35.30757,
+    "lng": 135.25829,
+    "copy": "由良川流域・綾部代表の縄文〜平安複合遺跡",
+    "description": "弥生〜平安時代が主層だが、下層より縄文土器片や石鏃・石匙などの石器が出土しており、綾部市資料館で関連資料が保管・紹介されている。",
+    "era": "縄文時代〜平安時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.ayabe.lg.jp/0000002176.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「綾部市資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "768",
+        "name": "綾部市資料館",
+        "note": "西原・青野遺跡など綾部市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4630",
+    "name": "西原遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府綾部市西原町",
+    "lat": 35.31403,
+    "lng": 135.28942,
+    "copy": "綾部市資料館常設展示の有舌尖頭器出土遺跡",
+    "description": "縄文時代草創期〜早期の狩猟具である有舌尖頭器が出土し、綾部市資料館の常設展示「狩の時代」で公開されている。",
+    "era": "縄文時代草創期〜早期（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.ayabe.lg.jp/0000002176.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「綾部市資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "768",
+        "name": "綾部市資料館",
+        "note": "西原・青野遺跡など綾部市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4631",
+    "name": "絵熊遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府綾部市舘町絵熊",
+    "lat": 35.32536,
+    "lng": 135.21286,
+    "copy": "犀川左岸丘陵端部の縄文後期〜晩期遺跡",
+    "description": "弥生時代中期の方形周溝墓群の下層から、縄文時代後期・晩期の縄文土器片および石鏃が出土している。",
+    "era": "縄文時代後期・晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「綾部市資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "768",
+        "name": "綾部市資料館",
+        "note": "西原・青野遺跡など綾部市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4632",
+    "name": "味方遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府綾部市味方町",
+    "lat": 35.29213,
+    "lng": 135.26632,
+    "copy": "有舌尖頭器・石鏃が出土した由良川流域遺跡",
+    "description": "笠原神社周辺に広がる由良川流域の複合遺跡。発掘調査で縄文時代の有舌尖頭器・石鏃や縄文包含層が確認されている。",
+    "era": "縄文時代草創期〜（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.ayabe.lg.jp/0000002176.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「綾部市資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "768",
+        "name": "綾部市資料館",
+        "note": "西原・青野遺跡など綾部市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4633",
+    "name": "志高遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字志高",
+    "lat": 35.42972,
+    "lng": 135.24981,
+    "copy": "縄文前期深鉢や竪穴建物が出土した舞鶴遺跡",
+    "description": "由良川下流域左岸の自然堤防上に展開する複合遺跡。縄文時代早期末〜前期末の包含層から竪穴建物跡2基・炉跡6基や竹管文の深鉢形土器（舞鶴市指定文化財）・石製耳飾が出土している。",
+    "era": "縄文時代早期末〜前期末（複合）",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "指定文化財"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4634",
+    "name": "大川遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市大川232-2",
+    "lat": 35.44833,
+    "lng": 135.26333,
+    "copy": "由良川下流域に広がる縄文〜中世の大集落跡",
+    "description": "由良川改修に伴う調査で縄文時代の遺物包含層および縄文遺物が確認されている由良川下流域の複合遺跡。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4635",
+    "name": "女布遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市女布",
+    "lat": 35.42649,
+    "lng": 135.32187,
+    "copy": "約1万2千年前の有舌尖頭器が出土した遺跡",
+    "description": "中心部の下森神社周辺で表採・発掘により縄文時代草創期（約12,000年前）の有舌尖頭器および少量の土器・石器が確認されている。",
+    "era": "縄文時代草創期（・弥生〜中世）",
+    "tags": [
+      "石器",
+      "土器"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4636",
+    "name": "三浜遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字三浜",
+    "lat": 35.55636,
+    "lng": 135.39482,
+    "copy": "大浦半島東部・若狭湾に面した海辺縄文遺跡",
+    "description": "大浦半島東部の若狭湾に面して立地する縄文時代から続く海辺の集落遺跡で、隣接する三浜丸山古墳群でも縄文遺物が確認されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4637",
+    "name": "上佐波賀遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字佐波賀",
+    "lat": 35.50708,
+    "lng": 135.37111,
+    "copy": "舞鶴湾沿岸で縄文土器が出土した複合遺跡",
+    "description": "舞鶴湾沿岸に位置する複合遺跡で、発掘調査報告書にて縄文土器の出土が確認されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4638",
+    "name": "八雲遺跡（舞鶴市）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字丸田",
+    "lat": 35.46194,
+    "lng": 135.28056,
+    "copy": "由良川下流域自然堤防の縄文土器包含層遺跡",
+    "description": "由良川下流域の自然堤防上に位置する散布地・集落遺跡。発掘調査で縄文土器および縄文〜中世の遺物包含層が確認されている。",
+    "era": "縄文時代〜中世",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4639",
+    "name": "岡田由里遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府舞鶴市字岡田由里",
+    "lat": 35.43834,
+    "lng": 135.22465,
+    "copy": "瀬戸内・近畿系縄文土器が採集された遺跡",
+    "description": "由良川支流・岡田川合流点付近に位置し、縄文時代前期末〜後期初頭の大歳山式・彦崎式・中津式などの土器片および磨製石器が採集・報告されている。",
+    "era": "縄文時代前期末〜後期初頭",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.maizuru.kyoto.jp/kyouiku/0000012182.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "091",
+        "name": "舞鶴市郷土資料館（桑飼下遺跡・浦入遺跡）",
+        "note": "舞鶴市内の桑飼下・浦入・志高遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4640",
+    "name": "中野遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府宮津市中野533-1",
+    "lat": 35.58222,
+    "lng": 135.19028,
+    "copy": "宮津市最古級の縄文早期押型文土器出土遺跡",
+    "description": "天橋立北側付け根・阿蘇海北岸の府中地区に広がる複合遺跡。宮津市内最古級の縄文時代早期「押型文土器」が出土し、第4次調査でも縄文包含層が報告されている。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.miyazu.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（関連資料は「京都府立丹後郷土資料館（丹後天橋立ミュージアム）」※2024年7月〜長期リニューアル休館中 等で収蔵）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "877",
+        "name": "京都府立丹後郷土資料館（丹後天橋立ミュージアム）",
+        "note": "丹後地域の考古資料を収蔵（※2024年7月〜長期リニューアル休館中）"
+      }
+    ]
+  },
+  {
+    "id": "4641",
+    "name": "国分遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府宮津市国分",
+    "lat": 35.58006,
+    "lng": 135.18006,
+    "copy": "阿蘇海北岸の縄文早期〜前期流路・土器遺跡",
+    "description": "丹後国分寺跡周辺に広がる複合遺跡。宮津市公式資料にて縄文時代早期〜前期の流路および土器が確認され、市内最古級の縄文遺跡とされる。",
+    "era": "縄文時代早期〜前期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.miyazu.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（関連資料は「京都府立丹後郷土資料館（丹後天橋立ミュージアム）」※2024年7月〜長期リニューアル休館中 等で収蔵）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "877",
+        "name": "京都府立丹後郷土資料館（丹後天橋立ミュージアム）",
+        "note": "丹後地域の考古資料を収蔵（※2024年7月〜長期リニューアル休館中）"
+      }
+    ]
+  },
+  {
+    "id": "4642",
+    "name": "城ヶ谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府宮津市字脇（栗田地区）",
+    "lat": 35.53652,
+    "lng": 135.24302,
+    "copy": "栗田半島で縄文の石棒が採集された遺跡",
+    "description": "宮津市栗田地区・脇に位置し、宮津市公式資料にて縄文時代の祭祀具である石棒の採集が確認されている。",
+    "era": "縄文時代",
+    "tags": [
+      "石棒"
+    ],
+    "url": "https://www.city.miyazu.kyoto.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "info": "現地非公開（関連資料は「京都府立丹後郷土資料館（丹後天橋立ミュージアム）」※2024年7月〜長期リニューアル休館中 等で収蔵）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "877",
+        "name": "京都府立丹後郷土資料館（丹後天橋立ミュージアム）",
+        "note": "丹後地域の考古資料を収蔵（※2024年7月〜長期リニューアル休館中）"
+      }
+    ]
+  },
+  {
+    "id": "4643",
+    "name": "石田谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府与謝郡与謝野町弓木654-5",
+    "lat": 35.5525,
+    "lng": 135.13472,
+    "copy": "自然流路から縄文後期土器が出土した遺跡",
+    "description": "野田川大宮道路建設に伴う京都府埋文センターの発掘調査で、弥生後期〜中世の遺構のほか調査地内の自然流路から縄文時代後期頃の土器片が出土した。",
+    "era": "縄文時代後期（・弥生〜中世）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「与謝野町立古墳公園 はにわ資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4542",
+        "name": "与謝野町立古墳公園 はにわ資料館",
+        "note": "有熊・嗎岡遺跡など町内の縄文土器等を収蔵"
+      }
+    ]
+  },
+  {
+    "id": "4644",
+    "name": "有熊遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府与謝郡与謝野町加悦奥",
+    "lat": 35.50504,
+    "lng": 135.07455,
+    "copy": "加悦奥の縄文土器出土散布地・複合遺跡",
+    "description": "与謝野町加悦奥字有熊に位置する複合遺跡で、縄文土器が確認され与謝野町立古墳公園はにわ資料館に収蔵されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/tourist-facility/403/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「与謝野町立古墳公園 はにわ資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4542",
+        "name": "与謝野町立古墳公園 はにわ資料館",
+        "note": "有熊・嗎岡遺跡など町内の縄文土器等を収蔵"
+      }
+    ]
+  },
+  {
+    "id": "4645",
+    "name": "嗎岡遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府与謝郡与謝野町後野",
+    "lat": 35.49837,
+    "lng": 135.09005,
+    "copy": "与謝野町後野の縄文早期〜近世遺物包含地",
+    "description": "旧加悦町域の後野に広がる遺物包含地・散布地で、縄文時代早期などの縄文土器が確認され、出土資料が与謝野町立古墳公園はにわ資料館で紹介されている。",
+    "era": "縄文時代早期〜近世",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/tourist-facility/403/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「与謝野町立古墳公園 はにわ資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4542",
+        "name": "与謝野町立古墳公園 はにわ資料館",
+        "note": "有熊・嗎岡遺跡など町内の縄文土器等を収蔵"
+      }
+    ]
+  },
+  {
+    "id": "4646",
+    "name": "上野遺跡（京丹後市）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市丹後町上野452",
+    "lat": 35.75373,
+    "lng": 135.17112,
+    "copy": "縄文土器・石棒と府内最古級旧石器が出土",
+    "description": "宇川東岸の海岸段丘上に立地する複合遺跡。縄文土器や石棒などの石器が出土しているほか、約3万6千年前の京都府内最古級の後期旧石器群も検出された。",
+    "era": "縄文時代〜平安時代（・後期旧石器）",
+    "tags": [
+      "石棒",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4647",
+    "name": "松ヶ崎遺跡（京丹後市）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市網野町木津（小字松ヶ崎）",
+    "lat": 35.65077,
+    "lng": 134.97316,
+    "copy": "日本最古級の縄文前期初頭「石斧の柄」出土",
+    "description": "地表下約1.8mの黒色粘質土層から縄文時代前期初頭（約7,000年前）の炉跡や貝殻文土器、クリ半栽培の痕跡、魚骨・獣骨とともに、日本最古級の「石斧の柄」が出土した全国的に著名な遺跡。",
+    "era": "縄文時代前期初頭（・弥生〜奈良）",
+    "tags": [
+      "木製品",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4648",
+    "name": "宮ノ下遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市網野町小浜（離湖周辺）",
+    "lat": 35.68939,
+    "lng": 135.0352,
+    "copy": "約7〜8千年前の押型文・条痕文土器が出土",
+    "description": "1957年に同志社大学により発掘調査された丹後初期の学術調査遺跡。約7,000〜8,000年前の縄文時代早期の楕円押型文土器・条痕文深鉢が出土している。",
+    "era": "縄文時代早期末〜前期初頭",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4649",
+    "name": "琴引浜遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市網野町掛津（琴引浜背後砂丘）",
+    "lat": 35.7014,
+    "lng": 135.04592,
+    "copy": "名勝・琴引浜の背後砂丘に広がる縄文包含地",
+    "description": "国指定名勝・天然記念物の琴引浜背後砂丘に位置する包含地で、縄文土器・弥生土器の出土が文化財総覧WebGISに登録されている。",
+    "era": "縄文時代・弥生時代",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4650",
+    "name": "浦明遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市久美浜町浦明大薮ほか",
+    "lat": 35.62611,
+    "lng": 134.92561,
+    "copy": "縄文晩期と弥生前期が共伴する久美浜砂丘遺跡",
+    "description": "久美浜湾東岸の古砂丘上に立地。発掘調査で縄文時代晩期の土器が出土し、丹後地方における縄文晩期から弥生前期への移行期を示す重要遺跡として知られる。",
+    "era": "縄文時代晩期〜中世",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4651",
+    "name": "裏陰遺跡（裏蔭遺跡）",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市大宮町奥大野",
+    "lat": 35.56528,
+    "lng": 135.08879,
+    "copy": "丹後内陸部での縄文集落展開を証明した遺跡",
+    "description": "常吉川南岸の扇状地に立地。1978年の発掘調査で縄文時代早期後半〜前期・後期前半の土器や石鏃・石皿・磨石が出土し、丹後半島内陸河川流域での縄文集落展開を証明した。",
+    "era": "縄文時代早期後半〜後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4652",
+    "name": "奥大野遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市大宮町奥大野",
+    "lat": 35.5734,
+    "lng": 135.0826,
+    "copy": "縄文早期土器と石器が出土した大宮の複合遺跡",
+    "description": "丘陵裾・平地の複合集落遺跡で、1995年度発掘調査報告にて縄文時代早期の土器および石鏃・打製石斧等の石器出土が確認されている。",
+    "era": "縄文時代早期（・弥生〜近世）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/54165",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4653",
+    "name": "松山遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市大宮町森本",
+    "lat": 35.58254,
+    "lng": 135.13037,
+    "copy": "竹野川左岸段丘の縄文晩期〜中世複合遺跡",
+    "description": "竹野川左岸段丘上に広がる複合遺跡。複数次の発掘調査で縄文時代晩期などの縄文土器および石鏃・石斧・石錘などの石器が確認されている。",
+    "era": "縄文時代晩期〜中世",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kyotofu-maibun.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4654",
+    "name": "枯木谷遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市大宮町奥大野（字枯木谷）",
+    "lat": 35.57306,
+    "lng": 135.09028,
+    "copy": "奥大野丘陵縁辺の縄文〜奈良時代複合遺跡",
+    "description": "大宮町奥大野の丘陵縁辺部・河川周辺に立地する複合遺跡で、京都府埋文センターの調査概報にて縄文時代の遺物出土が確認されている。",
+    "era": "縄文時代〜奈良時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/54070",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4655",
+    "name": "七尾遺跡",
+    "prefecture": "京都府",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "京都府京丹後市峰山町荒山（小字七尾）",
+    "lat": 35.62037,
+    "lng": 135.08642,
+    "copy": "竹野川中流域の標高52m丘陵上縄文遺跡",
+    "description": "竹野川中流域左岸の標高約52m丘陵上に位置する縄文時代の遺跡として、旧峰山町教育委員会の発掘調査報告書に記録されている。",
+    "era": "縄文時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://kyotango-rekishibunka.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「京丹後市立丹後古代の里資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "420",
+        "name": "京丹後市立丹後古代の里資料館",
+        "note": "京丹後市内の平遺跡・浜詰遺跡等の縄文資料を展示"
+      }
+    ]
   }
 ]
