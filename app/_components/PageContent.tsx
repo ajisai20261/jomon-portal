@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, useMemo, useEffect, useRef } from "react";
+import { Fragment, useState, useMemo, useEffect, useRef } from "react";
 import { FACILITY_TYPE_META, FACILITY_TYPE_ORDER, getFacilityTypeMeta, type FacilityType } from "@/app/data/facilityTypes";
 import {
   clearBrowseContext,
@@ -287,7 +287,9 @@ export default function PageContent({
   }, [facilitiesData]);
 
   const areaSelectValue = selectedPrefecture
-    ? `pref:${selectedPrefecture}`
+    ? selectedPrefecture === "北海道"
+      ? "region:Hokkaido"
+      : `pref:${selectedPrefecture}`
     : selectedRegion
       ? `region:${selectedRegion}`
       : "";
@@ -640,14 +642,17 @@ export default function PageContent({
                         (a, b) => b[1] - a[1]
                       );
                       return (
-                        <optgroup key={key} label={`${label}（${count}件）`}>
-                          <option value={`region:${key}`}>{label}すべて（{count}件）</option>
-                          {prefs.map(([pref, pCount]) => (
-                            <option key={pref} value={`pref:${pref}`}>
-                              　{pref}（{pCount}件）
-                            </option>
-                          ))}
-                        </optgroup>
+                        <Fragment key={key}>
+                          <option value={`region:${key}`}>
+                            {label}（{count}件）
+                          </option>
+                          {prefs.length > 1 &&
+                            prefs.map(([pref, pCount]) => (
+                              <option key={pref} value={`pref:${pref}`}>
+                                　{pref}（{pCount}件）
+                              </option>
+                            ))}
+                        </Fragment>
                       );
                     })}
                   </select>
