@@ -5,12 +5,23 @@
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taDRBcWRRYVJXcXNtMjdhaFVPaFcxLXk3eE9BTFVsQnBxbXFBWWV0LV9DNTI2NGtYc1FhaXBMbXhFWVNWdzZJazB1anVxM0JxNHJmZ29R0gFbQVVfeXFMTlB6S2lvS2J3dXVtTVpvcUltbVhxdEdKWVlBSHZxZV9yYnNyeldpNC1mQU9KelhST2FoeFhMLVdwd3NDMEVZb1lwNXBSR0tKQ0NVLUNwMV9Ic0FzNA?oc=5",
     "source_name": "ウォーカープラス",
-    "published_at": "2026-12-30",
+    "published_at": "2027-01-01",
     "category": "文化財・指定",
     "prefecture": "東京都",
     "region": "Kanto",
     "facility_id": "333",
     "facility_name": "國學院大學博物館"
+  },
+  {
+    "id": "news-fb7d732a540f",
+    "title": "北海道・北東北の縄文遺跡群 世界遺産登録５周年記念 東京フォーラムを開催します！ [青森県]",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91aDRBVGlZQXRDLUNyREItbF9ELTBzTDVUZ1RPQ3hCSUVjRVFCdTNrTlE3T0RrZVNTWC14RjY3bEFZUE1UZ1lzc2MwYw?oc=5",
+    "source_name": "47NEWS",
+    "published_at": "2027-01-01",
+    "category": "文化財・指定",
+    "prefecture": "北海道",
+    "region": "Hokkaido"
   },
   {
     "id": "news-422b01d709d9",
@@ -165,6 +176,15 @@
     "category": "研究・分析",
     "prefecture": "北海道",
     "region": "Hokkaido"
+  },
+  {
+    "id": "news-a8cad1f197ef",
+    "title": "縄文人は納豆を食べたか？ −縄文時代の納豆系発酵食品の可能性を探る−",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVYlBpU0ZVVjVjTWZEZkNkVjZYS2xXY2dGNHdZaGFUOU1hb3lTSmJTWWp3OUVFaTR0TncwSmNBQ2ZqZXpveEVFMmNIb01JU3FKaVpIMw?oc=5",
+    "source_name": "帝京大学",
+    "published_at": "2026-12-19",
+    "category": "トピック"
   },
   {
     "id": "news-4dbef789e997",
@@ -1007,6 +1027,15 @@
     "facility_name": "特別史跡 加曽利貝塚"
   },
   {
+    "id": "news-20e3530df435",
+    "title": "【相模原市南区】勝坂遺跡で縄文時代にタイムスリップ 11月８日 見て、作って、味わうまつり",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZekYzQmtweFpScGdXRW1LYjdGMWxjMkpfMmFGM3BhcEVkUnhJWmRZTlVsb0V1ekttb3otRGF4d0NfUDNqb3lHUnNQTVlObjQ3Y3BtS1lNVDlEVzhISVYyQlVPTDI?oc=5",
+    "source_name": "タウンニュース",
+    "published_at": "2026-10-23",
+    "category": "トピック"
+  },
+  {
     "id": "news-1bec67ac41d2",
     "title": "縄文透かし彫りの土製耳飾り発見 埼玉の貝塚、地域間交流存在か",
     "summary": "",
@@ -1156,7 +1185,7 @@
   },
   {
     "id": "news-46c6b9c7a39a",
-    "title": "愛子さま 青森・八戸市で国宝\"合掌土偶\"を鑑賞 「時を経て見せていただけてありがたいです」 父・天皇陛下の感動した話を事前に聞き（2026年10月12日掲載）｜日テレNEWS NNN",
+    "title": "愛子さま 青森・八戸市で国宝\"合掌土偶\"を鑑賞 「時を経て見せていただけてありがたいです」 父・天皇陛下の感動した話を事前に聞き（2026年10月12日掲載）",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81YmM5Sk0xMWcyb2xLLTlsY1NTRTFEdDRrejJTREFJVC1VVXZId1dEend3LUl1ajBKNzQ1OE4wcWZVVHFUYWxMU2lOcUR1SDJTOC1WMWp1dGpTZXpGWllPbERFTkZ2clVYOS04ZlYzdS00SEdVNUp1ZUFFYWI?oc=5",
     "source_name": "日テレNEWS NNN",
@@ -1607,36 +1636,5 @@
     "source_name": "金沢大学",
     "published_at": "2026-09-09",
     "category": "研究・分析"
-  },
-  {
-    "id": "news-a69f1fbed237",
-    "title": "北上川上流域の縄文時代早期土器",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCQ1RSTC1wWDJRNG10b0FvaTlrZUlVdU9ndlNvMVRydDItaXZXd3NuWWV2NElEUHkzYzFLMGpBcnEzTkNPS3ZYcWpwNmVHUQ?oc=5",
-    "source_name": "アイエム［インターネットミュージアム］",
-    "published_at": "2026-09-09",
-    "category": "トピック",
-    "prefecture": "福島県",
-    "region": "Tohoku",
-    "facility_id": "2104",
-    "facility_name": "とみおかアーカイブ・ミュージアム"
-  },
-  {
-    "id": "news-00ba31c5721c",
-    "title": "馬高縄文館9月・10 月のイベント",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVSDFnZElrbUZmSnU0Q043b1c4VnJ5VkpOSk1BVzNFUEpTbEZXYmlfRjhBazk5ZUl0TElCdDkwdUdSaUpBcV9PMy1OeHZjY2NBTW9nQUcweENVWVFkZXdKSi1PVjNFXzg1ak8w?oc=5",
-    "source_name": "長岡市",
-    "published_at": "2026-09-07",
-    "category": "トピック"
-  },
-  {
-    "id": "news-0bc331c96e1a",
-    "title": "特別展の魅力、深く味わって 世界遺産登録「北の縄文とアジア」の図録発売中",
-    "summary": "",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkanh4d1d0N2l0dWFQTlB5VV8wRUxyb0d1Zi1nczYwVEdJMUw3MTROdHpvMHdOQWtsbnBTZVpoSGlxX1N2UTQ2TE1mSUVpSXdzOE11d1JaeUczOVZYUDd3WWJadjh5WUk?oc=5",
-    "source_name": "デーリー東北",
-    "published_at": "2026-09-05",
-    "category": "文化財・指定"
   }
 ]

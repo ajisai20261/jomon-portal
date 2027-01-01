@@ -35,15 +35,50 @@
       "title": "平地区 お店の催し 2027.01.02(土)～01.03(日) ラトブ初売りイベント2027 2027年 ラトブ初売り開催！ 1月2日(土) 朝10:00スタート✨ 新",
       "reason": "縄文時代と無関係",
       "blocked_at": "2026-12-30"
+    },
+    "https://www.rekihaku.otsu.shiga.jp/event/minikikaku.html#MINIKIKAKU194": {
+      "id": "evt-web-b69863d6f0b7",
+      "title": "第194回ミニ企画展 穴太遺跡",
+      "reason": "開催期間が過去のため",
+      "blocked_at": "2027-01-01"
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JckpMbjc5cHRKWE95bTJiSWVJem1vbS1WeTF1ZGlTeVdQTU10SjJ6djhiRDZkS1pQVjMzaTJxTWIzUTUyVWI0ckhpSk5pdkJwQVJaUmFxWktPcC1CWVE?oc=5": {
+      "id": "evt-rss-92956115f27e",
+      "title": "竪穴建物や平地式建物…弥生時代後期の遺構を見るチャンス！新潟県柏崎市「丘江遺跡」9月14日現地説明会",
+      "reason": "弥生時代のため除外",
+      "blocked_at": "2027-01-01"
+    },
+    "https://www.instagram.com/p/DRE7gEykwgS/": {
+      "id": "evt-web-c66a387e2b40",
+      "title": "《時の駅第３講座開催》 11月8日（土）「高森町堂垣外遺跡の発掘調査から」講師：資料館主事 竹内 稔",
+      "reason": "開催期間が過去のため",
+      "blocked_at": "2027-01-01"
+    },
+    "https://www.city.chino.lg.jp/site/togariishi/1784.html": {
+      "id": "evt-web-d8f769836305",
+      "title": "縄文文化大学講座",
+      "reason": "開催日が過去のため",
+      "blocked_at": "2027-01-01"
+    },
+    "https://www.pref.mie.lg.jp/maibun/hp/50960001475.htm": {
+      "id": "evt-web-6669d3990ced",
+      "title": "大藪遺跡(伊勢市磯町)で現地説明会を開催します(12月10日",
+      "reason": "開催日が過去のため",
+      "blocked_at": "2027-01-01"
     }
   },
   "ids": [
+    "evt-rss-92956115f27e",
     "evt-rss-92eaba91d6a5",
     "evt-web-29f06b3ce728",
+    "evt-web-6669d3990ced",
     "evt-web-737ad81380cf",
     "evt-web-78640e5d9d82",
     "evt-web-91e4a5734fbb",
+    "evt-web-b69863d6f0b7",
+    "evt-web-c66a387e2b40",
     "evt-web-c90dbbd5f96c",
+    "evt-web-d8f769836305",
     "evt-web-ef72549d9eee"
   ]
 }
