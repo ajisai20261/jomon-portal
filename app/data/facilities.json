@@ -150919,5 +150919,5235 @@
         "note": "北仰西海道遺跡の土器棺など高島市の縄文資料を展示"
       }
     ]
+  },
+  {
+    "id": "4780",
+    "name": "佃遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市浦字佃",
+    "lat": 34.54022,
+    "lng": 134.98764,
+    "copy": "西日本最大級！土偶と木道が出た縄文大集落",
+    "description": "浦川北岸の扇状地と低湿地に営まれた西日本最大級の縄文集落。後期を中心に平地式掘立柱建物跡、ドングリ貯蔵穴、丸木舟転用木道、土壙墓や埋設土器を検出。土偶や石棒・石剣・石刀、犬やイルカの骨が出土し、出土品589点が兵庫県指定重要有形文化財。",
+    "era": "縄文時代早期末〜晩期",
+    "tags": [
+      "指定文化財",
+      "土偶",
+      "石棒"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/67448",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/hyogo_4780_tsukuda_village.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4781",
+    "name": "福本遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "兵庫県神崎郡神河町福本",
+    "lat": 35.0529,
+    "lng": 134.767,
+    "copy": "播磨最古級の押型文土器と復元住居の史跡",
+    "description": "昭和27年（1952年）の発見を契機に播磨地方最古級の縄文時代早期遺跡として知られる兵庫県指定史跡。山形文や楕円文を施した「福本式」押型文土器が出土し、地域の標識土器となっている。現地には茅葺きの復元竪穴住居や解説パネルを備えた福本遺跡ガイダンス施設が整備されている。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "土器",
+      "竪穴住居",
+      "指定文化財"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/48957",
+    "hours": "見学自由（屋外復元住居・ガイダンス施設）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/hyogo_4781_fukumoto_park.png",
+    "access": {
+      "rank": "C",
+      "train": "JR播但線「新野駅」または「寺前駅」から車・タクシー利用",
+      "car": "播但連絡道路「神崎南ランプ」から国道312号経由（道幅狭小箇所あり）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4782",
+    "name": "日笠山貝塚",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県高砂市曽根町1784-1付近（日笠山北麓）",
+    "lat": 34.77865,
+    "lng": 134.76951,
+    "copy": "播磨灘沿岸に遺る屈葬人骨出土の貝塚",
+    "description": "日笠山北麓の標高2〜4m斜面に立地する、兵庫県南部で数少ない縄文時代の貝塚（高砂市ふるさと文化財）。昭和30年代および近年の再発掘調査でハマグリ等の貝層、前期〜晩期の縄文土器、石器、魚骨・獣骨に加え、晩期の屈葬成人男性人骨1体が出土。現地に竜山石製標柱と案内板がある。",
+    "era": "縄文時代前期〜晩期",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.takasago.lg.jp/",
+    "hours": "見学自由（屋外標柱・案内板）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/hyogo_4782_hikasayama_mound.png",
+    "access": {
+      "rank": "A",
+      "train": "山陽電鉄本線「山陽曽根駅」徒歩約15分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4783",
+    "name": "別宮家野遺跡（別宮家野遺跡公園）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "兵庫県養父市別宮字家野1173-5",
+    "lat": 35.38806,
+    "lng": 134.56194,
+    "copy": "標高約690m・県内最古級の縄文早期村",
+    "description": "東鉢伏高原の標高約690mに位置する兵庫県指定史跡（1972年指定）。約9,000〜1万年前の縄文時代早期前半の平地式住居跡や炉跡・貯蔵穴が確認され、特殊菱形文・山形文・格子目文などの押型文土器や磨石・叩石が多量に出土した。現地は遺跡公園として整備され標柱・解説板が建つ。",
+    "era": "縄文時代早期",
+    "tags": [
+      "指定文化財",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.yabu.hyogo.jp/",
+    "hours": "見学自由（冬季積雪注意）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/hyogo_4783_betsuguyano_highland.png",
+    "access": {
+      "rank": "C",
+      "bus": "JR山陰本線「八鹿駅」から全但バス「出合バスターミナル」経由ふれあいバス「別宮」下車",
+      "car": "北近畿豊岡自動車道「養父IC」または「八鹿氷ノ山IC」から約35分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4799",
+        "name": "養父市文化財展示室",
+        "note": "別宮家野・小路頃才ノ木など養父市の考古資料を展示"
+      },
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4784",
+    "name": "元住吉山遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県神戸市西区押部谷町細田1323（可美真手命神社境内）",
+    "lat": 34.74556,
+    "lng": 135.0175,
+    "copy": "元住吉山式土器を生んだ縄文後期の標式遺跡",
+    "description": "明石川流域の丘陵上に位置し、1928年に直良信夫らの調査で発見された西日本の縄文時代後期後半を代表する標式遺跡。出土土器は「元住吉山式土器」の基準資料として編年研究の指標となっている。山上の可美真手命神社参道入口に標柱、境内に遺跡の経緯を記す由緒解説板がある。",
+    "era": "縄文時代後期・晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/10686",
+    "hours": "見学自由（神社境内）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/hyogo_4784_motosumiyoshi_pottery.png",
+    "access": {
+      "rank": "B",
+      "bus": "神戸市営地下鉄「西神中央駅」から神姫バス「住吉前」下車徒歩約2分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ],
+    "isStar": true
+  },
+  {
+    "id": "4785",
+    "name": "伊丹市埋蔵文化財センター",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "maibun",
+    "address": "兵庫県伊丹市桑津3-1-36",
+    "lat": 34.78276,
+    "lng": 135.43319,
+    "copy": "伊丹の縄文・弥生の発掘成果を展示する拠点",
+    "description": "伊丹市内の埋蔵文化財の調査・整理拠点であり、1階に一般公開の展示室を備える。猪名川流域の口酒井遺跡など市内各地から出土した縄文時代晩期の土器や石器、発掘調査の成果を紹介している。市立伊丹ミュージアムとあわせて伊丹の原始・古代を学べる施設。",
+    "era": "縄文時代〜近世（通史）",
+    "tags": [
+      "入館無料",
+      "平日のみ",
+      "土器"
+    ],
+    "url": "https://www.city.itami.lg.jp/",
+    "hours": "平日 9:30〜16:30",
+    "closed": "土曜・日曜・祝日・年末年始（12/29〜1/3）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR宝塚線「伊丹駅」から伊丹市バス「桑津」下車すぐ"
+    }
+  },
+  {
+    "id": "4786",
+    "name": "西宮市立郷土資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県西宮市川添町15-26（西宮市教育文化センター内）",
+    "lat": 34.7318,
+    "lng": 135.3316,
+    "copy": "西宮の原始から近代までを辿る郷土資料館",
+    "description": "西宮市教育文化センター内に設けられた市立資料館。原始から近代に至る西宮の歴史と民俗を常設展示で紹介しており、六甲山麓や甲山周辺など市内で確認された縄文時代の石器をはじめとする考古資料や、企画展・体験学習を通じて地域の歴史を学べる。",
+    "era": "縄文時代〜近代（通史）",
+    "tags": [
+      "入館無料",
+      "駅チカ",
+      "石器"
+    ],
+    "url": "https://www.nishi.or.jp/access/hakubutsukan/kyodoshirokan/kyodoshiryokan.html",
+    "hours": "10:00〜17:00（入館は16:30まで）",
+    "closed": "月曜・年末年始（12/29〜1/4）・展示替休館",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "S",
+      "train": "阪神本線「香櫨園駅」徒歩約6分"
+    }
+  },
+  {
+    "id": "4787",
+    "name": "三田ふるさと学習館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県三田市屋敷町7-33",
+    "lat": 34.8877,
+    "lng": 135.2255,
+    "copy": "大藪遺跡など三田の縄文土器・石器を展示",
+    "description": "旧九鬼家住宅資料館に隣接する郷土学習施設。閉館した旧歴史資料収蔵センターに代わり三田市の考古資料公開を担う。常設展示では大藪遺跡や桑原遺跡など市内出土の縄文土器・石器や民具を公開し、武庫川上流域の歴史を伝える。",
+    "era": "縄文時代〜近現代（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.sanda.lg.jp/",
+    "hours": "10:00〜17:00",
+    "closed": "月曜（祝日の場合は翌平日）・年末年始（12/28〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "JR宝塚線・神戸電鉄「三田駅」徒歩約15分"
+    }
+  },
+  {
+    "id": "4788",
+    "name": "みき歴史資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県三木市上の丸町4-5",
+    "lat": 34.79863,
+    "lng": 134.98676,
+    "copy": "三木城二の丸跡で学ぶ原始からの歴史",
+    "description": "三木城二の丸跡に建つ市立資料館。常設展示室では、三木市内の発掘調査で出土した縄文時代の土器や石器をはじめ、古代から現代に至る地域の歴史資料を公開している。戸田遺跡など市域の縄文文化の足跡をたどれる拠点施設である。",
+    "era": "縄文時代草創期〜晩期（通史）",
+    "tags": [
+      "入館無料",
+      "駅チカ",
+      "土器"
+    ],
+    "url": "https://www.city.miki.lg.jp/soshiki/59/",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "月曜（祝日の場合は開館）・祝日の翌日（土日開館）・年末年始（12/28〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "S",
+      "train": "神戸電鉄粟生線「三木上の丸駅」徒歩約5分"
+    }
+  },
+  {
+    "id": "4789",
+    "name": "西脇市郷土資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県西脇市西脇790-14（播磨内陸生活文化総合センター2階）",
+    "lat": 34.99042,
+    "lng": 134.97062,
+    "copy": "加古川上流の縄文土器に触れる資料館",
+    "description": "生活文化総合センター「ドウジアム」2階にある市立資料館。常設展「先人の遺したもの」では、楠丘遺跡やハゼノ木遺跡など市内で出土した縄文時代の土器・石器をはじめ古代の考古資料を展示し、「土器をさわってみよう」コーナーも備える。",
+    "era": "縄文時代早期〜晩期（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.nishiwaki.lg.jp/",
+    "hours": "10:00〜18:00（入館は17:00まで）",
+    "closed": "月曜（祝日の場合は翌平日）・年末年始（12/29〜1/3）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR加古川線「西脇市駅」から神姫バス「中央広場」下車徒歩約10分"
+    }
+  },
+  {
+    "id": "4790",
+    "name": "多可町那珂ふれあい館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県多可郡多可町中区東山539-3",
+    "lat": 35.0757,
+    "lng": 134.91588,
+    "copy": "杉原川流域の縄文資料と古代体験の館",
+    "description": "東山古墳群に隣接し、多可町内各地から出土した考古資料を展示・研究する施設。杉原川流域の縄文時代から古墳時代にかけての出土品を通して地域のあゆみを紹介しており、勾玉づくりや土器づくりなどの古代体験学習（有料）も実施している。",
+    "era": "縄文時代早期〜晩期（通史）",
+    "tags": [
+      "入館無料",
+      "体験可",
+      "土器"
+    ],
+    "url": "https://www.town.taka.lg.jp/",
+    "hours": "9:00〜17:00",
+    "closed": "月曜・火曜（第3日曜の週は第3日曜と翌月曜）・祝日・年末年始",
+    "fee": "無料（体験有料）",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR加古川線「西脇市駅」から神姫バス「多可高校口」下車徒歩約10〜15分"
+    }
+  },
+  {
+    "id": "4791",
+    "name": "福崎町立神崎郡歴史民俗資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県神崎郡福崎町西田原1038-12",
+    "lat": 34.95801,
+    "lng": 134.76474,
+    "copy": "明治の旧郡役所で学ぶ市川流域の原始古代",
+    "description": "明治19年建築の旧神東・神西郡役所（兵庫県指定重要有形文化財）を移築復元した歴史民俗資料館。常設展示では福崎町の原始・古代から近現代にいたる歴史資料や民俗資料を紹介しており、町内遺跡から出土した縄文時代の土器・石器類など市川中流域の歩みを無料で学べる。",
+    "era": "縄文時代〜近現代（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.fukusaki.hyogo.jp/",
+    "hours": "9:00〜16:30（入館は16:00まで）",
+    "closed": "月曜（祝日の場合は開館）・祝日の翌日（土日開館）・年末年始（12/28〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR播但線「福崎駅」から神姫バス「田尻」下車徒歩約5分（駅から徒歩約25分）"
+    }
+  },
+  {
+    "id": "4792",
+    "name": "上郡町郷土資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県赤穂郡上郡町上郡500-5（上郡町役場第3庁舎2階）",
+    "lat": 34.87609,
+    "lng": 134.36257,
+    "copy": "千種川流域の縄文遺物を伝える上郡の資料館",
+    "description": "上郡町内の発掘調査で出土した考古資料や歴史・民俗資料を常設展示する町立資料館。町内で確認された西田遺跡（縄文中期末）など千種川流域の縄文土器や石器をはじめ、原始・古代から中世赤松氏に至る地域の歩みを学べる。",
+    "era": "縄文時代〜近現代（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://kamigori-town-museum.jp/",
+    "hours": "平日 9:00〜17:00／土日祝 9:00〜16:00（入館は閉館30分前まで）",
+    "closed": "月曜（祝日の場合は翌平日）・年末年始（12/28〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "JR山陽本線「上郡駅」徒歩約15〜20分"
+    }
+  },
+  {
+    "id": "4793",
+    "name": "相生市立歴史民俗資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県相生市那波南本町11-1",
+    "lat": 34.80556,
+    "lng": 134.46504,
+    "copy": "相生湾の歩みを縄文土器から辿る資料館",
+    "description": "相生市立図書館に隣接する市立資料館。2階常設展示の古代展示コーナーでは、相生市内で出土・採集された縄文〜弥生時代の土器や石器、古墳時代の出土品を公開している。中世の荘園「矢野荘」や近代造船業の資料とあわせ、相生地域の通史を無料で学べる。",
+    "era": "縄文時代〜近現代（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.aioi-city-lib.com/",
+    "hours": "10:30〜14:30（特別展期間中の土日祝は10:30〜17:00）",
+    "closed": "月曜（祝日の場合は翌平日）・年末年始（12/29〜1/3）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "JR山陽本線「相生駅」徒歩約20分",
+      "car": "山陽道「龍野西IC」から約10分"
+    }
+  },
+  {
+    "id": "4794",
+    "name": "たつの市立龍野歴史文化資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県たつの市龍野町上霞城128-3",
+    "lat": 34.86854,
+    "lng": 134.54626,
+    "copy": "原始の龍野から城下町までを巡る資料館",
+    "description": "龍野城跡の一角に建つ城郭風の市立資料館。常設展「原始時代の龍野」コーナーで揖保川流域から出土した縄文時代を含む原始・古代の土器や石器を紹介し、近世龍野藩に至る地域の歴史文化を体系的に展示している。",
+    "era": "縄文時代〜近世（通史）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.tatsuno.lg.jp/",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "月曜（祝日の場合は翌日）・祝日の翌日（土日の場合は火曜）・展示替期間・年末年始（12/27〜1/4）",
+    "fee": "一般200円・小中高校生・大学生・65歳以上100円",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "JR姫新線「本竜野駅」徒歩約20分",
+      "bus": "神姫バス「龍野」下車徒歩約8分"
+    }
+  },
+  {
+    "id": "4795",
+    "name": "佐用町上月歴史資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県佐用郡佐用町上月373",
+    "lat": 34.97781,
+    "lng": 134.32439,
+    "copy": "佐用町内の縄文早期遺物も伝える歴史館",
+    "description": "国指定史跡・上月城の登山口に建つ町立資料館。戦国時代の上月城合戦資料や早瀬土人形、皆田和紙の展示に加え、考古資料として佐用町内から出土した縄文時代早期の石器や土器なども展示している。土日祝のみ開館。",
+    "era": "縄文時代〜近世（通史）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.sayo.lg.jp/cms-sypher/www/info/detail.jsp?id=712",
+    "hours": "土日祝 10:00〜16:00",
+    "closed": "平日（月〜金、祝日除く）・年末年始（12/29〜1/4）",
+    "fee": "大人200円・高校生150円・小中学生100円",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "A",
+      "train": "JR姫新線「上月駅」徒歩約10〜15分",
+      "car": "中国道「佐用IC」から約15分"
+    }
+  },
+  {
+    "id": "4796",
+    "name": "丹波市立春日歴史民俗資料館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県丹波市春日町黒井496-2",
+    "lat": 35.16795,
+    "lng": 135.10222,
+    "copy": "大むかしの春日から黒井城まで辿る資料館",
+    "description": "丹波市春日町の歴史を4テーマで紹介する資料館。「大むかしの春日」コーナーでは旧石器時代から縄文・弥生・古墳時代の考古資料を展示し、春日地域における縄文時代の石器・土器など地域の原始・古代史を学べる。春日郷土資料館に隣接。",
+    "era": "縄文時代〜近現代（通史）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.tamba.lg.jp/soshiki/shakaikyoikubunkazaika/gyomuannai/5/4/1962.html",
+    "hours": "10:00〜17:00（入館は16:30まで ※平日は事前申込が必要な場合あり）",
+    "closed": "月曜（祝日の場合は翌平日）・年末年始（12/29〜1/3）",
+    "fee": "大人210円・中学生100円・小学生50円",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "S",
+      "train": "JR福知山線「黒井駅」徒歩約10分"
+    }
+  },
+  {
+    "id": "4797",
+    "name": "丹波篠山市立歴史美術館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県丹波篠山市呉服町53",
+    "lat": 35.07719,
+    "lng": 135.21989,
+    "copy": "国内最古級の木造裁判所で篠山の古代を学ぶ",
+    "description": "明治24年築の旧篠山地方裁判所を活用した美術館。城下町篠山の武具や美術品・王地山焼に加え、縄文・弥生・古墳時代を含む丹波篠山盆地の埋蔵文化財を収蔵・展示している。市内の遺跡・古墳に関する特別展も随時開催される。",
+    "era": "縄文時代〜近現代（通史）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://withsasayama.jp/history-museum/",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "月曜（祝日の場合は翌平日）・年末年始（12/25〜1/1）",
+    "fee": "大人500円・高校生以下300円（特別展時は変更あり）",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR福知山線「篠山口駅」からウイング神姫バス「春日神社前」下車徒歩約1分",
+      "car": "舞鶴若狭道「丹南篠山口IC」から約10分"
+    }
+  },
+  {
+    "id": "4798",
+    "name": "いずし古代学習館",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県豊岡市出石町袴狭380-1（出石川防災センター内）",
+    "lat": 35.49056,
+    "lng": 134.87039,
+    "copy": "出石の縄文・弥生遺物を見て触れる館",
+    "description": "出石川防災センター内に併設された歴史学習施設。地元・出石町内の遺跡から出土した縄文土器や弥生土器、石器、袴狭遺跡の出土品などを常設展示する。土偶づくりや土笛づくりなどの古代体験学習メニューも備え、地域の歴史を無料で学べる。",
+    "era": "縄文時代〜中世（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "体験可"
+    ],
+    "url": "https://www.city.toyooka.lg.jp/",
+    "hours": "9:00〜17:00（入館は16:30まで）",
+    "closed": "木曜（祝日の場合は翌日）・年末年始（12/28〜1/4）",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR山陰本線「豊岡駅」または「江原駅」から全但バス出石方面利用",
+      "car": "北近畿豊岡自動車道「日高神鍋高原IC」から約20分"
+    }
+  },
+  {
+    "id": "4799",
+    "name": "養父市文化財展示室",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県養父市関宮613-6（関宮地域局分館1階）",
+    "lat": 35.3995,
+    "lng": 134.7238,
+    "copy": "関宮の図書館内で学ぶ養父の縄文考古",
+    "description": "関宮地域局分館1階の養父市立図書館関宮分館内に設けられた常設展示室。「発掘された養父市の歴史」コーナーを中心に、40年以上にわたり調査された縄文時代から近代までの考古資料や文化財を紹介する。別宮家野遺跡など市内遺跡の背景を無料で学べる拠点施設。",
+    "era": "縄文時代〜近代（通史）",
+    "tags": [
+      "入館無料",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.yabu.hyogo.jp/",
+    "hours": "9:00〜17:00",
+    "closed": "月曜・年末年始（12/29〜1/3）・図書整理日",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR山陰本線「八鹿駅」から全但バス鉢伏・関宮方面「関宮」下車すぐ",
+      "car": "北近畿豊岡自動車道「八鹿氷ノ山IC」から約15分"
+    }
+  },
+  {
+    "id": "4800",
+    "name": "香美町立村岡民俗資料館「まほろば」",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "museum",
+    "address": "兵庫県美方郡香美町村岡区村岡2324-1",
+    "lat": 35.47194,
+    "lng": 134.59617,
+    "copy": "旧美方郡役所で学ぶ香美町の縄文・考古",
+    "description": "明治27年建築の旧美方郡役所を解体復元した洋風建築の資料館。2階の考古資料展示室では、香美町内で採集された縄文土器などの考古資料や、県指定重要有形文化財の文堂古墳出土品の一部を展示し、但馬山間部の歴史と民俗を伝えている。",
+    "era": "縄文時代〜近代（通史）",
+    "tags": [
+      "土器",
+      "石器",
+      "指定文化財"
+    ],
+    "url": "https://www.town.mikata-kami.lg.jp/",
+    "hours": "火〜金 13:00〜17:00／土日・開館祝日 9:00〜17:00",
+    "closed": "月曜・祝日（成人の日・こどもの日・敬老の日・文化の日を除く）・年末年始（12/28〜1/3）",
+    "fee": "一般150円・高校生100円・中学生以下および香美町民無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR山陰本線「八鹿駅」から全但バス村岡・秋岡方面約30分",
+      "car": "北近畿豊岡自動車道「八鹿氷ノ山IC」から約30分（駐車場あり）"
+    }
+  },
+  {
+    "id": "4801",
+    "name": "宮山遺跡（宮山農村公園）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "兵庫県加古川市八幡町上西条1158-2",
+    "lat": 34.7889,
+    "lng": 134.8992,
+    "copy": "加古川最古の縄文敷石住居を遺す史跡",
+    "description": "印南野台地縁辺の丘陵上に立地する縄文〜平安時代の複合遺跡で、加古川市指定史跡。1968年の調査で床面に石を敷き詰めた縄文時代後期の敷石住居跡1棟が確認され、市内最古の住居跡として知られる。現在は宮山農村公園として整備され、現地に解説板が立つ。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "竪穴住居",
+      "指定文化財",
+      "土器"
+    ],
+    "url": "https://www.city.kakogawa.lg.jp/",
+    "hours": "見学自由（宮山農村公園）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "rank": "B",
+      "train": "JR加古川線「厄神駅」徒歩約25分",
+      "bus": "神姫バス「西条」方面利用"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "935",
+        "name": "加古川総合文化センター 博物館",
+        "note": "宮山・坂元・岸など加古川市の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4802",
+    "name": "新宮宮内遺跡（史跡公園）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "兵庫県たつの市新宮町新宮・宮内",
+    "lat": 34.92389,
+    "lng": 134.54611,
+    "copy": "揖保川沿いに縄文から続く国指定史跡公園",
+    "description": "揖保川中流域に立地し、縄文時代から平安時代にわたる国指定史跡の複合遺跡。発掘調査で縄文時代の包含層や遺構面が確認され、縄文土器や石棒などが出土している。現地は史跡公園として整備され、弥生時代の復元建物や解説板を見学でき、隣接する埋蔵文化財センターで出土品を展示。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "指定文化財",
+      "石棒",
+      "駅チカ"
+    ],
+    "url": "https://www.city.tatsuno.lg.jp/",
+    "hours": "見学自由（公園内）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "rank": "S",
+      "train": "JR姫新線「播磨新宮駅」徒歩約8〜10分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "749",
+        "name": "たつの市立埋蔵文化財センター",
+        "note": "新宮宮内・片吹・香山宮の下などたつの市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4803",
+    "name": "東有年・沖田遺跡（東有年・沖田遺跡公園）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "兵庫県赤穂市東有年1936",
+    "lat": 34.82408,
+    "lng": 134.3664,
+    "copy": "千種川流域に縄文後晩期から続く県史跡公園",
+    "description": "千種川流域の沖積地に広がる兵庫県指定史跡の複合遺跡。縄文時代後期〜晩期の土器や石鏃、土坑などが多数検出され、当地における本格的な人の営みの始まりを示す。現在は遺跡公園として整備され、解説板とともに弥生・古墳時代の復元住居を見学できる。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "指定文化財",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.ako-hyg.ed.jp/",
+    "hours": "10:00〜16:00（入園は15:30まで）",
+    "closed": "火曜（祝日の場合は翌日）・年末年始",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "A",
+      "train": "JR山陽本線「有年駅」徒歩約20分",
+      "car": "山陽道「赤穂IC」から約15分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "426",
+        "name": "赤穂市立有年考古館",
+        "note": "東有年・沖田・馬路池・堂山など赤穂市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4804",
+    "name": "小代古代体験の森（上ノ山遺跡）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "park",
+    "address": "兵庫県美方郡香美町小代区廣井804",
+    "lat": 35.46419,
+    "lng": 134.54919,
+    "copy": "縄文早期住居跡に復元された古代体験の森",
+    "description": "1986〜1987年の発掘調査で縄文時代早期（約7,000年前）の竪穴住居跡群や縄文土器片・石器が確認された上ノ山遺跡を契機に整備された体験施設。円形平面の縄文竪穴住居をはじめ弥生・古墳時代の住居や高床倉庫を復元し、土器づくりや火おこし体験もできる（見学無料・体験要予約）。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "竪穴住居",
+      "体験可",
+      "要予約"
+    ],
+    "url": "https://www.town.mikata-kami.lg.jp/",
+    "hours": "9:00〜16:30（施設利用・体験は事前要予約）",
+    "closed": "不定休",
+    "fee": "見学無料（施設利用大人200円・体験別途）",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "rank": "C",
+      "bus": "JR山陰本線「八鹿駅」から全但バス秋岡行「小代地域局前」経由",
+      "car": "北近畿豊岡自動車道「八鹿氷ノ山IC」から約40分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4800",
+        "name": "香美町立村岡民俗資料館「まほろば」",
+        "note": "タツヶ平・唐栗・上ノ山など香美町の縄文資料を展示"
+      },
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4805",
+    "name": "垂水日向遺跡（垂水日向遺跡展示コーナー）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県神戸市垂水区日向1-4-1（レバンテ垂水1番館 地下1階）",
+    "lat": 34.63052,
+    "lng": 135.05579,
+    "copy": "約7300年前の縄文人の足跡と火山灰層",
+    "description": "福田川河口部の沖積地に広がる複合遺跡。約7,300年前の鬼界アカホヤ火山灰層の下層から、干潟に残された国内最古級の縄文人の足跡が検出されたほか、縄文中期の洪水による流木群も確認された。レバンテ垂水1番館地下1階に常設展示コーナーがあり、足跡転写パネルや解説板を見学できる。",
+    "era": "縄文時代早期・中期（複合）",
+    "tags": [
+      "入館無料",
+      "駅チカ",
+      "土器"
+    ],
+    "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/",
+    "hours": "9:30〜18:30",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "S",
+      "train": "JR神戸線・山陽電鉄「垂水駅」北東へ徒歩約3分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4806",
+    "name": "上沢遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県神戸市兵庫区上沢通8丁目（上沢通8丁目公園内）",
+    "lat": 34.6739,
+    "lng": 135.15815,
+    "copy": "会下山南麓に眠る縄文後期の複合集落跡",
+    "description": "会下山南麓の台地・斜面裾に広がる大規模な複合遺跡。1988年度以降の継続調査により、下層から約3,000年前の縄文時代後期〜晩期の縄文土器や生活遺構が確認されている。上沢通8丁目公園（愛称「弥生の里」）内に、縄文時代から中世に及ぶ遺跡の概要を伝える解説板が設置されている。",
+    "era": "縄文時代後期・晩期（複合）",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/22903",
+    "hours": "見学自由（公園内）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "S",
+      "train": "神戸市営地下鉄西神・山手線「上沢駅」東出口徒歩約1分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4807",
+    "name": "朝日ヶ丘遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県芦屋市朝日ケ丘町30-9（朝日ヶ丘遺跡緑地周辺）",
+    "lat": 34.7429,
+    "lng": 135.3132,
+    "copy": "六甲南麓の縄文遺跡に石碑と立体模型が残る",
+    "description": "標高約50mの六甲山地南麓台地に立地する複合遺跡。1964年の発見以降、縄文時代早期〜前期の土器やサヌカイト製打製石鏃などが多数出土した。現地は朝日ヶ丘遺跡緑地として整備され「朝日ヶ丘縄文遺跡の碑」や300分の1芦屋市立体地形模型があり、隣接集会所に出土品展示コーナーもある。",
+    "era": "縄文時代早期〜前期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68248",
+    "hours": "見学自由（遺跡緑地・石碑）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "B",
+      "bus": "阪急バス「芦屋病院南口」下車徒歩約3分（JR「芦屋駅」から徒歩約25分）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "936",
+        "name": "芦屋市立美術博物館",
+        "note": "朝日ヶ丘・山芦屋・前田など芦屋市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4808",
+    "name": "前田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県芦屋市前田町（前田公園内）",
+    "lat": 34.7289,
+    "lng": 135.3025,
+    "copy": "前田公園に解説板が残る縄文晩期からの遺跡",
+    "description": "芦屋川右岸の沖積扇状地に位置する、縄文時代晩期から弥生時代前期にかけての複合遺跡。震災復興事業に伴う調査で縄文時代晩期の堆積層・遺物が確認され、上層では弥生時代前期の水田跡も見つかった。整備された前田公園内に遺跡の解説板が設置されている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "駅チカ"
+    ],
+    "url": "https://www.city.ashiya.lg.jp/",
+    "hours": "見学自由（前田公園内）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "S",
+      "train": "阪神本線「芦屋駅」徒歩約5分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "936",
+        "name": "芦屋市立美術博物館",
+        "note": "朝日ヶ丘・山芦屋・前田など芦屋市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4809",
+    "name": "口酒井遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県伊丹市口酒井",
+    "lat": 34.7706,
+    "lng": 135.4328,
+    "copy": "籾痕付き縄文浅鉢や土偶が出土した重要遺跡",
+    "description": "猪名川左岸の自然堤防上に立地する複合遺跡。縄文時代晩期の深鉢・浅鉢・壺形土器や土偶、石皿・磨石・磨製石斧が出土した。特に浅鉢形縄文土器に付いたイネの籾痕は西摂地域の水稲耕作開始期を示す重要資料。現地に解説板があり、近隣緑地に遺物モニュメントも立つ。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "土偶",
+      "石器"
+    ],
+    "url": "https://www.city.itami.lg.jp/",
+    "hours": "見学自由（屋外解説板）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "rank": "B",
+      "bus": "JR宝塚線「伊丹駅」から伊丹市バス「口酒井」下車徒歩約5分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "744",
+        "name": "市立伊丹ミュージアム",
+        "note": "口酒井遺跡など伊丹市の歴史・考古資料を展示"
+      },
+      {
+        "id": "4785",
+        "name": "伊丹市埋蔵文化財センター",
+        "note": "口酒井遺跡など伊丹市内の発掘出土資料を公開"
+      }
+    ]
+  },
+  {
+    "id": "4810",
+    "name": "加茂遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県川西市加茂1丁目（鴨神社周辺）",
+    "lat": 34.8226,
+    "lng": 135.4052,
+    "copy": "国史跡の台地上で縄文後期の土壙や土器確認",
+    "description": "伊丹台地北東端に立地する国指定史跡（指定主体は弥生時代中期の大規模環濠集落）。遺跡西部などから縄文時代後期の土壙・ピットや縄文土器・石器も確認された複合遺跡である。中心部の鴨神社境内入口に史跡石標と解説板があり、遺跡内に川西市文化財資料館が建つ。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "指定文化財",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kawanishi.hyogo.jp/",
+    "hours": "見学自由（鴨神社周辺）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "A",
+      "train": "JR福知山線「川西池田駅」・阪急「川西能勢口駅」徒歩約12分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "746",
+        "name": "川西市文化財資料館",
+        "note": "加茂遺跡・栄根遺跡など川西市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4811",
+    "name": "藤江出ノ上遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県明石市藤江字出の上1191（青龍神社境内）",
+    "lat": 34.66046,
+    "lng": 134.95121,
+    "copy": "青龍神社境内に広がる縄文中後期の丘",
+    "description": "藤江川西岸の標高約14mの段丘突端、青龍神社境内に立地する縄文遺跡。1959年に確認され、社殿南側の平坦部などから船元式・里木Ⅱ式・元住吉山Ⅰ式などの縄文時代中期〜後期の土器や、石鏃・楔形石器・磨石などの石器が採集されている。",
+    "era": "縄文時代中期〜後期",
+    "tags": [
+      "土器",
+      "石器",
+      "駅チカ"
+    ],
+    "url": "https://www.city.akashi.lg.jp/",
+    "hours": "参拝・見学自由（青龍神社境内）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "rank": "S",
+      "train": "山陽電鉄本線「藤江駅」徒歩約8〜10分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "743",
+        "name": "明石市立文化博物館",
+        "note": "藤江川添・藤江出ノ上など明石市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4812",
+    "name": "中谷貝塚",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "marker",
+    "address": "兵庫県豊岡市中谷字殿替",
+    "lat": 35.53094,
+    "lng": 134.85275,
+    "copy": "縄文海進を伝える但馬代表の県指定貝塚",
+    "description": "大正2年（1913年）発見の兵庫県指定史跡（1988年指定）。円山川東岸の標高約11mに位置し、縄文時代中期中葉〜晩期前葉に形成された。汽水産のヤマトシジミを主体にハマグリ・アサリ・マガキ、クロダイやイルカ・シカ・イノシシの骨、船元式〜福田式土器や石錘が出土。現地に標柱・解説板あり。",
+    "era": "縄文時代中期〜晩期",
+    "tags": [
+      "指定文化財",
+      "貝塚",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/311791",
+    "hours": "外観見学自由（集落内・私有地周辺のため配慮要）",
+    "closed": "無休",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "access": {
+      "rank": "B",
+      "car": "JR山陰本線「豊岡駅」から車で約15分"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4813",
+    "name": "熊内遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市中央区熊内町・熊内橋通・旗塚通一帯",
+    "lat": 34.7062,
+    "lng": 135.1995,
+    "copy": "約1万年前の神戸最古級・縄文早期の定住跡",
+    "description": "新神戸駅南東の六甲山南麓扇状地に立地する複合遺跡。約1万年前の縄文時代早期前半に属する竪穴住居跡が検出され、神戸市内で最も古い定住の痕跡として極めて重要視されている。早期から中期末〜後期初頭の住居跡・土坑や晩期の遺物も確認され、長期的な居住環境がうかがえる。",
+    "era": "縄文時代早期〜晩期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/54568",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4814",
+    "name": "生田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市中央区下山手通・中山手通（生田神社周辺）",
+    "lat": 34.6948,
+    "lng": 135.1904,
+    "copy": "三宮地下に眠る土偶とヒスイ小玉の縄文遺跡",
+    "description": "三宮市街地の生田神社西側周辺に広がる複合遺跡。神戸市内の市街地では珍しく、縄文時代中期〜後期の土坑や多量の縄文土器・石器がまとまって出土している。人物をかたどった縄文後期の土偶破片や、北陸地方からの搬入品とみられるヒスイ製小玉も見つかり、広域交流の様相を伝えている。",
+    "era": "縄文時代中期・後期（複合）",
+    "tags": [
+      "土偶",
+      "装身具",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/11215",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4815",
+    "name": "雲井遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市中央区雲井通・琴ノ緒町・旭通一帯",
+    "lat": 34.6952,
+    "lng": 135.1978,
+    "copy": "三宮東部に残る縄文早期の集石遺構と土器",
+    "description": "JR三ノ宮駅東側の旧生田川流域扇状地に立地する複合遺跡。市街地再開発に伴う一連の発掘調査で、縄文時代早期前半の集石遺構や土坑が検出され、大川式・神宮寺式などの押型文土器が出土した。さらに中期末の土器を伴う遺構も確認されており、都心地下に眠る早期からの生活拠点を示す。",
+    "era": "縄文時代早期・中期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/10801",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4816",
+    "name": "篠原遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市灘区篠原中町・篠原北町周辺",
+    "lat": 34.7215,
+    "lng": 135.2312,
+    "copy": "東北系の遮光器土偶が出土した縄文晩期遺跡",
+    "description": "都賀川流域の標高50〜85mの扇状地に広がる複合遺跡。縄文時代晩期の遺構面から、東北地方の亀ヶ岡文化を象徴する遮光器土偶の破片（目の部分）や祭祀具の石棒、縄文土器が出土している。西日本において東日本系土偶が確認された希少な事例であり、列島規模の広域交流を物語る重要遺跡。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土偶",
+      "石棒",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/129295",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4817",
+    "name": "都賀遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市灘区神前町周辺（都賀川東岸）",
+    "lat": 34.7164,
+    "lng": 135.2318,
+    "copy": "縄文早期の尖底押型文土器が出土した扇状地",
+    "description": "都賀川東岸の扇状地に立地する複合遺跡。縄文時代早期の包含層が確認されており、煮炊きに適した尖底形状を持つ押型文土器が出土している。この尖底押型文土器は神戸市埋蔵文化財センターの縄文時代を代表する収蔵・展示資料の一つとして紹介され、六甲南麓の早期文化を伝えている。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4818",
+    "name": "五番町遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市長田区五番町・四番町・六番町周辺",
+    "lat": 34.6668,
+    "lng": 135.1518,
+    "copy": "埋設土器と配石遺構が残る縄文後晩期の遺跡",
+    "description": "六甲山南麓の扇状地に位置する複合遺跡。発掘調査により、縄文時代後期（北白川上層式期）の埋設土器・土坑・配石遺構・集石遺構のほか、縄文時代晩期の土壙墓が検出されている。神戸市域の低地・扇状地における縄文時代後晩期の葬制や祭祀・生活の様相を具体的に示す貴重な遺跡である。",
+    "era": "縄文時代後期・晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/11122",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4819",
+    "name": "長田神社境内遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市長田区長田町3丁目（長田神社周辺）",
+    "lat": 34.6695,
+    "lng": 135.1496,
+    "copy": "土壙墓と結髪表現の土偶が出土した縄文遺跡",
+    "description": "苅藻川左岸の沖積地に広がる長田神社周辺の複合遺跡。複数回の発掘調査において、縄文時代晩期（滋賀里IV式期など）の土壙墓や土坑、縄文土器が確認された。さらに縄文時代晩期末頃の、髪を頭の後ろで束ねた表現を持つ土偶の頭部破片も出土し、当時の精神文化を伝える資料となっている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土偶",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/10697",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4820",
+    "name": "天神町遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市須磨区天神町",
+    "lat": 34.6462,
+    "lng": 135.1145,
+    "copy": "縄文早期の異形部分磨製石器が出土した遺跡",
+    "description": "須磨区天神町に所在する遺跡。約1万年前の縄文時代早期に属するチャート製の「異形部分磨製石器」が出土しており、石鏃に似た形状ながら先端が丸く丁寧に磨かれた用途不明の希少石器として知られる。また顔を表現した土製品も出土し、神戸市埋蔵文化財センターの重要収蔵資料となっている。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "石器",
+      "土製品"
+    ],
+    "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4821",
+    "name": "境川遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市須磨区西須磨（須磨浦公園内・境川左岸）",
+    "lat": 34.6373,
+    "lng": 135.0982,
+    "copy": "須磨浦の海辺に築かれた須磨最古の縄文遺跡",
+    "description": "鉢伏山南斜面の境川左岸（須磨浦公園内）に位置する、須磨区最古の縄文時代早期遺跡。約8,000年前の押型文土器片や、すべてサヌカイト製の打製石器（石鏃・石槍・掻器など）が採集されている。山が海に迫る狭小な立地から、狩猟・漁撈のための短期キャンプサイトであったと考えられている。",
+    "era": "縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.kobecitymuseum.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市立博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "424",
+        "name": "神戸市立博物館",
+        "note": "境川遺跡など神戸の歴史・考古資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4822",
+    "name": "本山遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市東灘区本山中町・本山南町・本山北町・田中町",
+    "lat": 34.7252,
+    "lng": 135.2768,
+    "copy": "草創期尖頭器から晩期まで続く東灘の縄文跡",
+    "description": "六甲山南東麓の扇状地に広がる東灘区を代表する大規模複合遺跡。縄文時代草創期の有茎尖頭器や早期の押型文土器（神宮寺式）が出土しており、中期には集落が形成された。さらに縄文晩期の土器片も確認されており、草創期から晩期まで連綿と続く六甲南麓の縄文文化の歩みを伝えている。",
+    "era": "縄文時代草創期〜晩期（複合）",
+    "tags": [
+      "石器",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/11083",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4823",
+    "name": "楠・荒田町遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市中央区楠町〜兵庫区荒田町",
+    "lat": 34.6828,
+    "lng": 135.1712,
+    "copy": "旧湊川流域に営まれた縄文早〜晩期の複合跡",
+    "description": "六甲山南麓の旧湊川流域段丘・扇状地に広がる大規模複合遺跡。幾度もの発掘調査により、下層から縄文時代早期・中期・後期・晩期にわたる土坑や貯蔵穴、縄文土器片、サヌカイト製の石器・尖頭器などが確認されており、河川流域の安定した地形を利用した長期的な縄文期の活動を示している。",
+    "era": "縄文時代早期〜晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/11093",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4824",
+    "name": "大開遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市兵庫区大開通周辺",
+    "lat": 34.6725,
+    "lng": 135.1636,
+    "copy": "縄文後晩期の土器包含層が眠る低地複合遺跡",
+    "description": "六甲山南麓の沖積地に位置する複合遺跡。近畿最古級の弥生時代前期環濠集落として著名であるが、発掘調査では下層において縄文時代後期〜晩期の縄文土器を含む包含層が確認されている。縄文から弥生への移行期における海岸平野部の環境と文化の連続性を考える上で重要な資料を提供している。",
+    "era": "縄文時代後期・晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/67832",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4825",
+    "name": "玉津田中遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市西区玉津町田中・平野町一帯",
+    "lat": 34.6852,
+    "lng": 134.9965,
+    "copy": "明石川流域に展開した縄文晩期の複合遺跡",
+    "description": "明石川流域の沖積平野に広がる西区有数の大規模複合遺跡。弥生時代以降の集落・水田跡が中心ながら、発掘調査では縄文時代晩期の遺構や縄文土器・石器が確認されている。また縄文の伝統を引く土偶・石棒など祭祀具の系譜も注目され、明石川流域における縄文晩期の営みを伝えている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/67835",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4826",
+    "name": "原野・沢遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市北区山田町原野",
+    "lat": 34.7695,
+    "lng": 135.1292,
+    "copy": "縄文後期の磨消縄文深鉢と埋甕が出土した地",
+    "description": "加古川水系・志染川北岸の標高約194mの丘陵部に立地する遺跡。縄文時代後期の竪穴住居と考えられる落ち込みとその周辺から、口縁部に文様を施した磨消縄文・縁帯文の深鉢が「埋甕」として完形に近い状態で出土した。幼児埋葬や儀礼に伴う風習を伝える北区の貴重な縄文資料である。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "竪穴住居"
+    ],
+    "url": "https://www.city.kobe.lg.jp/culture/culture/institution/center/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4827",
+    "name": "小部北ノ谷遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市北区山田町小部（鈴蘭台西町周辺）",
+    "lat": 34.7285,
+    "lng": 135.134,
+    "copy": "標高305mの尾根に築かれた縄文中期配石墓",
+    "description": "西小部川東岸の標高約305mの尾根端部に立地する複合遺跡。発掘調査により、縄文時代中期前葉〜中葉に属する配石墓（配石土坑）や土壙墓、土器・石器が検出されている。近畿地方における縄文時代中期の配石遺構および墓制・祭祀形態を研究する上で重要な北区の山間部縄文遺跡である。",
+    "era": "縄文時代中期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/101452",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4828",
+    "name": "淡河萩原遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市北区淡河町萩原",
+    "lat": 34.8195,
+    "lng": 135.1482,
+    "copy": "北区淡河の丘陵に縄文石器が残る複合遺跡",
+    "description": "神戸市北区の淡河盆地周辺に位置する複合遺跡。農業基盤整備事業に伴う複数次の発掘調査により、縄文時代の石器や縄文期の遺構・遺物が確認されている。近接する萩原城遺跡や淡河木津遺跡でも縄文時代の竪穴建物や石鏃・サヌカイト剥片が出土しており、淡河地域の縄文人の活動を示す。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "石器",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/48449",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4829",
+    "name": "舞子浜遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神戸市垂水区東舞子町（県立舞子公園周辺）",
+    "lat": 34.6338,
+    "lng": 135.0332,
+    "copy": "明石海峡沿いの砂層から縄文土器が出土",
+    "description": "明石海峡に面した県立舞子公園一帯に広がる複合遺跡。古墳時代の埴輪棺群で広く知られるが、兵庫県教育委員会等の発掘調査において海浜砂層中から縄文時代後期〜晩期の縄文土器片や磨石などの石器が確認されている。明石海峡沿岸部における縄文人の海浜利用を示す資料となっている。",
+    "era": "縄文時代後期・晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/63294",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「神戸市埋蔵文化財センター」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "218",
+        "name": "神戸市埋蔵文化財センター",
+        "note": "神戸市内の元住吉山・垂水日向・篠原など縄文資料を収蔵・展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4830",
+    "name": "山芦屋遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県芦屋市山芦屋町",
+    "lat": 34.739,
+    "lng": 135.298,
+    "copy": "高山寺式など早期押型文土器が出土した遺跡",
+    "description": "芦屋川と高座川の合流点北方、標高約80mの段丘上に位置する芦屋市を代表する縄文遺跡の一つ。縄文時代早期の押型文土器（高山寺式など）や石器が多数出土しており、阪神間における縄文時代早期からの狩猟・採集活動の様相を伝える重要な資料となっている。",
+    "era": "縄文時代早期〜後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.ashiya.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「芦屋市立美術博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "936",
+        "name": "芦屋市立美術博物館",
+        "note": "朝日ヶ丘・山芦屋・前田など芦屋市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4831",
+    "name": "若宮遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県芦屋市若宮町",
+    "lat": 34.7228,
+    "lng": 135.3113,
+    "copy": "芦屋海岸部の低地で縄文晩期土器群を確認",
+    "description": "阪神電鉄線以南の海岸低地・後背湿地に広がる複合遺跡。弥生時代から中世が主体だが、震災復興に伴う各地点の発掘調査において、自然流路や低地のシルト層などから縄文時代晩期前半〜後半の土器群が検出されており、当時の海岸低地利用の痕跡を伝える。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.ashiya.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「芦屋市立美術博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "936",
+        "name": "芦屋市立美術博物館",
+        "note": "朝日ヶ丘・山芦屋・前田など芦屋市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4832",
+    "name": "月若遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県芦屋市月若町・西芦屋町",
+    "lat": 34.7341,
+    "lng": 135.3016,
+    "copy": "芦屋川扇状地で縄文土器・サヌカイトが出土",
+    "description": "芦屋川扇状地上に広がる大規模な複合遺跡。弥生時代から中世の集落跡が主体であるが、山手幹線街路事業などに伴う各地点の発掘調査では包含層などから縄文土器やサヌカイト剥片が出土しており、縄文時代から芦屋川周辺で人々の活動があったことを示している。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.ashiya.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「芦屋市立美術博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "936",
+        "name": "芦屋市立美術博物館",
+        "note": "朝日ヶ丘・山芦屋・前田など芦屋市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4833",
+    "name": "森本遺跡（伊丹市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県伊丹市森本",
+    "lat": 34.7778,
+    "lng": 135.4242,
+    "copy": "猪名川左岸で縄文中期末の北白川C式が出土",
+    "description": "猪名川左岸の沖積地・完新世段丘周辺に位置する複合遺跡。大阪国際空港周辺緑地整備事業に伴う発掘調査（『岩屋遺跡・森本遺跡』）で、縄文時代中期末葉の北白川C式土器片などが検出されており、猪名川流域における縄文中期からの活動痕跡を伝えている。",
+    "era": "縄文時代中期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.itami.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「市立伊丹ミュージアム」「伊丹市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "744",
+        "name": "市立伊丹ミュージアム",
+        "note": "口酒井遺跡など伊丹市の歴史・考古資料を展示"
+      },
+      {
+        "id": "4785",
+        "name": "伊丹市埋蔵文化財センター",
+        "note": "口酒井遺跡など伊丹市内の発掘出土資料を公開"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4834",
+    "name": "栄根遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県川西市栄根",
+    "lat": 34.8245,
+    "lng": 135.4112,
+    "copy": "伊丹台地縁辺部で縄文晩期土器の痕跡を確認",
+    "description": "JR川西池田駅周辺、伊丹台地縁辺部の猪名川流域に広がる複合遺跡。弥生時代から古代・中世にかけての集落・遺構が主体であるが、下層等から縄文時代晩期の土器が確認されており、加茂遺跡とともに川西市南部における縄文後期〜晩期の生活痕跡を伝えている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.kawanishi.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「川西市文化財資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "746",
+        "name": "川西市文化財資料館",
+        "note": "加茂遺跡・栄根遺跡など川西市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4835",
+    "name": "上ノ島遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県尼崎市上ノ島町2・3丁目",
+    "lat": 34.7453,
+    "lng": 135.3983,
+    "copy": "武庫川河口低地で縄文晩期土器片が出土",
+    "description": "武庫川水系河口近くの低湿地に立地する、弥生時代前期を主体とする複合遺跡。包含層の上限資料として縄文時代晩期の土器片が出土したほか、弥生前期の甕にも縄文晩期の系譜が残る。縄文から弥生への移行期に先住民が農耕集落形成に関わったことを示す。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68005",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「尼崎市立歴史博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "745",
+        "name": "尼崎市立歴史博物館",
+        "note": "上ノ島・猪名庄など尼崎市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4836",
+    "name": "猪名庄遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県尼崎市潮江・長洲本通（JR尼崎駅北側周辺）",
+    "lat": 34.7336,
+    "lng": 135.4319,
+    "copy": "JR尼崎駅北の下層から縄文後期土器が出土",
+    "description": "奈良〜鎌倉時代の東大寺領荘園「猪名荘」跡として知られる複合遺跡だが、発掘調査の下層において縄文時代後期の土器が確認されている。沖積地の陸地化が進み始めた縄文後期における尼崎市域の人々の活動と環境変化を知る上で貴重な一次資料となっている。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68012",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「尼崎市立歴史博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "745",
+        "name": "尼崎市立歴史博物館",
+        "note": "上ノ島・猪名庄など尼崎市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4837",
+    "name": "甲山山頂遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県西宮市甲山町",
+    "lat": 34.7747,
+    "lng": 135.3302,
+    "copy": "西宮の象徴・甲山山頂で縄文石器を採集",
+    "description": "西宮市北部のランドマークである標高309mの甲山山頂部に位置する遺跡。本格的な縄文集落が少ない西宮市域において、縄文時代の石斧などの石器が採集されており、六甲山系東端の丘陵・山域で縄文人が狩猟・採集活動を行っていたことを示す貴重な痕跡である。",
+    "era": "縄文時代",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.nishi.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「西宮市立郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4786",
+        "name": "西宮市立郷土資料館",
+        "note": "甲山山頂など西宮市内の考古・歴史資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4838",
+    "name": "安倉南遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宝塚市安倉南",
+    "lat": 34.796,
+    "lng": 135.3712,
+    "copy": "宝塚南部で縄文晩期土器と石鏃が出土",
+    "description": "宝塚市南部の安倉地区に位置する遺跡。大規模な縄文集落が確認されていない宝塚市域において、縄文時代晩期の土器片や狩猟具の石鏃、石器石材であるサヌカイトの破片が出土しており、武庫川下流域・平野部縁辺での縄文人の活動を裏付ける重要な遺跡である。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.takarazuka.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4839",
+    "name": "香合新田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宝塚市香合新田（西谷地区）",
+    "lat": 34.892,
+    "lng": 135.318,
+    "copy": "宝塚北部の里山で有茎尖頭器と石鏃を採集",
+    "description": "宝塚市北端の西谷地区（香合新田）の畑から、サヌカイト製で幅広小形の有茎尖頭器（旧石器末〜縄文草創期）や縄文時代中期の石鏃が採集されている。南部平野だけでなく北部の山間・里山地域も古くから狩猟の場として利用されていたことを示す資料である。",
+    "era": "縄文時代草創期〜中期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.takarazuka.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4840",
+    "name": "仁川旭ガ丘遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宝塚市仁川旭ガ丘",
+    "lat": 34.7775,
+    "lng": 135.349,
+    "copy": "細身の有茎尖頭器が採集された仁川の台地",
+    "description": "宝塚市南部の仁川流域、六甲山系東麓の台地（仁川旭ガ丘）で細身で長身の有茎尖頭器が採集されている。旧石器時代終末期から縄文時代草創期にかけての狩猟具（槍先）であり、北部の香合新田出土品と対照的な形態を示す阪神間の草創期資料として貴重である。",
+    "era": "縄文時代草創期（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.takarazuka.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4841",
+    "name": "大藪遺跡（三田市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県三田市上槻瀬（高平地区）",
+    "lat": 34.9383,
+    "lng": 135.2912,
+    "copy": "貝殻文土器など多彩な土器が出た三田の中核",
+    "description": "武庫川支流・羽束川（高平谷）の扇状地に立地する、三田市を代表する縄文時代の中核的集落遺跡。縄文時代早期末から中期末・後期にかけて継続的に利用され、縄目文だけでなく貝殻で文様を施した土器や石器が多数出土しており、三田ふるさと学習館で資料が紹介される。",
+    "era": "縄文時代早期末〜後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.sanda.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「三田ふるさと学習館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4787",
+        "name": "三田ふるさと学習館",
+        "note": "大藪・桑原など三田市内の縄文土器・石器を展示"
+      }
+    ]
+  },
+  {
+    "id": "4842",
+    "name": "桑原遺跡（三田市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県三田市桑原",
+    "lat": 34.8965,
+    "lng": 135.2368,
+    "copy": "武庫川左岸で縄文後期の土器が出土した遺跡",
+    "description": "三田市桑原、武庫川左岸の本流沿いに位置する遺跡。国鉄福知山線複線電化工事に伴う発掘調査などで縄文時代後期の土器が出土しており、高平地区の大藪遺跡とは異なる型式の特徴も確認されるなど、武庫川本流沿いの縄文後期文化を解明する重要資料となっている。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/67380",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「三田ふるさと学習館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4787",
+        "name": "三田ふるさと学習館",
+        "note": "大藪・桑原など三田市内の縄文土器・石器を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4843",
+    "name": "有鼻遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県三田市けやき台",
+    "lat": 34.8892,
+    "lng": 135.182,
+    "copy": "弥生大集落の下層・周辺で縄文後期土器確認",
+    "description": "三田市けやき台（ウッディタウン内）に位置する複合遺跡。弥生時代中期の大規模集落跡として著名だが、発掘調査では武庫川流域に関連する縄文時代後期の土器も出土しており、三田盆地丘陵部における縄文後期からの人々の活動痕跡をとどめている。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.sanda.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「三田ふるさと学習館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4787",
+        "name": "三田ふるさと学習館",
+        "note": "大藪・桑原など三田市内の縄文土器・石器を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4844",
+    "name": "広根遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県川辺郡猪名川町広根",
+    "lat": 34.8878,
+    "lng": 135.3772,
+    "copy": "猪名川町南部で縄文時代の住居跡と石器確認",
+    "description": "猪名川町南部に位置する複合遺跡。山間部の北部（木津・大野山等）が土器・石器の散布地中心であるのに対し、広根遺跡では縄文時代の石器とともに住居跡が確認されており、猪名川上流域南部における縄文人の定住痕跡を示す貴重な遺跡である。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "竪穴住居",
+      "石器"
+    ],
+    "url": "https://www.town.inagawa.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4845",
+    "name": "木津遺跡（猪名川町）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県川辺郡猪名川町木津",
+    "lat": 34.9182,
+    "lng": 135.3525,
+    "copy": "二上山産サヌカイト製小形石鏃が採集された地",
+    "description": "猪名川町中北部の木津地区では、奈良・大阪府境の二上山産サヌカイトを用いた小形石鏃が採集されている。町北部・柏原の大野山での縄文土器片採集例とあわせ、縄文時代における猪名川上流山間部への広域的な石材流通と狩猟活動の広がりを物語る。",
+    "era": "縄文時代",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.town.inagawa.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4846",
+    "name": "藤江川添遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県明石市藤江字川添",
+    "lat": 34.6638,
+    "lng": 134.9533,
+    "copy": "埋設土器と石器が出土した藤江川河口",
+    "description": "藤江川河口付近の沖積地に立地する旧石器〜江戸時代の複合遺跡。縄文層からは草創期の木葉形尖頭器や早期〜後期の土器・石鏃、クリ等の植物遺体が出土した。後期初頭の深鉢底部を打ち欠いた埋設土器も検出され、近隣に生活域があったことを示す。",
+    "era": "縄文時代草創期〜後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.akashi.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「明石市立文化博物館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "743",
+        "name": "明石市立文化博物館",
+        "note": "藤江川添・藤江出ノ上など明石市の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4847",
+    "name": "坂元遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加古川市野口町坂元",
+    "lat": 34.7575,
+    "lng": 134.85028,
+    "copy": "加古川左岸に営まれた縄文晩期の墓域",
+    "description": "加古川左岸の段丘上に広がる旧石器〜中世の複合遺跡。縄文時代晩期には微高地上に埋甕を伴う土坑が複数検出されており、当時の墓域が営まれていたことが判明した。遺構・包含層から縄文土器や石器が出土し、東播磨の縄文晩期墓制を示す重要資料となっている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/20182",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「加古川総合文化センター 博物館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "935",
+        "name": "加古川総合文化センター 博物館",
+        "note": "宮山・坂元・岸など加古川市の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4848",
+    "name": "岸遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加古川市西神吉町岸",
+    "lat": 34.78979,
+    "lng": 134.81144,
+    "copy": "加古川右岸段丘に遺る縄文晩期の拠点",
+    "description": "加古川右岸の段丘上に立地する縄文〜弥生時代の複合遺跡。古くから縄文時代晩期の土器が出土する代表的な包蔵地として知られ、加古川市教育委員会による発掘調査でも縄文晩期の土器や石器が確認されている。東播磨における縄文晩期から弥生期への移行を知る手がかりとなる。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/10466",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「加古川総合文化センター 博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "935",
+        "name": "加古川総合文化センター 博物館",
+        "note": "宮山・坂元・岸など加古川市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4849",
+    "name": "戸田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県三木市志染町戸田",
+    "lat": 34.79007,
+    "lng": 135.06343,
+    "copy": "三木市初確認の縄文中後期の狩猟拠点",
+    "description": "三木市志染町戸田の丘陵部に位置し、ひょうご情報公園都市関連の道路建設に伴い発掘調査された遺跡。三木市内で初確認となった縄文時代中期〜後期の遺跡であり、検出された土坑などから縄文時代後期初頭の土器や石鏃、角錐状石器などが出土している。",
+    "era": "縄文時代中期〜後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/63293",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「みき歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4788",
+        "name": "みき歴史資料館",
+        "note": "戸田遺跡など三木市内の縄文・考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4850",
+    "name": "岡田遺跡（加西市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加西市西谷町・谷町",
+    "lat": 34.94744,
+    "lng": 134.81615,
+    "copy": "玦状耳飾と大量石器が出た製作のムラ",
+    "description": "加西市中央西部の丘陵南麓扇状地に立地する複合遺跡。縄文時代前期中葉を中心にサヌカイトを主要石材とした膨大な石器が出土し、本格的な石器製作拠点であったことが判明している。播磨では極めて稀な石製装身具「玦状耳飾」も出土し、遠隔地との交流を物語る。",
+    "era": "縄文時代前期〜中期（複合）",
+    "tags": [
+      "装身具",
+      "石器",
+      "土器"
+    ],
+    "url": "https://www.city.kasai.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4851",
+    "name": "堀山遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加西市網引町",
+    "lat": 34.86136,
+    "lng": 134.88094,
+    "copy": "礫の下から土器が出た縄文中期の墓地",
+    "description": "万願寺川右岸の段丘上に位置する複合遺跡。加西南産業団地整備に伴う調査で、多数の礫の下から縄文時代中期前葉の土器と石器が納められた土坑（集石墓とみられる遺構）が検出された。近畿地方における縄文時代中期の墓制を解明する上で貴重な一次資料となっている。",
+    "era": "縄文時代中期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kasai.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4852",
+    "name": "逆池遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加西市富合地域（富合丘陵）",
+    "lat": 34.938,
+    "lng": 134.845,
+    "copy": "播磨屈指の玦状耳飾が採集された丘陵",
+    "description": "加西市の富合丘陵に立地する縄文時代早期〜前期を主体とする遺跡。岡田遺跡と並び、播磨地域ではわずか2例しか確認されていない石製装身具「玦状耳飾」が採集されたことで特筆される。サヌカイト等の石器も確認され、北播磨の早期・前期の広域交流を示す。",
+    "era": "縄文時代早期〜前期",
+    "tags": [
+      "装身具",
+      "石器"
+    ],
+    "url": "https://www.city.kasai.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4853",
+    "name": "長礒遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加西市殿原町・中富町",
+    "lat": 34.94355,
+    "lng": 134.8598,
+    "copy": "加西市域の縄文晩期を伝える無文土器",
+    "description": "加西市殿原町から中富町にかけて位置する縄文時代晩期の遺跡。市内では数少ない縄文時代晩期の確実な資料として、晩期の無文土器が出土している。草創期から晩期まで連続的に確認される加西市域の縄文文化の最終段階を位置づける重要な遺跡である。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.kasai.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4854",
+    "name": "下滝野・奥瀬遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県加東市下滝野351-1ほか（滝野中学校敷地周辺）",
+    "lat": 34.93605,
+    "lng": 134.94901,
+    "copy": "大量のドングリが眠る加古川右岸の穴",
+    "description": "加古川中流域右岸の段丘・低地部に立地する複合遺跡。小中一貫校建設に伴う発掘調査で、縄文時代後期〜晩期（約3,500年前）の底面が袋状に広がるドングリ貯蔵穴（袋状土坑）が4基以上検出され、内部から大量のドングリが出土した。周辺の低地部から縄文土器も確認されている。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.kato.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4855",
+    "name": "楠丘遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県西脇市黒田庄町岡（楠丘周辺）",
+    "lat": 35.02855,
+    "lng": 135.00066,
+    "copy": "石蒸し料理の炉と押型文土器の早期跡",
+    "description": "西脇市黒田庄町に位置する縄文時代早期の遺跡。発掘調査によって焼礫を伴う集積土坑（いわゆる蒸し炉・石蒸し調理遺構）が検出されたほか、縄文時代早期を特徴づける押型文土器が出土している。北播磨の山間河川流域における早期の食生活と定住の萌芽を示す。",
+    "era": "縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.nishiwaki.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「西脇市郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4789",
+        "name": "西脇市郷土資料館",
+        "note": "楠丘・ハゼノ木など西脇市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4856",
+    "name": "ハゼノ木遺跡（野中・ハゼノ木遺跡）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県西脇市野中町ハゼノ木",
+    "lat": 35.02767,
+    "lng": 134.95313,
+    "copy": "加古川上流に営まれた後晩期の複合跡",
+    "description": "西脇市野中町に所在する縄文・弥生・奈良時代の複合集落遺跡。西脇市教育委員会による発掘調査が実施され、下層・包含層から縄文時代後期〜晩期の土器片が出土している。北播磨の河川流域における縄文後晩期から弥生期への集落変遷を知る資料となっている。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68540",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「西脇市郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4789",
+        "name": "西脇市郷土資料館",
+        "note": "楠丘・ハゼノ木など西脇市内の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4857",
+    "name": "熊野部遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県多可郡多可町加美区熊野部",
+    "lat": 35.09439,
+    "lng": 134.89467,
+    "copy": "多可町の山麓に遺る縄文中期の竪穴跡",
+    "description": "多可町加美区熊野部の標高約135mの丘陵裾部に立地する縄文〜弥生時代の複合集落遺跡。多可町内でも貴重な縄文時代中期の楕円形竪穴住居跡（4.1m×4.8m）が検出されており、中国山地縁辺の谷筋における縄文中期の定住集落の実態を示す重要遺跡である。",
+    "era": "縄文時代中期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土器"
+    ],
+    "url": "https://www.town.taka.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「多可町那珂ふれあい館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4790",
+        "name": "多可町那珂ふれあい館",
+        "note": "熊野部・市原寺ノ下・思い出など多可町の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4858",
+    "name": "市原・寺ノ下遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県多可郡多可町加美区市原",
+    "lat": 35.13613,
+    "lng": 134.92028,
+    "copy": "杉原川流域で長期継続した縄文晩期村",
+    "description": "杉原川流域の山麓緩斜面に位置する縄文時代の集落遺跡。縄文時代早期の押型文土器から後期土器が少量認められるほか、晩期の竪穴住居跡（屋内高床部を持つ構造）とまとまった量の晩期土器が出土し、長期にわたる居住の継続性が注目されている。",
+    "era": "縄文時代早期〜晩期",
+    "tags": [
+      "竪穴住居",
+      "土器"
+    ],
+    "url": "https://www.town.taka.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「多可町那珂ふれあい館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4790",
+        "name": "多可町那珂ふれあい館",
+        "note": "熊野部・市原寺ノ下・思い出など多可町の縄文資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4859",
+    "name": "思い出遺跡（思い出遺跡群）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県多可郡多可町中区中村町・鍛冶屋ほか",
+    "lat": 35.04769,
+    "lng": 134.92466,
+    "copy": "多量の縄文土器が出土した中区の複合跡",
+    "description": "多可町中区に広がる縄文時代から中世にかけての大規模複合遺跡群。都市計画道路建設等に伴い複数回の発掘調査が実施され、縄文時代後期の溝や土坑などから多量の縄文土器や石器が出土した。杉原川流域の縄文後期社会を解明する基礎資料となっている。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/48890",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「多可町那珂ふれあい館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4790",
+        "name": "多可町那珂ふれあい館",
+        "note": "熊野部・市原寺ノ下・思い出など多可町の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4860",
+    "name": "丁・柳ヶ瀬遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市勝原区丁・下太田",
+    "lat": 34.8125,
+    "lng": 134.614,
+    "copy": "大津茂川流域に眠る縄文中期末〜晩期の足跡",
+    "description": "姫路市西部の大津茂川流域に広がる大規模複合遺跡。旧河道や溝などから縄文時代中期末（北白川C式など）や晩期の深鉢形土器が出土しており、口縁部に特徴的な突起や装飾を持つ資料が西日本の縄文土器変遷を知る上で重視されている。",
+    "era": "縄文時代中期末〜晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4861",
+    "name": "辻井遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市辻井1〜7丁目",
+    "lat": 34.8548,
+    "lng": 134.6775,
+    "copy": "昭和15年発見の縄文人骨で知られる遺跡",
+    "description": "姫路城の北西約2.2km、夢前川流域の低地に位置する複合遺跡。昭和15年（1940年）に縄文人骨が出土したことで戦前から広く知られ、その後の継続的な発掘調査でも縄文時代中期〜晩期の土坑や縄文土器、石棒が確認されている。",
+    "era": "縄文時代中期〜晩期（複合）",
+    "tags": [
+      "土器",
+      "石棒"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4862",
+    "name": "今宿丁田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市東今宿1〜4丁目",
+    "lat": 34.8365,
+    "lng": 134.666,
+    "copy": "姫路市街に埋蔵される縄文後晩期の埋甕",
+    "description": "姫路市東今宿に広がる縄文時代から奈良・平安時代にかけての複合遺跡。姫路市内では数少ない縄文時代の包含層が確認されており、縄文時代後期から晩期にかけての土器が多数出土したほか、埋甕として使用された土器も発見されている。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4863",
+    "name": "山吹遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市山吹・西今宿",
+    "lat": 34.8445,
+    "lng": 134.659,
+    "copy": "市川下流域で初確認された縄文前期の石器群",
+    "description": "平成21年（2009年）の発掘調査で縄文時代前期の土器と石器がまとまって出土した遺跡。土器表面には羽状縄文やC字形の刺突文がみられ、前期の北白川下層式と判明。石鏃や製作途中の剥片も多数出土し、市川下流域で初となる縄文前期の貴重な発見例となった。",
+    "era": "縄文時代前期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4864",
+    "name": "平尻遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市香寺町溝口字平尻",
+    "lat": 34.9185,
+    "lng": 134.745,
+    "copy": "香寺町の市川中流域に伝わる縄文前期遺跡",
+    "description": "姫路市香寺町溝口（旧神崎郡香寺町）の市川中流域に所在する遺跡。姫路市内において数少ない縄文時代前期の遺跡として知られ、山吹遺跡の発見以前は市内の縄文前期を代表する事例として位置づけられてきた。縄文時代前期の土器が出土している。",
+    "era": "縄文時代前期",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4865",
+    "name": "堂田遺跡（姫路市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市岡田（岡田堂田）",
+    "lat": 34.8195,
+    "lng": 134.671,
+    "copy": "低地のピート層から出土した晩期土器と石棒",
+    "description": "姫路市南部の船場川流域・岡田地区に位置する複合遺跡。沖積平野の砂礫層の下にある黒色ピート層（泥炭層）や貝層から、中西播磨地域では数少ない縄文時代晩期前半の土器や祭祀具とみられる石棒が出土しており、姫路平野の縄文晩期を探る重要な手がかりとなっている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石棒"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4866",
+    "name": "関ノ口遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市網干区和久",
+    "lat": 34.805,
+    "lng": 134.588,
+    "copy": "網干の段丘から出土した良好な縄文土器群",
+    "description": "播磨平野西部の完新世段丘に立地する大規模な複合遺跡。JR網干駅前土地区画整理事業等に伴う第8次発掘調査などで、古墳時代以降の集落遺構の下層から良好な状態の縄文時代前期〜中期の土器が多く出土し、網干地域の歴史が縄文時代に遡ることが確認された。",
+    "era": "縄文時代前期〜中期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/131303",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4867",
+    "name": "上岡遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市夢前町古知之庄上岡",
+    "lat": 34.9465,
+    "lng": 134.682,
+    "copy": "夢前川流域の盆地に残る縄文狩猟の石鏃",
+    "description": "夢前川流域の盆地が広がる姫路市夢前町古知之庄に所在する複合遺跡。昭和52年（1977年）などの発掘調査によって、縄文時代の石器や石鏃が確認されたほか、旧石器時代の尖頭器や弥生時代の円形竪穴住居跡も検出され、古くから生活の拠点であったことが判明している。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4868",
+    "name": "大谷口遺跡（姫路市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市田寺大谷口",
+    "lat": 34.868,
+    "lng": 134.679,
+    "copy": "広峰・増位山の山裾に広がる縄文包含地",
+    "description": "姫路市街地北側、広峰山・増位山周辺の丘陵から谷地形にかけての山裾に立地する埋蔵文化財包蔵地。平野部の沖積低地とは異なる山麓環境に位置し、兵庫県および姫路市の埋蔵文化財調査において縄文時代・弥生時代の包含地（散布地）として登録されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4869",
+    "name": "マルトバ遺跡（西島）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県姫路市家島町西島",
+    "lat": 34.661,
+    "lng": 134.482,
+    "copy": "播磨灘に浮かぶ家島諸島・西島の縄文遺跡",
+    "description": "姫路市沖合の播磨灘に浮かぶ家島諸島最大の島・西島に所在する複合遺跡。瀬戸内海の海面変動と島嶼部の先史文化を伝える遺跡の一つで、先土器時代から弥生時代にかけての遺物とともに縄文土器や石器が確認されており、海の資源を利用した往来の痕跡を物語る。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.himeji.lg.jp/maibun-center/index.html",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「姫路市埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "750",
+        "name": "姫路市埋蔵文化財センター",
+        "note": "丁・柳ヶ瀬・辻井・今宿丁田・山吹など姫路市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4870",
+    "name": "大門岡ノ下遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神崎郡福崎町東田原字岡ノ下",
+    "lat": 34.961,
+    "lng": 134.7775,
+    "copy": "紀州由来とみられる石棒と縄文住居の遺跡",
+    "description": "福崎町東田原に位置する縄文時代晩期を中心とした集落遺跡。平成4〜5年の圃場整備に伴う発掘調査で縄文時代の竪穴住居跡や縄文土器・石器を検出。和歌山方面由来と考えられる緑泥片岩（雲母片岩）製の石棒が出土し、遠隔地との広域な石材交流を示す貴重な資料となっている。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "竪穴住居",
+      "石棒",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/48948",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「福崎町立神崎郡歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4791",
+        "name": "福崎町立神崎郡歴史民俗資料館",
+        "note": "大門岡ノ下・西光寺など福崎町の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4871",
+    "name": "西光寺遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神崎郡福崎町東田原字西光寺",
+    "lat": 34.959,
+    "lng": 134.773,
+    "copy": "縄文草創期の有舌尖頭器が採集された地",
+    "description": "市川東岸の福崎町東田原字西光寺に位置する縄文時代の散布地（包含地）。縄文時代の幕開けにあたる草創期の指標的な狩猟具である「有舌尖頭器」が採集されており、市川中流域における最古段階の縄文人の活動を知る上で重要な考古資料となっている。",
+    "era": "縄文時代草創期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/310382",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「福崎町立神崎郡歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4791",
+        "name": "福崎町立神崎郡歴史民俗資料館",
+        "note": "大門岡ノ下・西光寺など福崎町の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4872",
+    "name": "西大貫遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神崎郡福崎町大貫字柱口",
+    "lat": 34.9495,
+    "lng": 134.782,
+    "copy": "福崎盆地東部の段丘で見つかった縄文前期土器",
+    "description": "福崎町大貫（字柱口）の段丘面に位置する縄文時代から中世にかけての複合遺跡。発掘調査において縄文時代前期の土器が出土しており、福崎町内の草創期（西光寺遺跡）や後期・晩期（八千種地区・大門岡ノ下遺跡）をつなぐ前期の営みを示す重要な遺跡となっている。",
+    "era": "縄文時代前期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/310374",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「福崎町立神崎郡歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4791",
+        "name": "福崎町立神崎郡歴史民俗資料館",
+        "note": "大門岡ノ下・西光寺など福崎町の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4873",
+    "name": "八千種庄古屋敷遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神崎郡福崎町八千種（庄・古屋敷）",
+    "lat": 34.942,
+    "lng": 134.796,
+    "copy": "段丘上に並ぶ縄文後期の動物捕獲用落とし穴",
+    "description": "福崎町八千種地区、平田川東岸の中位段丘（標高約76m）に位置する複合遺跡。発掘調査により、縄文時代後期の人々がイノシシやニホンジカなどの大型獣を捕獲するために掘ったとみられる多数の落とし穴状遺構が確認され、当時の狩猟活動を具体的に物語る。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/309916",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「福崎町立神崎郡歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4791",
+        "name": "福崎町立神崎郡歴史民俗資料館",
+        "note": "大門岡ノ下・西光寺など福崎町の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4874",
+    "name": "池尻遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県神崎郡市川町東川辺",
+    "lat": 34.985,
+    "lng": 134.773,
+    "copy": "市川流域の東川辺に残る縄文時代の包蔵地",
+    "description": "市川町東川辺に所在し、兵庫県立考古博物館の『兵庫県遺跡地図』において縄文時代の時代区分が付されている複合遺跡。市川町内は縄文時代の発掘調査例が比較的少ない地域であるが、北に隣接する神河町の福本遺跡や南の福崎町域をつなぐ市川中流域の縄文痕跡として記録されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.town.ichikawa.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4875",
+    "name": "片吹遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県たつの市誉田町片吹",
+    "lat": 34.8465,
+    "lng": 134.5685,
+    "copy": "たつの市最古級の縄文遺構を確認した遺跡",
+    "description": "たつの市誉田町片吹に所在する縄文時代の遺跡。発掘調査により縄文時代前期末から後期にかけての遺構・遺物が確認されており、たつの市内で年代が判明している縄文時代の遺構としては最古の事例として位置づけられる。縄文土器や石器が出土し、市内の初期定住史を伝える。",
+    "era": "縄文時代前期末〜後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.tatsuno.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「たつの市立埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "749",
+        "name": "たつの市立埋蔵文化財センター",
+        "note": "新宮宮内・片吹・香山宮の下などたつの市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4876",
+    "name": "香山宮の下遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県たつの市新宮町香山",
+    "lat": 34.954,
+    "lng": 134.544,
+    "copy": "揖保川上流域の縄文晩期土器が出土した遺跡",
+    "description": "たつの市新宮町香山の揖保川流域に所在する縄文時代晩期の遺跡。発掘調査によって縄文時代晩期の土器が出土しており、近隣の新宮宮内遺跡などとともに揖保川沿いにおける縄文時代終末期の生活痕跡を示す重要な資料となっている。出土品はたつの市立埋蔵文化財センターに収蔵。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.tatsuno.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「たつの市立埋蔵文化財センター」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "749",
+        "name": "たつの市立埋蔵文化財センター",
+        "note": "新宮宮内・片吹・香山宮の下などたつの市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4877",
+    "name": "馬路池遺跡（西有年・馬路池遺跡）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県赤穂市西有年",
+    "lat": 34.8325,
+    "lng": 134.351,
+    "copy": "赤穂最古級の縄文早期石鏃が出土した遺跡",
+    "description": "赤穂市北部の西有年地区に位置する、市内最古級となる縄文時代早期（約1万年前）の遺跡。三角形の一辺が大きくくぼむ特徴的な小型の石鏃などの打製石器が出土しており、早期から前期にかけて狩猟のため人々が訪れキャンプを張った痕跡とされる。出土石鏃は有年考古館で常設展示。",
+    "era": "縄文時代早期〜前期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.ako-hyg.ed.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「赤穂市立有年考古館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "426",
+        "name": "赤穂市立有年考古館",
+        "note": "東有年・沖田・馬路池・堂山など赤穂市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4878",
+    "name": "堂山遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県赤穂市大津（塩屋・大津地区）",
+    "lat": 34.7565,
+    "lng": 134.3675,
+    "copy": "赤穂沿岸部で縄文前期〜後期の土器が出土",
+    "description": "赤穂市南東部の千種川下流域・海岸近くに位置し、縄文時代前期（約6,000年前）から中世にかけて続く大規模な複合遺跡。縄文層からは縄文時代前期〜後期の縄文土器が出土しており、有年考古館の年表展示でも紹介されている。後世には土器製塩の拠点となった沿岸部の要衝。",
+    "era": "縄文時代前期〜後期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.ako-hyg.ed.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「赤穂市立有年考古館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "426",
+        "name": "赤穂市立有年考古館",
+        "note": "東有年・沖田・馬路池・堂山など赤穂市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4879",
+    "name": "皆木神田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宍粟市波賀町皆木",
+    "lat": 35.1665,
+    "lng": 134.5445,
+    "copy": "隠岐産黒曜石と早期土器が出土した山間遺跡",
+    "description": "宍粟市波賀町のほ場整備事業に伴い調査された縄文時代早期〜前期の遺跡。早期（黄島式・高山寺式併行）や前期（北白川下層Ⅰb式・轟B式併行）の縄文土器と、石鏃・石錘・石斧・磨石が出土。黒曜石原石の成分分析から隠岐島産の可能性が指摘され、広域交流を示す。",
+    "era": "縄文時代早期〜前期",
+    "tags": [
+      "土器",
+      "黒曜石",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/90663",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「宍粟市歴史資料館（家原遺跡公園）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "748",
+        "name": "宍粟市歴史資料館（家原遺跡公園）",
+        "note": "家原・皆木神田・福野など宍粟市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4880",
+    "name": "福野遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宍粟市一宮町福野",
+    "lat": 35.1695,
+    "lng": 134.6245,
+    "copy": "落とし穴と早期土器が見つかった山麓遺跡",
+    "description": "宍粟市一宮町福野に所在する縄文時代早期の遺跡。発掘調査で縄文時代早期の深鉢などの縄文土器や打製石斧のほか、シカ・イノシシ捕獲用とみられる落とし穴などが確認されている。出土した土器や石斧は近隣の家原遺跡公園内にある宍粟市歴史資料館で保管・展示されている。",
+    "era": "縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.shiso.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「宍粟市歴史資料館（家原遺跡公園）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "748",
+        "name": "宍粟市歴史資料館（家原遺跡公園）",
+        "note": "家原・皆木神田・福野など宍粟市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4881",
+    "name": "三室口遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宍粟市千種町河内（三室山南麓）",
+    "lat": 35.226,
+    "lng": 134.458,
+    "copy": "千種川源流・三室山麓の縄文早期遺跡",
+    "description": "千種川の源流域にあたる三室山の南麓緩斜面に立地する縄文時代早期の遺跡。縄文時代早期の土器や石器が確認されており、西播磨北部の高標高・山間部における縄文人の狩猟・移動拠点を示す貴重な事例となっている。宍粟市北部の先史時代を語る上で重要な遺跡の一つ。",
+    "era": "縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.shiso.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「宍粟市歴史資料館（家原遺跡公園）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "748",
+        "name": "宍粟市歴史資料館（家原遺跡公園）",
+        "note": "家原・皆木神田・福野など宍粟市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4882",
+    "name": "播磨一宮伊和遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県宍粟市一宮町須行名",
+    "lat": 35.1155,
+    "lng": 134.614,
+    "copy": "揖保川上流に縄文から続く一宮の複合遺跡",
+    "description": "宍粟市一宮町の揖保川上流域に位置し、縄文時代から弥生・古墳・平安時代にかけて営まれた複合集落遺跡。県営ほ場整備事業に伴う発掘調査で縄文土器が出土しており、一宮盆地における縄文時代からの継続的な人々の暮らしを物語る。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/90586",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「宍粟市歴史資料館（家原遺跡公園）」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "748",
+        "name": "宍粟市歴史資料館（家原遺跡公園）",
+        "note": "家原・皆木神田・福野など宍粟市の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4883",
+    "name": "東南遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県揖保郡太子町東南",
+    "lat": 34.8195,
+    "lng": 134.588,
+    "copy": "土偶と竪穴建物が出土した太子町の縄文集落",
+    "description": "太子町に所在する縄文時代後期〜晩期を中心とする複合集落遺跡。竪穴建物跡や土坑、河川跡が検出され、波状口縁に対向弧線文を施した深鉢・浅鉢などの縄文土器のほか、土偶や石鏃・石匙・石錐・石錘・磨石・石皿が出土。定住集落の暮らしと精神文化を伝える。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土偶",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/48415",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4884",
+    "name": "沖代遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県揖保郡太子町沖代",
+    "lat": 34.8105,
+    "lng": 134.5655,
+    "copy": "県内初の縄文後期住居5棟群が出土した集落",
+    "description": "揖保川と林田川の合流点付近に立地する複合遺跡。2023年発表の調査で縄文時代後期中頃の竪穴住居跡5棟がまとまって出土し、炉と柱配置がわかる3棟以上の検出は兵庫県初。土偶・石棒による祭祀跡や元住吉山Ⅰ式・九州の西平式土器、サヌカイトが出土し広域交流を示す。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土偶",
+      "石棒"
+    ],
+    "url": "https://www.hyogo-ctc.or.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4885",
+    "name": "平方遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県揖保郡太子町佐用岡",
+    "lat": 34.828,
+    "lng": 134.5975,
+    "copy": "縄文中期末の住居跡と里木Ⅱ式土器が出土",
+    "description": "太子町佐用岡に所在し、縄文時代から弥生時代・中世にわたる複合遺跡。縄文時代の遺構として中期末の竪穴建物跡が検出されており、中期の里木Ⅱ式深鉢や船元Ⅳ式鉢形土器、後期の中津式深鉢など多様な縄文土器が出土している。出土資料は太子町教育委員会が収蔵。",
+    "era": "縄文時代中期〜後期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土器"
+    ],
+    "url": "https://www.town.hyogo-taishi.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4886",
+    "name": "西田遺跡（上郡町）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県赤穂郡上郡町山野里",
+    "lat": 34.8635,
+    "lng": 134.3535,
+    "copy": "ドングリあく抜き土坑が出土した上郡の遺跡",
+    "description": "上郡町山野里で町道新設工事に伴い発見された、縄文時代中期末から飛鳥時代にかけての複合遺跡。縄文時代の遺構としてドングリなどの堅果類のあく抜きを行ったとみられる土坑が検出され、大量の堅果類と縄文土器が出土。上郡町における縄文人の植物利用と食生活を伝える。",
+    "era": "縄文時代中期末（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://kamigori-town-museum.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「上郡町郷土資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4792",
+        "name": "上郡町郷土資料館",
+        "note": "西田遺跡など千種川流域の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4887",
+    "name": "中の原遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県佐用郡佐用町下石井",
+    "lat": 35.0695,
+    "lng": 134.342,
+    "copy": "石囲炉や配石土坑が残る佐用川上流の集落跡",
+    "description": "佐用川上流域右岸の標高約210mの河岸段丘上に立地する縄文時代中期末〜後期初頭の集落遺跡。発掘調査で石囲炉、埋設土器、配石土坑、集石土坑、土坑などの遺構と縄文土器が検出されており、中国山地南麓の河岸段丘における縄文集落の具体的な構造を伝える。",
+    "era": "縄文時代中期末〜後期初頭",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.sayo.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「佐用町上月歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4795",
+        "name": "佐用町上月歴史資料館",
+        "note": "佐用町内の縄文早期遺物などの考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4888",
+    "name": "上三河遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県佐用郡佐用町上三河",
+    "lat": 35.067,
+    "lng": 134.432,
+    "copy": "多量の縄文土器と石棒が出土した千種川遺跡",
+    "description": "佐用町上三河（旧南光町）の千種川上流域段丘に立地する複合遺跡。縄文時代から弥生・古代・中世にわたる調査が行われ、縄文層からは多量の縄文土器のほか、縄文時代後期の石棒、磨製石斧、磨石、石匙などの石器類が出土。山間河川沿いの生活と祭祀をうかがわせる。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "石棒",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/20166",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4889",
+    "name": "横坂遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県佐用郡佐用町横坂",
+    "lat": 34.991,
+    "lng": 134.398,
+    "copy": "千種川西岸段丘に営まれた縄文後期の集落跡",
+    "description": "佐用町横坂の千種川西岸段丘上に立地する縄文時代後期の集落遺跡。農業集落排水処理場建設等に伴う発掘調査で土坑などの遺構が確認され、縄文土器（鉢など）やサヌカイト製の石器類が出土している。千種川中・上流域における縄文後期の定住拠点の一つとして重要。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.sayo.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「佐用町上月歴史資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4795",
+        "name": "佐用町上月歴史資料館",
+        "note": "佐用町内の縄文早期遺物などの考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4890",
+    "name": "佐方遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県相生市佐方1丁目",
+    "lat": 34.8105,
+    "lng": 134.4775,
+    "copy": "相生湾近くの山裾で土器片と石器が多数出土",
+    "description": "相生市佐方1丁目の山裾に広がる土器等散布地。相生市の公式遺跡分布データに登載されており、現地からは縄文土器片をはじめ石鏃や石斧などが多数出土・採集されている。瀬戸内海に面した相生湾沿岸域における縄文時代の人々の活動を示す貴重な痕跡である。",
+    "era": "縄文時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.aioi.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「相生市立歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4793",
+        "name": "相生市立歴史民俗資料館",
+        "note": "佐方遺跡など相生市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4891",
+    "name": "波賀野遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市波賀野",
+    "lat": 35.02445,
+    "lng": 135.15864,
+    "copy": "住居・墓・貯蔵穴が揃う丹波篠山初の縄文村",
+    "description": "国道372号丹南バイパス整備に伴い調査された縄文時代後期中頃（約3,700年前）の集落跡。竪穴住居跡、配石土坑、深鉢を横向きに埋納した土器棺、木の実の貯蔵穴が揃って検出され、縄文土器・切目石錘・サヌカイト製石鏃・石棒など約2,000点が出土した。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "竪穴住居",
+      "石棒",
+      "土器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4892",
+    "name": "国領遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市春日町国領",
+    "lat": 35.14733,
+    "lng": 135.12819,
+    "copy": "県指定石器群が語る縄文草創期の広域交流",
+    "description": "国領川扇状地中央部に立地する縄文時代草創期の石器製作跡。石器ブロック4箇所・土坑7基を検出し、地元産チャート製の木葉形尖頭器・未成品・接合資料・石鏃と、搬入品のサヌカイト製有舌尖頭器が出土。「国領遺跡石器群」20点は兵庫県指定重要有形文化財。",
+    "era": "縄文時代草創期",
+    "tags": [
+      "石器",
+      "指定文化財"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4893",
+    "name": "板井寺ヶ谷遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市上板井字寺ヶ谷坪",
+    "lat": 35.10138,
+    "lng": 135.17203,
+    "copy": "草創期尖頭器と宮滝式土器が出土した複合遺跡",
+    "description": "篠山盆地北西端の尾根南麓斜面に立地する旧石器〜中世の複合遺跡。近畿自動車道舞鶴線建設に伴い兵庫県教育委員会が調査し、縄文時代では草創期の尖頭器や、後期の宮滝式土器・石鏃・石匙などが少量出土した。現在は高速道路敷地内となっている。",
+    "era": "縄文時代草創期・後期（複合）",
+    "tags": [
+      "石器",
+      "土器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4894",
+    "name": "藤岡山遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市春日江字藤岡",
+    "lat": 35.08142,
+    "lng": 135.27369,
+    "copy": "中津式土器と晩期土器棺を残す盆地東部の遺跡",
+    "description": "篠山盆地東部の春日江・藤岡エリアに位置する旧石器〜古墳時代の複合遺跡。縄文時代の遺跡数が限られる篠山盆地において、縄文時代後期の中津式土器や石器、さらに晩期後半の土器棺が確認されており、盆地東部の縄文文化を知る上で重要な資料を提供する。",
+    "era": "縄文時代後期〜晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4895",
+    "name": "下篠見遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市下篠見",
+    "lat": 35.11802,
+    "lng": 135.318,
+    "copy": "篠山盆地東部で晩期前半の土器群を確認",
+    "description": "丹波篠山盆地東部の下篠見地域に所在する縄文時代晩期の遺跡。縄文遺跡の発見例が少ない篠山盆地内において、藤岡山遺跡と並び、縄文時代晩期前半を中心とするまとまった遺構や縄文土器群が確認されている貴重な包含地・集落跡として位置づけられる。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4896",
+    "name": "宮ノ前向井遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市宮ノ前字向井・字森ウ田",
+    "lat": 35.07053,
+    "lng": 135.29931,
+    "copy": "辻川沿いにドングリの貯蔵穴を残す複合遺跡",
+    "description": "篠山盆地東部、篠山川と辻川の合流点付近に立地する縄文〜江戸時代の複合遺跡。国道372号日置バイパス改築事業に伴う発掘調査で、縄文時代のドングリ用貯蔵穴などの遺構・遺物が検出され、河川沿いにおける縄文人の食料貯蔵と土地利用の実態が判明した。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4897",
+    "name": "西木之部遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市西木之部",
+    "lat": 35.05919,
+    "lng": 135.16466,
+    "copy": "石鏃と切目石錘が出土した篠山盆地西部の遺跡",
+    "description": "篠山盆地西部に立地する旧石器〜鎌倉時代の大規模複合遺跡。近畿自動車道舞鶴線建設に伴う発掘調査において、旧石器時代の層に続き、縄文時代の石鏃や漁網の錘である切目石錘が少量ながら出土し、盆地西部における狩猟・漁労活動の痕跡が確認された。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4898",
+    "name": "大熊遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波篠山市新荘字西ヶ市の坪",
+    "lat": 35.08874,
+    "lng": 135.24024,
+    "copy": "篠山盆地中央部で縄文土器が出土した複合遺跡",
+    "description": "丹波篠山市新荘の大熊・新荘地区に所在する縄文〜古墳時代の複合遺跡。盆地内における先史時代の分布調査・確認記録において縄文土器の出土が確認されており、篠山盆地における縄文人の活動範囲の広がりを示す一地点である。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波篠山市立歴史美術館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4797",
+        "name": "丹波篠山市立歴史美術館",
+        "note": "波賀野・板井寺ヶ谷など丹波篠山市の埋蔵文化財を収蔵・展示"
+      }
+    ]
+  },
+  {
+    "id": "4899",
+    "name": "高坂西遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市市島町中竹田高坂",
+    "lat": 35.24306,
+    "lng": 135.12694,
+    "copy": "縄文晩期の陥穴と磨石が見つかった段丘遺跡",
+    "description": "標高約73mの河岸段丘上に立地する縄文〜中世の複合遺跡。国道175号竹田バイパス改良事業に伴い1998年度に兵庫県教育委員会が調査し、縄文時代晩期の陥穴（落とし穴）や土坑、縄文土器、磨石を検出した。丹波市域における縄文狩猟遺構の貴重例。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4900",
+    "name": "多利遺跡群（小向地区）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市春日町多利",
+    "lat": 35.18036,
+    "lng": 135.13169,
+    "copy": "完形の縄文後期深鉢が出土した春日町の遺跡",
+    "description": "丹波市春日町多利に広がる多利遺跡群のうち小向地区で、縄文時代後期の完形の粗製深鉢土器が出土した。周辺の全面調査では同時期の明確な遺構は検出されなかったものの、縄文土器の出土例が極めて少ない丹波市域において後期の様相を示す貴重な資料である。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/18752",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4901",
+    "name": "下野村遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市春日町野村",
+    "lat": 35.16082,
+    "lng": 135.10676,
+    "copy": "氷上回廊の春日町域で晩期土器が出土した遺跡",
+    "description": "北近畿豊岡自動車道関連の調査エリア周辺、丹波市春日町野村に所在する複合遺跡（旧称：西野々遺跡）。発掘調査において縄文時代晩期の土器が出土しており、国領遺跡や多利遺跡群小向地区とともに、氷上回廊・春日地域における縄文時代の足跡を伝えている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4902",
+    "name": "鴨内遺跡（鴨内地区）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市氷上町鴨内",
+    "lat": 35.22336,
+    "lng": 135.04373,
+    "copy": "縄文後期の土器片と礫石錘が出土した氷上の地",
+    "description": "丹波市氷上町鴨内地区の河川流域・低地に位置する遺跡。圃場整備事業等に伴う調査・関連報告において、縄文時代後期の土器破片とともに漁網の錘とみられる礫石錘の出土が記録されており、氷上回廊周辺の河川を利用した縄文後期の生業活動をうかがわせる。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.hyogo-koukohaku.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4903",
+    "name": "十ノ貝遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市市島町下竹田字十ノ貝",
+    "lat": 35.22556,
+    "lng": 135.13194,
+    "copy": "竹田川流域に縄文の痕跡を残す市島の複合遺跡",
+    "description": "丹波市市島町下竹田字十ノ貝に所在する縄文〜中世の複合遺跡。国道175号竹田バイパス建設に伴う発掘調査が兵庫県教育委員会により実施された。古代〜中世の集落跡が主体であるが、縄文時代の遺物も確認されており、市島地域における先史時代からの土地利用を示す。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/20162",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4904",
+    "name": "梶原遺跡（梶原遺跡群）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県丹波市市島町梶原",
+    "lat": 35.1995,
+    "lng": 135.13321,
+    "copy": "市島町梶原で縄文土器が確認された複合遺跡",
+    "description": "丹波市市島町梶原の工業団地造成等に伴い発掘調査が行われた複合遺跡群。古代（飛鳥・奈良時代）の遺構が顕著である一方、縄文時代の土器の出土も確認されており、氷上回廊の北縁にあたる市島地域に古くから人々の営みがあったことを示す資料となっている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68749",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「兵庫県立考古博物館」「丹波市立春日歴史民俗資料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      },
+      {
+        "id": "4796",
+        "name": "丹波市立春日歴史民俗資料館",
+        "note": "国領・多利・高坂西など丹波市内の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4905",
+    "name": "長谷貝塚",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県豊岡市長谷",
+    "lat": 35.5175,
+    "lng": 134.858,
+    "copy": "豊岡盆地奥部の汽水環境を示す縄文貝塚",
+    "description": "豊岡盆地東部の山裾（標高約7〜8m）に位置する縄文時代後期の貝塚。昭和34年（1959年）の防火用水槽工事で発見され、昭和63年（1988年）に兵庫県教育委員会が調査した。ヤマトシジミが貝類の約8割を占め、サルボウ・マガキ・ハマグリ、タイ・フグやシカ・イノシシ骨、土器・石器が出土。",
+    "era": "縄文時代後期",
+    "tags": [
+      "貝塚",
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/67403",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4906",
+    "name": "神鍋遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県豊岡市日高町太田・神鍋",
+    "lat": 35.5025,
+    "lng": 134.685,
+    "copy": "神鍋高原の標高350mに営まれた前期集落",
+    "description": "神鍋高原の標高約340〜350mの緩斜面に立地する複合遺跡。発掘調査により縄文時代前期の竪穴建物跡1棟、集石遺構3基、貯蔵穴2基が確認され、但馬の山間高原部における縄文前期の定住と調理・貯蔵の実態を示す重要遺跡である。",
+    "era": "縄文時代前期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.toyooka.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4907",
+    "name": "伊府遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県豊岡市日高町伊府",
+    "lat": 35.4685,
+    "lng": 134.7735,
+    "copy": "神子柴型石斧が出土した日高の複合遺跡",
+    "description": "豊岡市日高町伊府の標高約62mに立地する縄文・弥生時代（旧石器包含）の複合遺跡。槍先形尖頭器や神子柴型石斧、石鏃などの石器類をはじめ縄文時代の遺物が採集・確認されており、旧石器終末期から縄文時代にかけての円山川流域の活動を示す。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "石器",
+      "土器"
+    ],
+    "url": "https://www.city.toyooka.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4908",
+    "name": "南構遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県豊岡市日高町久斗・祢布",
+    "lat": 35.4835,
+    "lng": 134.7985,
+    "copy": "日高の平野部に重層する縄文〜中世遺跡",
+    "description": "一般国道483号（北近畿豊岡自動車道・日高豊岡南道路）建設に伴い大規模な発掘調査が実施された複合遺跡。縄文時代の土器や石器をはじめ、弥生土器、古墳時代の群集墳（南構古墳群）、平安・室町時代の遺構が重層的に検出され、地域の長期的な土地利用を伝える。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/131480",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4909",
+    "name": "堂の上遺跡（豊岡市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県豊岡市竹野町椒字堂の上",
+    "lat": 35.6115,
+    "lng": 134.7495,
+    "copy": "竹野川流域に分布する縄文時代の遺跡",
+    "description": "豊岡市竹野町椒字堂の上に所在する縄文時代の散布地（包含地）。日本海へ注ぐ竹野川水系の山間・谷筋に位置し、全国文化財総覧にも縄文時代の遺跡として登録されている。但馬北部の沿岸部と内陸部を結ぶ地域の縄文期の足跡を示す。",
+    "era": "縄文時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.toyooka.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4910",
+    "name": "小路頃才ノ木遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県養父市小路頃字才ノ木25",
+    "lat": 35.3629,
+    "lng": 134.6067,
+    "copy": "隠岐黒曜石とサヌカイトが集う縄文後期村",
+    "description": "養父市関宮地域の小路頃に所在する縄文時代後期（約4,000年前）の集落遺跡。昭和49年の発掘調査で竪穴建物跡やススが付着した福田KⅡ式深鉢形土器が出土した。石器石材の9割以上が香川県産サヌカイトで、隠岐産黒曜石も含まれ、西日本各地との広域交易を実証する。",
+    "era": "縄文時代後期",
+    "tags": [
+      "竪穴住居",
+      "土器",
+      "黒曜石"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/49039",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「養父市文化財展示室」「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4799",
+        "name": "養父市文化財展示室",
+        "note": "別宮家野・小路頃才ノ木など養父市の考古資料を展示"
+      },
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4911",
+    "name": "森の尖頭器出土地（森遺跡）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県養父市森（石ヶ堂古代村北側約100m）",
+    "lat": 35.3207,
+    "lng": 134.741,
+    "copy": "東北頁岩製の草創期石槍が出た但馬の古地",
+    "description": "昭和30年頃、養父市森（石ヶ堂古代村の北側約100mの畑）から縄文時代草創期後半（約1万年前）の木葉形尖頭器（長さ12.4cm、通称「森の石槍」）が出土した。材質は東日本・中部山岳地帯に分布する東北頁岩で、西日本唯一級の発見例として長距離移動を示す。",
+    "era": "縄文時代草創期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.yabu.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「養父市文化財展示室」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4799",
+        "name": "養父市文化財展示室",
+        "note": "別宮家野・小路頃才ノ木など養父市の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4912",
+    "name": "片引遺跡（筒江遺跡群）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県朝来市和田山町筒江字片引",
+    "lat": 35.327,
+    "lng": 134.864,
+    "copy": "円山川上流域の縄文晩期を伝える複合遺跡",
+    "description": "朝来市和田山町筒江に展開する筒江遺跡群の一つ。1979年の和田山工業団地建設に伴う発掘調査（7,000㎡）で、縄文時代から弥生・古墳時代にかけての遺構・遺物が確認された。縄文時代晩期後半の深鉢形土器などが出土し、旧朝来郡域の貴重な縄文資料となっている。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.asago.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「朝来市埋蔵文化財センター「古代あさご館」」「朝来市和田山郷土歴史館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "751",
+        "name": "朝来市埋蔵文化財センター「古代あさご館」",
+        "note": "片引・加都など朝来市の考古資料を展示"
+      },
+      {
+        "id": "934",
+        "name": "朝来市和田山郷土歴史館",
+        "note": "旧和田山町域の考古・歴史資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4913",
+    "name": "加都遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県朝来市和田山町加都・市御堂",
+    "lat": 35.3315,
+    "lng": 134.8485,
+    "copy": "和田山平野の縄文から中世まで重なる遺跡",
+    "description": "円山川・与布土川流域の平野部に広がる大規模複合遺跡。播但連絡道路や北近畿豊岡自動車道（春日和田山道路）建設に伴う発掘調査が実施され、縄文時代の土器や石器をはじめ、弥生・古墳時代以降の集落跡や古代道路遺構などが重層的に確認されている。",
+    "era": "縄文時代（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/63301",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「朝来市埋蔵文化財センター「古代あさご館」」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "751",
+        "name": "朝来市埋蔵文化財センター「古代あさご館」",
+        "note": "片引・加都など朝来市の考古資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4914",
+    "name": "タツヶ平遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県美方郡香美町村岡区福岡",
+    "lat": 35.4255,
+    "lng": 134.5855,
+    "copy": "早期から後期の土器が豊富に出た村岡遺跡",
+    "description": "香美町村岡区福岡の山間部に所在する縄文時代の重要遺跡。縄文時代早期の土器をはじめ、前期から後期にかけての多様な縄文土器や石器が豊富に出土しており、但馬山間部における縄文人の長期的な活動と文化変遷を伝える好資料となっている。",
+    "era": "縄文時代早期〜後期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.mikata-kami.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「香美町立村岡民俗資料館「まほろば」」「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4800",
+        "name": "香美町立村岡民俗資料館「まほろば」",
+        "note": "タツヶ平・唐栗・上ノ山など香美町の縄文資料を展示"
+      },
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4915",
+    "name": "唐栗遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県美方郡香美町香住区香住",
+    "lat": 35.639,
+    "lng": 134.624,
+    "copy": "北陸・東海系土器も交わる香住の縄文集落",
+    "description": "日本海に面した香美町香住区に立地する縄文時代中期の集落跡。西日本に広がる船元・里木様式の土器に加え、北陸系の新保様式や東海系の咲畑様式の土器が出土したことが特筆され、日本海沿岸を舞台とした広範囲な地域間交流を示す貴重な遺跡である。",
+    "era": "縄文時代中期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.mikata-kami.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「香美町立村岡民俗資料館「まほろば」」「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4800",
+        "name": "香美町立村岡民俗資料館「まほろば」",
+        "note": "タツヶ平・唐栗・上ノ山など香美町の縄文資料を展示"
+      },
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4916",
+    "name": "月岡下遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県美方郡香美町香住区",
+    "lat": 35.635,
+    "lng": 134.628,
+    "copy": "香住の海岸平野に展開した縄文中期集落",
+    "description": "香美町香住区に所在する縄文時代中期の集落跡。近隣の唐栗遺跡と並び、日本海沿岸部の香住地域における縄文時代中期の定住と生業の様相を物語る重要遺跡として、香美町の公式文化財解説や全国文化財総覧に位置づけられている。",
+    "era": "縄文時代中期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.mikata-kami.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「香美町立村岡民俗資料館「まほろば」」「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "4800",
+        "name": "香美町立村岡民俗資料館「まほろば」",
+        "note": "タツヶ平・唐栗・上ノ山など香美町の縄文資料を展示"
+      },
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4917",
+    "name": "竹田向山遺跡（池ヶ平遺跡）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県美方郡新温泉町竹田向山池が平",
+    "lat": 35.5655,
+    "lng": 134.432,
+    "copy": "久斗川上流の山間部に残る縄文早期・中期",
+    "description": "新温泉町（旧浜坂町）の久斗川上流域の山間部に位置する縄文時代早期・中期の遺跡。全国文化財総覧では「竹田向山遺跡（別名：竹田向山縄文遺跡）」として登録され、山陰海岸ジオパーク域の内陸山間部における早期からの縄文人の営みを伝える。",
+    "era": "縄文時代早期・中期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.shinonsen.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4918",
+    "name": "辺地遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県美方郡新温泉町辺地ウエノヤマ",
+    "lat": 35.588,
+    "lng": 134.4525,
+    "copy": "久斗川中上流の段丘上に残る縄文包含地",
+    "description": "新温泉町辺地の久斗川中・上流域の山裾および段丘上に立地する縄文時代の包含地。全国文化財総覧に「辺地遺跡（辺地ウエノヤマ）」として収録されており、久斗川水系沿いに連なる新温泉町内の縄文遺跡分布の一角を構成している。",
+    "era": "縄文時代",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.town.shinonsen.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「豊岡市立歴史博物館－但馬国府・国分寺館－」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "425",
+        "name": "豊岡市立歴史博物館－但馬国府・国分寺館－",
+        "note": "中谷貝塚・長谷貝塚など但馬地域の考古資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4919",
+    "name": "育波堂の前遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市育波",
+    "lat": 34.5142,
+    "lng": 134.9228,
+    "copy": "茅山下層式土器が出た淡路北西岸の早期遺跡",
+    "description": "淡路島北部の西海岸、育波地区に位置する縄文時代早期後半の遺跡。高齢者福祉施設建設に伴う発掘調査で、茅山下層式土器などの縄文時代早期の土器や石器が出土した。淡路島でも稀少な早期の生活痕跡を伝える一次資料として位置づけられている。",
+    "era": "縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/48848",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4920",
+    "name": "富島遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市富島",
+    "lat": 34.5458,
+    "lng": 134.9347,
+    "copy": "縄文の土面が出土した北淡海浜の複合遺跡",
+    "description": "淡路島北西岸の海浜部に広がる縄文時代後期から弥生時代にかけての複合遺跡。阪神・淡路大震災の復興土地区画整理事業に伴い複数次の発掘調査が行われ、縄文時代の祭祀を示す貴重な「土面」がA地区などから出土したことで知られる。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "土器",
+      "土製品"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68835",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4921",
+    "name": "釜口船頭ヶ内遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市釜口",
+    "lat": 34.4875,
+    "lng": 134.9597,
+    "copy": "押型文土器が出た淡路東海岸の早期遺跡",
+    "description": "淡路島北部の東海岸側、釜口地区に位置する縄文時代早期の遺跡。西海岸の育波堂の前遺跡と並び、淡路島北部における縄文時代早期の活動を示す代表的な遺跡であり、特徴的な押型文土器の出土が自治体の埋蔵文化財調査報告書等で確認されている。",
+    "era": "縄文時代早期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.awaji.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4922",
+    "name": "砂川南遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市（旧東浦町東海岸域）",
+    "lat": 34.5315,
+    "lng": 134.985,
+    "copy": "晩期の突帯文土器が多数出た大阪湾岸の遺跡",
+    "description": "淡路市北東部の大阪湾沿いに位置する、縄文時代晩期から弥生時代前期にかけての複合遺跡。平成13年度の発掘調査によって縄文時代晩期の遺物包含層が確認され、突帯文土器が多数出土しており、縄文晩期から弥生前期への移行期を伝える遺跡である。",
+    "era": "縄文時代晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.awaji.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4923",
+    "name": "舟木遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市舟木",
+    "lat": 34.5344,
+    "lng": 134.9553,
+    "copy": "有舌尖頭器や後期土器も出た国史跡の丘陵",
+    "description": "淡路島北部の標高150〜200mの丘陵上に広がる複合遺跡。主体は弥生時代後期〜終末期の大規模高地性集落（国指定史跡）だが、発掘調査では遺跡の始まりが縄文時代草創期に遡る有舌尖頭器や、縄文時代後期の土器片・石鏃などの石器も確認されている。",
+    "era": "縄文時代草創期・後期（複合）",
+    "tags": [
+      "指定文化財",
+      "石器",
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/142399",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4924",
+    "name": "給田遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県淡路市岩屋給田",
+    "lat": 34.5886,
+    "lng": 135.0169,
+    "copy": "淡路島北端・岩屋に伝わる縄文時代の包蔵地",
+    "description": "淡路島北端の岩屋給田（旧津名郡淡路町）に位置する縄文時代の集落・包含地。周辺の大阪層群には石器原材となるサヌカイト円礫が含まれており、島北端における縄文人の石器利用と活動痕跡を示す遺跡として兵庫県遺跡地図等に登載されている。",
+    "era": "縄文時代",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.awaji.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4925",
+    "name": "武山遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県洲本市宇山",
+    "lat": 34.3497,
+    "lng": 134.8897,
+    "copy": "淡路初の本格縄文調査！洲本川北岸の古集落",
+    "description": "洲本川北岸の平野部に位置する、縄文時代から弥生・古墳・平安時代にかけての複合遺跡。淡路島で初めて本格的な発掘調査が行われた縄文遺跡の一つであり、縄文時代前期の土器や土坑が確認されている。",
+    "era": "縄文時代前期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.sumoto.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4926",
+    "name": "外ヶ鼻遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県洲本市五色町鳥飼地区",
+    "lat": 34.3708,
+    "lng": 134.7892,
+    "copy": "島内希少な縄文後期の竪穴住居跡を確認",
+    "description": "洲本市五色町の鳥飼川平野奥部南岸に位置する縄文時代後期・弥生時代中期の複合遺跡。発掘調査により、淡路島内でも類例の少ない縄文時代後期の竪穴住居跡が確認されており、島西部における縄文集落の具体的な居住痕跡を伝える貴重な遺跡である。",
+    "era": "縄文時代後期（複合）",
+    "tags": [
+      "竪穴住居",
+      "土器"
+    ],
+    "url": "https://www.city.sumoto.lg.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4927",
+    "name": "安乎間所遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県洲本市安乎町平安浦",
+    "lat": 34.3958,
+    "lng": 134.8925,
+    "copy": "前期から晩期の土器が出た安乎沿岸の複合遺跡",
+    "description": "洲本市北部の安乎町平安浦に位置する沿岸部の複合遺跡。洲本市教育委員会による発掘調査で縄文時代前期から晩期にかけての土器が出土しており、その後の弥生時代前期へ継続する淡路島東岸の生活拠点として重要視されている。",
+    "era": "縄文時代前期〜晩期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://sitereports.nabunken.go.jp/ja/68127",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4928",
+    "name": "おのころ島遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県南あわじ市榎列下幡多",
+    "lat": 34.3039,
+    "lng": 134.7867,
+    "copy": "5千年前の深鉢が出たおのころ島神社周辺",
+    "description": "三原平野の扇状地と三角州の境界付近、おのころ島神社周辺に広がる複合遺跡。平成12年度の調査で神社北側から約5,000年前（縄文時代中期）の船元式・里木式などの煮炊き用深鉢破片がまとまって出土し、湧水地周辺での縄文人の生活が判明した。",
+    "era": "縄文時代中期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.minamiawaji.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4929",
+    "name": "楠谷遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県南あわじ市賀集野田",
+    "lat": 34.2597,
+    "lng": 134.7775,
+    "copy": "大型の有舌尖頭器が出た淡路最古級の縄文遺跡",
+    "description": "南あわじ市賀集野田の牛内川流域に位置する縄文時代草創期の遺跡。柄の先に取り付けて大型動物の狩猟に用いたとみられる、長さ約8.2cmの精巧で大型な有舌尖頭器が出土しており、淡路島における縄文時代草創期の代表的な遺跡として知られる。",
+    "era": "縄文時代草創期",
+    "tags": [
+      "石器"
+    ],
+    "url": "https://www.city.minamiawaji.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」「兵庫県立考古博物館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      },
+      {
+        "id": "070",
+        "name": "兵庫県立考古博物館",
+        "note": "兵庫県内の主要縄文遺跡の出土資料を通史展示"
+      }
+    ]
+  },
+  {
+    "id": "4930",
+    "name": "神子曽遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県南あわじ市賀集鍛冶屋",
+    "lat": 34.2672,
+    "lng": 134.7694,
+    "copy": "船元3式土器と獣魚骨が出た中期の廃棄土坑",
+    "description": "南あわじ市賀集鍛冶屋に所在する縄文時代から中世の複合遺跡。発掘調査で縄文時代中期前半の廃棄土坑4基が検出され、獣魚骨片とともに半裁竹管文を施したキャリパー形の船元3式土器がまとまって出土した、島内でも極めて貴重な遺構伴出事例である。",
+    "era": "縄文時代中期（複合）",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.minamiawaji.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4931",
+    "name": "大野遺跡（南あわじ市）",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県南あわじ市賀集八幡南〜立川瀬",
+    "lat": 34.2625,
+    "lng": 134.7569,
+    "copy": "三原平野賀集で縄文晩期の遺構を確認した遺跡",
+    "description": "南あわじ市賀集八幡南から立川瀬にかけて広がる遺跡。基盤整備促進事業（八幡地区2-2工区）に伴う南あわじ市教育委員会の発掘調査により、縄文時代晩期の遺構・遺物が確認され、三原平野南部の縄文晩期像を明らかにする一次資料となっている。",
+    "era": "縄文時代晩期",
+    "tags": [
+      "土器"
+    ],
+    "url": "https://www.city.minamiawaji.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4932",
+    "name": "安住寺遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県南あわじ市倭文安住寺",
+    "lat": 34.3311,
+    "lng": 134.8128,
+    "copy": "押型文土器が出土した三原平野縁辺の早期遺跡",
+    "description": "三原平野縁辺の南あわじ市倭文安住寺周辺に所在する複合遺跡。圃場整備に伴う確認調査等で縄文時代早期の押型文土器や石器が確認されており、淡路島南部において数少ない縄文時代早期の様相を伝える重要な遺跡である。",
+    "era": "縄文時代早期（複合）",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.minamiawaji.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
+  },
+  {
+    "id": "4933",
+    "name": "南畑遺跡",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facilityType": "archive",
+    "address": "兵庫県南あわじ市八木養宜中",
+    "lat": 34.3164,
+    "lng": 134.8056,
+    "copy": "爪形文土器と多量のサヌカイト製石鏃が出土",
+    "description": "成相川と養宜川の合流点付近、三原平野の扇状地と三角州の境界に位置する縄文時代前期の遺跡。古くから石器散布地として知られ、縄文時代前期の爪形文土器片とともに多量のサヌカイト製石鏃などの石器類が採集・確認されている。",
+    "era": "縄文時代前期",
+    "tags": [
+      "土器",
+      "石器"
+    ],
+    "url": "https://www.city.minamiawaji.hyogo.jp/",
+    "hours": "現地非公開",
+    "closed": "現地非公開",
+    "fee": "無料",
+    "status": "open",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "現地非公開（出土品・関連資料は「洲本市立淡路文化史料館」等で収蔵・展示）"
+    },
+    "exhibitFacilities": [
+      {
+        "id": "752",
+        "name": "洲本市立淡路文化史料館",
+        "note": "佃遺跡・富島・おのころ島など淡路島の縄文資料を展示"
+      }
+    ]
   }
 ]
