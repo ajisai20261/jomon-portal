@@ -123,6 +123,7 @@ export default function PageContent({
 }) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState("");
+  const [selectedFacilityType, setSelectedFacilityType] = useState("");
   const [selectedType, setSelectedType] = useState("");
   const [selectedRegion, setSelectedRegion] = useState("");
   const [selectedPrefecture, setSelectedPrefecture] = useState("");
@@ -162,6 +163,7 @@ export default function PageContent({
       if (saved) {
         skipNextPageResetRef.current = true;
         setSearchQuery(saved.searchQuery);
+        setSelectedFacilityType(saved.selectedFacilityType || "");
         setSelectedType(saved.selectedType);
         setSelectedRegion(saved.selectedRegion);
         setSelectedPrefecture(saved.selectedPrefecture);
@@ -387,6 +389,7 @@ export default function PageContent({
   const hasActiveFilters =
     Boolean(searchQuery) ||
     Boolean(selectedRegion) ||
+    Boolean(selectedFacilityType) ||
     Boolean(selectedType) ||
     Boolean(selectedPrefecture) ||
     includeArchive ||
@@ -400,22 +403,24 @@ export default function PageContent({
     } else if (selectedRegion && REGION_LABELS[selectedRegion]) {
       parts.push(REGION_LABELS[selectedRegion]);
     }
+    if (selectedFacilityType) {
+      parts.push(getFacilityTypeMeta(selectedFacilityType).label);
+    }
     if (selectedType) {
       if (selectedType === "special:world_or_kokuhou") {
         parts.push("世界遺産・国宝");
-      } else if (selectedType.startsWith("ftype:")) {
-        parts.push(getFacilityTypeMeta(selectedType.slice("ftype:".length)).label);
       } else {
         parts.push(selectedType);
       }
     }
     if (searchQuery.trim()) parts.push(`「${searchQuery.trim()}」`);
     return parts.join("・");
-  }, [sortByDistance, userLocation, selectedPrefecture, selectedRegion, selectedType, searchQuery]);
+  }, [sortByDistance, userLocation, selectedPrefecture, selectedRegion, selectedFacilityType, selectedType, searchQuery]);
 
   const resetAllFilters = () => {
     setSearchQuery("");
     setSelectedRegion("");
+    setSelectedFacilityType("");
     setSelectedType("");
     setSelectedPrefecture("");
     setIncludeArchive(false);
@@ -428,7 +433,7 @@ export default function PageContent({
   };
 
   const { filteredAndSortedFacilities, hiddenArchiveCount } = useMemo(() => {
-    const isExplicitArchive = selectedType === "ftype:archive";
+    const isExplicitArchive = selectedFacilityType === "archive";
     const qLower = searchQuery.toLowerCase();
     let hiddenArch = 0;
     const result = facilitiesData.filter((facility) => {
@@ -436,19 +441,21 @@ export default function PageContent({
         facility.name.toLowerCase().includes(qLower) ||
         (facility.description?.toLowerCase().includes(qLower) ?? false) ||
         facility.prefecture.includes(searchQuery);
+      const matchFacilityType =
+        selectedFacilityType === ""
+          ? true
+          : (facility.facilityType || "marker") === selectedFacilityType;
       const matchType =
         selectedType === ""
           ? true
           : selectedType === "special:world_or_kokuhou"
             ? facility.tags.includes("世界遺産") || facility.tags.includes("国宝")
-            : selectedType.startsWith("ftype:")
-              ? (facility.facilityType || "marker") === selectedType.slice("ftype:".length)
-              : facility.tags.includes(selectedType);
+            : facility.tags.includes(selectedType);
       const matchRegion = selectedRegion === "" || facility.region === selectedRegion;
       const matchPref = selectedPrefecture === "" || facility.prefecture === selectedPrefecture;
-      if (!(matchQuery && matchType && matchRegion && matchPref)) return false;
+      if (!(matchQuery && matchFacilityType && matchType && matchRegion && matchPref)) return false;
 
-      // 現地非公開アーカイブは検索時もデフォルト除外（「アーカイブも含める」ONまたは種別でアーカイブ選択時のみ表示）
+      // 現地非公開アーカイブは検索時もデフォルト除外（「アーカイブも含める」ONまたは施設種類でアーカイブ選択時のみ表示）
       if (facility.facilityType === "archive" && !isExplicitArchive && !includeArchive) {
         hiddenArch += 1;
         return false;
@@ -463,7 +470,7 @@ export default function PageContent({
       );
     }
     return { filteredAndSortedFacilities: result, hiddenArchiveCount: hiddenArch };
-  }, [facilitiesData, searchQuery, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance, userLocation]);
+  }, [facilitiesData, searchQuery, selectedFacilityType, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance, userLocation]);
 
   useEffect(() => {
     if (!didMountFilterRef.current) {
@@ -479,7 +486,7 @@ export default function PageContent({
     params.delete("page");
     const nextUrl = params.toString() ? `?${params.toString()}` : window.location.pathname;
     window.history.replaceState({}, "", nextUrl);
-  }, [searchQuery, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance]);
+  }, [searchQuery, selectedFacilityType, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance]);
 
   // 絞り込み・並び替え・ページ状態を sessionStorage へ保存（詳細ページから戻った際に復元）
   useEffect(() => {
@@ -490,6 +497,7 @@ export default function PageContent({
     }
     saveTopFilterState({
       searchQuery,
+      selectedFacilityType,
       selectedType,
       selectedRegion,
       selectedPrefecture,
@@ -498,7 +506,7 @@ export default function PageContent({
       userLocation,
       currentPage,
     });
-  }, [hasActiveFilters, searchQuery, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance, userLocation, currentPage]);
+  }, [hasActiveFilters, searchQuery, selectedFacilityType, selectedType, selectedRegion, selectedPrefecture, includeArchive, sortByDistance, userLocation, currentPage]);
 
   const totalPages = Math.max(1, Math.ceil(filteredAndSortedFacilities.length / PAGE_SIZE));
   const safePage = Math.min(currentPage, totalPages);
@@ -634,7 +642,7 @@ export default function PageContent({
                     onChange={(e) => handleAreaSelectChange(e.target.value)}
                     className={styles.filterSelect}
                   >
-                    <option value="">🗾 都道府県（全国{facilitiesData.length}）</option>
+                    <option value="">🗾 都道府県</option>
                     {Object.entries(REGION_LABELS).map(([key, label]) => {
                       const count = regionCounts[key];
                       if (!count) return null;
@@ -643,13 +651,11 @@ export default function PageContent({
                       );
                       return (
                         <Fragment key={key}>
-                          <option value={`region:${key}`}>
-                            {label}（{count}件）
-                          </option>
+                          <option value={`region:${key}`}>{label}</option>
                           {prefs.length > 1 &&
-                            prefs.map(([pref, pCount]) => (
+                            prefs.map(([pref]) => (
                               <option key={pref} value={`pref:${pref}`}>
-                                　{pref}（{pCount}件）
+                                　{pref}
                               </option>
                             ))}
                         </Fragment>
@@ -660,34 +666,41 @@ export default function PageContent({
 
                 <div className={styles.filterSelectWrap}>
                   <select
-                    aria-label="種類で絞り込む"
+                    aria-label="施設の種類で絞り込む"
+                    value={selectedFacilityType}
+                    onChange={(e) => setSelectedFacilityType(e.target.value)}
+                    className={styles.filterSelect}
+                  >
+                    <option value="">🏛 施設</option>
+                    {FACILITY_TYPE_ORDER.map((ft) => {
+                      const meta = FACILITY_TYPE_META[ft];
+                      const cnt = facilityTypeCounts[ft] || 0;
+                      if (!cnt) return null;
+                      return (
+                        <option key={ft} value={ft}>
+                          {meta.icon} {meta.shortLabel}
+                        </option>
+                      );
+                    })}
+                  </select>
+                </div>
+
+                <div className={styles.filterSelectWrap}>
+                  <select
+                    aria-label="テーマで絞り込む"
                     value={selectedType === "special:world_or_kokuhou" ? "" : selectedType}
                     onChange={(e) => setSelectedType(e.target.value)}
                     className={styles.filterSelect}
                   >
-                    <option value="">🏛 種類（すべて）</option>
-                    <optgroup label="施設タイプ">
-                      {FACILITY_TYPE_ORDER.map((ft) => {
-                        const meta = FACILITY_TYPE_META[ft];
-                        const cnt = facilityTypeCounts[ft] || 0;
-                        if (!cnt) return null;
-                        return (
-                          <option key={`ftype:${ft}`} value={`ftype:${ft}`}>
-                            {meta.icon} {meta.shortLabel}（{cnt}件）
-                          </option>
-                        );
-                      })}
-                    </optgroup>
-                    <optgroup label="特徴・テーマ">
-                      {allTags
-                        .slice()
-                        .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
-                        .map((tag) => (
-                          <option key={tag} value={tag}>
-                            {tag}（{tagCounts[tag] || 0}件）
-                          </option>
-                        ))}
-                    </optgroup>
+                    <option value="">🏷 テーマ</option>
+                    {allTags
+                      .slice()
+                      .sort((a, b) => (tagCounts[b] || 0) - (tagCounts[a] || 0))
+                      .map((tag) => (
+                        <option key={tag} value={tag}>
+                          {tag}
+                        </option>
+                      ))}
                   </select>
                 </div>
               </div>
@@ -760,10 +773,10 @@ export default function PageContent({
                 <span>
                   {selectedPrefecture ? `${selectedPrefecture} / ` : ""}
                   該当 <strong>{displayedFacilities.length}</strong> 件
-                  {!includeArchive && selectedType !== "ftype:archive" && "（見学可能スポット）"}
+                  {!includeArchive && selectedFacilityType !== "archive" && "（見学可能スポット）"}
                 </span>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
-                  {selectedType !== "ftype:archive" && (hiddenArchiveCount > 0 || includeArchive) && (
+                  {selectedFacilityType !== "archive" && (hiddenArchiveCount > 0 || includeArchive) && (
                     <button
                       type="button"
                       onClick={() => setIncludeArchive((v) => !v)}

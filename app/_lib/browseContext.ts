@@ -15,6 +15,7 @@ export interface BrowseContextPayload {
 
 export interface TopFilterState {
   searchQuery: string;
+  selectedFacilityType?: string;
   selectedType: string;
   selectedRegion: string;
   selectedPrefecture: string;
@@ -89,9 +90,17 @@ export function loadTopFilterState(): TopFilterState | null {
     const raw = window.sessionStorage.getItem(TOP_FILTER_STATE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Partial<TopFilterState>;
+    const rawSelectedType = typeof parsed.selectedType === 'string' ? parsed.selectedType : '';
+    const isLegacyFtype = rawSelectedType.startsWith('ftype:');
     return {
       searchQuery: typeof parsed.searchQuery === 'string' ? parsed.searchQuery : '',
-      selectedType: typeof parsed.selectedType === 'string' ? parsed.selectedType : '',
+      selectedFacilityType:
+        typeof parsed.selectedFacilityType === 'string'
+          ? parsed.selectedFacilityType
+          : isLegacyFtype
+            ? rawSelectedType.slice('ftype:'.length)
+            : '',
+      selectedType: isLegacyFtype ? '' : rawSelectedType,
       selectedRegion: typeof parsed.selectedRegion === 'string' ? parsed.selectedRegion : '',
       selectedPrefecture: typeof parsed.selectedPrefecture === 'string' ? parsed.selectedPrefecture : '',
       includeArchive: Boolean(parsed.includeArchive),
