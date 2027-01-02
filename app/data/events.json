@@ -345,6 +345,22 @@
     "ai_verified_at": "2026-12-26"
   },
   {
+    "id": "evt-web-d37b2398c74d",
+    "title": "企画展「貝塚市の歴史年表」",
+    "date_start": "2026-12-05",
+    "date_end": "2027-02-01",
+    "location_id": "4419",
+    "facility_name": "貝塚市歴史展示館（ふるさと知っとこ！館）",
+    "prefecture": "大阪府",
+    "region": "Kinki",
+    "url": "https://www.city.kaizuka.lg.jp/bunkazai/event_bunka/kyoudo_kikakuten.html",
+    "category": "企画展",
+    "description": "貝塚市郷土資料展示室（貝塚市民図書館2階）",
+    "source": "official",
+    "ai_verified": true,
+    "ai_verified_at": "2027-01-02"
+  },
+  {
     "id": "evt-rss-e23b601b49f2",
     "title": "学芸員ミニ講座「南山城地域の石器ー旧石器から縄文時代までー」",
     "date_start": "2026-12-06",

@@ -371,7 +371,9 @@
     "published_at": "2026-12-11",
     "category": "発掘・新発見",
     "prefecture": "兵庫県",
-    "region": "Kinki"
+    "region": "Kinki",
+    "facility_id": "4782",
+    "facility_name": "日笠山貝塚"
   },
   {
     "id": "news-593ae04bf3da",
@@ -395,7 +397,9 @@
     "published_at": "2026-12-10",
     "category": "発掘・新発見",
     "prefecture": "兵庫県",
-    "region": "Kinki"
+    "region": "Kinki",
+    "facility_id": "4782",
+    "facility_name": "日笠山貝塚"
   },
   {
     "id": "news-680dfa0ba6e1",
@@ -525,7 +529,11 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeEFMMURLY1pGSGFydFJ5NkNXQmlBemNkejMyRFVpTEZPWG45cURIbFdDQ2UyR2FzSG8tNXZpM19wVTlXTnJ2ZXd6NnMxTHE0REF0R2xGamlGTGZRRmNhVjBlbmpDRHo1SVVTQVY5N1JLT2NmbjRQV1dIM2pPTHlHM3o2YXBiZ1cycVRwYjF3?oc=5",
     "source_name": "高砂市",
     "published_at": "2026-12-04",
-    "category": "発掘・新発見"
+    "category": "発掘・新発見",
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facility_id": "4782",
+    "facility_name": "日笠山貝塚"
   },
   {
     "id": "news-fd763703a3ba",
@@ -945,7 +953,7 @@
   },
   {
     "id": "news-fddc125a9258",
-    "title": "水中の貝塚が明かす古代沿岸コミュニティの暮らし",
+    "title": "貝塚：水中の考古遺跡が古代沿岸コミュニティの手がかりに",
     "summary": "",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5YT05iRkt2Y0RwcTRyZXhReHZpTk9EQ0pnNXA0YXdBclViZXhiV0dmdzg0bkNBdlo0em1YZ01hcmkwM0x5Sl9ROXRNNnc3MlZXcUdXb281dVFvYTdFaE8zUkJSNWllQ2dCaTVVNmhnZElUeGNPck1GZktPM1JCY1AyX3c1bjBhTi1lWnFqc1U2VU1lalliaG93SHIzOXF2ZTRuTFVZNW5JSUFsWHVZ?oc=5",
     "source_name": "World Economic Forum",
@@ -1180,8 +1188,10 @@
     "source_name": "株式会社共同通信社",
     "published_at": "2026-10-14",
     "category": "文化財・指定",
-    "prefecture": "長野県",
-    "region": "Chubu"
+    "prefecture": "兵庫県",
+    "region": "Kinki",
+    "facility_id": "4802",
+    "facility_name": "新宮宮内遺跡（史跡公園）"
   },
   {
     "id": "news-46c6b9c7a39a",
