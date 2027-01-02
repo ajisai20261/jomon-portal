@@ -30825,7 +30825,7 @@
   },
   {
     "id": "1035",
-    "name": "岡山大学埋蔵文化財調査研究センター",
+    "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区津島中3丁目1-1（岡山大学津島キャンパス内）",
@@ -30833,7 +30833,7 @@
     "closed": "大学研究施設のため来館前に公式サイト要確認",
     "description": "岡山大学構内の埋蔵文化財調査・研究を担う拠点で、常設展示室・考古資料展示室を備えています。縄文時代後期の土地利用や食糧獲得法を取り上げたキャンパス発掘成果展の実績を持ち、吉備地域の縄文研究に触れられます。",
     "copy": "学内発掘が解き明かす吉備の縄文後期",
-    "url": "https://www.okayama-u.ac.jp/",
+    "url": "https://ridc.okayama-u.ac.jp/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "要予約",
@@ -156100,8 +156100,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県倉敷市羽島637",
-    "description": "倉敷市指定史跡。縄文時代前期を中心とする貝塚で、西日本の前期前半を代表する標式土器「羽島下層式土器」（条痕文様が特徴）の出土地として全国的に知られます。当時の入江に面した砂州上に形成され、カキ・ハマグリなどの貝層から石鏃などの石器や10数体の埋葬人骨が出土しました。現在は遺跡の半分が埋め戻されて羽島貝塚公園として整備され、倉敷市教育委員会の解説板が見学できます。",
-    "url": "https://www.city.kurashiki.okayama.jp/",
+    "description": "倉敷市指定史跡。縄文時代前期を中心とする貝塚で、西日本の前期前半を代表する標式土器「羽島下層式土器」（条痕文様が特徴）の出土地として全国的に知られます。小丘陵の北端に形成され、カキ・ハマグリなどの貝層から石鏃などの石器や10数体の埋葬人骨が出土しました。現在は遺跡の半分が埋め戻されて羽島貝塚公園として整備され、倉敷市教育委員会の解説板が見学できます。",
+    "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1007752.html",
     "thumbnail": "/images/survivor-icons/okayama_4934_hashima_park.png",
     "tags": [
       "指定文化財",
@@ -156111,9 +156111,9 @@
     "lat": 34.59484,
     "lng": 133.78049,
     "access": {
-      "train": "JR山陽本線「倉敷駅」から徒歩約20分（約1.5km）",
-      "car": "山陽道倉敷ICから車で約15分（倉敷市民会館東側）",
-      "rank": "A"
+      "train": "JR山陽本線「倉敷駅」から徒歩約25分（倉敷市民会館東側）",
+      "car": "山陽道倉敷ICから車で約15分",
+      "rank": "B"
     },
     "copy": "羽島下層式土器を生んだ貝塚公園",
     "name_en": "",
@@ -156147,7 +156147,7 @@
     "prefecture": "岡山県",
     "address": "岡山県赤磐市南方",
     "description": "岡山県指定史跡。縄文時代晩期から弥生時代にかけての複合遺跡で、ため池の底の下層から直径約1m・深さ70〜130cmの円形木の実貯蔵穴10基が検出されました。木の葉・枝・粘土で密封され湧き水に守られた穴から、イチイガシやトチの実が大量に出土し、縄文人の高度な食料保存技術を実証。晩期土器の標識型式「前池式」の出土地でもあり、現地に解説板と石柱が立っています。",
-    "url": "https://www.city.akaiwa.lg.jp/",
+    "url": "https://www.city.akaiwa.lg.jp/bunkazai/dig/iseki/2044.html",
     "thumbnail": "/images/survivor-icons/okayama_4935_maeike_storage.png",
     "tags": [
       "指定文化財",
@@ -156186,8 +156186,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市牛窓町牛窓（黄島）",
-    "description": "瀬戸内市指定史跡。牛窓沖約2.5kmの無人島・黄島の南西斜面に形成された縄文時代早期（約9,000〜8,000年前）の貝塚で、押型文土器の標識型式「黄島式土器」の出土地です。貝層下層のヤマトシジミ主体から上層のハイガイ・サルボウ・カキ主体への劇的な貝相変化は、瀬戸内海の縄文海進を裏付ける基準資料として極めて重要です。定期航路はなく大部分が私有地のため通常上陸不可。",
-    "url": "https://www.city.setouchi.lg.jp/",
+    "description": "瀬戸内市指定史跡。牛窓沖約2.5kmの無人島・黄島の南西に伸びる台地の南東斜面に形成された縄文時代早期（約9,000〜8,000年前）の貝塚で、押型文土器の標式型式「黄島式土器」の出土地です。貝層下層のヤマトシジミ主体から上層のハイガイ・サルボウ・カキ主体への劇的な貝相変化は、瀬戸内海の縄文海進を裏付ける基準資料として極めて重要です。定期航路はなく大部分が私有地のため通常上陸不可。",
+    "url": "https://www.city.setouchi.lg.jp/soshiki/23/3962.html",
     "thumbnail": "/images/survivor-icons/okayama_4936_kishima_mound.png",
     "tags": [
       "指定文化財",
@@ -156229,8 +156229,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県倉敷市粒江",
-    "description": "倉敷市指定史跡。種松山北麓の丘陵先端に位置する縄文時代中期（約5,000年前）中心の貝塚です。全面縄文に隆帯・爪形文・貝殻圧痕文を施すキャリパー形深鉢「船元式土器」の標式遺跡として、近畿から北九州まで西日本縄文中期編年の基準となっています。ハマグリ・ハイガイ・マガキ等の貝層から獣骨や14体の人骨が出土。粒江小学校西約250mの道路沿いに解説板があります。",
-    "url": "https://www.city.kurashiki.okayama.jp/",
+    "description": "倉敷市指定史跡。種松山北麓の丘陵先端に位置する縄文時代中期（約5,000年前）中心の貝塚です。全面縄文に隆帯・爪形文・貝殻圧痕文を施すキャリパー形深鉢「船元式土器」の標式遺跡として、近畿から北九州まで西日本縄文中期編年の基準となっています。ハマグリ・ハイガイ・マガキ等の貝層から獣骨や10数体の人骨が出土しました。粒江小学校西約250mの道路沿いに解説板があります。",
+    "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1007751.html",
     "thumbnail": "/images/survivor-icons/okayama_4937_funamoto_pottery.png",
     "tags": [
       "指定文化財",
@@ -156274,9 +156274,9 @@
     "name": "津島岡大遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
-    "address": "岡山県岡山市北区津島中1丁目1-1ほか（岡山大学津島キャンパス構内）",
-    "description": "岡山大学津島キャンパス構内に広がる縄文時代中期〜晩期（主体は後期〜晩期）の西日本有数の大規模集落遺跡（弥生〜近代との複合）。微高地斜面から旧河道沿いにかけて貯蔵穴群・炉跡・土坑が検出され、縄文後期の旧河道からは200本以上の木製杭が列状に打ち込まれた杭列遺構が発見されました。彦崎式〜晩期突帯文土器や打製石鍬も豊富に出土しています。",
-    "url": "https://www.okayama-u.ac.jp/",
+    "address": "岡山県岡山市北区津島中1〜3丁目（岡山大学津島キャンパス構内）",
+    "description": "岡山大学津島キャンパス構内に広がる縄文時代中期〜晩期（主体は後期〜晩期）の西日本有数の大規模集落遺跡（弥生〜近代との複合）。微高地斜面から旧河道沿いにかけて貯蔵穴群・炉跡・土坑が検出され、縄文後期の旧河道からは多数の木製杭が列状に打ち込まれた杭列遺構が発見されました。彦崎式・福田K2式〜晩期突帯文土器や打製石鍬も豊富に出土しています。",
+    "url": "https://ridc.okayama-u.ac.jp/",
     "thumbnail": "/images/survivor-icons/okayama_4938_tsushima_piles.png",
     "tags": [
       "木製品",
@@ -156286,9 +156286,9 @@
     "lat": 34.68667,
     "lng": 133.91861,
     "access": {
-      "info": "JR津山線「法界院駅」から徒歩約10分（大学構内埋没保存・出土品は構内の岡山大学埋蔵文化財調査研究センター等で保管）"
+      "info": "JR津山線「法界院駅」から徒歩約10分（大学構内埋没保存・出土品は岡山大学文明動態学研究所等で保管）"
     },
-    "copy": "200本の木製杭列が出た大集落跡",
+    "copy": "旧河道に木製杭列が並ぶ大集落跡",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -156302,7 +156302,7 @@
     "exhibitFacilities": [
       {
         "id": "1035",
-        "name": "岡山大学埋蔵文化財調査研究センター",
+        "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
         "note": "出土資料収蔵・展示"
       }
     ]
@@ -156348,7 +156348,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区足守803",
     "description": "名勝・近水園に隣接する歴史資料館です。足守藩木下家や緒方洪庵の資料に加え、発掘調査の成果をもとに縄文時代から近世の陣屋町に至る足守地域の歴史を出土品やパネルで常設展示しています。見学には事前に近水園管理事務所への連絡・予約が必要です。",
-    "url": "https://www.okayama-kanko.jp/spot/10039",
+    "url": "https://www.city.okayama.jp/shisei/0000005119.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料",
@@ -156371,7 +156371,7 @@
     "userApproved": true,
     "facilityType": "museum",
     "hours": "9:30〜16:30（要事前連絡）",
-    "closed": "月曜日（祝日の場合は翌日等）、祝日の翌日、年末年始（12/29〜1/3）",
+    "closed": "月曜日（祝日の場合は火・水曜日休館）、祝日の翌日、年末年始（12/29〜1/3）",
     "fee": "無料"
   },
   {
@@ -156381,7 +156381,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区瀬戸町観音寺567",
     "description": "旧瀬戸町域の歴史・考古資料を収蔵・展示する郷土館です。地域内から出土した縄文時代の石鏃・石槍・黒曜石片などの石器資料をはじめ、万富東大寺瓦窯跡の瓦や古墳時代の埴輪などを展示しています。原則として第2・第4日曜日のみ開館しています。",
-    "url": "https://www.city.okayama.jp/",
+    "url": "https://www.city.okayama.jp/shisei/0000005161.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料",
@@ -156414,7 +156414,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区西大寺中1-16-17",
     "description": "西大寺愛郷会が運営する地域の歴史・文化資料館です。西大寺会陽や吉井川舟運に関する貴重な郷土資料とともに、西大寺地域から出土した縄文時代の土器片などの考古資料を常設展示しています。毎週日曜日のみ定例開館（団体は事前連絡で対応可）。",
-    "url": "https://www.okayama-kanko.jp/",
+    "url": "https://www.okayama-kanko.jp/spot/detail_10177.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "駅チカ",
@@ -156512,8 +156512,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県和気郡和気町藤野1386-2（和気神社境内）",
-    "description": "和気神社境内に建つ歴史民俗資料館です。「和気の歴史」「和気氏とその伝承」「くらしのうつりかわり」をテーマに、町内遺跡から出土した縄文時代を含む古代の土器・石器や歴史資料を収蔵・展示しています。",
-    "url": "https://www.town.wake.lg.jp/",
+    "description": "和気神社境内に建つ歴史民俗資料館です。「和気の歴史」「和気氏とその伝承」「くらしのうつりかわり」をテーマに、町内遺跡から出土した縄文時代を含む古代の土器・石器や歴史資料を収蔵・展示しています（縄文資料の公開状況は展示替えにより変動するため事前確認推奨）。",
+    "url": "https://www.town.wake.lg.jp/soshiki/machikeiei/gyomu/15/17.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器",
@@ -156546,7 +156546,7 @@
     "prefecture": "岡山県",
     "address": "岡山県笠岡市高島",
     "description": "笠岡諸島・高島の島民によって作られた手作りの歴史資料館です。島内の王泊遺跡などから出土した縄文時代〜中世の土器・石器などの考古資料や、昭和初期までの島の暮らしを伝える民具を展示しています。見学には笠岡市観光協会への事前予約が必要です。",
-    "url": "https://www.kasaoka-kankou.jp/",
+    "url": "https://www.kasaoka-kankou.jp/spot/315",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料",
@@ -156578,7 +156578,7 @@
     "prefecture": "岡山県",
     "address": "岡山県浅口市金光町占見新田790-1（浅口市民会館金光3階）",
     "description": "浅口市民会館金光（金光公民館）3階にある資料館です。縄文時代から室町時代にかけての地域出土の縄文土器・石器などの考古資料をはじめ、市指定重要文化財の五鈷杵や占見廃寺の瓦、和算・暦学資料などを無料で常設展示しています。",
-    "url": "https://www.city.asakuchi.lg.jp/",
+    "url": "https://www.city.asakuchi.lg.jp/page/2017.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料",
@@ -156601,7 +156601,7 @@
     "userApproved": true,
     "facilityType": "museum",
     "hours": "9:00〜17:00",
-    "closed": "月曜日、祝日、毎月末日、年末年始（12/28〜1/4）",
+    "closed": "月曜日（祝日の場合は翌日も休館）、祝日、毎月末日、年末年始（12/28〜1/4）",
     "fee": "無料"
   },
   {
@@ -156611,7 +156611,7 @@
     "prefecture": "岡山県",
     "address": "岡山県浅口市寄島町16010（寄島総合支所3階）",
     "description": "浅口市役所寄島総合支所3階（寄島図書館併設）の資料館です。瀬戸内海で発見されたナウマン象の化石や、縄文時代から江戸時代にかけての土器・石器などの考古資料、さらに寄島の漁業・製塩・船大工道具などの民俗資料を無料で展示しています。",
-    "url": "https://www.city.asakuchi.lg.jp/",
+    "url": "https://www.city.asakuchi.lg.jp/page/2018.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料"
@@ -156633,7 +156633,7 @@
     "userApproved": true,
     "facilityType": "museum",
     "hours": "9:00〜17:00",
-    "closed": "月曜日、祝日、毎月末日、年末年始（12/28〜1/4）",
+    "closed": "月曜日（祝日の場合は翌日も休館）、祝日、毎月末日、年末年始（12/28〜1/4）",
     "fee": "無料"
   },
   {
@@ -156643,7 +156643,7 @@
     "prefecture": "岡山県",
     "address": "岡山県真庭市勝山170",
     "description": "勝山町並み保存地区内にある歴史資料館です。真庭市内各地の遺跡から出土した縄文時代の土器・石器などの考古資料をはじめ、勝山藩主三浦家の史料や地域の暮らしを伝える民俗資料を常設展示しています。",
-    "url": "https://www.maniwa.or.jp/web/?c=spot-2&pk=53",
+    "url": "https://www.city.maniwa.lg.jp/soshiki/58/86744.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "駅チカ",
@@ -156666,7 +156666,7 @@
     "userApproved": true,
     "facilityType": "museum",
     "hours": "9:30〜16:30（最終受付16:00）",
-    "closed": "年末年始（12/29〜1/3、臨時休館あり）",
+    "closed": "年末年始（年度により変動あり、館内整理日等の臨時休館あり）",
     "fee": "大人200円、中学生以下無料"
   },
   {
@@ -156676,7 +156676,7 @@
     "prefecture": "岡山県",
     "address": "岡山県苫田郡鏡野町竹田663-7（ペスタロッチ館2階）",
     "description": "鏡野町内の遺跡から出土した考古・民俗資料を常設展示する博物館です。西日本でも貴重な縄文時代早期中葉（約8,000年前）の「竹田遺跡」から出土した押型文土器・サヌカイトや黒曜石製の石鏃、住居跡関連資料などを紹介しています。",
-    "url": "https://www.town.kagamino.lg.jp/",
+    "url": "https://www.town.kagamino.lg.jp/soshiki/20/1387.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料",
@@ -156685,7 +156685,7 @@
     "lat": 35.0907,
     "lng": 133.93249,
     "access": {
-      "train": "JR「津山駅」から中鉄北部バス「鏡野町役場前」等下車",
+      "train": "JR姫新線「院庄駅」からバス約10分「鏡野病院」下車徒歩約5分（JR津山駅からもバスあり）",
       "car": "中国道院庄ICから車で約10分",
       "rank": "B"
     },
@@ -156699,7 +156699,7 @@
     "userApproved": true,
     "facilityType": "museum",
     "hours": "8:30〜17:00",
-    "closed": "月曜日、祝日、年末年始（12/29〜1/3）",
+    "closed": "月曜日（祝日の場合は翌火曜休館）、祝日、年末年始（12/29〜1/3）",
     "fee": "無料"
   },
   {
@@ -156709,7 +156709,7 @@
     "prefecture": "岡山県",
     "address": "岡山県苫田郡鏡野町奥津82-1",
     "description": "奥津温泉街北端に位置し、苫田ダム振興計画に伴い整備された資料館です。奥津地域内の発掘調査で出土した縄文時代・弥生時代などの土器・石器をはじめ、地域の民俗資料やジオラマを無料で常設展示しています。",
-    "url": "https://www.town.kagamino.lg.jp/",
+    "url": "https://www.town.kagamino.lg.jp/soshiki/20/2277.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料"
@@ -156717,7 +156717,7 @@
     "lat": 35.225,
     "lng": 133.91994,
     "access": {
-      "train": "JR「津山駅」から中鉄北部バス奥津方面行き利用",
+      "train": "JR「津山駅」から中鉄北部バス奥津温泉行き約60分、「奥津温泉」下車徒歩約3分",
       "car": "中国道院庄ICから国道179号を北上、車で約25分",
       "rank": "C"
     },
@@ -156741,7 +156741,7 @@
     "prefecture": "岡山県",
     "address": "岡山県勝田郡勝央町勝間田635（旧勝田郡役所庁舎）",
     "description": "国登録有形文化財の旧勝田郡役所庁舎を活用し2025年7月に開館した歴史博物館です。町内黒土地区の「大河内遺跡」から出土した縄文時代草創期の有茎尖頭器・神子柴型石斧をはじめ、勝央町の原始から近世までの考古・歴史資料を常設展示しています。",
-    "url": "https://www.town.shoo.lg.jp/",
+    "url": "https://www.town.shoo.lg.jp/site/rekishi-museum/",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "入館無料",
@@ -156750,9 +156750,9 @@
     "lat": 35.03862,
     "lng": 134.11545,
     "access": {
-      "train": "JR姫新線「勝間田駅」から徒歩約15分",
-      "car": "中国道勝央ICから車で約5分",
-      "rank": "A"
+      "train": "JR姫新線「勝間田駅」から徒歩約10分",
+      "car": "美作岡山道路「勝央IC」から車で約5分（中国道「美作IC」から車で約10分）",
+      "rank": "S"
     },
     "copy": "大河内遺跡の縄文草創期石器を展示",
     "name_en": "",
@@ -156772,13 +156772,13 @@
     "name": "王泊遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
-    "address": "岡山県笠岡市高島（高島神社境内）",
-    "description": "笠岡市指定史跡（指定名称「古代住居跡」）。笠岡諸島・高島の王泊地区に位置する縄文時代〜古墳時代の複合遺跡です。1943年以降の発掘調査で縄文土器や貝層のほか、古墳時代の製塩炉跡・製塩土器が確認されました。高島神社境内周辺に案内板と史跡標柱が立っています。",
-    "url": "https://www.city.kasaoka.okayama.jp/",
+    "address": "岡山県笠岡市高島4690（高島神社境内）",
+    "description": "笠岡市指定史跡（指定名称「古代住居跡」）。笠岡諸島・高島の王泊地区に位置する縄文時代〜古墳時代の複合遺跡です。1943年（昭和18年）の調査では古墳時代の製塩炉跡・製塩土器や土師器・須恵器が多数確認されました。高島神社境内周辺に案内板と史跡標柱が立っています。",
+    "url": "https://www.city.kasaoka.okayama.jp/soshiki/39/2461.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "指定文化財",
-      "貝塚"
+      "土器"
     ],
     "lat": 34.4302,
     "lng": 133.5122,
@@ -156818,7 +156818,7 @@
     "prefecture": "岡山県",
     "address": "岡山県真庭市美甘",
     "description": "標高約520mの真庭市美甘地区に所在する縄文時代中期中葉（約4,500〜5,000年前）の遺跡です。出土した縄文中期土器の胎土からイネのプラント・オパールが検出され、縄文時代の植物利用・稲作の起源を巡る重要遺跡として全国的に注目されました。現地に記念石碑が現存します。",
-    "url": "https://www.pref.okayama.jp/site/kodai/",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -156860,8 +156860,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県苫田郡鏡野町上齋原（恩原貯水池周辺）",
-    "description": "岡山県指定史跡。吉井川源流域・標高約730mの恩原高原に広がる複合遺跡群（恩原1・2・3・9・10遺跡等）です。1984年以降の岡山大学による発掘調査で、下層文化層の上位にあたる表土層・最上層から縄文土器や石鏃などの縄文時代遺物包含層が確認されました。恩原湖畔の散策路沿いに解説案内板があります。",
-    "url": "https://www.pref.okayama.jp/site/16/",
+    "description": "岡山県指定史跡。吉井川源流域・標高約730mの恩原高原に広がる、旧石器時代を主体とする複合遺跡群（恩原1・2・3・9・10遺跡等）です。1981年の縄文土器・石鏃の採集を契機に1984年以降岡山大学により発掘調査が行われ、上位の表土・最上層から縄文時代の遺物包含層も確認されました。恩原湖畔の散策路沿いに解説案内板があります。",
+    "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/262282.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "指定文化財",
@@ -156889,7 +156889,7 @@
     "exhibitFacilities": [
       {
         "id": "1035",
-        "name": "岡山大学埋蔵文化財調査研究センター",
+        "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
         "note": "出土資料収蔵・展示"
       }
     ]
@@ -156945,7 +156945,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区津島東1丁目1-1周辺",
-    "description": "岡北中学校・北公民館敷地周辺に広がる縄文晩期〜中近世の複合遺跡です。発掘調査で縄文時代晩期の黒色包含層と縄文晩期土器が検出されました。隣接する津島遺跡・津島岡大遺跡とともに、縄文晩期から弥生時代への移行期における旭川下流平野の土地利用を伝えます。",
+    "description": "岡北中学校・北公民館敷地周辺に広がる縄文時代後期〜晩期および弥生〜中近世の複合遺跡です。発掘調査で縄文後期〜晩期の包含層や縄文土器が検出され、隣接する津島遺跡・津島岡大遺跡とともに旭川下流平野の土地利用を伝えます。",
     "url": "https://www.city.okayama.jp/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
@@ -156954,7 +156954,7 @@
     "lat": 34.68662,
     "lng": 133.92693,
     "access": {
-      "info": "JR津山線「法界院駅」から徒歩約15分（学校・市街地のため現地見学不可）"
+      "info": "JR津山線「法界院駅」から徒歩約2〜5分（学校・市街地のため現地見学不可）"
     },
     "copy": "縄文晩期から弥生移行期を示す包含層",
     "name_en": "",
@@ -156982,7 +156982,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区国体町2-25周辺",
     "description": "岡山済生会総合病院敷地一帯に広がる縄文時代晩期〜江戸時代の複合遺跡です。2012年度の新棟建設に伴う発掘調査等で、縄文時代晩期の旧河道（川跡）や遺構とともに縄文土器・石棒が検出されました。",
-    "url": "https://www.city.okayama.jp/",
+    "url": "https://www.city.okayama.jp/kurashi/0000005185.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器",
@@ -156991,7 +156991,7 @@
     "lat": 34.67245,
     "lng": 133.91999,
     "access": {
-      "info": "JR「岡山駅」西口から徒歩約15〜20分（病院敷地のため現地見学不可）"
+      "info": "JR「岡山駅」西口から徒歩約10〜15分（病院敷地のため現地見学不可）"
     },
     "copy": "旧河道から縄文晩期土器と石棒が出土",
     "name_en": "",
@@ -157079,7 +157079,7 @@
     "exhibitFacilities": [
       {
         "id": "1035",
-        "name": "岡山大学埋蔵文化財調査研究センター",
+        "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
         "note": "出土資料収蔵・展示"
       }
     ]
@@ -157091,7 +157091,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区吉備津1444周辺",
     "description": "吉備津神社北約400mの鯉山小学校周辺に位置する縄文晩期〜中近世の複合遺跡です。縄文時代晩期の黒曜石剥片が出土し、成分分析により佐賀県腰岳産と大分県姫島産であることが判明。備讃瀬戸における遠隔地交易網を示す重要資料です。",
-    "url": "https://www.city.okayama.jp/",
+    "url": "https://www.city.okayama.jp/kurashi/0000005086.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "黒曜石",
@@ -157100,7 +157100,7 @@
     "lat": 34.67167,
     "lng": 133.8462,
     "access": {
-      "info": "JR桃太郎線「吉備津駅」から徒歩約15分（小学校敷地周辺のため現地見学不可）"
+      "info": "JR桃太郎線「吉備津駅」から徒歩約10分（小学校敷地周辺のため現地見学不可）"
     },
     "copy": "九州産黒曜石が運ばれた縄文晩期遺跡",
     "name_en": "",
@@ -157128,7 +157128,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区大井360",
     "description": "旧・足守中学校敷地内における2012年度の発掘調査で確認された縄文晩期〜中世の複合遺跡です。河岸段丘上の流路跡や土坑からまとまった縄文晩期中頃の土器とともに、現存長38cm（推定復元長70cm超）の岡山県最大級の大型石棒が出土しました。",
-    "url": "https://www.city.okayama.jp/",
+    "url": "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000005/5127/Oomori12.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "石棒",
@@ -157164,8 +157164,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区御津宇垣",
-    "description": "旭川と三谷川の合流付近の平野部に広がる面積約35,400㎡の複合遺跡です。縄文時代後期〜晩期の土器、木の実の製粉に用いた石皿と磨石、石鏃が出土しており、出土品は岡山市御津郷土歴史資料館や岡山市埋蔵文化財センターで保管・展示されています。",
-    "url": "https://www.city.okayama.jp/",
+    "description": "旭川と三谷川の合流付近の平野部に広がる面積約354,000㎡の大規模複合遺跡です。縄文時代後期〜晩期の土器、木の実の製粉に用いた石皿と磨石、石鏃が出土しており、出土品は岡山市御津郷土歴史資料館や岡山市埋蔵文化財センターで保管・展示されています。",
+    "url": "https://www.city.okayama.jp/kurashi/0000005226.html",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "石器",
@@ -157207,7 +157207,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市北区御津平岡西",
     "description": "1988〜89年度の圃場整備に伴う発掘調査で確認された縄文〜近世の複合遺跡です。旧御津町域で最古級となる縄文時代早期末の土器片をはじめ、縄文から弥生時代にかけての遺構・遺物が確認されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/12609",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器"
@@ -157242,8 +157242,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市中区沢田・藤原",
-    "description": "百間川河川敷に広がる縄文時代後期〜中世の複合遺跡です。縄文後期の貯蔵穴・炉床・貝塚に加え、晩期の川底貝塚からは鳥形短剣状鹿角製品・全国唯一級の指輪状鹿角製品・鹿角製管玉といった精巧な骨角器や鉢形土器・石鍬が出土しました。",
-    "url": "https://www.pref.okayama.jp/site/kodai/",
+    "description": "百間川河川敷に広がる縄文時代後期〜中世の複合遺跡です。縄文後期の貯蔵穴・炉床・貝塚に加え、晩期の川底貝塚からは鳥形短剣状鹿角製品・全国的にも極めて珍しい指輪状鹿角製品・鹿角製管玉といった精巧な骨角器や鉢形土器・石鍬が出土しました。",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/622624.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -157316,49 +157316,13 @@
     ]
   },
   {
-    "id": "4967",
-    "name": "百間川米田遺跡（複合）",
-    "region": "ChugokuShikoku",
-    "prefecture": "岡山県",
-    "address": "岡山県岡山市中区米田",
-    "description": "百間川河川敷に所在する縄文晩期〜中世の複合遺跡（旧称：百間川当摩遺跡）です。地震による液状化痕（噴砂）の上部層から縄文時代晩期の生活面が始まる地層構造が確認され、包含層から多数の縄文土器片が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
-    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
-    "tags": [
-      "土器"
-    ],
-    "lat": 34.648,
-    "lng": 133.972,
-    "access": {
-      "info": "JR赤穂線「大多羅駅」または「高島駅」から徒歩約25〜30分（河川敷埋没のため現地見学不可）"
-    },
-    "copy": "液状化痕上部から始まる縄文晩期層",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "facilityType": "archive",
-    "hours": "",
-    "closed": "",
-    "exhibitFacilities": [
-      {
-        "id": "222",
-        "name": "岡山県古代吉備文化財センター",
-        "note": "出土資料収蔵"
-      }
-    ]
-  },
-  {
     "id": "4968",
     "name": "雄町遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市中区雄町",
     "description": "旭川東岸の自然堤防上に立地する縄文時代晩期〜平安時代の複合遺跡です。弥生〜古墳時代の拠点集落・土壙墓群の下層・包含層に縄文時代晩期の痕跡が確認され、岡山県埋蔵文化財発掘調査報告第1集等に記録されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://adeac.jp/okayama-pref-digioka/viewer/M2005052519172244740/M2005052519171844736/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -157398,7 +157362,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区犬島（地竹ノ子島）",
-    "description": "犬島諸島の無人島・地竹ノ子島に位置する縄文時代早期（約1万年前）の貝塚で、岡山県最古・西日本最古級の貝塚として学術的に極めて重要です。汽水域のヤマトシジミを主体とする貝層が形成され、山形押型文土器や撚糸文系土器が出土しています。無人島のため通常上陸不可。",
+    "description": "犬島諸島の無人島・地竹ノ子島に位置する縄文時代早期の貝塚で、岡山県最古級・西日本最古級の島嶼貝塚として学術的に極めて重要です。汽水域のヤマトシジミを主体とする貝層が形成され、山形押型文土器（黄島式期）が出土しています。無人島のため通常上陸不可。",
     "url": "https://sitereports.nabunken.go.jp/ja",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
@@ -157436,7 +157400,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区瀬戸町鍛冶屋446ほか",
     "description": "美作岡山道路改築に伴う調査で確認された縄文時代晩期〜中近世の複合遺跡です。縄文晩期の自然流路から縄文土器・石器・トチやドングリの種実類とともに、黒と赤の漆で塗り分けられた精巧な木製の「漆塗り竪櫛」が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/12697",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "漆器",
@@ -157473,8 +157437,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区瀬戸町塩納",
-    "description": "美作岡山道路建設に伴う発掘調査（A地点等）で確認された縄文時代晩期前半〜江戸時代の複合遺跡です。丘陵・谷部に縄文晩期前半頃から中世にかけての遺物包含層が確認されました。",
-    "url": "https://www.city.okayama.jp/",
+    "description": "美作岡山道路建設に伴う発掘調査（A地点等）で確認された、弥生〜江戸時代を主体とする複合遺跡です。明確な縄文遺構面は未確認ですが、丘陵・谷部から縄文時代晩期前半の遺物包含層が確認されました。",
+    "url": "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000005/5358/2012.pdf",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -157510,7 +157474,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区沼",
     "description": "吉井川下流域・旧上道地域を代表する縄文時代前期の貝塚です。縄文海進により内陸深くまで海が入り込んでいた時期の古環境と生業を示す遺跡として、岡山市上道地域史や『岡山県史』等に記録されています。",
-    "url": "https://www.city.okayama.jp/",
+    "url": "https://www.city.okayama.jp/kankou/0000011346.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
@@ -157539,7 +157503,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区竹原",
     "description": "吉井川下流域の山麓斜面に形成された縄文時代後期の小規模貝塚です。戦後間もなく木村幹夫・鎌木義昌らにより学術報告され、沼貝塚とともに旧上道地域の縄文海浜環境を物語る資料となっています。",
-    "url": "https://www.city.okayama.jp/",
+    "url": "https://www.city.okayama.jp/kankou/0000011346.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
@@ -157567,7 +157531,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区西大寺上1丁目",
-    "description": "西大寺小学校西側の金山団地周辺で1980年に発見され、2014年に日本考古学協会総会で報告された縄文時代後期前半（約4,500年前）の貝塚です。放射性炭素年代測定で縄文後期前半と判明したハマグリやハイガイ・カキ・シジミ等の貝類と縄文土器が出土しました。",
+    "description": "西大寺小学校西側の金山団地周辺で1980年に発見され、2014年に日本考古学協会総会で報告された縄文時代後期前半の貝塚です。年代測定で縄文後期前半と判明したハマグリやハイガイ・カキ・シジミ等の貝類と縄文土器が出土しました。",
     "url": "https://www.city.okayama.jp/",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
@@ -157577,9 +157541,9 @@
     "lat": 34.6584,
     "lng": 134.03,
     "access": {
-      "info": "JR赤穂線「西大寺駅」から徒歩約15分（宅地化により埋没・現地見学不可）"
+      "info": "JR赤穂線「西大寺駅」から徒歩約7〜10分（宅地化により埋没・現地見学不可）"
     },
-    "copy": "約4,500年前のハマグリ貝層を確認",
+    "copy": "縄文後期前半のハマグリ貝層を確認",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -157606,7 +157570,7 @@
     "lat": 34.65841,
     "lng": 134.03153,
     "access": {
-      "info": "JR赤穂線「西大寺駅」から徒歩約15分（開発により消滅・現地見学不可）"
+      "info": "JR赤穂線「西大寺駅」から徒歩約5分（開発により消滅・現地見学不可）"
     },
     "copy": "明治41年に記録された学史上の貝塚",
     "name_en": "",
@@ -157627,7 +157591,7 @@
     "prefecture": "岡山県",
     "address": "岡山県岡山市東区神崎町西村",
     "description": "神前神社南側の遊楽山山頂部に立地する縄文時代・弥生時代の複合貝塚です。山頂部にハイガイを主体とする貝層が露出し、石鏃や土器が確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/144210-%E9%81%8A%E6%A5%BD%E5%B1%B1%E8%B2%9D%E5%A1%9A.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -157651,61 +157615,24 @@
     "closed": ""
   },
   {
-    "id": "4977",
-    "name": "里前遺跡（複合）",
-    "region": "ChugokuShikoku",
-    "prefecture": "岡山県",
-    "address": "岡山県岡山市東区才崎360-1",
-    "description": "角山幼稚園敷地での1991年発掘調査で確認された縄文時代晩期〜中世の複合遺跡です。イネの籾圧痕のある縄文晩期突帯文土器1点が出土したほか、ハイガイ・ヤマトシジミを主体とする小貝層や炉・土坑が検出されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
-    "tags": [
-      "貝塚",
-      "土器"
-    ],
-    "lat": 34.69185,
-    "lng": 134.06362,
-    "access": {
-      "info": "JR山陽本線「上道駅」から車で約10分（幼稚園敷地のため現地見学不可）"
-    },
-    "copy": "籾圧痕のある突帯文土器と小貝層検出",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "facilityType": "archive",
-    "hours": "",
-    "closed": "",
-    "exhibitFacilities": [
-      {
-        "id": "223",
-        "name": "岡山市埋蔵文化財センター",
-        "note": "出土資料収蔵・展示"
-      }
-    ]
-  },
-  {
     "id": "4978",
     "name": "妹尾住田遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市南区妹尾936",
-    "description": "市営住宅建替に伴う発掘調査で確認された縄文時代前期〜室町時代の複合遺跡です。縄文前期（約5,000〜6,000年前）当時は「吉備穴海」に浮かぶ小島の砂浜で、彦崎Z1式土器や里木1式土器、石器、海水産貝類を含む貝層が確認されました。",
-    "url": "https://www.city.okayama.jp/",
+    "description": "市営住宅建替に伴う発掘調査で確認された縄文時代前期〜室町時代の複合遺跡です。当時は「吉備穴海」に面した小島・沿岸部にあたり、ヘラ状工具による押し引き刺突文の「彦崎Z1式」土器や「里木1式」土器、石器が確認されました。",
+    "url": "https://www.city.okayama.jp/kurashi/0000005121.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
-      "貝塚",
-      "土器"
+      "土器",
+      "石器"
     ],
     "lat": 34.61267,
     "lng": 133.8636,
     "access": {
       "info": "JR宇野線「妹尾駅」から徒歩約15分（住宅地のため現地見学不可）"
     },
-    "copy": "吉備穴海の小島砂浜に営まれた貝塚",
+    "copy": "吉備穴海沿岸の縄文前期土器が出土",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -157730,8 +157657,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県岡山市南区宮浦3268（児島湾・高島）",
-    "description": "児島湾に浮かぶ無人島・高島の岩盤山山頂周辺に立地する複合遺跡です。古墳時代の巨石群祭祀遺跡の下層包含層から、縄文時代前期〜晩期の縄文土器やサヌカイト製石鏃が出土しています。定期航路はなく通常上陸不可。",
-    "url": "https://www.okayama-kanko.jp/",
+    "description": "児島湾に浮かぶ無人島・高島に広がる複合遺跡（主体は古墳時代の祭祀遺跡）です。1967〜1969年の調査では、岩盤山北西の天狗山北麓地点の下層包含層から縄文時代前期〜晩期の縄文土器やサヌカイト製石鏃が出土しました。定期航路はなく通常上陸不可。",
+    "url": "https://www.city.okayama.jp/kurashi/0000005659.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器",
@@ -157773,7 +157700,7 @@
     "prefecture": "岡山県",
     "address": "岡山県倉敷市粒江1129",
     "description": "倉敷市指定史跡。種松山北麓の旧海岸段丘上に形成された縄文時代前期（約6,000年前）の貝塚で、前期中葉〜後半の標式土器「磯の森式」（爪形文）の出土地です。石鏃・石槍、釣針などの骨角器、耳飾り、魚骨・獣骨が出土。現在は民家・畑の下に埋没しています。",
-    "url": "https://www.city.kurashiki.okayama.jp/",
+    "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1007750.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "指定文化財",
@@ -157816,7 +157743,7 @@
     "prefecture": "岡山県",
     "address": "岡山県倉敷市福田町福田2206-4",
     "description": "倉敷市指定史跡。かつての児島北岸西端に位置する縄文時代前期〜晩期（後期中心）の貝塚です。後期前半の標式土器「福田K2式」の出土地であり、縄文後期後葉の籾痕土器や埋葬人骨、動物遺骸も出土しました。現在は古城池の堤防下・宅地内に埋没しています。",
-    "url": "https://www.city.kurashiki.okayama.jp/",
+    "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1007749.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "指定文化財",
@@ -157856,9 +157783,9 @@
     "name": "涼松貝塚",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
-    "address": "岡山県倉敷市船穂町船穂6285",
-    "description": "倉敷市指定史跡。船穂町船穂と玉島長尾境界付近の低位段丘上に位置する縄文時代早期〜後期（前期〜後期主体）の貝塚です。縄文土器・石器・骨角器のほか、胸に大石を載せた抱石葬を含む14体の縄文人骨が出土しました。現在は果樹園・ブドウ畑となっています。",
-    "url": "https://www.city.kurashiki.okayama.jp/",
+    "address": "岡山県倉敷市船穂町船穂",
+    "description": "倉敷市指定史跡。船穂町船穂と玉島長尾境界付近の低位段丘上に位置する縄文時代早期〜後期（前期〜後期主体）の貝塚です。縄文土器・石器・骨角器のほか、14体の縄文人骨が出土しました。現在は果樹園・ブドウ畑となっており見学不可。",
+    "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007597/1011206/1007737/1011162.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "指定文化財",
@@ -157869,7 +157796,7 @@
     "access": {
       "info": "山陽道玉島ICから車で約5分、JR「新倉敷駅」から車で約10分（果樹園のため見学不可）"
     },
-    "copy": "胸に大石を載せた抱石葬人骨14体出土",
+    "copy": "14体の縄文人骨が出土した市指定貝塚",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -157899,8 +157826,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県倉敷市船穂町船穂3553-2",
-    "description": "旧海浜砂州上に形成された縄文時代前期末〜後期（中期中心）の貝塚で、中期中葉〜後半の標式土器「里木式」の基準遺跡です。1969年の倉敷考古館の発掘調査等で、ハイガイ主体の貝層から多数の埋葬人骨、両腕にベンケイガイ等の貝輪を着けた人骨、鹿角製装身具などの骨角器が出土しました。",
-    "url": "https://www.kurashikikoukokan.com/",
+    "description": "旧海浜砂州上に形成された縄文時代前期〜後期（中期中心）の貝塚で、前期の標式土器「里木Ⅰ式」および中期の「里木Ⅱ式」の基準遺跡です。1969年の倉敷考古館の発掘調査等で、ハイガイ主体の貝層から20体以上の埋葬人骨や貝輪を着けた人骨、鹿角製装身具などの骨角器が出土しました。",
+    "url": "https://www.kurashikikoukokan.com/exibits.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -157911,7 +157838,7 @@
     "access": {
       "info": "JR「新倉敷駅」から車で約12分（宅地・温室が広がり常設案内板なし）"
     },
-    "copy": "里木式土器と両腕貝輪装着人骨が出土",
+    "copy": "里木Ⅰ・Ⅱ式土器と貝輪装着人骨出土",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -157936,8 +157863,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県倉敷市玉島黒崎",
-    "description": "西日本の縄文時代後期初頭（約4,000年前）を代表する標式土器「中津式土器」（沈線区画＋磨消縄文）の出土地（草創期・早期〜晩期＋中世の複合遺跡）です。ハイガイ・アカニシ等の貝層、サヌカイト製石器、縄文晩期の屈葬人骨複数体、貝輪・鹿角製耳飾（骨角器）が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "西日本の縄文時代後期初頭（約4,000年前）を代表する標式土器「中津式土器」（沈線区画＋磨消縄文）の基準遺跡（縄文早期〜晩期＋中世の複合遺跡）です。ハイガイ・アカニシ等の貝層、サヌカイト製石器、縄文晩期の屈葬人骨複数体、貝輪・鹿角製耳飾（骨角器）が出土しました。",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/987743.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -158019,19 +157946,19 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県倉敷市西岡",
-    "description": "福山丘陵南麓の低段丘上に形成された縄文時代前期〜後期（中期主体）の大型貝塚です。明治時代から知られ、縄文中期前葉を中心とした土器や貝層のほか、山形系土偶などが出土しています。",
-    "url": "https://www.kurashikikoukokan.com/",
-    "thumbnail": "/images/survivor-icons/generic_dogu.png",
+    "description": "倉敷市街地北方の丘陵南麓の低段丘上に形成された、縄文時代中期を中心とする大型貝塚です。明治時代から知られ、縄文中期前葉を中心とした縄文土器や貝層が確認されています。",
+    "url": "https://www.kurashikikoukokan.com/shuhen/",
+    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
-      "土偶"
+      "土器"
     ],
     "lat": 34.6238,
     "lng": 133.7745,
     "access": {
       "info": "JR「倉敷駅」から北へ車で約10分（宅地化が進行・常設案内板なし）"
     },
-    "copy": "明治から知られる大型貝塚・土偶も出土",
+    "copy": "明治から知られる倉敷北方の大型貝塚",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -158068,8 +157995,8 @@
       "貝塚",
       "土器"
     ],
-    "lat": 34.557,
-    "lng": 133.8065,
+    "lat": 34.55839,
+    "lng": 133.80233,
     "access": {
       "info": "瀬戸中央道水島ICから北へ車で約10分（常設案内板なし）"
     },
@@ -158099,23 +158026,23 @@
   },
   {
     "id": "4988",
-    "name": "西元浜貝塚（複合）",
+    "name": "西元浜貝塚",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
-    "address": "岡山県倉敷市児島塩生734-4付近",
-    "description": "倉敷市児島塩生の塩生遺跡範囲内に含まれる縄文貝塚（古墳〜中世の製塩遺構との複合）です。住宅地造成等に伴う発掘調査で、貝層・包含層から縄文土器、石器、石製装身具が確認されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "address": "岡山県倉敷市玉島黒崎",
+    "description": "倉敷市玉島黒崎に位置し、東元浜貝塚や中津貝塚と近接する縄文時代の貝塚です。倉敷埋蔵文化財センターによる発掘調査（『倉敷市埋蔵文化財発掘調査報告』第19集・第20集）で縄文時代の貝層や土器・石器・装身具等が確認されています。",
+    "url": "https://heritagemap.nabunken.go.jp/statistic/154723-%E8%A5%BF%E5%85%83%E6%B5%9C%E8%B2%9D%E5%A1%9A.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
       "装身具"
     ],
-    "lat": 34.4848,
-    "lng": 133.7675,
+    "lat": 34.53444,
+    "lng": 133.6425,
     "access": {
-      "info": "JR本四備讃線「児島駅」から西へ車で約15分（住宅地のため現地見学不可）"
+      "info": "JR「新倉敷駅」から南西へ車で約15分（現地見学不可・常設案内板なし）"
     },
-    "copy": "塩生遺跡と重複する児島西岸の縄文貝塚",
+    "copy": "玉島黒崎の中津貝塚に近接する縄文貝塚",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -158219,7 +158146,7 @@
     "prefecture": "岡山県",
     "address": "岡山県倉敷市酒津",
     "description": "高梁川河川敷・中州の河川整備に伴う発掘調査で確認された縄文草創期〜中世の複合遺跡です。縄文時代草創期（約1万6千〜1万1千年前）の石鏃、板状有溝砥石、多量のサヌカイト剥片が出土しました。",
-    "url": "https://www.pref.okayama.jp/site/kodai/",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "石器"
@@ -158260,7 +158187,7 @@
     "prefecture": "岡山県",
     "address": "岡山県倉敷市水江",
     "description": "酒津遺跡に隣接・連続する高梁川沖積地の複合遺跡です。河川整備に伴う発掘調査で、縄文時代草創期の石鏃・板状有溝砥石や、縄文後期〜晩期の土器片・石器が検出されました。",
-    "url": "https://www.pref.okayama.jp/site/kodai/",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "石器"
@@ -158296,7 +158223,7 @@
     "prefecture": "岡山県",
     "address": "岡山県倉敷市広江1丁目9-1周辺",
     "description": "倉敷市立第三福田小学校敷地一帯の海岸砂州上に立地する複合遺跡（主体は古墳時代製塩遺跡）です。下層・包含層から縄文時代後期〜晩期の土器やサヌカイト系安山岩製石器、縄文晩期の土器片製円板が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://www.kurashikikoukokan.com/yomoyama/2012/135.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器",
@@ -158337,8 +158264,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県倉敷市児島味野城",
-    "description": "1976年の児島高校建設に伴う発掘調査で確認された縄文〜弥生時代の複合遺跡です。弥生時代中期の集落遺構とともに縄文時代の土器・石器が包含・検出されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "1976年の県立児島高校建設に伴う発掘調査で確認された複合遺跡です。弥生時代中期の集落・製塩遺跡が主体ですが、包含層から縄文時代の土器・石器も確認されています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/70850",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器",
@@ -158441,78 +158368,6 @@
     ]
   },
   {
-    "id": "4997",
-    "name": "福島山遺跡（複合）",
-    "region": "ChugokuShikoku",
-    "prefecture": "岡山県",
-    "address": "岡山県倉敷市船穂町福島",
-    "description": "標高約30mの独立丘陵（福島山）上に立地する縄文〜弥生時代の複合遺跡です。サヌカイト製の石鏃や矢柄研磨器などの石器類が出土しています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
-    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
-    "tags": [
-      "石器"
-    ],
-    "lat": 34.56624,
-    "lng": 133.69524,
-    "access": {
-      "info": "JR「新倉敷駅」から南東へ車で約10分（丘陵上の散布地・常設案内板なし）"
-    },
-    "copy": "独立丘陵からサヌカイト製石鏃など出土",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "facilityType": "archive",
-    "hours": "",
-    "closed": "",
-    "exhibitFacilities": [
-      {
-        "id": "443",
-        "name": "公益財団法人 倉敷考古館",
-        "note": "出土資料収蔵・展示"
-      }
-    ]
-  },
-  {
-    "id": "4998",
-    "name": "向山遺跡（複合）",
-    "region": "ChugokuShikoku",
-    "prefecture": "岡山県",
-    "address": "岡山県倉敷市児島田の口",
-    "description": "かつて島であった児島半島の南岸域（児島田の口）に位置する縄文〜弥生時代の複合遺跡です。有茎尖頭器・石片・土器などの遺物散布が確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
-    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
-    "tags": [
-      "石器"
-    ],
-    "lat": 34.4775,
-    "lng": 133.835,
-    "access": {
-      "info": "JR本四備讃線「上の町駅」から南へ車で約10分（散布地・常設案内板なし）"
-    },
-    "copy": "かつての島・児島南岸の有茎尖頭器出土",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "facilityType": "archive",
-    "hours": "",
-    "closed": "",
-    "exhibitFacilities": [
-      {
-        "id": "224",
-        "name": "倉敷埋蔵文化財センター",
-        "note": "出土資料収蔵・展示"
-      }
-    ]
-  },
-  {
     "id": "4999",
     "name": "釜島南の浜遺跡（複合）",
     "region": "ChugokuShikoku",
@@ -158560,7 +158415,7 @@
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市牛窓町牛窓（黒島）",
     "description": "牛窓沖の無人島・黒島の中央部〜南西斜面に点在する縄文時代早期（約8,500年前）の小規模貝塚です。黄島貝塚と同様に下層ヤマトシジミから上層ハイガイ・サルボウへの貝相変化（縄文海進）を示し、黄島式押型文土器やサヌカイト剥片が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://www.city.setouchi.lg.jp/uploaded/attachment/115589.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -158597,7 +158452,7 @@
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市邑久町豊原",
     "description": "瀬戸内市指定史跡。かつての千町湾南側の丘陵裾に広がる南北約120m×東西約70mの縄文時代前期〜後期の長期拠点集落・貝塚です。シジミ・カキ・ハイガイ等の貝層から大量の縄文土器・石器、獣骨、貝製品、複数体の埋葬人骨が出土しました。民家・斜面地のため観光用案内板なし。",
-    "url": "https://www.city.setouchi.lg.jp/",
+    "url": "https://www.city.setouchi.lg.jp/soshiki/23/2171.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "指定文化財",
@@ -158633,8 +158488,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市邑久町山田庄（宮下）",
-    "description": "かつての千町湾に面した丘陵端部・低地部に営まれた縄文時代前期中心の貝塚です。爪形文土器をはじめとする縄文土器が確認され、大橋貝塚などとともに旧千町湾岸の貝塚群を形成します。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "かつての千町湾に面した丘陵端部・低地部に営まれた縄文時代前期〜後期（前期中心）の貝塚です。縄文土器が確認され、大橋貝塚などとともに旧千町湾岸の貝塚群を形成します。",
+    "url": "https://www.city.setouchi.lg.jp/uploaded/attachment/115590.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -158674,9 +158529,9 @@
     "name": "真徳貝塚",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
-    "address": "岡山県瀬戸内市邑久町山手（真徳）",
+    "address": "岡山県瀬戸内市邑久町山手（三坪・寺崎）",
     "description": "瀬戸内市邑久町山手の真徳地区に所在する縄文時代後期の貝塚（A・B地点）です。特に真徳貝塚Bからはハイガイ・ヤマトシジミを主体とする貝層、縄文後期の土器、骨片、炭化物が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://www.city.setouchi.lg.jp/uploaded/attachment/115590.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -158700,6 +158555,11 @@
     "closed": "",
     "exhibitFacilities": [
       {
+        "id": "222",
+        "name": "岡山県古代吉備文化財センター",
+        "note": "出土資料収蔵"
+      },
+      {
         "id": "4943",
         "name": "瀬戸内市民図書館 もみわ広場",
         "note": "関連資料紹介"
@@ -158712,8 +158572,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市邑久町尾張（円張）",
-    "description": "旧千町湾を望む丘陵・低地部に位置する複合遺跡です。土地改良事業に伴う確認調査で、縄文時代から中世にかけての多量の土器・石器を含む包含層が確認されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "旧千町湾を望む丘陵・低地部に位置する複合遺跡です。土地改良事業に伴う確認調査で、縄文時代後期〜晩期を含む中世までの多量の土器・石器を包含する層が確認されました。",
+    "url": "https://www.city.setouchi.lg.jp/uploaded/attachment/115590.pdf",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -158755,7 +158615,7 @@
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市牛窓町長浜",
     "description": "寒風池南西・笹場池北西の丘陵上に立地する縄文・弥生・古墳時代の複合集落跡です。発掘調査で土坑・溝等の遺構および各時代の遺物が確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/12549",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器",
@@ -158779,6 +158639,11 @@
     "closed": "",
     "exhibitFacilities": [
       {
+        "id": "222",
+        "name": "岡山県古代吉備文化財センター",
+        "note": "調査報告・資料収蔵"
+      },
+      {
         "id": "4943",
         "name": "瀬戸内市民図書館 もみわ広場",
         "note": "関連資料紹介"
@@ -158792,7 +158657,7 @@
     "prefecture": "岡山県",
     "address": "岡山県瀬戸内市牛窓町牛窓（前島北西部）",
     "description": "牛窓沖の前島北西部の台地に位置する縄文〜江戸時代の複合散布地です。楔形石器などの石器類や各時代の土器が確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/325663",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "石器"
@@ -158827,7 +158692,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県備前市西片上91-1（岡山県立備前緑陽高等学校敷地内）",
-    "description": "片上湾最奥の流川扇状地に立地する縄文時代中期末（約4,000年前）の拠点集落跡（奈良・平安時代との複合）です。高校改築調査で県内では極めて珍しい屋内炉付き竪穴住居跡3棟・集石遺構・土器溜まりを検出。波状口縁と渦巻文を持つ深鉢土器やサヌカイト製石器、隠岐島産黒曜石が出土しました。",
+    "description": "片上湾最奥の流川扇状地に立地する縄文時代中期末（約4,000年前）の拠点集落跡（奈良・平安時代との複合）です。高校改築調査で県内では極めて珍しい屋内炉付き竪穴住居跡3棟・集石遺構・土器溜まりを検出。波状口縁と渦巻文を持つ深鉢土器やサヌカイト製石器、島根県隠岐島産とみられる黒曜石が出土しました。",
     "url": "https://sitereports.nabunken.go.jp/ja",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
@@ -158865,50 +158730,13 @@
     ]
   },
   {
-    "id": "5008",
-    "name": "坂田貝塚（複合）",
-    "region": "ChugokuShikoku",
-    "prefecture": "岡山県",
-    "address": "岡山県備前市鶴海（坂田）",
-    "description": "備前市東鶴山地区・坂田川流域に位置する複合遺跡です。周辺を含め約1万年前のサヌカイト製尖頭器や縄文・弥生時代の遺物が確認され、備前市の主要埋蔵文化財として位置づけられています。",
-    "url": "https://www.city.bizen.okayama.jp/",
-    "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
-    "tags": [
-      "貝塚",
-      "石器"
-    ],
-    "lat": 34.71067,
-    "lng": 134.22731,
-    "access": {
-      "info": "岡山ブルーライン鶴海ICから車で約5分（現地案内板なし）"
-    },
-    "copy": "片上湾周辺のサヌカイト尖頭器・貝塚",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "facilityType": "archive",
-    "hours": "",
-    "closed": "",
-    "exhibitFacilities": [
-      {
-        "id": "4944",
-        "name": "備前市歴史民俗資料館",
-        "note": "出土資料保管・公開"
-      }
-    ]
-  },
-  {
     "id": "5009",
     "name": "新庄西畑田遺跡",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県備前市新庄",
     "description": "吉井川左岸の平野部に位置する縄文時代後期前半の遺跡です。中期末の長縄手遺跡に続く備前市域の縄文後期前半の様相を伝える遺跡として縄文土器等が確認されています。",
-    "url": "https://www.city.bizen.okayama.jp/",
+    "url": "https://www.city.bizen.okayama.jp/soshiki/31/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -158919,42 +158747,6 @@
       "info": "JR赤穂線「香登駅」または「伊部駅」から車で約10分（包蔵地・現地案内板なし）"
     },
     "copy": "吉井川左岸の縄文後期前半を伝える遺跡",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "facilityType": "archive",
-    "hours": "",
-    "closed": "",
-    "exhibitFacilities": [
-      {
-        "id": "4944",
-        "name": "備前市歴史民俗資料館",
-        "note": "出土資料保管・公開"
-      }
-    ]
-  },
-  {
-    "id": "5010",
-    "name": "勘三郎洞窟（複合）",
-    "region": "ChugokuShikoku",
-    "prefecture": "岡山県",
-    "address": "岡山県備前市日生町大多府（大多府島南岸）",
-    "description": "日生諸島・大多府島南岸の流紋岩絶壁に開口する海食洞（洞穴遺跡）です。江戸時代の伝承でも知られますが、洞窟上部斜面などから縄文時代の石鏃等が採集されています。1976年以降の崩落危険のため立入禁止。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
-    "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
-    "tags": [
-      "石器"
-    ],
-    "lat": 34.68269,
-    "lng": 134.29661,
-    "access": {
-      "info": "日生港から定期船で大多府港へ約20〜30分（落石危険のため立入禁止）"
-    },
-    "copy": "大多府島南岸の海食洞・縄文石鏃採集",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -159010,7 +158802,7 @@
     "prefecture": "岡山県",
     "address": "岡山県玉野市沼字船越（出崎半島）",
     "description": "玉野市東部の出崎半島に位置する縄文時代〜中世の複合遺跡です。学術報告『古代吉備』等で縄文時代の遺物が報告されており、2000年の岡山県教委による発掘調査でも石器剥片などが確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://ousar.lib.okayama-u.ac.jp/files/public/5/52418/20160528120529408666/excavationreport20070326.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "石器"
@@ -159046,7 +158838,7 @@
     "prefecture": "岡山県",
     "address": "岡山県玉野市沼（出崎半島南岸）",
     "description": "出崎半島南岸に位置する縄文〜弥生時代の低湿地・泥炭層遺跡です。2006年に岡山大学文学部考古学研究室が発掘調査を実施し、干潮時に露出する泥炭層から縄文期の古環境や生業に関する貴重なデータが得られました。",
-    "url": "https://ousar.lib.okayama-u.ac.jp/",
+    "url": "https://ousar.lib.okayama-u.ac.jp/files/public/5/52418/20160528120529408666/excavationreport20070326.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
@@ -159070,7 +158862,7 @@
     "exhibitFacilities": [
       {
         "id": "1035",
-        "name": "岡山大学埋蔵文化財調査研究センター",
+        "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
         "note": "出土資料収蔵・展示"
       }
     ]
@@ -159081,8 +158873,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県赤磐市斎富",
-    "description": "赤磐市斎富〜南方に広がる縄文晩期〜室町時代の複合遺跡です。2019〜2020年度の赤磐市発掘調査で、遺跡北西隅の河道および落ち込みから縄文時代晩期の土器が検出されました。",
-    "url": "https://www.city.akaiwa.lg.jp/",
+    "description": "赤磐市斎富〜南方に広がる縄文時代後・晩期〜室町時代の複合遺跡です。岡山県および赤磐市教育委員会の発掘調査で、縄文後期のたわみや晩期土器が出土する河道・軟玉製丸玉などが検出されました。",
+    "url": "https://www.city.akaiwa.lg.jp/bunkazai/news/8850.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
@@ -159123,7 +158915,7 @@
     "prefecture": "岡山県",
     "address": "岡山県赤磐市長尾310ほか",
     "description": "砂川西岸の丘陵斜面に位置する縄文後・晩期〜古墳時代の複合遺跡です。赤磐市教育委員会の発掘調査により、縄文時代後期・晩期の遺構および遺物が確認されています。",
-    "url": "https://www.city.akaiwa.lg.jp/",
+    "url": "https://www.city.akaiwa.lg.jp/bunkazai/dig/3985.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -159154,12 +158946,12 @@
   },
   {
     "id": "5016",
-    "name": "日羽ケンギョウ田遺跡（複合）",
+    "name": "ケンギョウ田遺跡（日羽ケンギョウ田遺跡・複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県総社市日羽",
     "description": "総社市指定史跡。高梁川左岸段丘上に立地する縄文時代前期・後期前半〜弥生時代の複合遺跡です。1966年に倉敷考古館が発掘調査を行い、前期の磯の森式・爪形文土器や主体となる後期前半の中津式古式深鉢、石鏃・磨石・石錘が出土しました。",
-    "url": "https://www.city.soja.okayama.jp/",
+    "url": "https://www.city.soja.okayama.jp/soshiki/26/2935.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "指定文化財",
@@ -159280,7 +159072,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県総社市窪木",
-    "description": "総社市窪木に所在する縄文〜中世の複合遺跡です。岡山県古代吉備文化財センターの発掘調査により、縄文時代の土坑・柱穴、縄文土器・石製品が検出されました。",
+    "description": "総社市窪木に所在する縄文〜中世の複合遺跡です。岡山県古代吉備文化財センターの発掘調査により、縄文時代の土坑・柱穴、縄文晩期の丹塗鉢を含む縄文土器・石製品が検出されました。",
     "url": "https://sitereports.nabunken.go.jp/ja/12863",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
@@ -159394,7 +159186,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県総社市新本",
-    "description": "総社市西部の新本川流域段丘・埋積谷高所に立地する縄文早期〜弥生時代の複合遺跡です。包含層から縄文時代早期の無節縄文土器片が確認されています。",
+    "description": "総社市西部の新本川流域段丘・埋積谷高所に立地する縄文早期〜弥生時代の複合遺跡です。縄文時代早期の無節縄文土器片が採集・確認されています。",
     "url": "https://sitereports.nabunken.go.jp/ja",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
@@ -159467,7 +159259,7 @@
     "prefecture": "岡山県",
     "address": "岡山県総社市三輪",
     "description": "総社駅南地区（三輪遺跡群内）の区画整理事業に伴う発掘調査で確認された縄文後期〜古墳時代の複合遺跡です。縄文時代後期の土坑および縄文土器・石鍬・石鏃が検出されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/320816",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器",
@@ -159499,12 +159291,12 @@
   },
   {
     "id": "5025",
-    "name": "中通遺跡（複合）",
+    "name": "中通遺跡（総社市・複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県総社市三輪",
     "description": "総社駅南地区（三輪遺跡群内）に所在する縄文後〜晩期・古代〜中世の複合遺跡です。1999年度の区画整理に伴う発掘調査で、縄文後期〜晩期の土坑・柱穴・落ち込みおよび縄文土器片が検出されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja/40402",
+    "url": "https://sitereports.nabunken.go.jp/ja/40404",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -159540,7 +159332,7 @@
     "prefecture": "岡山県",
     "address": "岡山県総社市久代974-1ほか",
     "description": "総社市久代に位置する縄文後〜晩期・中世等の複合遺跡群です。造成事業に伴う発掘・確認調査で、縄文時代後期〜晩期の縄文土器が検出されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/40404",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -159575,8 +159367,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県総社市久代",
-    "description": "総社市久代の低丘陵上に立地する複合遺跡（主体は古代製鉄遺跡）です。発掘調査において縄文時代後期〜晩期頃の縄文土器片が確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "総社市久代の低丘陵上に立地する複合遺跡（主体は古代製鉄遺跡）です。発掘調査において縄文時代後期〜晩期頃の縄文土器片が数点確認されています（縄文期の遺構は未確認）。",
+    "url": "https://sitereports.nabunken.go.jp/ja/40395",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -159611,8 +159403,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県和気郡和気町宇生",
-    "description": "旧佐伯町宇生の平地部縁辺に立地する縄文晩期〜弥生以降の複合遺跡です。発掘調査で旧河道跡から縄文時代晩期の土器片が出土し、吉井川中流域・和気町域における最初期の人間活動を示しています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "旧佐伯町宇生の平地部縁辺に立地する縄文晩期〜弥生以降の複合遺跡です。発掘調査で旧河道跡から縄文時代晩期の土器片が出土し、吉井川中流域・和気町域でも早い時期の人間活動を示す資料となっています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/13073",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
@@ -159622,7 +159414,7 @@
     "access": {
       "info": "山陽道和気ICから車で約20分（現地案内板なし）"
     },
-    "copy": "吉井川中流・和気町最古級の縄文晩期跡",
+    "copy": "吉井川中流・和気町の縄文晩期土器出土",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -159652,8 +159444,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県笠岡市高島（黒土地区）",
-    "description": "笠岡諸島・高島北部の海岸砂州に位置する縄文時代早期〜晩期・弥生移行期の複合遺跡です。昭和期に山内清男らによって調査され、西日本縄文晩期土器編年の重要標識「黒土B式土器」の標識遺跡として全国的に知られます。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "笠岡諸島・高島北部の海岸砂州に位置する縄文時代早期〜晩期・弥生移行期の複合遺跡です。昭和期に山内清男らによって調査され、西日本縄文晩期土器編年の重要型式「黒土B式土器」の標式遺跡として全国的に知られます。",
+    "url": "https://www.city.kasaoka.okayama.jp/soshiki/39/49701.html",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -159663,7 +159455,7 @@
     "access": {
       "info": "笠岡港より定期船で高島港へ約25分、黒土地区周辺（常設観光案内板なし）"
     },
-    "copy": "西日本縄文晩期「黒土B式」の標識遺跡",
+    "copy": "西日本縄文晩期「黒土B式」の標式遺跡",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -159683,7 +159475,7 @@
       {
         "id": "4946",
         "name": "高島おきよ館",
-        "note": "出土品展示"
+        "note": "出土品展示（要事前予約）"
       }
     ]
   },
@@ -159694,7 +159486,7 @@
     "prefecture": "岡山県",
     "address": "岡山県笠岡市西大島",
     "description": "縄文海進最高潮期（約6,000年前）の旧笠岡湾東部（現海岸線から約1.5km内陸）に立地する縄文時代前期中心の貝塚です。津雲貝塚とともに旧笠岡湾岸の海浜生業・土器編年を示す重要貝塚として知られます。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://www.city.kasaoka.okayama.jp/soshiki/39/49701.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
@@ -159730,7 +159522,7 @@
     "prefecture": "岡山県",
     "address": "岡山県笠岡市東大戸（助実地区）",
     "description": "吉田川東岸の海抜約20mの平坦地に立地する縄文時代後期〜晩期の貝塚（東大戸貝塚）です。旧笠岡湾の奥深くまで海が入り込んでいた時期の内湾環境を示し、縄文土器・石匙などの石器・獣骨・貝殻が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/12840",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -159766,8 +159558,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県笠岡市神島（東村坪内地区）",
-    "description": "旧・神島東端の丘陵先端部に立地する縄文時代後期〜晩期主体の複合貝塚（古墳・中世含む）です。貝層から縄文土器・石器などが確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "旧・神島東端の丘陵周辺に位置する縄文時代の貝塚とされる遺跡です（『片島分布調査報告書』等に記録、発掘調査の詳細は不明）。",
+    "url": "https://sitereports.nabunken.go.jp/ja/12952",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚"
@@ -159803,7 +159595,7 @@
     "prefecture": "岡山県",
     "address": "岡山県笠岡市片島周辺",
     "description": "岡山県立笠岡工業高等学校グラウンド周辺の土取り工事に伴い発見・発掘調査された縄文時代中期〜後期の貝塚・遺跡です。縄文中期〜後期の土器、石匙、石斧、土製品が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/12952",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
       "貝塚",
@@ -159839,8 +159631,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県笠岡市片島周辺",
-    "description": "笠岡市片島・旧神島沿岸の砂浜に立地する縄文時代前期〜後期の遺跡です。表面採集等により前期〜後期の縄文土器が確認され、縄文海進に伴う海岸線変遷と沿岸部の活動を示しています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "笠岡市片島周辺の旧笠岡湾岸に立地する縄文時代の砂浜遺跡です。縄文前期の彦崎Z1式土器などが確認され、縄文海進に伴う海岸線変遷と沿岸部の活動を示しています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/12952",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
@@ -159918,7 +159710,7 @@
     "prefecture": "岡山県",
     "address": "岡山県浅口市寄島町（青佐山南東麓）",
     "description": "瀬戸内海に面する青佐山南東側の丘陵麓に立地する遺跡です。岡山県遺跡台帳等において縄文土器の出土・散布が記録されています。",
-    "url": "https://www.city.asakuchi.lg.jp/",
+    "url": "https://www.city.asakuchi.lg.jp/page/2018.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -159954,7 +159746,7 @@
     "prefecture": "岡山県",
     "address": "岡山県浅口郡里庄町新庄",
     "description": "玉島笠岡道路改築工事に伴い岡山県古代吉備文化財センターが発掘調査した縄文前期〜室町時代の複合遺跡です。谷部の河道左岸から縄文時代後期前葉を中心とする多量の縄文土器が出土し、瀬戸内東部で空白であった縁帯文成立期の様相を明らかにする極めて重要な成果となりました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/71075",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
@@ -159989,8 +159781,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県井原市神代町（金切池付近）",
-    "description": "井原市神代町の金切池付近に所在する遺跡です。岡山県遺跡資料等で縄文土器の出土が記録されており、井原市域では確認例が少ない縄文時代の貴重な痕跡となっています。",
-    "url": "https://www.city.ibara.okayama.jp/",
+    "description": "井原市神代町の金切池付近に所在する遺跡です。岡山県遺跡台帳等で縄文土器の出土が記録されています（築池に伴い周辺から流入した可能性も指摘されており原位置は未特定）。",
+    "url": "https://www.city.ibara.okayama.jp/site/mahoroba/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -160026,7 +159818,7 @@
     "prefecture": "岡山県",
     "address": "岡山県小田郡矢掛町東三成",
     "description": "圃場整備に伴う確認調査で発掘された縄文時代早期〜近世の複合遺跡です。東土井地区などから縄文時代早期の押型文土器（楕円文）が出土しており、小田川流域の縄文早期の様相を伝えます。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/13044",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器"
@@ -160087,7 +159879,7 @@
     "exhibitFacilities": [
       {
         "id": "1035",
-        "name": "岡山大学埋蔵文化財調査研究センター",
+        "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
         "note": "出土資料収蔵・展示"
       }
     ]
@@ -160098,8 +159890,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県高梁市川上町地頭",
-    "description": "高梁市指定史跡。標高約300mの谷奥の石灰岩斜面に立地する縄文晩期〜中世の複合岩陰遺跡です。1978年の岡山大学による発掘調査で、縄文時代晩期の注口土器片・炭・焼土・動物遺体が出土し、山間部の狩猟拠点として長期利用されたことが判明しました。",
-    "url": "https://www.city.takahashi.lg.jp/",
+    "description": "高梁市指定史跡。標高約300mの谷奥の石灰岩斜面に立地する複合岩陰遺跡です。戦後間もない頃に下方斜面から完全な形の縄文時代後期の注口土器（高梁市指定重要文化財）が出土したことを契機に発掘調査が行われ、山間部の狩猟拠点としての利用が確認されました。",
+    "url": "https://www.city.takahashi.lg.jp/bunkazai/map/0179.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "指定文化財",
@@ -160110,7 +159902,7 @@
     "access": {
       "info": "JR伯備線「備中高梁駅」から備北バス「地頭」下車西へ約1km（谷奥斜面・案内板未確認）"
     },
-    "copy": "谷奥の石灰岩岩陰から縄文晩期注口土器",
+    "copy": "谷奥の岩陰と市指定・縄文後期注口土器",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -160124,7 +159916,7 @@
     "exhibitFacilities": [
       {
         "id": "1035",
-        "name": "岡山大学埋蔵文化財調査研究センター",
+        "name": "岡山大学文明動態学研究所（旧・埋蔵文化財調査研究センター）",
         "note": "出土資料収蔵・展示"
       }
     ]
@@ -160136,7 +159928,7 @@
     "prefecture": "岡山県",
     "address": "岡山県新見市哲西町大野部",
     "description": "新見市指定史跡。阿哲台カルスト地帯の石灰岩洞窟（岩陰）を利用した縄文時代早期の居住跡です。丘陵上の集落が多い新見市域において、洞穴・岩陰を利用した早期の多様な居住形態を示す重要遺跡として指定されています。",
-    "url": "https://www.bunkazai-niimi.jp/",
+    "url": "https://bunkazai-niimi.jp/bunkazai_list/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "指定文化財"
@@ -160164,8 +159956,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県新見市神郷高瀬野原",
-    "description": "鳥取県境に近い中国山地高原部に立地する複合遺跡群です。縄文時代（早期ほか）の遺構・遺物として黒曜石製の石鏃や狩猟用落とし穴が確認されており、弓矢と罠を用いた山間部の狩猟活動を示します。",
-    "url": "https://www.city.niimi.okayama.jp/",
+    "description": "鳥取県境に近い中国山地高原部に立地する後期旧石器〜縄文時代草創期・早期ほかの複合遺跡群です。縄文時代の遺構・遺物として黒曜石製の石鏃や狩猟用落とし穴が確認されており、弓矢と罠を用いた山間部の狩猟活動を示します。",
+    "url": "https://sitereports.nabunken.go.jp/ja/89212",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "黒曜石",
@@ -160197,12 +159989,12 @@
   },
   {
     "id": "5044",
-    "name": "青地遺跡",
+    "name": "青地遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県新見市下熊谷青地",
-    "description": "中国縦貫自動車道建設に伴う発掘調査で確認された縄文時代早期・前期の遺跡です。前期初頭の沈線文系土器を含む縄文土器や、サヌカイト・黒曜石製の打製石器が出土しました。",
-    "url": "https://www.city.niimi.okayama.jp/",
+    "description": "中国縦貫自動車道建設に伴う発掘調査で確認された縄文時代早期・前期〜中世の複合遺跡です。縄文早期・前期の土壙や前期初頭の沈線文系土器を含む縄文土器、サヌカイト・黒曜石製の打製石器が出土しました。",
+    "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2005052519181044788",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器",
@@ -160239,7 +160031,7 @@
     "prefecture": "岡山県",
     "address": "岡山県新見市哲西町矢田",
     "description": "中国縦貫自動車道建設に伴う発掘調査で確認された複合遺跡です。縄文時代前期・後期・晩期の土器が出土しており、中国山地の山間部において長期間にわたりキャンプ地・活動拠点として利用されたことが分かります。",
-    "url": "https://www.city.niimi.okayama.jp/",
+    "url": "https://www.city.niimi.okayama.jp/media_images_01/files/bunkazai_keikakuan_1.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -160275,7 +160067,7 @@
     "prefecture": "岡山県",
     "address": "岡山県新見市哲西町矢田",
     "description": "中国縦貫自動車道建設に伴う発掘調査で確認された縄文晩期〜中世の複合遺跡です。縄文層から縄文時代晩期の土器片が多量に出土し、山間部の季節的キャンプ地と定住集落の往来を示す重要資料となっています。",
-    "url": "https://www.city.niimi.okayama.jp/",
+    "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2005052519184044818",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -160311,7 +160103,7 @@
     "prefecture": "岡山県",
     "address": "岡山県真庭市上水田",
     "description": "中国自動車道建設に伴う調査等で発掘された備中北部最大級（約55,000㎡）の縄文早期〜江戸時代の複合遺跡です。早期押型文土器や中期・後期遺物に加え、縄文晩期中葉の瀬戸内地方標式土器「谷尻式」を設定した重要遺跡で、縄文期の竪穴建物跡や多量の石鍬が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/40422",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "竪穴住居",
@@ -160352,18 +160144,18 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県真庭市中原",
-    "description": "旭川上流域の真庭市中原（旧久世町）に立地する縄文後期〜中世の複合遺跡です。縄文時代の遺構として動物捕獲用の落とし穴が多数確認されたほか、竪穴建物跡も検出されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "旭川上流域の真庭市中原（旧久世町）に立地する縄文〜歴史時代の複合遺跡です。発掘調査で縄文後期〜晩期の土器資料とともに、動物捕獲用の落とし穴が多数確認されています。",
+    "url": "https://sitereports.nabunken.go.jp/ja/12919",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
-      "竪穴住居"
+      "土器"
     ],
     "lat": 35.0726,
     "lng": 133.7872,
     "access": {
       "info": "米子道久世ICから車で約5分、JR姫新線「久世駅」から車で約10分（現地案内板なし）"
     },
-    "copy": "旭川上流の縄文竪穴建物跡と落とし穴群",
+    "copy": "旭川上流の縄文後晩期・多数の落とし穴",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -160393,8 +160185,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県真庭市蒜山本茅部",
-    "description": "米子自動車道建設に伴い発掘調査された蒜山高原の複合遺跡です。縄文時代草創期〜早期ほかの遺物とともに、縄文時代の竪穴住居跡および丘陵縁辺部の百基近い落とし穴群が確認され、集団による追い込み猟の実態を鮮明に伝えます。",
-    "url": "https://www.pref.okayama.jp/site/kodai/",
+    "description": "米子自動車道建設に伴い発掘調査された蒜山高原の複合遺跡です。近接する中山西遺跡とともに、縄文時代の竪穴住居跡と丘陵縁辺部の百基近い落とし穴群が確認され、高原での集団追い込み猟の実態を鮮明に伝えます。",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/632611.html",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "竪穴住居"
@@ -160404,7 +160196,7 @@
     "access": {
       "info": "米子道蒜山ICから車で約10分（高速道路建設地のため現地見学不可）"
     },
-    "copy": "蒜山高原に百基近い縄文落とし穴群検出",
+    "copy": "蒜山高原の竪穴住居と百基近い落とし穴",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -160430,12 +160222,12 @@
   },
   {
     "id": "5050",
-    "name": "上野遺跡（複合）",
+    "name": "上野遺跡（真庭市・複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県真庭市蒜山下長田",
     "description": "国道313号犬挟峠道路改築工事に伴い岡山県古代吉備文化財センターが発掘調査した複合遺跡です。蒜山東端部の下長田地区で縄文時代を含む各時代の遺物が確認されました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/13049",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器",
@@ -160472,12 +160264,12 @@
   },
   {
     "id": "5051",
-    "name": "上山遺跡（複合）",
+    "name": "上山遺跡（真庭市・複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県真庭市蒜山下長田（上山・栩木谷）",
     "description": "旭川に向かって下降する蒜山下長田の台地北縁部に立地する縄文〜弥生後期の複合散布地です。縄文土器や石鏃が採集・確認されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/321140",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "石器",
@@ -160514,7 +160306,7 @@
     "prefecture": "岡山県",
     "address": "岡山県真庭市蒜山東茅部大森",
     "description": "蒜山東茅部の北に延びる尾根先端部に立地した縄文時代早期・後期の遺跡です。縄文早期および後期の土器が確認されています（削平によりほぼ消滅）。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/319941",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -160550,7 +160342,7 @@
     "prefecture": "岡山県",
     "address": "岡山県真庭市蒜山西茅部大蛇",
     "description": "蒜山西茅部の緩斜面に位置する複合散布地です。縄文時代後期の縄文土器が出土しており、出土品の一部は岡山理科大学蒜山研究所等で保管されています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/320377",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -160585,8 +160377,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県苫田郡鏡野町竹田（鏡野中学校周辺）",
-    "description": "1973年発見の「竹田縄文遺跡」を含む縄文〜弥生時代の複合遺跡です。縄文時代早期中葉（約8,000年前）の柱穴を二重の楕円形状に巡らせた住居跡と炉跡が検出され、押型文土器やサヌカイト・黒曜石製石鏃が出土。出土品は近接の鏡野郷土博物館で展示されています。",
-    "url": "https://www.town.kagamino.lg.jp/",
+    "description": "1973年発見の「竹田縄文遺跡」を含む縄文〜弥生時代の複合遺跡です。縄文時代早期中葉（約8,000年前）の柱穴を二重の楕円形状に巡らせた住居跡6基と炉跡1か所が検出され、楕円押型文土器やサヌカイト・黒曜石製石鏃が出土。出土品は近接の鏡野郷土博物館で展示されています。",
+    "url": "https://adeac.jp/okayama-pref-digioka/catalog/M2004070112125509748",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "竪穴住居",
@@ -160619,12 +160411,12 @@
   },
   {
     "id": "5055",
-    "name": "堀坂星ヶ坪遺跡",
+    "name": "堀坂星ヶ坪遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県津山市堀坂",
     "description": "加茂川の自然堤防上に立地する縄文時代後期後葉（約3,500年前）中心の遺跡です。ほ場整備に伴う発掘調査で津山市内では類を見ない大量の縄文土器・石器が出土し、貝殻腹縁の扇状圧痕や凹線文を施す宮滝式類似の鉢類が多数見つかりました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/13124",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
       "土器"
@@ -160659,8 +160451,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県津山市市場",
-    "description": "県道改築に伴う発掘調査で確認された縄文早期〜近世の複合遺跡です。縄文時代早期の押型文土器や石鏃などの石器が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "県道改築に伴う発掘調査で確認された縄文時代前期〜近世の複合遺跡です。一次発掘報告書では縄文時代前期の土器が最古の遺物とされ、石鏃などの石器も出土しました。",
+    "url": "https://sitereports.nabunken.go.jp/ja/13085",
     "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
     "tags": [
       "土器",
@@ -160671,7 +160463,7 @@
     "access": {
       "info": "JR因美線「美作滝尾駅」から車で約10分（道路整備済みのため現地見学不可）"
     },
-    "copy": "旧勝北町域から縄文早期の押型文土器",
+    "copy": "旧勝北町域から縄文前期の土器を確認",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -160812,8 +160604,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県苫田郡鏡野町奥津川西",
-    "description": "吉井川上流部の高位段丘面に立地する縄文〜弥生時代の複合遺跡です。国道改良・ダム関連調査により縄文時代の狩猟用落とし穴が複数基検出され、山間部の狩猟活動を確認しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "吉井川上流部の高位段丘面に立地する縄文〜弥生時代の複合遺跡です。国道改良・ダム関連調査により縄文時代の狩猟用落とし穴が3基検出され、山間部の狩猟活動を確認しました。",
+    "url": "https://sitereports.nabunken.go.jp/ja/12967",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -160848,11 +160640,11 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県苫田郡鏡野町西屋",
-    "description": "吉井川右岸の小盆地に立地する縄文時代の遺跡です。1995年の土地改良事業に伴う発掘調査で縄文時代の狩猟用落とし穴が検出され、土路江遺跡とともに吉井川上流域の狩猟場利用を裏付けています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "description": "吉井川右岸の小盆地に立地する遺跡です。1995年の土地改良事業に伴う発掘調査で、縄文時代のものと推定される狩猟用落とし穴が検出されました。",
+    "url": "https://sitereports.nabunken.go.jp/ja/12860",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
-      "石器"
+      "土器"
     ],
     "lat": 35.17174,
     "lng": 133.8966,
@@ -160884,7 +160676,7 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県勝田郡勝央町黒土",
-    "description": "美作岡山道路改築に伴う発掘調査で確認された縄文草創期〜弥生時代の複合遺跡です。縄文時代草創期の神子柴型石斧（局部磨製石斧）・有茎尖頭器・石鏃と多量の剥片がまとまって出土し、西日本では希少な縄文草創期の本格的な石器製作跡として注目されます。",
+    "description": "美作岡山道路改築に伴う発掘調査で確認された縄文草創期〜中世の複合遺跡です。縄文時代草創期の神子柴型石斧（局部磨製石斧）・有茎尖頭器・石鏃と多量の剥片がまとまって出土し、西日本では希少な縄文草創期の本格的な石器製作跡として注目されます。",
     "url": "https://sitereports.nabunken.go.jp/ja/13067",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
@@ -160926,7 +160718,7 @@
     "prefecture": "岡山県",
     "address": "岡山県美作市真加部",
     "description": "梶並川沿い（旧勝田町域・ひまわりドーム周辺）に立地する縄文時代後期の集落跡です。施設建設に伴う発掘調査で縄文後期の遺構・遺物が確認され、美作市域における縄文定住痕跡の代表例となっています。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://www.city.mimasaka.lg.jp/material/files/group/48/chiikikeikaku01.pdf",
     "thumbnail": "/images/survivor-icons/generic_village_plaza.png",
     "tags": [
       "土器"
@@ -160955,7 +160747,7 @@
     "prefecture": "岡山県",
     "address": "岡山県美作市古町",
     "description": "吉野川と後山川の合流点付近に立地する縄文草創期〜中世の複合遺跡です。道路建設に伴う発掘調査で、奈良・平安時代建物群等の下層・包含層から縄文時代草創期の神子柴系石器や縄文土器・石器が出土しました。",
-    "url": "https://sitereports.nabunken.go.jp/ja",
+    "url": "https://sitereports.nabunken.go.jp/ja/138941",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "石器",
@@ -160992,7 +160784,7 @@
     "prefecture": "岡山県",
     "address": "岡山県英田郡西粟倉村長尾",
     "description": "吉野川と引谷川の合流点付近の谷底平野に立地する縄文前期〜平安時代の複合遺跡です。西粟倉幼稚園・小学校の改築に伴う発掘調査で縄文時代前期（約7,000年前）の縄文土器片が出土し、西粟倉村内で最古級の人の営みを示しています。",
-    "url": "https://www.vill.nishiawakura.okayama.jp/",
+    "url": "https://www.vill.nishiawakura.okayama.jp/wp/%E5%A4%A7%E3%82%A4%E9%81%BA%E8%B7%A1/",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "土器"
@@ -161020,8 +160812,8 @@
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県久米郡美咲町飯岡",
-    "description": "吉井川と吉野川の合流点付近（月の輪古墳麓）に立地する縄文後期〜飛鳥時代の複合遺跡です。美作岡山道路建設に伴う発掘調査で、谷地形を埋めた土石流堆積層から縄文時代後期の土器片が出土しました。",
-    "url": "https://www.pref.okayama.jp/site/kodai/",
+    "description": "吉井川と吉野川の合流点付近（月の輪古墳麓）に立地する縄文早期〜中世の複合遺跡です。美作岡山道路（国道374号）改築に伴う継続調査で、谷を埋めた土石流堆積層から縄文時代後期の土器片が出土したほか、縄文時代早期（約9,000年前）の土器も確認されています。",
+    "url": "https://www.pref.okayama.lg.jp/site/kodai/1036761.html",
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "tags": [
       "土器"
@@ -161029,9 +160821,9 @@
     "lat": 34.93235,
     "lng": 134.10481,
     "access": {
-      "info": "美作岡山道路湯郷温泉ICまたは佐伯ICから車で約10〜15分（道路整備済み）"
+      "info": "美作岡山道路湯郷温泉ICまたは佐伯ICから車で約10〜15分（発掘調査地・現地見学不可）"
     },
-    "copy": "吉井川・吉野川合流点の縄文後期土器層",
+    "copy": "合流点の縄文早期〜後期・中世複合遺跡",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -161052,12 +160844,12 @@
   },
   {
     "id": "5067",
-    "name": "佛教寺遺跡（複合）",
+    "name": "仏教寺遺跡（複合）",
     "region": "ChugokuShikoku",
     "prefecture": "岡山県",
     "address": "岡山県久米郡久米南町仏教寺",
     "description": "久米南町の佛教寺周辺丘陵上から南斜面にかけて広がる複合遺跡です。岡山県の埋蔵文化財台帳に縄文時代の石鏃出土遺跡として登録されており、久米南町域における縄文人の狩猟活動の痕跡を伝えます。",
-    "url": "https://www.town.kumenan.lg.jp/",
+    "url": "https://sitereports.nabunken.go.jp/ja/cultural-property/330364",
     "thumbnail": "/images/survivor-icons/generic_village_forest.png",
     "tags": [
       "石器"
