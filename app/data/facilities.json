@@ -16629,6 +16629,29 @@
     }
   },
   {
+    "id": "499",
+    "name": "森町公民館郷土資料室",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "facilityType": "archive",
+    "address": "北海道茅部郡森町御幸町132",
+    "lat": 42.105782,
+    "lng": 140.576202,
+    "hours": "",
+    "closed": "閉館",
+    "copy": "縄文から昭和まで森町の暮らしを凝縮",
+    "description": "旧・森町公民館内に設けられていた展示室で、噴火湾岸の町内各地から出土した縄文時代〜アイヌ文化期・昭和期の考古・民俗資料を展示していました。公民館の閉館に伴い2026年3月31日をもって閉館しました（資料の一部は森町遺跡発掘調査事務所での展示が予定されています）。",
+    "url": "https://www.town.hokkaido-mori.lg.jp/soshiki/kominkan/2777.html",
+    "tags": [
+      "土器",
+      "閉館"
+    ],
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "access": {
+      "info": "2026年3月末閉館（アーカイブ記録）"
+    }
+  },
+  {
     "id": "500",
     "name": "熊石歴史記念館",
     "region": "Hokkaido",
@@ -26264,6 +26287,101 @@
     "lng": 130.761765
   },
   {
+    "id": "884",
+    "name": "のぼりべつ文化交流館カント・レラ",
+    "region": "Hokkaido",
+    "prefecture": "北海道",
+    "address": "北海道登別市登別温泉町123",
+    "hours": "",
+    "closed": "閉館",
+    "description": "旧登別温泉中学校校舎を活用した埋蔵文化財展示・体験施設（館名はアイヌ語で「天空の風」）でした。鷲別1遺跡など市内出土の縄文土器・石器を無料公開し、勾玉づくりや火おこしなど親しみやすい縄文体験を提供。2025年9月末に閉館し、展示・スタンプ機能は登別市郷土資料館へ継承されました。 統合先の登別市郷土資料館は2026年4月にリニューアルオープン済みです。",
+    "copy": "温泉街の廃校で縄文を学んだ天空の風",
+    "url": "https://www.city.noboribetsu.lg.jp/docs/kantorera/",
+    "thumbnail": "/images/survivor-icons/generic_village_forest.png",
+    "tags": [
+      "土器",
+      "石器",
+      "閉館"
+    ],
+    "facilityType": "archive",
+    "access": {
+      "info": "2025年9月末閉館・登別市郷土資料館へ統合継承（アーカイブ記録）"
+    },
+    "lat": 42.481419,
+    "lng": 141.147797
+  },
+  {
+    "id": "885",
+    "name": "酒田市立資料館",
+    "region": "Tohoku",
+    "prefecture": "山形県",
+    "address": "山形県酒田市一番町8-16（※酒田市文化資料館光丘文庫へ統合移転）",
+    "hours": "",
+    "closed": "閉館",
+    "description": "昭和53年の開館から45年間にわたり酒田市の考古・歴史・民俗資料を収集・公開してきた市立資料館です。2023年9月末に閉館し、2024年5月に酒田市総合文化センター内の「酒田市文化資料館光丘文庫」へ機能統合されました。",
+    "copy": "45年の歴史を光丘文庫へ繋いだ酒田の館",
+    "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/siryoukan/sakatashi_shiryoukan.html",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "石器",
+      "閉館"
+    ],
+    "facilityType": "archive",
+    "access": {
+      "info": "2023年9月末閉館・酒田市文化資料館光丘文庫へ機能統合（アーカイブ記録）"
+    },
+    "lat": 38.915081,
+    "lng": 139.841675
+  },
+  {
+    "id": "886",
+    "name": "栃木市都賀歴史民俗資料館",
+    "region": "Kanto",
+    "prefecture": "栃木県",
+    "address": "栃木県栃木市都賀町原宿535（栃木市都賀図書館内）",
+    "hours": "",
+    "closed": "閉館",
+    "description": "栃木市都賀図書館内に併設され、都賀地域の考古・歴史・民俗資料を無料公開していた地域資料館です。赤石遺跡や観音堂遺跡から出土した土器・石器や地域の郷土資料を展示しており、2024年9月末に閉館。収蔵品は新設の都賀地域複合施設での公開が予定されています。",
+    "copy": "赤石・観音堂遺跡と野州大麻を伝えた館",
+    "url": "https://www.city.tochigi.lg.jp/site/culture/72199.html",
+    "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
+    "tags": [
+      "土器",
+      "石器",
+      "閉館"
+    ],
+    "facilityType": "archive",
+    "access": {
+      "info": "2024年9月末閉館（アーカイブ記録）"
+    },
+    "lat": 36.428864,
+    "lng": 139.73912
+  },
+  {
+    "id": "889",
+    "name": "観音寺市郷土資料館（展示館・本館）",
+    "region": "ChugokuShikoku",
+    "prefecture": "香川県",
+    "address": "香川県観音寺市有明町3-35",
+    "hours": "",
+    "closed": "閉館",
+    "description": "道の駅ことひき周辺に立地し、大正3年築の国登録有形文化財（旧三豊郡農会農事試験場）の本館と展示館で、旧石器・縄文・弥生・古墳時代に至る観音寺市内の考古資料や民俗資料を無料公開していた資料館です。2018年3月に閉館しました。",
+    "copy": "大正の登録文化財で西讃の縄文を展示",
+    "url": "https://online.bunka.go.jp/heritages/detail/137981",
+    "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
+    "tags": [
+      "土器",
+      "閉館"
+    ],
+    "facilityType": "archive",
+    "access": {
+      "info": "2018年3月閉館（アーカイブ記録）"
+    },
+    "lat": 34.130856,
+    "lng": 133.643936
+  },
+  {
     "id": "891",
     "name": "新町遺跡展示館（新町支石墓群史跡公園内）",
     "region": "KyushuOkinawa",
@@ -27440,6 +27558,29 @@
     },
     "lat": 34.722248,
     "lng": 135.310989
+  },
+  {
+    "id": "937",
+    "name": "海南市歴史民俗資料館",
+    "region": "Kinki",
+    "prefecture": "和歌山県",
+    "address": "和歌山県海南市木津233-23",
+    "hours": "",
+    "closed": "閉館",
+    "description": "1982年に開館し、海南市の埋蔵文化財や地場産業を伝えてきた旧資料館です。市内出土の縄文・弥生時代の土器片や黒江漆器・和傘などの民俗資料を無料公開していましたが、老朽化に伴い2025年3月末で閉館し、海南市体験学習館へ機能を移転しました（旧建物は収蔵施設として利用）。",
+    "copy": "縄文土器片を伝えた海南の旧拠点",
+    "url": "https://www.city.kainan.lg.jp/kakubusho/kyoikuiinkai/shogaigakusyuka/gakusyuu_dokusyokatsudou/8205.html",
+    "thumbnail": "/images/survivor-icons/generic_sentei_doki.png",
+    "tags": [
+      "土器",
+      "閉館"
+    ],
+    "facilityType": "archive",
+    "access": {
+      "info": "2025年3月末閉館・海南市体験学習館へ機能移転（アーカイブ記録）"
+    },
+    "lat": 34.154469,
+    "lng": 135.276169
   },
   {
     "id": "938",
