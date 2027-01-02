@@ -7071,7 +7071,7 @@
     "region": "Kanto",
     "prefecture": "千葉県",
     "address": "千葉県千葉市中央区南生実町1210",
-    "description": "日本有数の貝塚密集地・千葉市の発掘調査と保管を担う拠点。常設展示室には縄文時代早期を含む多彩な土偶群や、内野第1遺跡出土の人面付土版、復元住居などが並び、特別史跡・加曽利貝塚博物館とセットで巡る縄文ファンに人気の穴場スポット。",
+    "description": "日本有数の貝塚密集地・千葉市の発掘調査と保管を担う拠点。常設展示室には縄文時代早期を含む多彩な土偶群や、内野第1遺跡出土の市指定文化財・人面付土版、竪穴住居の変遷模型などが並び、特別史跡・加曽利貝塚や加曽利貝塚博物館とセットで巡る縄文ファンに人気のスポット。",
     "url": "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/maizoubunkazai/goriyouannnai.html",
     "thumbnail": "/images/survivor-icons/unique_chiba_jinmen_doban_v3.png",
     "tags": [
@@ -7172,7 +7172,7 @@
     "region": "Chubu",
     "prefecture": "新潟県",
     "address": "新潟県新潟市秋葉区金津93-1",
-    "description": "【臨時休館】高圧ケーブル更新工事に伴う全館停電のため、2026年12月19日・20日は臨時休館となります。「花と遺跡のふるさと公園」内にあり、東日本でも屈指の縄文常設展示を誇る県立センター。1階展示室の過半が縄文関連で、ヒスイ製大珠・垂玉・原石や滑石製耳飾り、土偶、縄文漆工芸・木工、掘立柱建物の柱、阿賀町北野遺跡の土層剥ぎ取り断面まで網羅。平日はガラス越しに土器復元作業も見学でき、国史跡・古津八幡山遺跡も隣接する。",
+    "description": "「花と遺跡のふるさと公園」内にあり、東日本でも屈指の縄文常設展示を誇る県立センター。1階展示室の過半が縄文関連で、ヒスイ製大珠・垂玉・原石や滑石製耳飾り、土偶、縄文漆工芸・木工、掘立柱建物の柱、阿賀町北野遺跡の土層剥ぎ取り断面まで網羅。平日はガラス越しに土器復元作業も見学でき、国史跡・古津八幡山遺跡も隣接する。",
     "url": "https://www.maibun.net/",
     "thumbnail": "/images/survivor-icons/landmark_jade_workshop.png",
     "tags": [
@@ -7206,7 +7206,7 @@
     "region": "Chubu",
     "prefecture": "新潟県",
     "address": "新潟県新潟市西区木場2748-1",
-    "description": "新潟市内800か所以上の遺跡から出土した遺物を通史展示する拠点。新潟市が全国一の出土量を誇る縄文時代の装身具「の」字状石製品をはじめ、市内出土の土偶や曽我墓所遺跡の鳥形土製品など地域色豊かな遺物を紹介。勾玉づくりや火起こし・弓矢体験も人気。",
+    "description": "新潟市内800か所以上の遺跡から出土した遺物を通史展示する拠点。新潟市が全国一の出土量を誇る縄文時代の装身具「の」字状石製品をはじめ、市内出土の土偶や、奈良・平安時代の曽我墓所遺跡の鳥形土製品など地域色豊かな遺物を紹介。勾玉づくりや火起こし・弓矢体験も人気。",
     "url": "https://www.city.niigata.lg.jp/kanko/bunka/rekishi/maibun/index.html",
     "thumbnail": "/images/survivor-icons/unique_niigata_noji_stone.png",
     "tags": [
@@ -7443,7 +7443,7 @@
     "region": "Chubu",
     "prefecture": "静岡県",
     "address": "静岡県浜松市浜名区引佐町井伊谷616-5",
-    "description": "浜松市内の埋蔵文化財発掘調査と公開を担う拠点。2階展示室で常設展「奥浜名湖の遺跡と文化財」および「出土品が語る浜松の歴史」を展開し、旧石器・縄文時代から江戸時代までの発掘成果や企画展を公開している（1階は井伊谷城・井伊直虎関連展示）。",
+    "description": "浜松市内の埋蔵文化財発掘調査と公開を担う拠点。1階エントランスを経て、2階展示室・ガイダンスコーナーでは戦国の井伊谷に関する常設展のほか、奥浜名湖地域や浜松市内の遺跡発掘成果を紹介する展示・企画展を展開。旧石器・縄文時代から近世までの土器や石器などの出土品を公開している。",
     "url": "https://www.city.hamamatsu.shizuoka.jp/bunkazai/maibun/index.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
@@ -7592,7 +7592,7 @@
       "car": "専用駐車場なし（近隣の有料駐車場を利用）",
       "rank": "A"
     },
-    "copy": "神戸の早期土偶・押型文土器を公開",
+    "copy": "神戸の土偶・石棒・押型文土器を公開",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -7880,7 +7880,7 @@
     "region": "KyushuOkinawa",
     "prefecture": "長崎県",
     "address": "長崎県壱岐市芦辺町深江鶴亀触515-1",
-    "description": "壱岐島に位置し、長崎県埋蔵文化財センターと壱岐市立一支国博物館が一体的に合築された大規模考古拠点。長崎県内の大規模縄文遺跡をはじめ各地の出土資料を収蔵・公開し、併設博物館と連携した体験活動や展示を展開している。",
+    "description": "壱岐島に位置し、長崎県埋蔵文化財センターと壱岐市立一支国博物館が一体的に合築された大規模考古拠点。縄文時代を含む長崎県内各地の発掘調査資料を収蔵・管理し、オープン収蔵庫での公開や、併設博物館と連携した展示・体験活動を展開している。",
     "url": "http://www.nagasaki-maibun.jp/home/facilityoutline",
     "thumbnail": "/images/survivor-icons/unique_kyuhaku_sea_exchange.png",
     "tags": [
@@ -8014,7 +8014,7 @@
     "region": "KyushuOkinawa",
     "prefecture": "沖縄県",
     "address": "沖縄県中頭郡西原町字上原193-7",
-    "description": "沖縄県内2,500カ所以上の遺跡出土品を収蔵・調査する県立拠点。常設展示室では本土の縄文時代に並行する沖縄の貝塚時代を中心に、九州〜琉球間の交易ルート「貝の道」など10のテーマ展示と「2000年前の琉球のムラ」ジオラマを公開。本物の貝を観察できる「貝塚コーナー」、発掘・実測体験室、屋外の「古代の森」も備える。",
+    "description": "沖縄県内2,500カ所以上の遺跡出土品を収蔵・調査する県立拠点。常設展示室では本土の縄文〜平安時代に並行する沖縄の貝塚時代（前期は縄文並行）を中心に、九州〜琉球間の交易ルート「貝の道」など10のテーマ展示と「2000年前の琉球のムラ」ジオラマを公開。本物の貝を観察できる「貝塚コーナー」、発掘・実測体験室、屋外の「古代の森」も備える。",
     "url": "https://www.pref.okinawa.lg.jp/bunkakoryu/bunkageijutsu/1009673/index.html",
     "thumbnail": "/images/survivor-icons/unique_okinawa_kainomichi.png",
     "tags": [
@@ -8048,7 +8048,7 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道二海郡八雲町末広町154",
-    "description": "【臨時休館】2026年12月22日〜12月25日は館内整備のため休館。重要文化財「コタン温泉遺跡」出土品をはじめ、赤彩注口土器など八雲町内の縄文文化を代表する実物遺物を充実展示する道南の拠点館。アイヌ文化や木彫り熊資料館も併設する。",
+    "description": "重要文化財「コタン温泉遺跡」出土品をはじめ、道指定有形文化財「赤彩注口土器」（野田生1遺跡出土）など八雲町内の縄文文化を代表する実物遺物を充実展示する道南の拠点館。アイヌ文化展示や八雲町木彫り熊資料館も併設する。",
     "url": "https://www.town.yakumo.lg.jp/soshiki/kyoudo/",
     "thumbnail": "/images/survivor-icons/unique_yakumo_red_pot.png",
     "tags": [
@@ -8221,9 +8221,9 @@
     "url": "https://www.town.fukushima.hokkaido.jp/kyouiku/shisetsu/chiroppu/",
     "thumbnail": "/images/survivor-icons/unique_yonago_shark_tooth.png",
     "tags": [
-      "骨角器",
-      "入館無料",
-      "土器"
+      "土器",
+      "土製品",
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -8251,11 +8251,13 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道奥尻郡奥尻町青苗36",
-    "description": "1993年北海道南西沖地震の震災・津波伝承施設で、館内の離島考古展示コーナーに奥尻町指定文化財「ヒスイ勾玉」や青苗砂丘遺跡など続縄文期を中心とした実物遺物を併設展示している。",
+    "description": "1993年北海道南西沖地震の震災・津波伝承施設。館内の遺跡展示室では、縄文時代早期から続縄文・擦文・オホーツク文化期に至る島内の土器・石器をはじめ、青苗遺跡出土の奥尻町指定文化財「丁字頭ヒスイ勾玉」（古墳〜飛鳥時代頃）関連資料などを併設展示する。",
     "url": "https://hokkaido-digital-museum.jp/facility/tsunami-memorial-hall/",
     "thumbnail": "/images/survivor-icons/unique_motoyashiki_jade.png",
     "tags": [
-      "装身具"
+      "装身具",
+      "土器",
+      "指定文化財"
     ],
     "facilityType": "museum",
     "access": {
@@ -8264,7 +8266,7 @@
       "car": "奥尻港・奥尻空港から車で青苗岬方面（駐車場あり）",
       "rank": "C"
     },
-    "copy": "奥尻島のヒスイ勾玉と青苗砂丘遺跡",
+    "copy": "奥尻島の縄文展示とヒスイの勾玉",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -8283,10 +8285,11 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道久遠郡せたな町瀬棚区本町651",
-    "description": "北海道指定有形文化財「南川遺跡出土の遺物」（続縄文時代・恵山文化の墳墓群から出土した土器・石器群）をはじめ、開拓・鰊漁・荻野吟子資料など続縄文期中心の郷土資料を所蔵・公開する道南日本海側の拠点。",
+    "description": "北海道指定有形文化財「南川遺跡出土の遺物」（続縄文時代・恵山文化の墳墓群から出土した土器25点・石器208点）をはじめ、町内の縄文〜続縄文期資料や、開拓・鰊漁・荻野吟子ゆかりの郷土資料を2階郷土資料室で公開する道南日本海側の拠点。",
     "url": "https://donan-museums.jp/archives/3721",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
+      "指定文化財",
       "土器",
       "石器"
     ],
@@ -8382,11 +8385,11 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道小樽市手宮1-3-4",
-    "description": "フゴッペ洞窟と並ぶ続縄文時代の岩面刻画（国指定史跡）の現地保存公開施設。慶応2年（1866年）の発見以来、北海道先史考古学研究の象徴となってきた岸壁彫刻をガラス越しに実物見学できる（小樽市総合博物館本館に隣接）。",
+    "description": "フゴッペ洞窟と並ぶ続縄文時代の岩面刻画（国指定史跡）の現地保存公開施設。慶応2年（1866年）の発見以来、北海道先史考古学研究の象徴となってきた岩壁彫刻をガラス越しに実物見学できる（小樽市総合博物館本館に隣接）。",
     "url": "https://www.city.otaru.lg.jp/docs/2020101500047/",
     "thumbnail": "/images/survivor-icons/landmark_rock_shelter_v2.png",
     "tags": [
-      "土器"
+      "指定文化財"
     ],
     "facilityType": "both",
     "access": {
@@ -8395,7 +8398,7 @@
       "car": "札樽自動車道「小樽IC」方面から手宮地区へ（無料駐車場あり）",
       "rank": "B"
     },
-    "copy": "北海道考古の象徴。続縄文の岸壁刻画",
+    "copy": "北海道考古の象徴。続縄文の岩壁刻画",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -8776,7 +8779,7 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道紋別郡遠軽町白滝138-1",
-    "description": "2023年に旧石器時代初の国宝に指定された『北海道白滝遺跡群出土品』（後期旧石器時代・約3万〜1万5千年前の黒曜石石器群）を所蔵・展示する、日本屈指の黒曜石原産地遺跡群の拠点。2階常設展示室では国宝の旧石器時代石器群に加え、縄文時代以降の町内出土土器・石器や石器製作技術を体系公開し、学芸員の解説や黒曜石体験も実施（1階はジオパーク交流センター）。",
+    "description": "2023年に旧石器時代初の国宝に指定された『北海道白滝遺跡群出土品』（後期旧石器時代・約3万〜1万5千年前の黒曜石石器群1,965点）を所蔵・展示する日本屈指の黒曜石原産地の拠点。2階常設展示室では国宝の石器群や接合資料を通じ石器製作技術を公開し、縄文時代にも広く流通した白滝産黒曜石の石器づくり体験等も実施（1階は白滝ジオパーク交流センター）。",
     "url": "https://engaru.jp/tourism/page.php?id=476",
     "thumbnail": "/images/survivor-icons/unique_shirataki_obsidian.png",
     "tags": [
@@ -8810,7 +8813,7 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道網走市北1条東2丁目",
-    "description": "網走川河口左岸の国指定史跡「モヨロ貝塚」の現地展示館。オホーツク文化の住居・墓葬展示を中核としつつ、縄文文化・続縄文時代の住居跡群および出土遺物も一体で常設展示し、地下展示室では発掘当時の層位と遺構をそのまま見学できる。",
+    "description": "網走川河口左岸の国指定史跡「モヨロ貝塚」の現地展示館。下層に縄文時代晩期〜続縄文文化の層を含む複合遺跡であり、館内ではオホーツク文化の「住居」「墓」「貝塚」を中核に常設展示。地下1階では貝塚の地層断面復元や発掘当時の墓域遺構を間近に見学でき、屋外史跡では続縄文・オホーツク期の竪穴住居跡群も体感できる。",
     "url": "http://moyoro.jp/",
     "thumbnail": "/images/survivor-icons/unique_moyoro_okhotsk.png",
     "tags": [
@@ -8843,7 +8846,7 @@
     "region": "Hokkaido",
     "prefecture": "北海道",
     "address": "北海道斜里郡斜里町本町49-2",
-    "description": "国指定史跡「朱円周堤墓（しゅえんしゅうていぼ）」の関連出土品・調査成果をはじめ、知床地域の縄文・続縄文・オホーツク・擦文文化を高い学術水準で常設展示する登録博物館。道央のキウス周堤墓群と対比して道東の周堤墓文化を学べる希少拠点。",
+    "description": "北海道指定史跡「斜里朱円周堤墓群」（縄文時代後期）の道指定有形文化財の出土品・調査成果をはじめ、知床地域の縄文・続縄文・オホーツク・擦文文化を常設展示する登録博物館。道央のキウス周堤墓群と対比して道東の周堤墓文化を学べる希少拠点。",
     "url": "https://shiretoko-museum.jpn.org/guidance-index/shisetsu/",
     "thumbnail": "/images/survivor-icons/unique_shuen_stone_ring.png",
     "tags": [
@@ -8856,7 +8859,7 @@
       "car": "JR網走駅から約40分／女満別空港から約1時間（無料駐車場20台）",
       "rank": "B"
     },
-    "copy": "国史跡・朱円周堤墓と知床の縄文文化",
+    "copy": "道史跡・朱円周堤墓と知床の縄文文化",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -9239,7 +9242,7 @@
     "region": "Tohoku",
     "prefecture": "青森県",
     "address": "青森県上北郡野辺地町字野辺地1-3",
-    "description": "自立する構造を持つ縄文後期の国指定重要文化財「板状立脚土偶（愛称：縄文くらら）」（有戸鳥井平遺跡出土）と、日本最古の螺鈿細工の痕跡がみられる縄文前期の国指定重要文化財「赤漆塗木鉢」（向田遺跡出土）の2大重文を常設展示。縄文草創期の県重宝・長者久保遺跡出土石器群も並ぶ。",
+    "description": "自立する構造を持つ縄文時代後期の国指定重要文化財「板状立脚土偶（愛称：縄文くらら）」（有戸鳥井平4遺跡出土）と、日本最古の螺鈿細工の痕跡がみられる縄文時代前期末〜中期初頭の国指定重要文化財「赤漆塗木鉢」（向田18遺跡出土）の2大重文を常設展示。旧石器時代末〜縄文時代草創期の青森県重宝・長者久保遺跡出土石器群も並ぶ。",
     "url": "https://www.town.noheji.aomori.jp/kanko/spot/300",
     "thumbnail": "/images/survivor-icons/unique_noheji_jomon_kurara.png",
     "tags": [
@@ -9254,7 +9257,7 @@
       "car": "下北半島縦貫道路「野辺地IC」付近・野辺地町役場近く（無料駐車場あり）",
       "rank": "B"
     },
-    "copy": "国重文「縄文くらら」と最古級赤漆塗木鉢",
+    "copy": "国重文「縄文くらら」と螺鈿痕の赤漆塗木鉢",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -9510,7 +9513,7 @@
     "region": "Tohoku",
     "prefecture": "青森県",
     "address": "青森県十和田市大字奥瀬字中平61-8",
-    "description": "十和田市内の寺上遺跡・明戸遺跡・中里(2)遺跡・高見遺跡・切田前谷地遺跡などから出土した縄文時代〜室町時代の土器・石器を歴史コーナーで常設展示。青森県埋蔵文化財調査センター「あおもり縄文カード」配布対象館でもある。",
+    "description": "十和田市内の寺上遺跡・明戸遺跡・中里(2)遺跡・高見遺跡・切田前谷地遺跡などから出土した縄文時代〜室町時代の土器・石器・陶磁器類などを歴史コーナーで常設展示。青森県埋蔵文化財調査センター「あおもり縄文カード」配布対象館でもある。",
     "url": "https://www.city.towada.lg.jp/bunka/bunka/kyoudokan.html",
     "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
@@ -9544,7 +9547,7 @@
     "region": "Tohoku",
     "prefecture": "岩手県",
     "address": "岩手県陸前高田市高田町字並杉300-1",
-    "description": "東日本大震災津波からの復興を経て再建された総合博物館。市内出土の縄文土器・石器を通じて三陸沿岸の豊かな漁撈文化と自然環境を紹介し、希少な有機質遺物（編み籠とクルミ殻）も収蔵する。学芸員による解説対応も好評。",
+    "description": "東日本大震災津波からの復興を経て2022年に再建された総合博物館。常設展示では広田湾周辺の貝塚をはじめ市内出土の縄文土器・石器・釣針などの漁撈用具を通じて、三陸沿岸の豊かな縄文漁撈文化と自然環境を紹介している。",
     "url": "https://www.city.rikuzentakata.iwate.jp/soshiki/kyouikusoumuka/hakubutsukan/riyouannai/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_fishing.png",
     "tags": [
@@ -9673,45 +9676,12 @@
     "closed": "月・年末年始"
   },
   {
-    "id": "281",
-    "name": "西和賀町歴史民俗資料館",
-    "region": "Tohoku",
-    "prefecture": "岩手県",
-    "address": "岩手県和賀郡西和賀町上野々39地割190-2",
-    "description": "旧石器時代〜縄文時代移行期にかけての著名な「大台野遺跡」出土品を中心に、西和賀町の考古・古文書・民俗資料を常設展示する資料館（※平日の見学は隣接の銀河ホールへ事前確認推奨）。",
-    "url": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kyoikuiinkai_shogaigakushuuka/1/3/4/851.html",
-    "thumbnail": "/images/survivor-icons/unique_kashiba_sanukite_tools.png",
-    "tags": [
-      "石器",
-      "土器"
-    ],
-    "facilityType": "museum",
-    "access": {
-      "train": "JR北上線「ほっとゆだ駅」からバス・車利用",
-      "bus": "",
-      "car": "秋田自動車道「湯田IC」から車で約10分（銀河ホール隣接・駐車場あり）",
-      "rank": "C"
-    },
-    "copy": "大台野遺跡と西和賀の旧石器・縄文文化",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "lat": 39.304565,
-    "lng": 140.77504,
-    "hours": "9:00-16:30",
-    "closed": "月・冬期(11-4月)"
-  },
-  {
     "id": "282",
     "name": "奥州市埋蔵文化財調査センター",
     "region": "Tohoku",
     "prefecture": "岩手県",
     "address": "岩手県奥州市水沢佐倉河字九蔵田96-1",
-    "description": "国指定史跡・胆沢城跡に隣接し、奥州市内で発掘された埋蔵文化財を常設展示室・ロビーで公開する調査研究拠点。胆沢城関連資料に加え、縄文前期の環状集落「大清水上遺跡」をはじめ早期〜晩期の縄文遺物展示や縄文企画展を継続開催している。",
+    "description": "国指定史跡・胆沢城跡に隣接する埋蔵文化財の調査研究拠点。常設展示は胆沢城関連の古代資料が中心だが、企画展やロビー展示で国指定史跡・大清水上遺跡（縄文時代前期の環状集落）をはじめ市内縄文遺跡の出土品や発掘成果を公開している（※縄文展示の開催状況は公式サイト要確認）。",
     "url": "https://www.oshu-bunka.or.jp/maibun/pages/37/",
     "thumbnail": "/images/survivor-icons/generic_camp_stone_age.png",
     "tags": [
@@ -9737,40 +9707,6 @@
     "lng": 141.13562,
     "hours": "9:00-16:30",
     "closed": "火・年末年始"
-  },
-  {
-    "id": "283",
-    "name": "かるまい文化交流センター 宇漢米館",
-    "region": "Tohoku",
-    "prefecture": "岩手県",
-    "address": "岩手県九戸郡軽米町大字軽米第8地割87-1",
-    "description": "2023年12月にオープンした軽米町の多世代文化交流拠点（図書館・ホール・交流スペース等の複合施設）で、岩手県「北いわて縄文カード」の対象施設（軽米町・大日向2遺跡出土の縄文晩期「人面付土版」が題材）。",
-    "url": "https://www.town.karumai.iwate.jp/article/ukamekan/ukamekan_annai/",
-    "thumbnail": "/images/survivor-icons/unique_karumai_jinmen_doban_v3.png",
-    "tags": [
-      "土製品",
-      "土器",
-      "入館無料"
-    ],
-    "facilityType": "museum",
-    "access": {
-      "train": "JR東北新幹線「二戸駅」からJRバス東北「軽米新町」方面利用",
-      "bus": "施設内にバスターミナル併設",
-      "car": "八戸自動車道「軽米IC」から車で約5分（駐車場あり）",
-      "rank": "B"
-    },
-    "copy": "大日向2遺跡「人面付土版」の造形美",
-    "name_en": "",
-    "description_en": "",
-    "location_en": "",
-    "address_en": "",
-    "access_public_en": "",
-    "access_car_en": "",
-    "userApproved": true,
-    "lat": 40.320312,
-    "lng": 141.448959,
-    "hours": "9:00-21:00",
-    "closed": "月・年末年始"
   },
   {
     "id": "284",
@@ -9852,7 +9788,7 @@
     "tags": [
       "土製品",
       "土器",
-      "体験可"
+      "指定文化財"
     ],
     "facilityType": "museum",
     "access": {
@@ -9981,7 +9917,7 @@
     "region": "Tohoku",
     "prefecture": "宮城県",
     "address": "宮城県仙台市青葉区川内26",
-    "description": "仙台城三の丸跡に立地する総合博物館。総合展示室「むかしの仙台」で実物主体の考古常設展示を季節替わりで展開し、県指定有形文化財「野川遺跡出土品」や大野田遺跡のハート型土偶、皮袋形土器などを公開（※季節ごとの展示替えあり）。",
+    "description": "仙台城三の丸跡に立地する総合博物館。総合展示室「むかしの仙台」で実物主体の考古常設展示を季節替わりで展開し、宮城県指定有形文化財「野川遺跡出土品」や大野田遺跡のハート型土偶、上ノ原遺跡の皮袋形土器などを公開（※季節ごとの展示替えあり）。",
     "url": "https://www.city.sendai.jp/museum/tenji/josetsuten/josetsuten.html",
     "thumbnail": "/images/survivor-icons/dogu_heart_v2.png",
     "tags": [
@@ -9996,7 +9932,7 @@
       "car": "東北自動車道「仙台宮城IC」から約15分（無料駐車場50台）",
       "rank": "S"
     },
-    "copy": "県重文・野川遺跡とハート型土偶の名品",
+    "copy": "県指定・野川遺跡出土品とハート型土偶",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -10468,12 +10404,12 @@
     "region": "Kanto",
     "prefecture": "茨城県",
     "address": "茨城県稲敷市八千石18-1",
-    "description": "椎塚貝塚・福田貝塚など縄文後・晩期の著名な貝塚を擁する霞ヶ浦南岸の資料館です。常設展「生活の始まりと文化の交流」では、福田貝塚出土の国指定重要文化財「人面装飾付注口土器」の精巧な複製（原品は東京国立博物館蔵）や、幸田・幸田台遺跡の出土遺物を展示しています。",
+    "description": "椎塚貝塚・福田貝塚など縄文後・晩期の著名な貝塚を擁する霞ヶ浦南岸の資料館です。常設展では、福田貝塚出土の国指定重要文化財「人面装飾付注口土器」の精巧な複製（原品は辰馬考古資料館蔵）など、地域の貝塚文化を紹介する考古資料を展示しています。",
     "url": "https://www.city.inashiki.lg.jp/page/page000756.html",
     "thumbnail": "/images/survivor-icons/ib_1634_fukuda_face_pot.png",
     "tags": [
-      "土偶",
       "貝塚",
+      "土器",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -10707,9 +10643,9 @@
     "url": "https://sano-haku.com/jyousetutenji/",
     "thumbnail": "/images/survivor-icons/generic_jomon_jewelry.png",
     "tags": [
-      "土偶",
-      "入館無料",
-      "土器"
+      "土器",
+      "石器",
+      "入館無料"
     ],
     "facilityType": "museum",
     "access": {
@@ -10771,7 +10707,7 @@
     "region": "Kanto",
     "prefecture": "栃木県",
     "address": "栃木県足利市東砂原後町1055",
-    "description": "出土遺物の整理作業場を兼ねる足利市の考古展示拠点です。市内90か所の縄文遺跡から出土した土偶・縄文土器・石器を、古墳時代の形象埴輪や副葬品とともに保存状態の良好な実物で常設公開しており、職員による解説も受けられます。",
+    "description": "出土遺物の整理作業場を兼ねる足利市の考古展示拠点です。市内約90か所の縄文遺跡から出土した土偶・縄文土器・石器や、古墳時代の形象埴輪・副葬品などを収蔵・公開してきました。施設移転に伴い2026年12月28日をもって一旦閉館しており、2027年度以降の移転再開が予定されています。",
     "url": "https://www.city.ashikaga.tochigi.jp/education/000029/000170/p000882.html",
     "thumbnail": "/images/survivor-icons/doki_v2.png",
     "tags": [
@@ -11105,7 +11041,7 @@
     "region": "Kanto",
     "prefecture": "埼玉県",
     "address": "埼玉県桶川市川田谷4405-4",
-    "description": "「台地と道」を基本テーマとする常設展示において、国指定重要文化財「埼玉県後谷遺跡」の出土品をはじめ、市内発掘の縄文土器などの考古資料を展示しています。「埼玉縄文カード」参加館でもあり、南関東の縄文時代晩期を理解するうえで欠かせない施設です。",
+    "description": "「台地と道」を基本テーマとする常設展示において、国指定重要文化財「埼玉県後谷遺跡出土品」をはじめ、市内発掘の縄文土器などの考古資料を展示しています。「埼玉縄文カード」参加館でもあり、南関東の縄文時代晩期を理解するうえで欠かせない施設です。",
     "url": "https://www.city.okegawa.lg.jp/soshiki/kyoiku/rekishi/rekishi/15075.html",
     "thumbnail": "/images/survivor-icons/generic_chuko_doki.png",
     "tags": [
@@ -11335,7 +11271,7 @@
     "region": "Kanto",
     "prefecture": "千葉県",
     "address": "千葉県船橋市薬円台4-25-19",
-    "description": "2018年1月にリニューアルオープンした薬円台公園内の資料館です。2階常設展示室「船橋の歴史」では旧石器時代から中世に至る考古資料を通史展示し、原始時代コーナーに市内出土の土偶・縄文土器・石器を多数陳列しています。飛ノ台史跡公園博物館との併訪もおすすめです。",
+    "description": "2018年1月にリニューアルオープンした薬円台公園内の資料館です。2階常設展示室「船橋の歴史」では旧石器時代から現代に至る歴史を通史展示し、原始・古代コーナーに市内出土の土偶・縄文土器・石器を多数陳列しています（改修工事のため2026年7月〜2027年3月下旬は休館）。飛ノ台史跡公園博物館との併訪もおすすめです。",
     "url": "https://www.city.funabashi.lg.jp/soshiki/140000/140300/140338/index.html",
     "thumbnail": "/images/survivor-icons/generic_kaizuka_stratum.png",
     "tags": [
@@ -11435,11 +11371,11 @@
     "region": "Kanto",
     "prefecture": "東京都",
     "address": "東京都渋谷区東4-10-28",
-    "description": "1928年創立の考古学陳列室を前身とし、約10万点の収蔵資料から常時2,000〜3,000点を公開する大学博物館です。考古ゾーンでは草創期から晩期に至る縄文土器群が壁一面に並び、火焔型土器や遮光器土偶、挙手人面土器などの優品を鑑賞できます。",
+    "description": "1928年創立の考古学陳列室を前身とし、約10万点の収蔵資料から常時2,000〜3,000点を公開する大学博物館です。考古ゾーンでは草創期から晩期に至る縄文土器群が壁一面に並び、火焔型土器や遮光器土偶などの優品を鑑賞できます。",
     "url": "https://museum.kokugakuin.ac.jp/",
     "thumbnail": "/images/survivor-icons/unique_rekihaku_jomon_v2.png",
     "tags": [
-      "重要文化財",
+      "土器",
       "土偶",
       "入館無料"
     ],
@@ -11565,11 +11501,11 @@
     "region": "Kanto",
     "prefecture": "東京都",
     "address": "東京都調布市小島町3-26-2",
-    "description": "東京都を代表する縄文時代晩期の国指定史跡「下布田遺跡」（国指定重要文化財「土製耳飾」出土地）をはじめ、市内出土の縄文土器・石器等の考古資料を紹介する拠点です。土器文様や土製耳飾りの系譜を掘り下げる展示・講演会も盛んに開催しています。※なお、国史跡・下布田遺跡および旧郷土博物館分室は史跡整備工事に伴い2027年12月頃まで立入禁止（分室は解体済み）となっており、関連資料の問い合わせ・見学は本館にて受け付けています。",
+    "description": "東京都を代表する縄文時代晩期の国指定史跡「下布田遺跡」（国指定重要文化財「土製耳飾」出土地・館内では複製を展示）をはじめ、市内出土の縄文土器・石器等の考古資料を紹介する拠点です。土器文様や土製耳飾りの系譜を掘り下げる展示・講演会も盛んに開催しています。※なお、国史跡・下布田遺跡および旧郷土博物館分室は史跡整備工事に伴い2027年12月頃まで立入禁止（分室は解体済み）となっており、関連資料の問い合わせ・見学は本館にて受け付けています。",
     "url": "https://www.city.chofu.lg.jp/kankou/rekishi/hakubutsukan/index.html",
     "thumbnail": "/images/survivor-icons/unique_chofu_shimofuda_earring.png",
     "tags": [
-      "重要文化財",
+      "指定文化財",
       "入館無料",
       "土器"
     ],
@@ -11648,7 +11584,7 @@
       "car": "駐車場あり",
       "rank": "S"
     },
-    "copy": "秋川流域の縄文土器・石器約150点",
+    "copy": "秋川流域の縄文土器など約150点展示",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -12225,7 +12161,7 @@
     "region": "Chubu",
     "prefecture": "山梨県",
     "address": "山梨県笛吹市御坂町成田1501-1",
-    "description": "【臨時休館中】LED工事のため、2026年12月1日〜2027年1月1日は全館臨時休館となります。日本遺産関連館。常設展示の縄文コーナーでは、他に類例のない渦巻文のみで構成された山梨県指定文化財「桂野遺跡出土大型深鉢土器」や関西系の鉢形土器など、甲府盆地の多彩な縄文文化を紹介しています。",
+    "description": "日本遺産「星降る中部高地の縄文世界」関連館。常設展示の縄文コーナーでは、他に類例のない渦巻文のみで構成された山梨県指定文化財「桂野遺跡出土大型深鉢土器」や関西系の鉢形土器など、甲府盆地の多彩な縄文文化を紹介しています。",
     "url": "http://www.museum.pref.yamanashi.jp/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
@@ -12324,7 +12260,7 @@
     "region": "Chubu",
     "prefecture": "山梨県",
     "address": "山梨県笛吹市春日居町寺本170-1",
-    "description": "「甲斐国千年の都・縄文の千年」をテーマに掲げる日本遺産構成施設です。桂野遺跡から出土した日本遺産構成文化財の立つ土偶「みさかっぱ」や土偶「ヤッホー」などを展示しており、甲府盆地東部の土偶文化を巡る上で外せない拠点です。",
+    "description": "「甲斐国千年の都・縄文の千年」をテーマに掲げる日本遺産「星降る中部高地の縄文世界」構成施設です。桂野遺跡から出土した日本遺産構成文化財のカッパ型土偶「みさかっぱ」やバンザイ型土偶「ヤッホー」などを展示しており、甲府盆地東部の土偶文化を巡る上で外せない拠点です。",
     "url": "https://www.city.fuefuki.yamanashi.jp/shisetsu/museum/003.html",
     "thumbnail": "/images/survivor-icons/unique_fuefuki_misakappa_dogu_v3.png",
     "tags": [
@@ -12337,7 +12273,7 @@
       "car": "中央自動車道「一宮御坂IC」より約15分（笛吹市役所春日居支所共用無料駐車場あり）",
       "rank": "A"
     },
-    "copy": "立つ土偶「みさかっぱ」と「ヤッホー」",
+    "copy": "カッパ型土偶「みさかっぱ」とヤッホー",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -12689,7 +12625,7 @@
     "region": "Chubu",
     "prefecture": "長野県",
     "address": "長野県上田市東内2564-1",
-    "description": "和田峠黒曜石原産地に接する上田・依田窪地域の考古拠点です。第1展示室では和田峠付近や男女倉遺跡の黒曜石資料に加え、「縄文時代と深町遺跡の呪術」をテーマに出土遺物を常設展示。館内ホール壁面には市内腰越で発見された中空土偶のレリーフも配されています。",
+    "description": "和田峠黒曜石原産地に接する上田・依田窪地域の考古拠点です。第1展示室では和田峠付近や男女倉遺跡の黒曜石資料に加え、「縄文時代と深町遺跡の呪術」をテーマに土偶や装身具などの出土遺物を常設展示。館内ホール壁面には市内腰越で発見された弥生時代の土偶形容器（中空土偶）のレリーフも配されています。",
     "url": "https://www.city.ueda.nagano.jp/soshiki/u-hakubutukan/1253.html",
     "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
@@ -13001,7 +12937,7 @@
       "car": "両津港より約30分、小木港より約40分（駐車場20台）",
       "rank": "B"
     },
-    "copy": "約1200遺跡、佐渡の縄文・貝塚・玉作",
+    "copy": "約1200遺跡、離島独自の縄文・貝塚文化",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -13058,8 +12994,8 @@
     "url": "https://www.city.nagaoka.niigata.jp/shisetsu/bunka/fujihasi.html",
     "thumbnail": "/images/survivor-icons/landmark_kaen_doki_v2.png",
     "tags": [
-      "火焔型土器",
       "土器",
+      "指定文化財",
       "入館無料"
     ],
     "facilityType": "museum",
@@ -13320,7 +13256,7 @@
     "region": "Chubu",
     "prefecture": "岐阜県",
     "address": "岐阜県飛騨市宮川町塩屋104",
-    "description": "飛騨市最北端の資料館。旧石器〜縄文の考古資料約4万点を収蔵し、2026年3月には島遺跡・塩屋金清神社遺跡出土の大型石棒や縄文土器等が国指定重要文化財（「岐阜県島・塩屋金清神社遺跡出土品」）に指定決定されました。国重文指定品は今後「飛騨の山樵館」で厳密管理される方針で、当館では両遺跡出土の指定外の実物資料や3Dデータ・バーチャル空間展示を公開しています。※有人開館（年約30日）以外は無人開館（要事前予約・本人確認書類必須）。",
+    "description": "飛騨市最北端の資料館。旧石器〜縄文の考古資料約4万点を収蔵し、2026年12月には島遺跡・塩屋金清神社遺跡出土の大型石棒や縄文土器等が国指定重要文化財（「岐阜県島・塩屋金清神社遺跡出土品」）に正式指定されました。国重文指定品は今後「飛騨の山樵館」で厳密管理される方針で、当館では両遺跡出土の指定外の実物資料や3Dデータ・バーチャル空間展示を公開しています。※有人開館（年約30日）以外は無人開館（要事前予約・本人確認書類必須）。",
     "url": "https://www.city.hida.gifu.jp/soshiki/32/61468.html",
     "thumbnail": "/images/survivor-icons/unique_hida_miyagawa_sekibo.png",
     "tags": [
@@ -13355,11 +13291,12 @@
     "region": "Chubu",
     "prefecture": "岐阜県",
     "address": "岐阜県関市小屋名1989",
-    "description": "岐阜県百年公園内の県立総合博物館。人文展示室「岐阜のあゆみ」冒頭の「縄文時代のくらし」で竪穴建物や狩猟採集の生活を紹介し、自然展示室の最終氷期動物化石やブナ原生林ジオラマと併せて縄文期の古環境を体感できます。",
+    "description": "岐阜県百年公園内の県立総合博物館。人文展示室「郷土のあけぼの」の「縄文時代のくらし」や「縄文土器と縄文文化」で竪穴建物や狩猟採集の生活・県内の縄文土器を紹介し、自然展示室の最終氷期動物化石やブナ原生林ジオラマと併せて古環境を体感できます。",
     "url": "https://www.gifu-kenpaku.jp/",
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "tags": [
-      "石棒"
+      "土器",
+      "ジオラマ"
     ],
     "facilityType": "museum",
     "access": {
@@ -13684,7 +13621,7 @@
     "region": "Chubu",
     "prefecture": "愛知県",
     "address": "愛知県豊田市小坂本町5丁目80",
-    "description": "建築家・坂茂氏の設計により2024年4月に開館（同年秋に全面開館）した総合博物館です。常設展示では豊田市の歴史・自然・産業を実物資料やジオラマ、映像、体験型展示で多角的に紹介しています。",
+    "description": "建築家・坂茂氏の設計により2024年4月に開館した総合博物館です。常設展示では豊田市の歴史・自然・産業を実物資料やジオラマ、映像、体験型展示で紹介し、市内の縄文土器をはじめ秋葉遺跡の石囲炉や縄文晩期の矢作川河床埋没林も見どころです。",
     "url": "https://hakubutsukan.city.toyota.aichi.jp/",
     "thumbnail": "/images/survivor-icons/standard_doki.png",
     "tags": [
@@ -13697,7 +13634,7 @@
       "car": "東名高速「豊田IC」・東海環状道「豊田松平IC」より各約15分、伊勢湾岸道「豊田東IC」より約20分（無料駐車場150台）",
       "rank": "A"
     },
-    "copy": "坂茂設計の空間と豊田の自然・歴史",
+    "copy": "坂茂設計の空間と豊田の縄文・歴史",
     "name_en": "",
     "description_en": "",
     "location_en": "",
@@ -86428,14 +86365,7 @@
       "car": "八戸自動車道軽米ICから約10分",
       "info": "雪谷川と郷坂川に挟まれた丘陵に所在し、調査後に記録保存されている。人面付土版などの関連展示・縄文カードは宇漢米館（ID:283）等で紹介。",
       "train": "JR東北新幹線二戸駅からJRバス軽米線利用で約30分"
-    },
-    "exhibitFacilities": [
-      {
-        "id": "283",
-        "name": "かるまい文化交流センター 宇漢米館",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
+    }
   },
   {
     "id": "2854",
@@ -86467,11 +86397,6 @@
       "train": "JR東北新幹線二戸駅から車で約30分"
     },
     "exhibitFacilities": [
-      {
-        "id": "283",
-        "name": "かるまい文化交流センター 宇漢米館",
-        "note": "出土品の展示・収蔵"
-      },
       {
         "id": "2815",
         "name": "軽米町歴史民俗資料館",
@@ -87935,14 +87860,7 @@
     "thumbnail": "/images/survivor-icons/generic_fukabachi_b.png",
     "access": {
       "info": "現地は一般公園等として整備されておらず、出土品は資料館で展示"
-    },
-    "exhibitFacilities": [
-      {
-        "id": "281",
-        "name": "西和賀町歴史民俗資料館",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
+    }
   },
   {
     "id": "2905",
@@ -87969,14 +87887,7 @@
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "東北横断自動車道秋田線建設に伴い調査後埋め戻し"
-    },
-    "exhibitFacilities": [
-      {
-        "id": "281",
-        "name": "西和賀町歴史民俗資料館",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
+    }
   },
   {
     "id": "2906",
@@ -88003,14 +87914,7 @@
     "thumbnail": "/images/survivor-icons/generic_village_waterside.png",
     "access": {
       "info": "道路・インフラ整備に伴い調査後埋め戻しのため見学不可"
-    },
-    "exhibitFacilities": [
-      {
-        "id": "281",
-        "name": "西和賀町歴史民俗資料館",
-        "note": "出土品の展示・収蔵"
-      }
-    ]
+    }
   },
   {
     "id": "2907",
